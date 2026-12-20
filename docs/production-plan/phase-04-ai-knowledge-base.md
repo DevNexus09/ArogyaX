@@ -9,9 +9,9 @@
 
 ## Content lifecycle (applies to all tasks below)
 ```
-author/edit file in content/  ──►  `arogyax content import` (staging) ──►  new version (hash) status=in_review
+author/edit file in content/  ──►  `arogyax content import` (local)   ──►  new version (hash) status=in_review
         ▲                                                                           │
-        │ changes requested (comments)                         doctor reviews in staging UI
+        │ changes requested (comments)                         doctor reviews in   review UI
         └───────────────────────────────────────────────────────────────────────────┤
                                                                                     ▼ approve
                                  `arogyax content export-approvals` ──► content/approvals/*.json (git)
@@ -272,8 +272,8 @@ git push
 ### - [ ] Task 4.8 — Doctor review round & content pack v1 (decision gate G1)
 
 **🧑 You do (manual)**
-1. This phase is not merged yet, so run review **locally** or deploy this branch to staging manually: `gh workflow run deploy-staging.yml --ref phase-04/ai-knowledge-base`.
-2. Import content on staging; create the doctor's account; set role `reviewer` and BMDC number.
+1. Run the review **locally** (deployment happens in Phase 16): `make dev`, then either sit with the doctor at your machine or run `make share` and send them the HTTPS URL for the session.
+2. Import content locally; create the doctor's account; set role `reviewer` and BMDC number.
 3. Walk the doctor through the UI (15 min). Doctor reviews: ontology → safety rules → workflow → templates → guidance → consent texts.
 4. For every "changes requested": paste the comments into Claude Code with the prompt below, re-import, doctor re-reviews. Repeat until 100% approved.
 5. Export approvals and build/publish pack v1.0.0.
@@ -290,7 +290,7 @@ Edit ONLY the referenced content files to address each comment exactly. Do not c
 cd backend && uv run arogyax content export-approvals --out ../content/approvals/ && cd ..
 cd ml && uv run arogya-ml content approvals-status ../content     # → 0 unapproved
 cd backend && uv run arogyax content build-pack --out dist/ --version 1.0.0 && uv run arogyax content publish-pack --file dist/content-pack-1.0.0.json && cd ..
-curl -s <staging>/api/v1/manifest      # shows content_pack 1.0.0
+curl -s http://localhost:8000/api/v1/manifest      # shows content_pack 1.0.0
 ```
 
 **🔀 Git**

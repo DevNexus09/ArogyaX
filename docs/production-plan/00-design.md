@@ -37,7 +37,7 @@ It is an academic prototype built to production engineering standards.
 | # | Decision |
 |---|---|
 | D1 | NLP approach **A — Hybrid**: rule normalization + multilingual lexicon/fuzzy match + fine-tuned small transformer (intent + symptom NER) exported to ONNX int8, run in browser and server; rule-based negation/duration/severity. |
-| D2 | Online LLM: **switchable** between free hosted (Groq / OpenRouter) and **self-hosted Ollama on owner's PC (NVIDIA 8GB+)** exposed via Cloudflare Tunnel. All via one OpenAI-compatible adapter; admin toggles active provider + fallback order. |
+| D2 | Online LLM: **switchable** between two main modes — **self-hosted Ollama on owner's PC (NVIDIA 8GB+)** exposed via Cloudflare Tunnel, and a **cloud route chain** of free hosted models set by `LLM_ANSWER_ROUTES` (ordered `provider:model` list; default `gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite`). All via one OpenAI-compatible adapter; admin picks the primary mode and can reorder routes; the other mode is the fallback. Groq is used only for online voice transcription (§6.9). |
 | D3 | Offline replies: **retrieval + reviewed templates by default**; optional downloadable tiny in-browser LLM (WebLLM, WebGPU only) that only rephrases retrieved approved text. |
 | D4 | Hosting: **free tiers only**. |
 | D5 | A **doctor reviews** safety rules, red flags, screening workflow wording and every guidance topic. Review status is enforced in software. |
@@ -58,8 +58,8 @@ It is an academic prototype built to production engineering standards.
 | C3 | Backend: Python 3.12, FastAPI, SQLAlchemy 2 (async) + Alembic, Pydantic v2, `uv`. pytest + httpx. Ruff + mypy. | Proposal stack. |
 | C4 | **The assistant pipeline (normalize → langID → NLP → negation → safety → dialogue → compose) runs in the client (TypeScript)** in both online and offline modes. The server provides: retrieval over pgvector, LLM generation, LLM fallback extraction, model/content distribution, sync. | One implementation of dialogue & safety logic → offline and online behave identically. No Python/TS drift on the critical path. |
 | C5 | Safety rules, screening workflows, symptom ontology, templates are **versioned JSON data**, not code. Both TS and Python evaluators run the **same golden fixture files** in CI ("conformance fixtures"). | Doctor reviews data, not code; drift is caught by CI. |
-| C6 | Hosting map: PWA → **Cloudflare Pages**; API → **Hugging Face Spaces (Docker, CPU basic, 16 GB RAM)**; DB → **Neon Postgres (pgvector)**; files → **S3-compatible** (Cloudflare R2, or Supabase Storage S3 endpoint if R2 needs a card); models/content packs → **Hugging Face Hub** public model repo; cron → **cron-job.org** hitting an authenticated job endpoint; email → **Brevo**; TURN → **Cloudflare Realtime TURN**. Local dev → Docker Compose (Postgres+pgvector, MinIO, Mailpit). | Render free has 512 MB RAM — too small for ONNX + embeddings; HF Spaces gives 16 GB and WebSockets. Verified in Phase 0 (free-tier limits change). |
-| C7 | Auth: email + password (argon2id), short-lived JWT access token (memory) + rotating refresh token (IndexedDB, reuse detection, revocable). Offline unlock with cached session + optional PIN. | Cross-site cookies between Pages and Spaces are unreliable (Safari). |
+| C6 | Hosting map: PWA → **Cloudflare Pages**; API → **Railway Free plan (Docker, 0.5 GB RAM / 1 vCPU per service; RAM budget: no in-process models, server query embeddings + OCR behind flags — see ADR-0001)**; DB → **Neon Postgres (pgvector)**; files → **S3-compatible** (Cloudflare R2, or Supabase Storage S3 endpoint if R2 needs a card); models/content packs → **Hugging Face Hub** public model repo; cron → **cron-job.org** hitting an authenticated job endpoint; email → **Brevo**; TURN → **Cloudflare Realtime TURN**. Local dev → Docker Compose (Postgres+pgvector, MinIO, Mailpit). | HF Docker Spaces now need a paid plan (2026-12-19). The assistant pipeline runs client-side (C4), so the API fits 0.5 GB if heavy features stay optional; fallback Oracle Always Free VM. Recorded in `docs/decisions/ADR-0001-hosting.md` (free-tier limits change). |
+| C7 | Auth: email + password (argon2id), short-lived JWT access token (memory) + rotating refresh token (IndexedDB, reuse detection, revocable). Offline unlock with cached session + optional PIN. | Cross-site cookies between Pages and the Railway API are unreliable (Safari). |
 | C8 | Diabetes model: logistic regression vs XGBoost vs RF compared with stratified repeated CV; chosen model calibrated (isotonic/sigmoid) → ONNX (skl2onnx/onnxmltools) → onnxruntime-web. | Proposal; 520 rows needs honest CV + calibration. |
 | C9 | OCR online only (Tesseract ben+eng for print; optional vision LLM via the same provider switch for handwriting). Offline = manual item entry matched against local catalogue. | Keeps offline bundle small; proposal allows it. |
 | C10 | Nutrition optimizer runs **client-side** (glpk.js WASM or javascript-lp-solver; picked in a spike) so it works offline. | Proposal requires offline planning. |
@@ -83,12 +83,12 @@ It is an academic prototype built to production engineering standards.
 └───────────────────────────────────────────────┬─────────────────────────────────────────────┘
                                    HTTPS REST + WSS
 ┌───────────────────────────────────────────────▼─────────────────────────────────────────────┐
-│ FastAPI modular monolith (HF Spaces Docker)                                                   │
+│ FastAPI modular monolith (Railway Docker)                                                     │
 │ modules: auth · users/consent · audit · sync · content(KB) · assistant(RAG/LLM/extract/ASR)  │
 │          screening(records) · models(registry) · nutrition(food/prices) · doctors ·          │
 │          appointments · notifications · telemed(signaling, TURN creds) · prescriptions ·      │
 │          facilities · pricing · documents(OCR) · admin · jobs                                 │
-│ LLM adapter (OpenAI-compatible): groq | openrouter | ollama(tunnel) — health-checked,         │
+│ LLM adapter (OpenAI-compatible): ollama(tunnel) | cloud routes gemini/openrouter — probed,    │
 │ admin-switchable, ordered fallback; guardrail validator on every output                       │
 └──────┬──────────────┬─────────────────┬───────────────────┬──────────────────┬──────────────┘
    Neon Postgres   S3 (R2/Supabase)   HF Hub (models,    Brevo / WebPush    Cloudflare TURN
@@ -149,11 +149,11 @@ Front-matter: `slug, title_bn, title_en, topic_group, symptom_codes[], red_flag_
 `GET /api/v1/manifest` returns latest approved content pack + model versions (url, sha256, size). Client downloads on Wi-Fi/consent, verifies sha256, stores in Cache Storage/Dexie, swaps atomically, keeps previous version for rollback. Each chat message records which versions produced it (traceability NFR).
 
 ### 6.8 Online RAG + LLM switch
-- **Adapter**: `LLMProvider` with `chat(messages, json_schema?, temperature, max_tokens)`; implementations: `groq`, `openrouter`, `ollama` (all OpenAI-compatible base URL + key). Admin setting `llm.active`, `llm.fallback_order`, per-provider model name; 30s health probe; circuit breaker.
-- **Ollama on owner PC**: `ollama serve` → Caddy bearer-token proxy → `cloudflared` tunnel URL stored as provider base URL (admin UI). When PC is off, health probe fails → fallback provider.
+- **Adapter**: `LLMProvider` with `chat(messages, json_schema?, temperature, max_tokens)`; providers: `gemini` (Gemini API OpenAI-compatible endpoint), `openrouter`, `ollama` (all OpenAI-compatible base URL + key). A **route** is `provider:model`; the same provider may appear more than once with different models. Cloud route chain seeded from env `LLM_ANSWER_ROUTES`, editable/reorderable by admin. Admin setting `llm.primary ∈ {self_hosted, cloud}`: primary first, then the other mode, then template fallback. 30s health probe; circuit breaker **per route**.
+- **Ollama on owner PC**: `ollama serve` → Caddy bearer-token proxy → `cloudflared` tunnel URL stored as provider base URL (admin UI). When PC is off, health probe fails → cloud route chain.
 - **Generation contract**: system prompt (role, scope, language, no diagnosis/dose, cite), user query + structured NLP state + top-k approved chunks with ids → JSON `{answer, citations:[chunk_id], language, needs_doctor:boolean}`.
 - **Guardrail validator** (server, pure functions, unit-tested): JSON schema valid; citations ⊆ provided chunk ids and non-empty for health answers; banned-pattern scan (dosages `\d+\s?(mg|ml|tablet)`, drug-instruction verbs, "you have <disease>", "আপনার … হয়েছে"); language matches; length bounds. Fail → template fallback (never shows raw output).
-- **PII scrub** before third-party providers (names from profile, phone, email, NID-like numbers).
+- **PII scrub** before third-party providers (names from profile, phone, email, NID-like numbers). Free-tier cloud routes (Gemini API free tier, OpenRouter `:free` models) may log or train on prompts: only scrubbed text is sent, and the `online_ai` consent text says so.
 - **RAG eval harness**: 120+ question set (bn/en/banglish) with expected topic(s); metrics: retrieval hit@5, MRR, citation validity rate, guardrail fail rate, doctor-rated faithfulness on a 40-answer sample per provider. Used by owner to pick provider models.
 
 ### 6.9 Voice
@@ -190,7 +190,7 @@ WebLLM, WebGPU required, explicit opt-in download (size shown), used **only** to
 |---|---|---|
 | Every task | Owner | Run git commands, review diff, run tests, commit, push |
 | Every phase end | Owner | Open PR, wait for green CI, review, squash-merge, tag |
-| Phase 0 | Owner | Create accounts (Neon, HF, Cloudflare, Brevo, Groq, OpenRouter, cron-job.org), store secrets |
+| Phase 0 | Owner | Create build-time accounts (Google AI Studio for Gemini, OpenRouter, Groq for voice, HF Hub, Cloudflare TURN), store secrets |
 | Phase 4 | Doctor | Approve ontology, red-flag rules, workflow questions, KB topics |
 | Phase 4/5 | Owner | Review synthetic batches; write + label held-out test set |
 | Phase 5/6/8/9 | Owner | Pick NLP, embedding, LLM, ASR models from benchmark reports |
@@ -198,6 +198,7 @@ WebLLM, WebGPU required, explicit opt-in download (size shown), used **only** to
 | Phase 10 | Owner + doctor/nutritionist | Food list, prices, nutrition rules |
 | Phase 13 | Owner | Collect facilities, test prices, medicine MRPs (Dhaka) |
 | Phase 15 | Owner | Real-device testing, final evaluation report |
+| Phase 16 | Owner | Create deploy accounts (Neon, Railway, Cloudflare Pages/R2, Brevo, cron-job.org), fill ADR-0001 limits (G0), deploy staging then production |
 
 ## 11. What is left to the builder
 Exact component layout/styling, internal function names, library minor versions, test case wording — as long as the contracts in this document hold.

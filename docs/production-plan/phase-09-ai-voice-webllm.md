@@ -66,7 +66,7 @@ END-OF-TASK REPORT.
 ````
 
 **✅ Verify (you)**
-- On your phone (vite --host on the same Wi-Fi, or staging after merge): install the voice pack, go offline, speak 10 sentences; note RTF from `/dev/asr-bench` in the ADR.
+- On your phone (through `make share` — HTTPS is needed for the microphone and service worker): install the voice pack, go offline, speak 10 sentences; note RTF from `/dev/asr-bench` in the ADR.
 ```bash
 make fe-test
 ```
@@ -85,7 +85,7 @@ git push
 **🤖 Prompt for Claude Code**
 ````text
 Task 9.3 — online speech.
-Backend: POST /api/v1/assistant/transcribe (multipart audio ≤ 30 s / 2 MB; webm/ogg/wav, validate magic bytes; language hint) — requires consent voice_server; rate limit 10/min; provider per ADR-0006: Groq audio transcription (OpenAI-compatible /audio/transcriptions) with optional self-host fallback (faster-whisper server on the owner PC behind the same tunnel/bearer pattern as Ollama — config in llm_settings-like table asr_settings, admin page section). Audio is never stored; processed in memory; llm_calls-style metrics without content.
+Backend: POST /api/v1/assistant/transcribe (multipart audio ≤ 30 s / 2 MB; webm/ogg/wav, validate magic bytes; language hint) — requires consent voice_server; rate limit 10/min; provider per ADR-0006: Groq audio transcription (OpenAI-compatible /audio/transcriptions, key GROQ_API_KEY — Groq is used for voice only, not for answers) with optional self-host fallback (faster-whisper server on the owner PC behind the same tunnel/bearer pattern as Ollama — config in llm_settings-like table asr_settings, admin page section). Audio is never stored; processed in memory; llm_calls-style metrics without content.
 Frontend: ASR mode resolver: offline model available & supported → offline (default when offline); online + consent voice_server → server (default when online, user can prefer offline); else typed only. Consent card for voice_server on first use.
 Tests: size/type validation, consent required, provider fallback (mocked), resolver matrix.
 END-OF-TASK REPORT.

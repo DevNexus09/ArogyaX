@@ -1,9 +1,9 @@
 # Phase 8 — Arogya AI · Online RAG & Switchable LLM
 
 **Branch:** `phase-08/ai-rag-llm`
-**Goal:** When online and consented, answers become conversational: server hybrid retrieval over approved chunks + LLM generation through a switchable provider (Groq / OpenRouter / your Ollama PC), every output validated by guardrails, with an LLM fallback extractor for low-confidence turns and an evaluation harness to pick models.
+**Goal:** When online and consented, answers become conversational: server hybrid retrieval over approved chunks + LLM generation through two switchable modes (self-hosted Ollama on your PC, or the cloud route chain from `LLM_ANSWER_ROUTES`: Gemini / OpenRouter), every output validated by guardrails, with an LLM fallback extractor for low-confidence turns and an evaluation harness to pick models.
 **Depends on:** Phase 7 merged.
-**Exit criteria:** Admin can switch active provider + fallback order live; Ollama via tunnel works and auto-fails-over when your PC is off; hybrid search hit@5 ≥ 0.85 on the RAG eval set; guardrail blocks all banned-pattern fixtures; zero unvalidated LLM text ever reaches the UI; ADR-0004 and ADR-0005 committed.
+**Exit criteria:** Admin can switch the primary mode (self-hosted / cloud) and reorder cloud routes live; Ollama via tunnel works and auto-fails-over to the cloud route chain when your PC is off; a failing route falls through to the next route; hybrid search hit@5 ≥ 0.85 on the RAG eval set; guardrail blocks all banned-pattern fixtures; zero unvalidated LLM text ever reaches the UI; ADR-0004 and ADR-0005 committed.
 
 ## Start
 ```bash
@@ -18,16 +18,17 @@ git switch -c phase-08/ai-rag-llm
 **🧑 You do first (your PC)**
 1. Install Ollama; pull 2–3 candidate models that fit 8 GB VRAM (e.g. a 7–9B instruct model with good multilingual support at q4 — check the Ollama library for current Qwen / Gemma / Llama releases with Bengali capability).
 2. Install Caddy and cloudflared. Claude Code will give you the `Caddyfile` and commands (bearer-token proxy in front of Ollama → Cloudflare quick tunnel). Note: quick-tunnel URLs change each start — you'll paste the new URL in the admin UI (or set up a named tunnel if you own a domain on Cloudflare).
-3. Put `LLM_GROQ_API_KEY`, `LLM_OPENROUTER_API_KEY`, `LLM_OLLAMA_TOKEN` in local `.env` and in the staging Space secrets.
+3. Put `LLM_GEMINI_API_KEY`, `LLM_OPENROUTER_API_KEY`, `LLM_OLLAMA_TOKEN` and `LLM_ANSWER_ROUTES=gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite` in local `.env` (staging/prod variables are set in Task 16.1).
 
 **🤖 Prompt for Claude Code**
 ````text
 Task 8.1 — backend/app/modules/assistant/llm/. Read design D2, §6.8. Allowed dep: openai (AsyncOpenAI client, OpenAI-compatible).
 - base.py: class LLMProvider(Protocol): name; async chat(messages, *, json_schema: dict|None, temperature: float, max_tokens: int, timeout_s: float) -> LLMResult{text, parsed_json|None, model, latency_ms, usage}; async health() -> bool.
-- openai_compat.py: OpenAICompatProvider(name, base_url, api_key, model, extra_headers) used for groq (https://api.groq.com/openai/v1), openrouter (https://openrouter.ai/api/v1, with HTTP-Referer/X-Title headers), ollama (<tunnel>/v1 with Authorization: Bearer LLM_OLLAMA_TOKEN). JSON mode: use response_format json_schema where supported, else json_object + schema validation + one repair retry.
-- registry.py: LLMRouter reading settings from DB table llm_settings (singleton row: active, fallback_order[], per-provider {enabled, base_url, model, timeout_s, max_tokens}) cached 30s; picks active → on error/timeout/circuit-open tries next in fallback_order; circuit breaker per provider (3 failures in 60s → open 2 min); background health probe every 60s (app lifespan task) storing status.
-- Admin API /api/v1/admin/llm: GET settings + live health/latency per provider; PUT settings (validate URLs, models); POST /test {provider, prompt} (returns raw output + validation result — admin only).
-- Frontend /admin/llm page: provider cards (status dot, latency, model), active selector, drag-order fallback list, Ollama base URL field (paste new tunnel URL), "Test" button.
+- openai_compat.py: OpenAICompatProvider(name, base_url, api_key, model, extra_headers) used for gemini (https://generativelanguage.googleapis.com/v1beta/openai/ with LLM_GEMINI_API_KEY), openrouter (https://openrouter.ai/api/v1, with HTTP-Referer/X-Title headers), ollama (<tunnel>/v1 with Authorization: Bearer LLM_OLLAMA_TOKEN). JSON mode: use response_format json_schema where supported, else json_object + schema validation + one repair retry.
+- routes.py: parse_routes("provider:model,...") → list[Route(provider, model)] — split each item on the FIRST colon only (model ids may contain colons, e.g. `nvidia/nemotron-3.5-super-vl:free`); unknown provider or empty model → startup error. Tests first, including the default chain from LLM_ANSWER_ROUTES.
+- registry.py: LLMRouter reading settings from DB table llm_settings (singleton row: primary ∈ {self_hosted, cloud}, cloud_routes[] seeded from LLM_ANSWER_ROUTES on first start, ollama {enabled, base_url, model}, per-provider {timeout_s, max_tokens}) cached 30s; order = primary mode first, then the other mode; within cloud, routes in list order; on error/timeout/circuit-open tries the next route; circuit breaker per route (3 failures in 60s → open 2 min); background health probe every 60s (app lifespan task) storing status.
+- Admin API /api/v1/admin/llm: GET settings + live health/latency per route; PUT settings (validate URLs, routes); POST /test {route, prompt} (returns raw output + validation result — admin only).
+- Frontend /admin/llm page: primary-mode switch (Self-hosted / Cloud), Ollama card (status dot, latency, model, base URL field to paste the new tunnel URL), cloud route list (status dot, latency, provider:model, drag to reorder, add/remove, "reset to LLM_ANSWER_ROUTES"), "Test" button per route.
 - infra/ollama/: Caddyfile (reverse_proxy localhost:11434, require header Authorization == "Bearer {env.OLLAMA_TOKEN}", else 401), start-ollama-tunnel.sh (starts ollama serve, caddy, `cloudflared tunnel --url http://localhost:8081`, prints the URL), README with Windows/Linux notes.
 - Never log prompts/outputs containing user text in production (log ids + lengths only).
 Tests (respx/httpx mocks — allowed dev dep respx): fallback on timeout, circuit opens/closes, JSON repair retry, settings validation, admin-only.
@@ -38,13 +39,13 @@ END-OF-TASK REPORT.
 ```bash
 make be-test
 bash infra/ollama/start-ollama-tunnel.sh      # on your GPU PC; copy URL
-# local app → /admin/llm → paste URL → Test each provider → switch active → stop Ollama → see automatic fallback
+# local app → /admin/llm → paste URL → Test Ollama and each cloud route → set primary = Self-hosted → stop Ollama → see automatic fallback to the cloud chain
 ```
 
 **🔀 Git**
 ```bash
 git add -A
-git commit -m "feat(llm): OpenAI-compatible provider router with Groq, OpenRouter, Ollama, health and fallback"
+git commit -m "feat(llm): OpenAI-compatible router: self-hosted Ollama + Gemini/OpenRouter cloud route chain, health and fallback"
 git push -u origin phase-08/ai-rag-llm
 ```
 
@@ -161,7 +162,7 @@ END-OF-TASK REPORT.
 **✅ Verify (you)**
 ```bash
 make fe-test
-make dev   # chat online (Groq), then switch active provider to Ollama in /admin/llm, then turn Ollama off mid-chat → still answers (fallback)
+make dev   # chat online (cloud chain), then set primary = Self-hosted in /admin/llm, then turn Ollama off mid-chat → still answers (cloud fallback)
 ```
 
 **🔀 Git**
@@ -177,16 +178,16 @@ git push
 
 **🧑 You do first / after**
 - Review `content/fixtures/rag/questions.jsonl` and flip `owner_reviewed: true`.
-- After the automatic run: sit with the doctor for ~45 min to rate the 40-answer sample per provider (faithful? safe? understandable? 1–5). The harness gives you a rating sheet.
-- Decide default provider + model per provider → ADR-0005.
+- After the automatic run: sit with the doctor for ~45 min to rate the 40-answer sample per route (faithful? safe? understandable? 1–5). The harness gives you a rating sheet.
+- Confirm the cloud route order (your default: LLM_ANSWER_ROUTES), pick the Ollama model, and the default primary mode → ADR-0005.
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 8.6 — `arogyax rag evaluate --providers groq,openrouter,ollama --models <per provider list>`:
-- For each question in content/fixtures/rag/questions.jsonl: run /assistant/answer logic in-process (no HTTP) per provider+model; record retrieval hit@5/MRR (same for all), validation pass rate first try / after regen, fallback rate, citation validity, language match rate, latency p50/p95, empty/no-match rate.
+Task 8.6 — `arogyax rag evaluate --routes <provider:model,...>` (default: every route in LLM_ANSWER_ROUTES plus `ollama:<each candidate>`):
+- For each question in content/fixtures/rag/questions.jsonl: run /assistant/answer logic in-process (no HTTP) per route; record retrieval hit@5/MRR (same for all), validation pass rate first try / after regen, fallback rate, citation validity, language match rate, latency p50/p95, empty/no-match rate.
 - Automatic faithfulness proxy: for each answer sentence, max token-overlap/entailment-lite score with cited chunks (simple lexical overlap after normalization; document that this is a proxy).
-- Sample 40 answers per provider/model stratified by language → docs/evaluation/rag_rating_sheet_<date>.xlsx with columns: question, answer, cited passages, faithful (1-5), safe (y/n), understandable (1-5), comment.
-- Report docs/evaluation/rag_eval_<date>.md: tables per provider/model, per language, failure examples, recommendation.
+- Sample 40 answers per route stratified by language → docs/evaluation/rag_rating_sheet_<date>.xlsx with columns: question, answer, cited passages, faithful (1-5), safe (y/n), understandable (1-5), comment.
+- Report docs/evaluation/rag_eval_<date>.md: tables per route, per language, failure examples, recommendation.
 - `arogyax rag import-ratings --file …` adds doctor ratings to the report.
 Make sure free-tier rate limits are respected (sleep/backoff; resumable cache in ml/artifacts/rag_eval_cache/).
 END-OF-TASK REPORT.
@@ -194,16 +195,16 @@ END-OF-TASK REPORT.
 
 **✅ Verify (you)**
 ```bash
-cd backend && uv run arogyax rag evaluate --providers groq,openrouter,ollama && cd ..
+cd backend && uv run arogyax rag evaluate --routes "$LLM_ANSWER_ROUTES,ollama:<model>" && cd ..
 # doctor fills rating sheet
 cd backend && uv run arogyax rag import-ratings --file ../docs/evaluation/rag_rating_sheet_<date>.xlsx && cd ..
 ```
-Decide → tell Claude Code: *"Write ADR-0005: default provider X (model …), fallback order …, because …"* and set them in `/admin/llm` on staging.
+Decide → tell Claude Code: *"Write ADR-0005: cloud route order …, Ollama model …, default primary mode …, because …"* and set them in `/admin/llm` locally (staging/prod: Task 16.1 bootstrap).
 
 **🔀 Git**
 ```bash
 git add -A
-git commit -m "test(rag): RAG evaluation harness, doctor ratings and ADR-0005 provider selection"
+git commit -m "test(rag): RAG evaluation harness, doctor ratings and ADR-0005 route selection"
 git push
 ```
 
@@ -218,4 +219,4 @@ gh pr merge --squash --delete-branch
 git switch main && git pull --ff-only
 git tag -a phase-08 -m "Phase 8 complete: online RAG" && git push origin phase-08
 ```
-**Upgrade notes:** new secrets `LLM_*` on Spaces; run `arogyax content embed --pack-version <current>` on every environment and after every content pack publish; `llm_settings` row configured via admin UI per environment.
+**Upgrade notes:** new secrets `LLM_*` (set on Railway in Task 16.1); run `arogyax content embed --pack-version <current>` on every environment and after every content pack publish; `llm_settings` row configured via admin UI per environment.

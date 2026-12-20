@@ -107,8 +107,8 @@ git push
 ### - [ ] Task 11.4 — Notifications: in-app inbox, email, web push, reminders
 
 **🧑 You do first**
-- Generate VAPID keys: `npx web-push generate-vapid-keys` → put in `.env` and staging secrets (`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT=mailto:<project email>`).
-- After merge: create **cron-job.org** jobs → POST `https://<staging-space>/api/v1/internal/jobs/run?name=reminders` every 10 min and `name=slots` daily 02:00, header `X-Jobs-Secret`.
+- Generate VAPID keys: `npx web-push generate-vapid-keys` → put in `.env` (staging/prod in Task 16.1) (`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT=mailto:<project email>`).
+- Jobs run locally by hand during the build: `curl -X POST -H "X-Jobs-Secret: $JOBS_SECRET" "http://localhost:8000/api/v1/internal/jobs/run?name=slots"` (and `name=reminders`). The **cron-job.org** schedules are created at deployment (Task 16.1).
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -203,4 +203,3 @@ gh pr merge --squash --delete-branch
 git switch main && git pull --ff-only
 git tag -a phase-11 -m "Phase 11 complete" && git push origin phase-11
 ```
-Then create the cron-job.org jobs against staging (see Task 11.4 "You do first").

@@ -1,9 +1,9 @@
-# Phase 16 — Production Release & Maintenance
+# Phase 16 — Deployment, Production Release & Maintenance
 
 **Branch:** `phase-16/release`
-**Goal:** Production environment on free tiers, deploy pipeline with migrations and rollback, monitoring and backups, complete documentation, `v1.0.0` release, and maintenance playbooks.
+**Goal:** First deployment of the finished build — deploy accounts, staging, then production on free tiers, deploy pipeline with migrations and rollback, monitoring and backups, complete documentation, `v1.0.0` release, and maintenance playbooks.
 **Depends on:** Phase 15 merged with a **go** decision.
-**Exit criteria:** Production URLs live; smoke test green on prod; uptime monitor + error tracking active; nightly backup verified by a restore drill; docs complete; GitHub Release `v1.0.0` published.
+**Exit criteria:** ADR-0001 limits filled and accepted (G0); staging live and verified on real devices; production URLs live; smoke test green on prod; uptime monitor + error tracking active; nightly backup verified by a restore drill; docs complete; GitHub Release `v1.0.0` published.
 
 ## Start
 ```bash
@@ -13,19 +13,62 @@ git switch -c phase-16/release
 
 ---
 
-### - [ ] Task 16.1 — Production infrastructure & deploy workflow
+### - [ ] Task 16.1 — Deploy accounts, free-tier limits & staging deployment (decision gate G0)
 
-**🧑 You do first (manual)**
-1. HF Space `arogyax-api` (prod): secrets — Neon **prod** `DATABASE_URL`, new `JWT_SECRET`, `JOBS_SECRET`, S3/R2 prod bucket keys, Brevo, VAPID (new pair for prod), LLM keys, `CF_TURN_*`, prescription signing key (base64), `FRONTEND_ORIGIN` (prod Pages URL), `APP_ENV=production`.
-2. Cloudflare Pages: production branch `main` → set `VITE_API_BASE_URL` to the prod Space URL. Staging moves to a `staging` Pages environment (preview branch) — Claude Code documents the mapping.
-3. GitHub: create **Environments** `staging` and `production` (production with "required reviewers: you" — available on private repos with Pro; otherwise rely on manual `workflow_dispatch`). Add variable `HF_SPACE_PROD`.
+**Goal:** First deployment of the finished build. Create the hosting accounts, confirm ADR-0001 still holds, and get staging live and verified before production.
+
+**🧑 You do first (manual, ~3 h)**
+1. Create the deploy accounts (project email, 2FA everywhere):
+   - **Neon** (Postgres) → project `arogyax`, region closest to Bangladesh (Singapore). Branches `staging` and `main` (prod). Copy the **pooled** and **direct** connection strings for both.
+   - **Railway** (API host, ADR-0001) → sign in with GitHub; project `arogyax` with environments `staging` and `production` (if the Free plan allows only one environment, create two projects `arogyax-staging` and `arogyax`). Do **not** enable GitHub auto-deploy — CI deploys with the Railway CLI. One **project token** per environment.
+   - **Cloudflare** → Pages (connect GitHub, private repo access), R2 (enable; if it asks for a card you don't want to add, skip R2 and use Supabase Storage instead — create a Supabase project and enable its S3 endpoint).
+   - **Brevo** → verify a single sender email; create SMTP key.
+   - **cron-job.org** → account.
+2. **G0:** fill every `TO FILL (owner)` cell in `docs/decisions/ADR-0001-hosting.md` from today's pricing pages (RAM, storage, sleep rules, bandwidth, rate limits). If any provider no longer fits, stop and discuss an alternative before continuing.
+3. **Cloudflare Pages** → project from the GitHub repo: root `frontend`, build `pnpm install && pnpm build`, output `dist`, production branch `main`, env `VITE_API_BASE_URL=https://<staging-api>.up.railway.app` (Railway → API service → Settings → Networking → Generate Domain). Preview deployments: enabled for PRs.
+4. **Railway `staging` environment → API service → Variables:** every backend variable in `.env.example` with staging values — `DATABASE_URL` (Neon staging **pooled**, `postgresql+asyncpg://…-pooler…?ssl=require`), `DATABASE_URL_DIRECT` (Neon staging direct, same form), `JWT_SECRET`, `JOBS_SECRET`, `FRONTEND_ORIGIN` (Pages URL), SMTP_* (Brevo), S3_* (R2/Supabase), `LLM_*` (including `LLM_ANSWER_ROUTES`), `GROQ_API_KEY`, `VAPID_*`, `CF_TURN_*`, prescription signing key (base64), `HF_*`, `APP_ENV=staging`.
+5. **GitHub** → secrets `RAILWAY_TOKEN_STAGING`, `NEON_STAGING_URL`, `NEON_PROD_URL`; variable `RAILWAY_API_SERVICE=<API service name>`.
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 16.1 — production deploy.
-- .github/workflows/deploy-production.yml: trigger on push of tags v*.*.* (and workflow_dispatch with a tag input); environment production; steps: verify tag commit is on main and CI passed for it (gh api check-runs) → push backend to HF_SPACE_PROD → wait for /health → run backend/scripts/smoke_prod.py (health, manifest, CORS, login 401 on bad creds, WS echo DISABLED in prod (expect 404), public verify endpoint) → on failure: re-deploy previous tag automatically and fail the workflow.
+Task 16.1 — staging deploy. Read ADR-0001.
+- backend/railway.json: build with backend/Dockerfile, healthcheckPath /api/v1/health, restart policy ON_FAILURE.
+- .github/workflows/deploy-staging.yml: on push to main or phase-16/release when backend/** changes (and workflow_dispatch): checkout, install the Railway CLI (pinned version), then from backend/ run `railway up --ci --service $RAILWAY_API_SERVICE --environment staging` with RAILWAY_TOKEN=secrets.RAILWAY_TOKEN_STAGING. Wait until GET /api/v1/health returns 200 (poll up to 10 min), then run backend/scripts/smoke.py against the staging URL.
+- docs/setup/deploy-staging.md: the manual steps above + how to read Railway deploy/runtime logs, where to check memory (Railway Metrics; budget 0.5 GB, ADR-0001), + rollback (re-run workflow on a previous commit).
+- docs/setup/accounts.md: move the deploy-time accounts from "Phase 16" into the main checklist; which secret goes where.
+- docs/ops/bootstrap-staging.md: one-time staging bootstrap — create admin, import content approvals + build/publish pack, embed, register models, import nutrition/facilities/catalogue CSVs, set llm_settings, create the doctor reviewer account, create cron-job.org jobs (POST https://<staging-api>/api/v1/internal/jobs/run?name=reminders every 10 min, name=slots daily 02:00, header X-Jobs-Secret; no keep-warm ping — ADR-0001).
+END-OF-TASK REPORT.
+````
+
+**✅ Verify (you)**
+```bash
+make check
+git add -A && git commit -m "ci(deploy): staging deploy to Railway with health and smoke test" && git push -u origin phase-16/release
+gh run watch                                   # deploy-staging must go green
+```
+Then on staging, follow `docs/ops/bootstrap-staging.md`, and:
+- Open the Pages URL on a real phone: register (real Brevo mail), log in, install, run the five patient journeys once.
+- Telemedicine: two devices on different networks (phone on mobile data + laptop on Wi-Fi) connect via TURN.
+- Load test Scenario B (Task 15.3) once against staging at a LOW rate — 2 rps for 2 min (free-tier etiquette).
+- Railway Metrics: peak memory under 0.5 GB during an OCR run and a prescription PDF render.
+
+If anything fails because of a free-tier limit (RAM, WebSocket, sleep, credit), stop and revisit ADR-0001 before Task 16.2.
+
+---
+
+### - [ ] Task 16.2 — Production infrastructure & deploy workflow
+
+**🧑 You do first (manual)**
+1. Railway `production` environment → API service → Variables — Neon **prod** `DATABASE_URL` (pooled) + `DATABASE_URL_DIRECT`, new `JWT_SECRET`, `JOBS_SECRET`, S3/R2 prod bucket keys, Brevo, VAPID (new pair for prod), LLM keys, `CF_TURN_*`, prescription signing key (base64), `FRONTEND_ORIGIN` (prod Pages URL), `APP_ENV=production`.
+2. Cloudflare Pages: production branch `main` → set `VITE_API_BASE_URL` to the prod Railway URL. Staging moves to a `staging` Pages environment (preview branch) — Claude Code documents the mapping.
+3. GitHub: create **Environments** `staging` and `production` (production with "required reviewers: you" — available on private repos with Pro; otherwise rely on manual `workflow_dispatch`). Add secret `RAILWAY_TOKEN_PROD` (project token for the production environment).
+
+**🤖 Prompt for Claude Code**
+````text
+Task 16.2 — production deploy.
+- .github/workflows/deploy-production.yml: trigger on push of tags v*.*.* (and workflow_dispatch with a tag input); environment production; steps: verify tag commit is on main and CI passed for it (gh api check-runs) → deploy backend with `railway up --ci --service $RAILWAY_API_SERVICE --environment production` (RAILWAY_TOKEN=secrets.RAILWAY_TOKEN_PROD) → wait for /health → run backend/scripts/smoke_prod.py (health, manifest, CORS, login 401 on bad creds, WS echo DISABLED in prod (expect 404), public verify endpoint) → on failure: re-deploy previous tag automatically and fail the workflow.
 - Migrations policy doc docs/ops/migrations.md: expand/contract only (never drop/rename in the same release as code that stops using it); container runs alembic upgrade on start; how to roll back (deploy previous tag; DB stays forward-compatible).
-- One-time prod bootstrap runbook docs/ops/bootstrap-production.md: create admin, import content approvals + build/publish pack (or reuse published pack), embed, register models, import nutrition/facilities/catalogue CSVs, set llm_settings, create cron-job.org jobs for prod (slots, reminders, cleanup, warm ping /health every 10 min), create the doctor reviewer account.
+- One-time prod bootstrap runbook docs/ops/bootstrap-production.md: create admin, import content approvals + build/publish pack (or reuse published pack), embed, register models, import nutrition/facilities/catalogue CSVs, set llm_settings, create cron-job.org jobs for prod (slots, reminders, cleanup — no keep-warm ping: an always-on Railway service burns the free credit, see ADR-0001); reuse docs/ops/bootstrap-staging.md steps, create the doctor reviewer account.
 - Remove/disable dev-only routes in production (/dev/*, ws echo) with tests.
 END-OF-TASK REPORT.
 ````
@@ -34,18 +77,18 @@ END-OF-TASK REPORT.
 ```bash
 make check
 ```
-(Actual prod deploy happens in Task 16.4 when you push the tag.)
+(Actual prod deploy happens in Task 16.5 when you push the tag.)
 
 **🔀 Git**
 ```bash
 git add -A
 git commit -m "ci(deploy): tag-triggered production deploy with smoke test, auto-rollback and runbooks"
-git push -u origin phase-16/release
+git push
 ```
 
 ---
 
-### - [ ] Task 16.2 — Monitoring, error tracking & backups
+### - [ ] Task 16.3 — Monitoring, error tracking & backups
 
 **🧑 You do first**
 - Create free accounts: **Sentry** (Developer plan) → two DSNs (backend, frontend); **UptimeRobot** or Better Stack free (or use cron-job.org's failure emails) → monitor prod `/api/v1/health` and the Pages URL.
@@ -53,10 +96,10 @@ git push -u origin phase-16/release
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 16.2 — observability & backups. Allowed deps: sentry-sdk[fastapi], @sentry/react.
+Task 16.3 — observability & backups. Allowed deps: sentry-sdk[fastapi], @sentry/react.
 - Sentry backend + frontend with PII scrubbing: send_default_pii=False, before_send strips request bodies, query strings, and any field named text/message/notes/answer/query; frontend never sends chat content; release = git sha; environment = staging/production. Sample traces 0.1.
 - Structured logs: ensure no health text in logs (add a test scanning log output of an assistant/answer + sync push test run for user text).
-- /api/v1/health extended: db, s3, llm active provider status, last job runs (no secrets); /api/v1/health/live (cheap, for uptime pings).
+- /api/v1/health extended: db, s3, llm primary mode + per-route status, last job runs (no secrets); /api/v1/health/live (cheap, for uptime pings).
 - .github/workflows/backup.yml: nightly 02:30 Asia/Dhaka (cron in UTC) — pg_dump prod (custom format) → encrypt with age/gpg using BACKUP_ENCRYPTION_PASSPHRASE → upload as a 7-day-retention workflow artifact AND to the S3 bucket under backups/ (keep 14). Weekly restore drill job: download latest, decrypt, restore into a throwaway Postgres service container, run row-count sanity queries. (Note: Neon free tier also has limited history/PITR — document what it gives.)
 - docs/ops/monitoring.md + docs/ops/backup-restore.md (step-by-step manual restore to a new Neon branch).
 END-OF-TASK REPORT.
@@ -77,11 +120,11 @@ git push
 
 ---
 
-### - [ ] Task 16.3 — Documentation set
+### - [ ] Task 16.4 — Documentation set
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 16.3 — docs (keep each focused; link, don't duplicate):
+Task 16.4 — docs (keep each focused; link, don't duplicate):
 - README.md (root): what ArogyaX is, screenshots (owner provides PNGs in docs/img/), architecture diagram (Mermaid), quick start (make dev), links.
 - docs/SRS.md: FR-01…FR-09 + NFRs from the proposal, each linked to implementing modules and tests (traceability matrix: requirement → code path → test names → evaluation section).
 - docs/architecture/: C4 context + container diagrams (Mermaid), Arogya AI turn sequence diagram, sync sequence diagram, booking transaction diagram, telemed signaling sequence, data model ERD (generated from SQLAlchemy metadata via a script into Mermaid erDiagram).
@@ -104,7 +147,7 @@ git push
 
 ---
 
-### - [ ] Task 16.4 — Release v1.0.0 & production smoke
+### - [ ] Task 16.5 — Release v1.0.0 & production smoke
 
 **🧑 You do (manual)**
 ```bash
@@ -170,8 +213,8 @@ Each playbook = its own branch `maint/<slug>` → PR → tag a patch/minor relea
 3. You compare reports: publish only if no target regresses → `nlp publish --version 1.1.0` → `models register` → admin publishes → clients update. Rollback = admin retire.
 4. When the test set no longer reflects real usage, write `test_v2` (never edit v1).
 
-### P3 — Switch or add an LLM provider/model
-- Change in `/admin/llm` (no deploy). For a new provider type, prompt: *"Add provider <name> to the LLM router as an OpenAI-compatible provider; tests with respx; admin UI entry."* Re-run `arogyax rag evaluate` before making it default; update ADR-0005.
+### P3 — Switch or add an LLM route/model
+- Change the primary mode or the cloud route order in `/admin/llm` (no deploy); to change the default for new environments, edit `LLM_ANSWER_ROUTES`. A new model on an existing provider is just a new `provider:model` route. For a new provider type, prompt: *"Add provider <name> to the LLM router as an OpenAI-compatible provider; tests with respx; admin UI entry."* Re-run `arogyax rag evaluate` before making it default; update ADR-0005.
 
 ### P4 — Ollama tunnel URL changed
 - Start `infra/ollama/start-ollama-tunnel.sh` → paste the URL in `/admin/llm` → Test. (Permanent fix: named Cloudflare tunnel with your own domain.)
@@ -189,4 +232,4 @@ Each playbook = its own branch `maint/<slug>` → PR → tag a patch/minor relea
 - Dependabot PRs weekly: merge minor/patch when CI is green. Major upgrades: one `maint/upgrade-<pkg>` branch each; prompt *"Upgrade <pkg> from X to Y following its migration guide; run full checks; list behaviour changes."* Re-run the relevant evaluation if the package touches ML/ONNX/ASR.
 
 ### P9 — Moving off free tiers (if usage grows)
-- API: HF Space → paid Space or a small VPS with the same Dockerfile. DB: Neon paid tier (same URL). Rooms/rate limits: add Redis (the `shortcut:` comments mark every place). TURN: own coturn on the VPS.
+- API: Railway Free → Railway Hobby, or a VPS (e.g. Oracle Cloud Always Free, ADR-0001 fallback) with the same Dockerfile. DB: Neon paid tier (same URL). Rooms/rate limits: add Redis (the `shortcut:` comments mark every place). TURN: own coturn on the VPS.

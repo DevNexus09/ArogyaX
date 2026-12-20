@@ -27,15 +27,15 @@ git switch -c phase-05/ai-nlp-pipeline
 ### - [ ] Task 5.1 — Synthetic training data generator (decision gate G2)
 
 **🧑 You do first**
-- Have Groq and/or OpenRouter keys in `.env` (or Ollama running locally with a 7–9B instruct model: `ollama pull qwen2.5:7b-instruct` or a newer equivalent).
+- Have `LLM_GEMINI_API_KEY` and/or `LLM_OPENROUTER_API_KEY` in `.env` (or Ollama running locally with a 7–9B instruct model: `ollama pull qwen2.5:7b-instruct` or a newer equivalent).
 - After generation: **review a stratified 5% sample** (the script prints a sample file). Mark errors. If >5% of sampled rows have label errors, tell Claude Code what's wrong and regenerate that batch. Log each batch decision in `ml/data/synthetic/REVIEW_LOG.md`.
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 5.1 — synthetic data generator. Read design §6.1 (intents, entity labels), §6.3, D7. Allowed new deps (ml): openai (OpenAI-compatible client for Groq/OpenRouter/Ollama), tenacity, regex.
+Task 5.1 — synthetic data generator. Read design §6.1 (intents, entity labels), §6.3, D7. Allowed new deps (ml): openai (OpenAI-compatible client for Gemini/OpenRouter/Ollama), tenacity, regex.
 
 ml/src/arogya_ml/synth/:
-- config: provider selected by env SYNTH_PROVIDER in {groq, openrouter, ollama} → base_url + key + model from env (SYNTH_MODEL). Default temperatures 0.9 for diversity.
+- config: route selected by env SYNTH_ROUTE (`provider:model`, provider in {gemini, openrouter, ollama}; default = first route of LLM_ANSWER_ROUTES) → base_url + key from env. Default temperatures 0.9 for diversity.
 - Generation is SPAN-CONTROLLED, not free-form labelling: for each sample the script first SAMPLES a structured frame {intent, language bucket (bn | en | banglish | mixed), symptoms: [ontology code + chosen surface variant from content/ontology/symptoms.json], negated flags, duration expression, severity word, frequency word, age/sex mention?}, then asks the LLM to write ONE natural patient utterance that MUST contain the given surface strings verbatim (it may inflect around them). The script verifies every required surface string occurs exactly; computes char spans; rejects otherwise. This gives reliable BIO labels without trusting the LLM to label.
 - Also generate non-symptom intents (greeting, thanks, goodbye, answer_yes/no/value in reply to each q_<slot> template, ask_health_info about KB topics, emergency phrasing, book_doctor, nutrition_help, cost_help, out_of_scope, smalltalk).
 - Noise augmentation (deterministic, seeded): typos (keyboard-adjacent swaps), vowel dropping in Banglish ("prosrab"→"prsrb" rarely), elongation, missing spaces, mixed-case, Bangla/ASCII digits, code-switch insertion of English words into Bangla.

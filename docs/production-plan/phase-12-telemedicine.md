@@ -46,7 +46,7 @@ git push -u origin phase-12/telemedicine
 ### - [ ] Task 12.2 — TURN credentials
 
 **🧑 You do first**
-- Add `CF_TURN_KEY_ID` and `CF_TURN_API_TOKEN` to `.env` and staging secrets (from Task 0.2). Optionally create a Metered Open Relay account for the fallback.
+- Add `CF_TURN_KEY_ID` and `CF_TURN_API_TOKEN` to `.env` (key from Task 0.2 — create it now if you skipped it; staging/prod variables in Task 16.1). Optionally create a Metered Open Relay account for the fallback.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -86,7 +86,7 @@ END-OF-TASK REPORT.
 **✅ Verify (you)**
 ```bash
 cd frontend && pnpm test:e2e -g consult && cd ..
-# real test: two devices on different networks (phone on mobile data + laptop on Wi-Fi) against staging after merge
+# real test: two devices on different networks (phone on mobile data + laptop on Wi-Fi) through `make share` (signaling via the tunnel, media via TURN); repeated on staging in Task 16.1
 ```
 
 **🔀 Git**
@@ -128,7 +128,7 @@ git push
 ### - [ ] Task 12.5 — Doctor notes, prescriptions, test requests, signing, PDF, verification
 
 **🧑 You do first**
-- Generate the signing key **outside the repo**: Claude Code adds `arogyax keys generate --out <path>`; store the private key file as an HF Space secret (base64) for staging/prod and locally under `~/.arogyax/`. Back it up in your password manager.
+- Generate the signing key **outside the repo**: Claude Code adds `arogyax keys generate --out <path>`; keep it locally under `~/.arogyax/` (it becomes a Railway variable, base64, in Task 16.1). Back it up in your password manager.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -193,4 +193,4 @@ gh pr merge --squash --delete-branch
 git switch main && git pull --ff-only
 git tag -a phase-12 -m "Phase 12 complete" && git push origin phase-12
 ```
-**Upgrade notes:** new secrets `CF_TURN_*`, prescription signing key; WeasyPrint system libs added to the Dockerfile (pango, harfbuzz, fonts) — check HF Space image build time.
+**Upgrade notes:** new secrets `CF_TURN_*`, prescription signing key; WeasyPrint system libs added to the Dockerfile (pango, harfbuzz, fonts) — check image build time and peak memory during a PDF render (local api container has mem_limit 512m) (0.5 GB budget; over it → render client-side, see ADR-0001).

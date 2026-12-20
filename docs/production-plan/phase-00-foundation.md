@@ -1,9 +1,9 @@
 # Phase 0 — Foundation
 
 **Branch:** `phase-00/foundation`
-**Goal:** Monorepo skeleton, project rules for Claude Code, local dev stack, CI, and verified free-tier accounts. Nothing product-facing yet.
+**Goal:** Monorepo skeleton, project rules for Claude Code, local dev stack, CI, and the build-time accounts (hosting accounts come in Phase 16). Nothing product-facing yet.
 **Depends on:** nothing.
-**Exit criteria:** `make dev` starts Postgres+pgvector, MinIO, Mailpit, API (`/health` 200) and frontend; `make check` passes; CI green on the PR; all accounts created and secrets stored; ADR-0001 committed.
+**Exit criteria:** `make dev` starts Postgres+pgvector, MinIO, Mailpit, API (`/health` 200) and frontend; `make check` passes; CI green on the PR; build-time accounts (Google AI Studio, OpenRouter, Groq, Hugging Face) created and secrets stored. Deployment happens in Phase 16.
 
 ## Start
 ```bash
@@ -65,41 +65,37 @@ git push -u origin phase-00/foundation
 
 ---
 
-### - [ ] Task 0.2 — Free-tier accounts, limits check, ADR-0001 (manual-heavy)
+### - [ ] Task 0.2 — Build-time accounts, env template, accounts checklist
 
-**Goal:** Confirm the hosting map in design C6 still holds today, create accounts, store secrets.
+**Goal:** Create only the accounts the build itself needs, and the env template. **Hosting/deploy accounts (Neon, Railway, Cloudflare Pages/R2, Brevo, cron-job.org) and the free-tier limits check (G0) are done at the end of the build, in Task 16.1** — local dev uses Docker Postgres, MinIO and Mailpit until then.
 
-**🧑 You do first (manual, ~2–3 h)**
+**🧑 You do first (manual, ~1 h)**
 1. Create accounts (use a project email; enable 2FA everywhere):
-   - **Neon** (Postgres) → create project `arogyax`, region closest to Bangladesh (Singapore). Create branches `staging` and `main`(prod). Copy both connection strings.
-   - **Hugging Face** → create two **Docker Spaces**: `arogyax-api-staging`, `arogyax-api` (CPU basic, **public** visibility — required so the browser can reach it; backend code will be visible there). Create one public **model repo** `arogyax-models` and a **write token**.
-   - **Cloudflare** → Pages (connect GitHub, private repo access), R2 (enable; if it asks for a card you don't want to add, skip R2 and use Supabase Storage instead — create a Supabase project and enable its S3 endpoint), **Realtime TURN** (create a TURN key; copy key id + API token).
-   - **Brevo** → verify a single sender email; create SMTP key.
-   - **Groq** and **OpenRouter** → API keys.
-   - **cron-job.org** → account only (jobs created in Phase 11).
-2. On each provider's pricing page, record today's free limits in the table the prompt below will create (RAM, storage, sleep rules, bandwidth, rate limits). Flag anything that changed vs design C6.
-3. Store secrets: GitHub repo → Settings → Secrets and variables → Actions: add `HF_TOKEN`, `NEON_STAGING_URL`, `NEON_PROD_URL` (more get added in later phases). Keep a local copy in a password manager — **never** in the repo.
-4. Generate a local `.env` from `.env.example` after Claude Code creates it.
+   - **Google AI Studio** (Gemini API) and **OpenRouter** → API keys for the cloud LLM route chain (`LLM_ANSWER_ROUTES`; synthetic data in Phase 5, RAG in Phase 8).
+   - **Groq** → API key, used only for online voice transcription (Phase 9).
+   - **Hugging Face** → create one public **model repo** `arogyax-models` and a **write token** (models and content packs are published there from Phase 4 on). No Spaces — see ADR-0001.
+   - **Cloudflare** → account + **Realtime TURN** key (copy key id + API token). Can wait until Phase 12.
+2. Store secrets: GitHub repo → Settings → Secrets and variables → Actions: add `HF_TOKEN`. Keep a local copy of every key in a password manager — **never** in the repo.
+3. Generate a local `.env` from `.env.example` after Claude Code creates it.
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 0.2. Create docs/decisions/ADR-0001-hosting.md from the ADR template, recording design decision C6 (hosting map) with a "Free-tier limits as checked on <date>" table having columns: Provider, Service, Limit, Our expected usage, Risk, Mitigation. Pre-fill rows for: Cloudflare Pages, Hugging Face Spaces (CPU basic), Hugging Face Hub, Neon, Cloudflare R2 / Supabase Storage, Cloudflare Realtime TURN, Metered Open Relay (fallback), Brevo, Groq, OpenRouter, cron-job.org, GitHub Actions (private repo minutes). Leave the "Limit" cells as "TO FILL (owner)" — I will fill them from the provider pages. Add a "Mitigations" section: cron ping to keep the HF Space warm, path-filtered CI, Neon autosuspend tolerance (retry on connect), TURN fallback order, LLM fallback order.
+Task 0.2. docs/decisions/ADR-0001-hosting.md already exists (API host = Railway Free plan; its limits are filled in Task 16.1). Read it and do not change it. If anything below conflicts with it, stop and ask.
 
 Also create:
-- .env.example at repo root listing every variable the design implies, grouped and commented: APP_ENV, API_BASE_URL, FRONTEND_ORIGIN, DATABASE_URL, JWT_SECRET, JWT_ACCESS_TTL_MIN=15, REFRESH_TTL_DAYS=30, S3_ENDPOINT, S3_BUCKET, S3_ACCESS_KEY, S3_SECRET_KEY, SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT, LLM_GROQ_API_KEY, LLM_OPENROUTER_API_KEY, LLM_OLLAMA_BASE_URL, LLM_OLLAMA_TOKEN, CF_TURN_KEY_ID, CF_TURN_API_TOKEN, HF_TOKEN, HF_MODELS_REPO, JOBS_SECRET, PRESCRIPTION_SIGNING_KEY_PATH, SENTRY_DSN (optional). Local-dev defaults point at docker-compose services (to be created in Task 0.3): postgres on 5432, minio on 9000, mailpit SMTP 1025.
-- docs/setup/accounts.md: a checklist of the accounts above, which secret goes where (GitHub Actions / HF Space secrets / Cloudflare Pages env / local .env), and a rotation note.
+- .env.example at repo root listing every variable the design implies, grouped and commented: APP_ENV, API_BASE_URL, FRONTEND_ORIGIN, DATABASE_URL (Neon pooled, app), DATABASE_URL_DIRECT (Neon direct, Alembic), JWT_SECRET, JWT_ACCESS_TTL_MIN=15, REFRESH_TTL_DAYS=30, S3_ENDPOINT, S3_BUCKET, S3_ACCESS_KEY, S3_SECRET_KEY, SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT, LLM_ANSWER_ROUTES=gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite (ordered cloud route chain, provider:model), LLM_GEMINI_API_KEY, LLM_OPENROUTER_API_KEY, LLM_OLLAMA_BASE_URL, LLM_OLLAMA_TOKEN, GROQ_API_KEY (voice transcription only), CF_TURN_KEY_ID, CF_TURN_API_TOKEN, HF_TOKEN, HF_MODELS_REPO, JOBS_SECRET, PRESCRIPTION_SIGNING_KEY_PATH, SENTRY_DSN (optional). Local-dev defaults point at docker-compose services (to be created in Task 0.3): postgres on 5432, minio on 9000, mailpit SMTP 1025.
+- docs/setup/accounts.md: a checklist of the build-time accounts above, a separate "Phase 16 — deploy accounts" section listing Neon, Railway, Cloudflare Pages/R2 (or Supabase Storage), Brevo, cron-job.org, which secret goes where (GitHub Actions / Railway service variables / Cloudflare Pages env / local .env), and a rotation note.
 
 No code. END-OF-TASK REPORT.
 ````
 
 **✅ Verify (you)**
-- Fill every `TO FILL (owner)` cell in ADR-0001. If any provider no longer fits, stop and discuss an alternative before continuing (decision gate **G0**).
 - `cp .env.example .env` and fill local values (local dev only needs the defaults).
 
 **🔀 Git**
 ```bash
 git add -A
-git commit -m "docs(infra): ADR-0001 hosting free-tier limits, env template, accounts checklist"
+git commit -m "docs(infra): env template and accounts checklist"
 git push
 ```
 
@@ -120,21 +116,21 @@ Build in backend/:
 - uv project (pyproject.toml), Python 3.12. Dependencies allowed for this task: fastapi, uvicorn[standard], pydantic, pydantic-settings, sqlalchemy[asyncio], asyncpg, alembic, pgvector, structlog, httpx. Dev: pytest, pytest-asyncio, pytest-cov, ruff, mypy, types-* as needed.
 - Layout:
   backend/app/main.py            -> create_app() factory; mounts routers under /api/v1
-  backend/app/core/config.py     -> Settings(BaseSettings) reading .env; fields for every variable in .env.example relevant to backend
-  backend/app/core/db.py         -> async engine, async_sessionmaker, get_session dependency; connect retry (3 tries, backoff) for Neon autosuspend
+  backend/app/core/config.py     -> Settings(BaseSettings) reading the single repo-root .env (path built from this file's location, so it works from backend/ or the root; real env vars override it, as on Railway); fields for every variable in .env.example relevant to backend. Never create backend/.env.
+  backend/app/core/db.py         -> async engine, async_sessionmaker, get_session dependency; connect retry (3 tries, backoff) for Neon autosuspend; asyncpg statement caches off (statement_cache_size=0, prepared_statement_cache_size=0) so the Neon pooled URL works
   backend/app/core/logging.py    -> structlog JSON logging, request-id middleware
   backend/app/core/errors.py     -> consistent error envelope {"error":{"code","message","details"}} + handlers for HTTPException, RequestValidationError, unhandled
   backend/app/models/base.py     -> DeclarativeBase; mixins: UUIDPk (uuid7 generated if absent), Timestamps(created_at, updated_at UTC), SyncMixin(version int default 1, deleted_at nullable, owner_id uuid nullable) — used by later phases
   backend/app/modules/__init__.py -> empty; each later module = backend/app/modules/<name>/{router.py,schemas.py,service.py,models.py}
   backend/app/modules/health/router.py -> GET /api/v1/health returns {"status":"ok","db":"ok|down","version":<git sha or "dev">}
-  backend/alembic/ + alembic.ini configured for async + autogenerate from Base.metadata; first migration enables extensions: vector, pg_trgm, citext.
+  backend/alembic/ + alembic.ini configured for async + autogenerate from Base.metadata; first migration enables extensions: vector, pg_trgm, citext. Alembic uses DATABASE_URL_DIRECT when set (the Neon pooler breaks migrations), else DATABASE_URL.
   backend/tests/conftest.py -> test DB fixture against docker-compose Postgres (database arogyax_test, created if missing), transaction-per-test rollback, httpx AsyncClient fixture.
   backend/tests/test_health.py -> tests: health returns 200 with db ok; error envelope shape for 404 and validation error.
-  backend/Dockerfile -> multi-stage, non-root user, runs alembic upgrade head then uvicorn on $PORT (default 7860 for HF Spaces).
+  backend/Dockerfile -> multi-stage, non-root user, runs alembic upgrade head then uvicorn on $PORT (Railway injects it; default 8000). Keep the image lean: the API must run in 0.5 GB RAM (ADR-0001).
 - Ruff (lint+format, line length 100) and mypy (strict for app/) config in pyproject.
 
 At repo root:
-- infra/docker-compose.yml: postgres (image pgvector/pgvector:pg17, volume, healthcheck), minio (+ init job creating bucket arogyax-dev), mailpit (SMTP 1025, UI 8025), api (build backend, depends_on healthy postgres, env from .env, hot reload mount).
+- infra/docker-compose.yml: postgres (image pgvector/pgvector:pg17, volume, healthcheck), minio (+ init job creating bucket arogyax-dev), mailpit (SMTP 1025, UI 8025), api (build backend, depends_on healthy postgres, env_file ../.env (the repo-root .env), hot reload mount, mem_limit 512m so the Railway 0.5 GB budget from ADR-0001 is felt locally long before deployment).
 - Makefile with targets: dev (compose up), down, logs, be-test, be-lint (ruff check + ruff format --check + mypy), migrate, revision m="msg", check (runs all lint+tests that exist; extended in later tasks).
 
 Write the tests first, run them (they fail), implement, run again. Start compose yourself only if Docker is running; otherwise give me the commands. END-OF-TASK REPORT.

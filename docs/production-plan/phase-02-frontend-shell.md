@@ -1,9 +1,9 @@
-# Phase 2 — Frontend Shell, PWA & Staging Deploy
+# Phase 2 — Frontend Shell, PWA & Local Device Preview
 
 **Branch:** `phase-02/frontend-shell`
-**Goal:** Installable bilingual PWA shell with design system, auth flows, profile/consent screens, Dexie base, and a working staging deployment (frontend + API + WebSocket) to catch free-tier problems early.
+**Goal:** Installable bilingual PWA shell with design system, auth flows, profile/consent screens, Dexie base, and a local device preview (HTTPS tunnel) for phones and the doctor. Deployment happens at the end of the build (Phase 16).
 **Depends on:** Phase 1 merged.
-**Exit criteria:** Lighthouse "installable"; app shell loads offline; login/register/profile/consent work against local API; staging URLs live; WebSocket echo works through HF Spaces.
+**Exit criteria:** Lighthouse "installable"; app shell loads offline; login/register/profile/consent work against local API; app reachable on a phone through `make share`; WebSocket echo works through the tunnel.
 
 ## Start
 ```bash
@@ -140,33 +140,37 @@ git push
 
 ---
 
-### - [ ] Task 2.5 — Staging deployment (frontend + API + WebSocket check)
+### - [ ] Task 2.5 — Local device preview (phones + doctor) and WebSocket check
+
+> Deployment (staging + production) is done at the end of the build, in **Phase 16** (Task 16.1). Until then everything runs locally; this task makes the local stack reachable from a phone over HTTPS.
 
 **🧑 You do first (manual)**
-1. **Cloudflare Pages** → Create project from GitHub repo: root `frontend`, build `pnpm install && pnpm build`, output `dist`, production branch `main`, env `VITE_API_BASE_URL=https://<you>-arogyax-api-staging.hf.space`. Preview deployments: enabled for PRs.
-2. **HF Space `arogyax-api-staging`** → Settings → Secrets: `DATABASE_URL` (Neon staging, async driver form `postgresql+asyncpg://…?ssl=require`), `JWT_SECRET`, `FRONTEND_ORIGIN` (Pages URL + `http://localhost:5173`), SMTP_* (Brevo), `APP_ENV=staging`.
-3. GitHub secrets: `HF_TOKEN` (exists), add variable `HF_SPACE_STAGING=<you>/arogyax-api-staging`.
+1. Install `cloudflared` (`brew install cloudflared`). Quick tunnels need no Cloudflare account.
 
 **🤖 Prompt for Claude Code**
 ````text
-Task 2.5 — staging deploy.
+Task 2.5 — local device preview (no deployment; that is Task 16.1).
 - backend: add WebSocket route /api/v1/ws/echo (dev/staging only, behind APP_ENV check) echoing messages, with a test.
-- backend/space/README.md: HF Spaces YAML header (sdk: docker, app_port: 7860) — the deploy copies it to the Space root.
-- .github/workflows/deploy-staging.yml: on push to main when backend/** changes (and workflow_dispatch): checkout, build context = backend/ + space README, push to the HF Space repo using HF_TOKEN (use `huggingface_hub` upload_folder via a small python step, or git push to https://huggingface.co/spaces/$HF_SPACE_STAGING). Wait until GET /api/v1/health returns 200 (poll up to 10 min), then run a smoke script.
-- backend/scripts/smoke_staging.py: checks /health, CORS preflight from FRONTEND_ORIGIN, WS echo round-trip (websockets lib as dev dep), register+login of a throwaway user then deletes it via admin? (no — just checks /auth/login returns 401 for a bad password).
-- docs/setup/deploy-staging.md: the manual steps above + how to read Space logs + rollback (re-run workflow on a previous commit).
-Note: this workflow first runs after the Phase 2 PR merges.
+- frontend/vite.config.ts: dev-server proxy for /api (including WebSocket upgrade) → http://localhost:8000, so the app and API share one origin in dev; when VITE_API_BASE_URL is unset the client uses the same-origin /api/v1. Allow tunnel hosts in dev (server.allowedHosts: ['.trycloudflare.com']).
+- Makefile target `share`: runs `cloudflared tunnel --url http://localhost:5173` and prints the HTTPS URL (service workers, install and web push need HTTPS on a phone). Dev data only — never real patient data.
+- backend/scripts/smoke.py <base_url>: checks /health, CORS preflight from FRONTEND_ORIGIN, WS echo round-trip (websockets lib as dev dep), /auth/login returns 401 for a bad password. Used locally now and against staging/prod in Phase 16.
+- docs/setup/local-share.md: how to use `make share` for phone testing and for the doctor's review sessions, and its limits (URL changes each run, laptop must stay on).
 END-OF-TASK REPORT.
 ````
 
 **✅ Verify (you)**
-- Before merge: `make be-test`. Cloudflare posts a **preview URL** on the PR — open it; it loads (API calls will hit staging once deployed).
-- **After** merging Phase 2: `gh run watch` on "deploy-staging" → green; open the Pages URL, register, verify email (real Brevo mail), log in.
+```bash
+make be-test
+make dev                      # in one terminal
+make share                    # in another; open the printed URL on your phone
+cd backend && uv run python scripts/smoke.py http://localhost:8000 && cd ..
+```
+On the phone: the app loads over HTTPS, installs, registers (verification mail arrives in Mailpit at http://localhost:8025), logs in.
 
 **🔀 Git**
 ```bash
 git add -A
-git commit -m "ci(deploy): staging deploy to HF Spaces with health and WebSocket smoke test"
+git commit -m "feat(dev): local device preview via Vite proxy and Cloudflare quick tunnel, WS echo and smoke script"
 git push
 ```
 
@@ -175,11 +179,9 @@ git push
 ## Finish Phase 2
 ```bash
 git add docs/CHANGELOG.md && git commit -m "docs: changelog for phase 2" && git push
-gh pr create --base main --head phase-02/frontend-shell --title "Phase 2: Frontend shell, PWA and staging deploy" --web
+gh pr create --base main --head phase-02/frontend-shell --title "Phase 2: Frontend shell, PWA and local device preview" --web
 gh pr checks --watch
 gh pr merge --squash --delete-branch
 git switch main && git pull --ff-only
-gh run watch          # deploy-staging must go green
 git tag -a phase-02 -m "Phase 2 complete" && git push origin phase-02
 ```
-If the staging deploy fails because of a free-tier limit (RAM, WebSocket, sleep), stop and revisit ADR-0001 before Phase 3.

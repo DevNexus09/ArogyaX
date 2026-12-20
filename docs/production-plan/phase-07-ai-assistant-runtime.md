@@ -244,4 +244,4 @@ gh pr merge --squash --delete-branch
 git switch main && git pull --ff-only
 git tag -a phase-07 -m "Phase 7 complete: offline assistant" && git push origin phase-07
 ```
-**Demo checkpoint:** after staging deploys, show the doctor the offline assistant on a real phone; collect feedback as new golden conversations / content review items.
+**Demo checkpoint:** via `make share`, show the doctor the offline assistant on a real phone; collect feedback as new golden conversations / content review items.

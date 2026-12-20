@@ -73,7 +73,7 @@ git commit --amend --no-edit      # fix the last commit BEFORE pushing only
 ### 3.2 Decision gates (you must decide before the task continues)
 | Gate | Task | Decision | Recorded in |
 |---|---|---|---|
-| G0 | 0.2 | Free-tier providers still valid (limits table) | `docs/decisions/ADR-0001-hosting.md` |
+| G0 | 16.1 | Free-tier providers still valid (limits table) | `docs/decisions/ADR-0001-hosting.md` |
 | G1 | 4.2/4.3/4.4/4.5 | Doctor approves ontology, red flags, workflow, KB topics | in-app review log |
 | G2 | 5.1 | Synthetic batch accepted (≤5% label errors in sample) | `ml/data/synthetic/REVIEW_LOG.md` |
 | G3 | 5.7 | NLP base model pick | `ADR-0002-nlp-model.md` |
@@ -122,9 +122,9 @@ git commit --amend --no-edit      # fix the last commit BEFORE pushing only
 
 | # | Phase | Branch | File |
 |---|---|---|---|
-| 0 | Foundation: repo, tooling, CI, infra accounts | `phase-00/foundation` | [phase-00](phase-00-foundation.md) |
+| 0 | Foundation: repo, tooling, CI, build-time accounts | `phase-00/foundation` | [phase-00](phase-00-foundation.md) |
 | 1 | Backend core: auth, roles, profiles, consent, audit | `phase-01/backend-core` | [phase-01](phase-01-backend-core.md) |
-| 2 | Frontend shell: PWA, i18n, auth UI, staging deploy | `phase-02/frontend-shell` | [phase-02](phase-02-frontend-shell.md) |
+| 2 | Frontend shell: PWA, i18n, auth UI, local device preview | `phase-02/frontend-shell` | [phase-02](phase-02-frontend-shell.md) |
 | 3 | Offline data & sync engine | `phase-03/sync-engine` | [phase-03](phase-03-sync-engine.md) |
 | 4 | **Arogya AI** · Knowledge base, ontology & safety content | `phase-04/ai-knowledge-base` | [phase-04](phase-04-ai-knowledge-base.md) |
 | 5 | **Arogya AI** · NLP datasets & hybrid pipeline models | `phase-05/ai-nlp-pipeline` | [phase-05](phase-05-ai-nlp-pipeline.md) |
@@ -138,6 +138,6 @@ git commit --amend --no-edit      # fix the last commit BEFORE pushing only
 | 13 | Facility finder & cost estimation | `phase-13/facility-cost` | [phase-13](phase-13-facility-cost.md) |
 | 14 | Integration, records hub & admin console | `phase-14/integration` | [phase-14](phase-14-integration.md) |
 | 15 | Hardening & evaluation | `phase-15/hardening` | [phase-15](phase-15-hardening.md) |
-| 16 | Production release & maintenance | `phase-16/release` | [phase-16](phase-16-release.md) |
+| 16 | Deployment (staging + production), release & maintenance | `phase-16/release` | [phase-16](phase-16-release.md) |
 
 Phases are sequential: each branch starts from `main` **after** the previous phase is merged.

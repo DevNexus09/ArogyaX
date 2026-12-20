@@ -79,7 +79,7 @@ git push
 ````text
 Task 15.3 — load. Allowed dev dep: locust (in backend dev group) or k6 script (no install in repo; document) — prefer locust.
 - Scenario A: 200 virtual users hammer 5 slots (book with unique idempotency keys) → assert exactly 5 confirmed in DB, all others 409, no 5xx.
-- Scenario B: mixed realistic traffic (search doctors, manifest, sync push/pull, assistant /answer mocked LLM, cost estimate) at 20 rps for 5 min against local docker (and once against staging at a LOW rate — 2 rps for 2 min — free tier etiquette) → p95 latencies, error rate.
+- Scenario B: mixed realistic traffic (search doctors, manifest, sync push/pull, assistant /answer mocked LLM, cost estimate) at 20 rps for 5 min against local docker (the low-rate staging run happens in Task 16.1) → p95 latencies, error rate.
 - Scenario C: 30 concurrent reschedules across overlapping slots → no deadlocks (pg_stat_activity check), invariants hold.
 Report docs/evaluation/load_concurrency.md with numbers and the DB invariant query results.
 END-OF-TASK REPORT.
