@@ -7,6 +7,7 @@ from fastapi import FastAPI, Request
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+from pydantic import BaseModel
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 log = structlog.get_logger()
@@ -17,8 +18,40 @@ _CODES = {
     403: "forbidden",
     405: "method_not_allowed",
     409: "conflict",
+    413: "payload_too_large",
     429: "rate_limited",
 }
+
+
+class ErrorDetail(BaseModel):
+    code: str
+    message: str
+    details: Any = None
+
+
+class ErrorOut(BaseModel):
+    """Every non-2xx JSON response has this shape (the frontend relies on it)."""
+
+    error: ErrorDetail
+
+
+_DESCRIPTIONS = {
+    400: "Bad request (e.g. invalid or expired token)",
+    401: "Missing, invalid or expired access token",
+    403: "Authenticated but not allowed",
+    404: "Not found",
+    409: "Conflict (details may carry the server copy)",
+    422: "Validation failed",
+    429: "Rate limited (see Retry-After)",
+}
+
+
+def error_responses(*codes: int) -> dict[int | str, dict[str, Any]]:
+    """OpenAPI `responses=` entries that document error codes with the ErrorOut envelope."""
+    return {c: {"model": ErrorOut, "description": _DESCRIPTIONS[c]} for c in codes}
+
+
+AUTH_ERRORS = error_responses(401, 403)
 
 
 def error_response(

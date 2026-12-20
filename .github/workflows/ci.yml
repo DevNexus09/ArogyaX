@@ -73,8 +73,10 @@ jobs:
           cache-dependency-glob: backend/uv.lock
       - run: cd backend && uv sync --frozen
       - run: make be-lint
-      # TODO(Phase 1): raise to --cov-fail-under=80 scoped to app/modules once domain modules exist.
-      - run: make be-test PYTEST_ARGS="--cov=app --cov-report=term-missing --cov-fail-under=0"
+      - run: make be-test PYTEST_ARGS="--cov=app/modules --cov-report=term-missing --cov-fail-under=80"
+      # Contract drift: the committed OpenAPI file must match the code. Fix with `make api-gen`.
+      - run: cd backend && uv run python scripts/export_openapi.py
+      - run: git diff --exit-code -- frontend/src/api/openapi.json
 
   frontend:
     needs: changes

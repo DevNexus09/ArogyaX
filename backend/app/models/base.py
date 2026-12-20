@@ -1,7 +1,8 @@
+import enum
 import uuid
 from datetime import UTC, datetime
 
-from sqlalchemy import DateTime, Integer, MetaData, Uuid, func
+from sqlalchemy import DateTime, Enum, Integer, MetaData, Uuid, func
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 from app.core.ids import uuid7
@@ -18,6 +19,11 @@ NAMING_CONVENTION = {
 
 class Base(DeclarativeBase):
     metadata = MetaData(naming_convention=NAMING_CONVENTION)
+
+
+def pg_enum(cls: type[enum.StrEnum], name: str) -> Enum:
+    """Postgres enum that stores the lowercase values, not the Python member names."""
+    return Enum(cls, name=name, values_callable=lambda e: [m.value for m in e])
 
 
 def utcnow() -> datetime:
