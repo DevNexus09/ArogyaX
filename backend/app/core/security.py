@@ -14,6 +14,7 @@ from app.models.base import utcnow
 
 _ALGORITHM = "HS256"
 _EMAIL_TOKEN_TTL = timedelta(hours=24)
+_RESET_TOKEN_TTL = timedelta(minutes=30)
 _hasher = PasswordHasher()  # argon2id with the library's current recommended parameters
 
 
@@ -66,6 +67,33 @@ def decode_email_token(token: str) -> uuid.UUID:
         return uuid.UUID(_decode(token, "verify_email", [])["sub"])
     except ValueError as exc:
         raise jwt.InvalidTokenError("bad subject") from exc
+
+
+def _password_fingerprint(password_hash: str) -> str:
+    return hashlib.sha256(password_hash.encode()).hexdigest()[:16]
+
+
+def create_reset_token(user_id: uuid.UUID, password_hash: str) -> str:
+    """30-minute password-reset token. It carries a fingerprint of the current password hash, so
+    it stops working as soon as the password changes: single-use without a token table."""
+    return _encode(
+        str(user_id), "reset_password", _RESET_TOKEN_TTL, pwf=_password_fingerprint(password_hash)
+    )
+
+
+def reset_token_user_id(token: str) -> uuid.UUID:
+    """Subject of a valid, unexpired reset token (the fingerprint is checked separately)."""
+    try:
+        return uuid.UUID(_decode(token, "reset_password", ["pwf"])["sub"])
+    except ValueError as exc:
+        raise jwt.InvalidTokenError("bad subject") from exc
+
+
+def decode_reset_token(token: str, password_hash: str) -> uuid.UUID:
+    claims = _decode(token, "reset_password", ["pwf"])
+    if not hmac.compare_digest(claims["pwf"], _password_fingerprint(password_hash)):
+        raise jwt.InvalidTokenError("password already changed")
+    return reset_token_user_id(token)
 
 
 def hash_ip(ip: str | None) -> str | None:

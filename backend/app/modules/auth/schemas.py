@@ -20,6 +20,15 @@ class RegisterIn(BaseModel):
         return self
 
 
+class ForgotPasswordIn(BaseModel):
+    email: EmailStr
+
+
+class ResetPasswordIn(BaseModel):
+    token: str = Field(max_length=2048)
+    new_password: str = Field(max_length=256)
+
+
 class VerifyEmailIn(BaseModel):
     token: str = Field(max_length=2048)
 

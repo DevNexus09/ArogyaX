@@ -19,12 +19,15 @@ os.environ.setdefault("DATABASE_URL", "postgresql+asyncpg://arogyax:arogyax@loca
 os.environ.setdefault("JWT_SECRET", "test-only-jwt-secret-at-least-32-bytes")
 os.environ.setdefault("JOBS_SECRET", "test-only")
 
+from app.core import mailer
 from app.core.config import get_settings
 from app.core.db import build_engine, get_engine, get_session
+from app.core.ratelimit import limiter
 from app.core.security import create_access_token
 from app.main import create_app
 from app.modules.audit import service as audit_service
 from app.modules.users.models import User, UserRole, UserStatus
+from tests.auth.helpers import Mail
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 TEST_DB = "arogyax_test"
@@ -145,3 +148,20 @@ def audits(monkeypatch: pytest.MonkeyPatch) -> list[dict[str, Any]]:
 
     monkeypatch.setattr(audit_service, "record_audit", fake)
     return calls
+
+
+@pytest.fixture(autouse=True)
+def _reset_rate_limits() -> None:
+    """The limiter's in-memory store is process-wide: give every test a fresh budget."""
+    limiter.reset()
+
+
+@pytest.fixture
+def outbox(monkeypatch: pytest.MonkeyPatch) -> list[Mail]:
+    sent: list[Mail] = []
+
+    async def fake_send(to: str, subject: str, text: str, html: str | None = None) -> None:
+        sent.append(Mail(to, subject, text, html))
+
+    monkeypatch.setattr(mailer, "send_email", fake_send)
+    return sent

@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     # App
     app_env: str = "development"
     api_base_url: str = "http://localhost:8000"
-    frontend_origin: str = "http://localhost:5173"
+    frontend_origin: str = "http://localhost:5173"  # comma list; the first one is used in emails
     git_sha: str = Field(
         default="dev", validation_alias=AliasChoices("GIT_SHA", "RAILWAY_GIT_COMMIT_SHA")
     )
@@ -73,6 +73,15 @@ class Settings(BaseSettings):
 
     # Observability
     sentry_dsn: SecretStr = SecretStr("")
+
+    @property
+    def cors_origins(self) -> list[str]:
+        return [o.strip().rstrip("/") for o in self.frontend_origin.split(",") if o.strip()]
+
+    @property
+    def frontend_url(self) -> str:
+        """Base URL for links in emails."""
+        return self.cors_origins[0]
 
     @property
     def migration_database_url(self) -> str:

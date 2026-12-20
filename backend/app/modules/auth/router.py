@@ -4,25 +4,45 @@ from functools import cache
 
 import jwt
 import structlog
-from fastapi import APIRouter, HTTPException, status
+from fastapi import APIRouter, BackgroundTasks, HTTPException, Request, status
 from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 
 from app.core import mailer
 from app.core.config import get_settings
 from app.core.ids import uuid7
+from app.core.ratelimit import (
+    FORGOT_PASSWORD_LIMIT,
+    LOGIN_LIMIT,
+    REGISTER_LIMIT,
+    limiter,
+    per_ip,
+)
 from app.core.security import (
     create_access_token,
     create_email_token,
+    create_reset_token,
     decode_email_token,
+    decode_reset_token,
     hash_password,
     hash_token,
     new_refresh_token,
+    reset_token_user_id,
     verify_password,
 )
 from app.models.base import utcnow
+from app.modules.audit import service as audit_service
 from app.modules.auth.deps import CurrentUser, SessionDep
-from app.modules.auth.schemas import LoginIn, RefreshIn, RegisterIn, TokenOut, VerifyEmailIn
+from app.modules.auth.passwords import password_problem
+from app.modules.auth.schemas import (
+    ForgotPasswordIn,
+    LoginIn,
+    RefreshIn,
+    RegisterIn,
+    ResetPasswordIn,
+    TokenOut,
+    VerifyEmailIn,
+)
 from app.modules.users.models import Locale, RefreshToken, User, UserStatus
 from app.modules.users.schemas import UserOut
 
@@ -41,7 +61,7 @@ def _dummy_hash() -> str:
 
 
 def _verification_mail(user: User, token: str) -> tuple[str, str]:
-    link = f"{get_settings().frontend_origin}/verify-email?token={token}"
+    link = f"{get_settings().frontend_url}/verify-email?token={token}"
     if user.locale == Locale.BN:
         return (
             "ArogyaX — আপনার ইমেইল যাচাই করুন",
@@ -76,7 +96,8 @@ async def _issue_tokens(
 
 
 @router.post("/register", status_code=status.HTTP_201_CREATED)
-async def register(body: RegisterIn, session: SessionDep) -> UserOut:
+@limiter.limit(REGISTER_LIMIT, key_func=per_ip)
+async def register(request: Request, body: RegisterIn, session: SessionDep) -> UserOut:
     user = User(email=body.email, password_hash=hash_password(body.password), locale=body.locale)
     session.add(user)
     try:
@@ -116,7 +137,8 @@ async def verify_email(body: VerifyEmailIn, session: SessionDep) -> UserOut:
 
 
 @router.post("/login")
-async def login(body: LoginIn, session: SessionDep) -> TokenOut:
+@limiter.limit(LOGIN_LIMIT, key_func=per_ip)
+async def login(request: Request, body: LoginIn, session: SessionDep) -> TokenOut:
     user = (
         await session.execute(select(User).where(User.email == body.email).with_for_update())
     ).scalar_one_or_none()
@@ -148,6 +170,71 @@ async def login(body: LoginIn, session: SessionDep) -> TokenOut:
     out, _ = await _issue_tokens(session, user, None, body.device_label)
     await session.commit()
     return out
+
+
+def _reset_mail(user: User, token: str) -> tuple[str, str]:
+    link = f"{get_settings().frontend_url}/reset-password?token={token}"
+    if user.locale == Locale.BN:
+        return (
+            "ArogyaX — পাসওয়ার্ড নতুন করে সেট করুন",
+            "পাসওয়ার্ড নতুন করে সেট করতে এই লিংকটি খুলুন (৩০ মিনিট বৈধ, একবারই ব্যবহার করা যাবে):\n"
+            f"{link}\n\nআপনি এটি না চাইলে এই ইমেইলটি উপেক্ষা করুন।\n",
+        )
+    return (
+        "ArogyaX — reset your password",
+        f"Open this link to choose a new password (valid for 30 minutes, works once):\n{link}\n\n"
+        "If you did not ask for this, ignore this email.\n",
+    )
+
+
+async def _send_quietly(to: str, subject: str, text: str) -> None:
+    try:
+        await mailer.send_email(to, subject, text)
+    except Exception:
+        log.exception("email_send_failed")
+
+
+@router.post("/forgot-password", status_code=status.HTTP_202_ACCEPTED)
+@limiter.limit(FORGOT_PASSWORD_LIMIT, key_func=per_ip)
+async def forgot_password(
+    request: Request, body: ForgotPasswordIn, session: SessionDep, background: BackgroundTasks
+) -> None:
+    """Always 202. Mail goes out in the background, so response time does not reveal whether
+    the account exists."""
+    user = (
+        await session.execute(select(User).where(User.email == body.email))
+    ).scalar_one_or_none()
+    if user is not None and user.status == UserStatus.ACTIVE:
+        subject, text = _reset_mail(user, create_reset_token(user.id, user.password_hash))
+        background.add_task(_send_quietly, user.email, subject, text)
+
+
+@router.post("/reset-password", status_code=status.HTTP_204_NO_CONTENT)
+async def reset_password(body: ResetPasswordIn, session: SessionDep) -> None:
+    invalid = HTTPException(status.HTTP_400_BAD_REQUEST, "Invalid or expired token")
+    try:
+        user = await session.get(User, reset_token_user_id(body.token), with_for_update=True)
+        if user is None or user.status != UserStatus.ACTIVE:
+            raise invalid
+        decode_reset_token(body.token, user.password_hash)  # fails once the password changed
+    except jwt.InvalidTokenError as exc:
+        raise invalid from exc
+
+    problem = password_problem(body.new_password, user.email)
+    if problem:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, problem)
+
+    user.password_hash = hash_password(body.new_password)
+    user.failed_login_count = 0
+    user.locked_until = None
+    # Whoever knew the old password may hold sessions: end them all.
+    await session.execute(
+        update(RefreshToken)
+        .where(RefreshToken.user_id == user.id, RefreshToken.revoked_at.is_(None))
+        .values(revoked_at=utcnow())
+    )
+    await audit_service.record_audit(session, user, "user.password_reset", "user", user.id)
+    await session.commit()
 
 
 async def _token_row(session: SessionDep, raw: str) -> RefreshToken | None:
