@@ -1,7 +1,9 @@
 import asyncio
 import os
+import uuid
 from collections.abc import AsyncIterator, Awaitable, Callable
 from pathlib import Path
+from typing import Any
 
 import asyncpg
 import pytest
@@ -21,6 +23,7 @@ from app.core.config import get_settings
 from app.core.db import build_engine, get_engine, get_session
 from app.core.security import create_access_token
 from app.main import create_app
+from app.modules.audit import service as audit_service
 from app.modules.users.models import User, UserRole, UserStatus
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
@@ -66,7 +69,9 @@ async def db_session(db_engine: AsyncEngine) -> AsyncIterator[AsyncSession]:
     """Each test runs inside one transaction that is rolled back afterwards."""
     async with db_engine.connect() as conn:
         trans = await conn.begin()
-        session = AsyncSession(bind=conn, join_transaction_mode="create_savepoint")
+        session = AsyncSession(
+            bind=conn, join_transaction_mode="create_savepoint", expire_on_commit=False
+        )  # expire_on_commit=False like the app's sessionmaker (app/core/db.py)
         try:
             yield session
         finally:
@@ -120,3 +125,23 @@ def make_user(db_session: AsyncSession) -> MakeUser:
 
 def auth_header(user: User) -> dict[str, str]:
     return {"Authorization": f"Bearer {create_access_token(user.id, user.role.value)}"}
+
+
+@pytest.fixture
+def audits(monkeypatch: pytest.MonkeyPatch) -> list[dict[str, Any]]:
+    calls: list[dict[str, Any]] = []
+
+    async def fake(
+        session: AsyncSession,
+        actor: User | None,
+        action: str,
+        entity: str,
+        entity_id: uuid.UUID,
+        meta: dict[str, Any] | None = None,
+    ) -> None:
+        calls.append(
+            {"actor": actor, "action": action, "entity": entity, "id": entity_id, "meta": meta}
+        )
+
+    monkeypatch.setattr(audit_service, "record_audit", fake)
+    return calls

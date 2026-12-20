@@ -1,4 +1,5 @@
 import hashlib
+import hmac
 import secrets
 import uuid
 from datetime import timedelta
@@ -65,6 +66,14 @@ def decode_email_token(token: str) -> uuid.UUID:
         return uuid.UUID(_decode(token, "verify_email", [])["sub"])
     except ValueError as exc:
         raise jwt.InvalidTokenError("bad subject") from exc
+
+
+def hash_ip(ip: str | None) -> str | None:
+    """Keyed hash (HMAC-SHA256) of a client IP: lets abuse be correlated without storing the IP."""
+    if not ip:
+        return None
+    key = get_settings().jwt_secret.get_secret_value().encode()
+    return hmac.new(key, f"ip:{ip}".encode(), hashlib.sha256).hexdigest()
 
 
 def hash_token(raw: str) -> str:

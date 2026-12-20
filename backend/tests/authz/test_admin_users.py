@@ -5,32 +5,11 @@ import pytest
 from httpx import AsyncClient
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.modules.audit import service as audit_service
-from app.modules.users.models import User, UserRole, UserStatus
+from app.modules.users.models import UserRole, UserStatus
 from tests.conftest import MakeUser, auth_header
 
 URL = "/api/v1/admin/users"
 NON_ADMIN = [r for r in UserRole if r != UserRole.ADMIN]
-
-
-@pytest.fixture
-def audits(monkeypatch: pytest.MonkeyPatch) -> list[dict[str, Any]]:
-    calls: list[dict[str, Any]] = []
-
-    async def fake(
-        session: AsyncSession,
-        actor: User | None,
-        action: str,
-        entity: str,
-        entity_id: uuid.UUID,
-        meta: dict[str, Any] | None = None,
-    ) -> None:
-        calls.append(
-            {"actor": actor, "action": action, "entity": entity, "id": entity_id, "meta": meta}
-        )
-
-    monkeypatch.setattr(audit_service, "record_audit", fake)
-    return calls
 
 
 # --- every role against both endpoints --------------------------------------

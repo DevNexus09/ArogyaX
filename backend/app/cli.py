@@ -1,6 +1,7 @@
-"""Admin bootstrap CLI: `arogyax create-admin --email …`, `arogyax set-role --email … --role …`."""
+"""Admin CLI: `arogyax create-admin`, `arogyax set-role`, `arogyax seed-consents`."""
 
 import asyncio
+from pathlib import Path
 from typing import Annotated
 
 import typer
@@ -14,6 +15,7 @@ from app.core.security import hash_password
 from app.models.base import utcnow
 from app.modules.audit import service as audit_service
 from app.modules.auth.passwords import password_problem
+from app.modules.consents.seed import CONSENTS_DIR, SeedError, seed_consent_texts
 from app.modules.users.models import User, UserRole, UserStatus
 
 app = typer.Typer(no_args_is_help=True, help="ArogyaX admin tools.")
@@ -84,3 +86,22 @@ def set_role(
 
     asyncio.run(run())
     typer.echo(f"{email} is now {role.value}.")
+
+
+@app.command("seed-consents")
+def seed_consents(
+    directory: Annotated[Path, typer.Option("--dir", help="Folder of <kind>.<locale>.md files")] = (
+        CONSENTS_DIR
+    ),
+) -> None:
+    """Load consent texts from content/consents as drafts (a reviewer approves them later)."""
+
+    async def run() -> dict[str, int]:
+        async with _sessions()() as session:
+            return await seed_consent_texts(session, directory)
+
+    try:
+        counts = asyncio.run(run())
+    except SeedError as exc:
+        raise _fail(str(exc)) from exc
+    typer.echo(f"Consent texts: {counts['created']} created, {counts['updated']} updated.")
