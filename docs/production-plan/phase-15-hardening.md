@@ -27,7 +27,7 @@ Task 15.1 — security. Allowed dev deps: bandit, pip-audit, semgrep (CI only), 
 END-OF-TASK REPORT with findings table.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -59,7 +59,7 @@ Results → docs/evaluation/sync_chaos.md (runs, pass/fail, counts).
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev && cd frontend && pnpm test:e2e -g chaos && cd ..
 ```
@@ -85,7 +85,7 @@ Report docs/evaluation/load_concurrency.md with numbers and the DB invariant que
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd backend && uv run locust -f tests/load/locustfile.py --headless -u 200 -r 50 -t 2m --host http://localhost:8000 && cd ..
 ```
@@ -115,7 +115,7 @@ Task 15.4 — performance & a11y.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -152,7 +152,7 @@ Mark every target Pass/Fail honestly; for Fails, propose remediation or explicit
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - Read the report fully. For each **Fail**: fix now (new task in this phase) or accept in writing in the report. Then decide **go / no-go** for release and write it at the top of REPORT.md.
 
 **🔀 Git**

@@ -31,7 +31,7 @@ Tests: validator, import upsert, geo distance ordering, facility_admin scope.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml facilities validate && uv run arogya-ml facilities geocode && open artifacts/facilities_map.html && cd ..
 cd backend && uv run arogyax facilities import --csv ../ml/data/facilities/facilities.csv && cd ..
@@ -66,7 +66,7 @@ Tests: validators, trigram search ranks "napa" → Napa 500, outlier flagging, h
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd backend && uv run arogyax catalog import --tests … --medicines … --prices … && cd ..
 make be-test
@@ -99,7 +99,7 @@ Tests: upload validation (bad magic bytes, oversized, too many pages), EXIF stri
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 cd backend && uv run arogyax ocr benchmark --dir ../ml/data/raw/rx_eval && cd ..
@@ -130,7 +130,7 @@ Tests: table-driven line classification (≥40 lines incl. Bangla), parsing, mat
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 ```
@@ -156,7 +156,7 @@ Component tests + Playwright: upload fixture image → review → confirm; offli
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -184,7 +184,7 @@ Tests: shared fixtures in both languages; rounding; stale/missing flags; sorting
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check && cd frontend && pnpm test:e2e -g costs && cd ..
 ```

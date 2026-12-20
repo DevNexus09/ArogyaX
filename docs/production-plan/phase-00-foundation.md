@@ -3,7 +3,7 @@
 **Branch:** `phase-00/foundation`
 **Goal:** Monorepo skeleton, project rules for Claude Code, local dev stack, CI, and the build-time accounts (hosting accounts come in Phase 16). Nothing product-facing yet.
 **Depends on:** nothing.
-**Exit criteria:** `make dev` starts Postgres+pgvector, MinIO, Mailpit, API (`/health` 200) and frontend; `make check` passes; CI green on the PR; build-time accounts (Google AI Studio, OpenRouter, Groq, Hugging Face) created and secrets stored. Deployment happens in Phase 16.
+**Exit criteria:** `make dev` starts Postgres+pgvector, SeaweedFS (local S3), Mailpit, API (`/health` 200) and frontend; `make check` passes; CI green on the PR; build-time accounts (Google AI Studio, OpenRouter, Groq, Hugging Face) created and secrets stored. Deployment happens in Phase 16.
 
 ## Start
 ```bash
@@ -38,7 +38,7 @@ Create ONLY these files (no app code yet):
    - LONG JOBS RULE: never start model training, large downloads or anything > 5 minutes; write the script, run a tiny smoke version, and give the owner the exact command to run.
    - MEDICAL SAFETY RULE: never write patient-facing medical text as final; drafts go to content/ with status "draft" for doctor review.
    - SECRETS RULE: never print, log, or commit secrets; read from env; update .env.example when adding a variable.
-   - END-OF-TASK REPORT format: (a) files changed, (b) commands you ran + results, (c) commands the owner must run to verify, (d) open questions / follow-ups, (e) suggested commit message in Conventional Commits form.
+   - END-OF-TASK REPORT format: (a) files changed, (b) commands you ran + results, (c) what the owner must do (git commands + any password/terms/account/secret/human check), (d) open questions / follow-ups, (e) suggested commit message in Conventional Commits form.
 2. docs/decisions/ADR-0000-template.md — sections: Status, Date, Context, Options (with trade-offs), Decision, Consequences, Owner sign-off.
 3. docs/CHANGELOG.md — Keep-a-Changelog format with an "Unreleased" section.
 4. Directory placeholders with a short README.md each explaining purpose: frontend/, backend/, ml/, content/, infra/.
@@ -50,7 +50,7 @@ Create ONLY these files (no app code yet):
 Do not create package.json, pyproject or any code. End with the END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 git status            # only new docs/config files
 cat CLAUDE.md         # rules present, Global Constraints copied
@@ -67,7 +67,7 @@ git push -u origin phase-00/foundation
 
 ### - [ ] Task 0.2 — Build-time accounts, env template, accounts checklist
 
-**Goal:** Create only the accounts the build itself needs, and the env template. **Hosting/deploy accounts (Neon, Railway, Cloudflare Pages/R2, Brevo, cron-job.org) and the free-tier limits check (G0) are done at the end of the build, in Task 16.1** — local dev uses Docker Postgres, MinIO and Mailpit until then.
+**Goal:** Create only the accounts the build itself needs, and the env template. **Hosting/deploy accounts (Neon, Railway, Cloudflare Pages/R2, Brevo, cron-job.org) and the free-tier limits check (G0) are done at the end of the build, in Task 16.1** — local dev uses Docker Postgres, SeaweedFS (local S3) and Mailpit until then.
 
 **🧑 You do first (manual, ~1 h)**
 1. Create accounts (use a project email; enable 2FA everywhere):
@@ -76,20 +76,20 @@ git push -u origin phase-00/foundation
    - **Hugging Face** → create one public **model repo** `arogyax-models` and a **write token** (models and content packs are published there from Phase 4 on). No Spaces — see ADR-0001.
    - **Cloudflare** → account + **Realtime TURN** key (copy key id + API token). Can wait until Phase 12.
 2. Store secrets: GitHub repo → Settings → Secrets and variables → Actions: add `HF_TOKEN`. Keep a local copy of every key in a password manager — **never** in the repo.
-3. Generate a local `.env` from `.env.example` after Claude Code creates it.
+3. Paste your API keys into `.env` (Claude Code creates it from `.env.example`; never paste keys into chat).
 
 **🤖 Prompt for Claude Code**
 ````text
 Task 0.2. docs/decisions/ADR-0001-hosting.md already exists (API host = Railway Free plan; its limits are filled in Task 16.1). Read it and do not change it. If anything below conflicts with it, stop and ask.
 
 Also create:
-- .env.example at repo root listing every variable the design implies, grouped and commented: APP_ENV, API_BASE_URL, FRONTEND_ORIGIN, DATABASE_URL (Neon pooled, app), DATABASE_URL_DIRECT (Neon direct, Alembic), JWT_SECRET, JWT_ACCESS_TTL_MIN=15, REFRESH_TTL_DAYS=30, S3_ENDPOINT, S3_BUCKET, S3_ACCESS_KEY, S3_SECRET_KEY, SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT, LLM_ANSWER_ROUTES=gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite (ordered cloud route chain, provider:model), LLM_GEMINI_API_KEY, LLM_OPENROUTER_API_KEY, LLM_OLLAMA_BASE_URL, LLM_OLLAMA_TOKEN, GROQ_API_KEY (voice transcription only), CF_TURN_KEY_ID, CF_TURN_API_TOKEN, HF_TOKEN, HF_MODELS_REPO, JOBS_SECRET, PRESCRIPTION_SIGNING_KEY_PATH, SENTRY_DSN (optional). Local-dev defaults point at docker-compose services (to be created in Task 0.3): postgres on 5432, minio on 9000, mailpit SMTP 1025.
+- .env.example at repo root listing every variable the design implies, grouped and commented: APP_ENV, API_BASE_URL, FRONTEND_ORIGIN, DATABASE_URL (Neon pooled, app), DATABASE_URL_DIRECT (Neon direct, Alembic), JWT_SECRET, JWT_ACCESS_TTL_MIN=15, REFRESH_TTL_DAYS=30, S3_ENDPOINT, S3_BUCKET, S3_ACCESS_KEY, S3_SECRET_KEY, SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT, LLM_ANSWER_ROUTES=gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite (ordered cloud route chain, provider:model), LLM_GEMINI_API_KEY, LLM_OPENROUTER_API_KEY, LLM_OLLAMA_BASE_URL, LLM_OLLAMA_TOKEN, GROQ_API_KEY (voice transcription only), CF_TURN_KEY_ID, CF_TURN_API_TOKEN, HF_TOKEN, HF_MODELS_REPO, JOBS_SECRET, PRESCRIPTION_SIGNING_KEY_PATH, SENTRY_DSN (optional). Local-dev defaults point at docker-compose services (to be created in Task 0.3): postgres on host port 5433 (5432 is often taken by a local Postgres), SeaweedFS S3 on 9000, mailpit SMTP 1025.
 - docs/setup/accounts.md: a checklist of the build-time accounts above, a separate "Phase 16 — deploy accounts" section listing Neon, Railway, Cloudflare Pages/R2 (or Supabase Storage), Brevo, cron-job.org, which secret goes where (GitHub Actions / Railway service variables / Cloudflare Pages env / local .env), and a rotation note.
 
 No code. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - `cp .env.example .env` and fill local values (local dev only needs the defaults).
 
 **🔀 Git**
@@ -105,8 +105,9 @@ git push
 
 **Goal:** Running FastAPI skeleton with DB session, migrations, health check, tests, lint, and Docker Compose.
 
-**🧑 You do first**
-- Install: Docker Desktop, `uv` (`curl -LsSf https://astral.sh/uv/install.sh | sh`), Python 3.12 via `uv python install 3.12`.
+**🤖 Claude Code sets up first**
+- Installs Docker Desktop (`brew install --cask docker-desktop`), `uv` (Homebrew, or `curl -LsSf https://astral.sh/uv/install.sh | sh`) and Python 3.12 (`uv python install 3.12`); skips anything already installed.
+- **You:** type your Mac password if Homebrew asks, and on Docker's first launch accept its terms (Claude Code tells you when).
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -130,13 +131,13 @@ Build in backend/:
 - Ruff (lint+format, line length 100) and mypy (strict for app/) config in pyproject.
 
 At repo root:
-- infra/docker-compose.yml: postgres (image pgvector/pgvector:pg17, volume, healthcheck), minio (+ init job creating bucket arogyax-dev), mailpit (SMTP 1025, UI 8025), api (build backend, depends_on healthy postgres, env_file ../.env (the repo-root .env), hot reload mount, mem_limit 512m so the Railway 0.5 GB budget from ADR-0001 is felt locally long before deployment).
+- infra/docker-compose.yml: postgres (image pgvector/pgvector:pg17, volume, healthcheck), s3 = SeaweedFS chrislusf/seaweedfs (ADR-0010; MinIO images are gone) with dev keys in infra/seaweedfs/s3.json (+ init job creating bucket arogyax-dev), mailpit (SMTP 1025, UI 8025), api (build backend, depends_on healthy postgres, env_file ../.env (the repo-root .env), hot reload mount, mem_limit 512m so the Railway 0.5 GB budget from ADR-0001 is felt locally long before deployment).
 - Makefile with targets: dev (compose up), down, logs, be-test, be-lint (ruff check + ruff format --check + mypy), migrate, revision m="msg", check (runs all lint+tests that exist; extended in later tasks).
 
-Write the tests first, run them (they fail), implement, run again. Start compose yourself only if Docker is running; otherwise give me the commands. END-OF-TASK REPORT.
+Write the tests first, run them (they fail), implement, run again. Install anything missing (Docker Desktop, uv, Python 3.12), start compose yourself and run every verify command; stop and tell me only if a password or Docker's terms screen needs me. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev                       # wait for healthy containers
 curl -s localhost:8000/api/v1/health    # {"status":"ok","db":"ok",...}  (port per compose)
@@ -158,8 +159,8 @@ git push
 
 **Goal:** Vite + React + TS + Tailwind app with lint, unit tests and Playwright wired (no features).
 
-**🧑 You do first**
-- Install Node 22 LTS and pnpm (`corepack enable && corepack prepare pnpm@latest --activate`).
+**🤖 Claude Code sets up first**
+- Installs Node 22 LTS (Homebrew `node@22`) and pnpm (`corepack enable && corepack prepare pnpm@latest --activate`); skips anything already installed.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -180,7 +181,7 @@ Root Makefile: add fe-test, fe-lint (lint+typecheck+i18n:check), fe-e2e; extend 
 TDD for App.test.tsx and check-i18n (test it with two fixture JSONs). END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm install && cd ..
 make fe-test && make fe-lint
@@ -201,7 +202,7 @@ git push
 **Goal:** `ml/` uv project for training/eval scripts and `content/` folder conventions.
 
 **🧑 You do first**
-- Check `nvidia-smi` works on your GPU PC (training later runs there). If the GPU PC is a different machine from your dev machine, note it — Claude Code will write scripts that run on either.
+- On your GPU PC (a different machine from this Mac), run `nvidia-smi` and tell Claude Code the GPU name and VRAM — training later runs there. Claude Code writes scripts that run on either machine.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -219,7 +220,7 @@ content/:
 Makefile: ml-test, ml-lint; extend check. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv sync && uv run pytest && uv run arogya-ml --help && cd ..
 make check
@@ -255,12 +256,17 @@ Also create .github/dependabot.yml: weekly, grouped minor+patch updates for npm 
 Add docs/setup/ci.md explaining the jobs and how to read failures. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
+```bash
+make check              # locally, before you push
+gh run watch            # after your push below: pick the latest run; all jobs green
+```
+*(CI only runs on GitHub, so the last check happens after your push.)*
+
+**🔀 Git**
 ```bash
 git add -A && git commit -m "ci: path-filtered GitHub Actions pipeline and Dependabot" && git push
-gh run watch            # pick the latest run; all jobs green
 ```
-*(This task's commit is the verify step, because CI only runs on GitHub.)*
 
 ---
 

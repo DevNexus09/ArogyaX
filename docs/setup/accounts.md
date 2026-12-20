@@ -31,7 +31,7 @@ Created in Task 16.1, when the build is finished. Fill the limits in [ADR-0001](
 
 | Where | What |
 |---|---|
-| **Local `.env`** (git-ignored) | Everything in `.env.example`; local defaults point at docker-compose Postgres/MinIO/Mailpit. Fill the API keys you have. |
+| **Local `.env`** (git-ignored) | Everything in `.env.example`; local defaults point at docker-compose Postgres/SeaweedFS/Mailpit. Fill the API keys you have. |
 | **GitHub Actions** (Settings → Secrets and variables → Actions) | `HF_TOKEN` (Phase 0). Phase 16: `RAILWAY_TOKEN_STAGING`, `RAILWAY_TOKEN_PROD`, `NEON_STAGING_URL`, `NEON_PROD_URL`; variable `RAILWAY_API_SERVICE`. |
 | **Railway service variables** (per environment) | Every backend variable in `.env.example` with that environment's values: database, `JWT_SECRET`, `JOBS_SECRET`, S3, SMTP, `VAPID_*`, `LLM_*` (incl. `LLM_ANSWER_ROUTES`), `GROQ_API_KEY`, `CF_TURN_*`, `HF_*`, prescription signing key (base64), `SENTRY_DSN`, `APP_ENV`, `FRONTEND_ORIGIN`. |
 | **Cloudflare Pages env** | `VITE_API_BASE_URL` only. Anything `VITE_*` ships to the browser — never put a secret there. |

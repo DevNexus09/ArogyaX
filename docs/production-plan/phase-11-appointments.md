@@ -23,15 +23,15 @@ git switch -c phase-11/appointments
 ````text
 Task 11.1 — doctors module. Read design §5 Doctors, §8, FR-05.
 - Doctor(user_id unique, full_name, bmdc_reg_no unique, specialty codes[], qualifications, experience_years, languages[bn,en], bio_bn, bio_en, photo_url, consultation_modes [in_person, online], fee_paisa per mode, chamber: facility_id nullable (Phase 13) or address+lat/lng, status pending|verified|rejected|suspended, verified_by, verified_at, verification_note, is_demo).
-- Flow: user registers → "Apply as doctor" form (BMDC no., specialty, documents upload placeholder: store file in S3 via presigned upload — implement storage service app/core/storage.py now: presign_put, presign_get, delete; MinIO locally) → status pending → admin verification page shows a link to BMDC's public search (https://www.bmdc.org.bd/) for manual check → verify/reject with note → role becomes doctor on verify. Audit everything.
+- Flow: user registers → "Apply as doctor" form (BMDC no., specialty, documents upload placeholder: store file in S3 via presigned upload — implement storage service app/core/storage.py now: presign_put, presign_get, delete; SeaweedFS locally) → status pending → admin verification page shows a link to BMDC's public search (https://www.bmdc.org.bd/) for manual check → verify/reject with note → role becomes doctor on verify. Audit everything.
 - Public search API: GET /api/v1/doctors?specialty=&mode=&q=&district=&max_fee=&available_on=YYYY-MM-DD&sort=fee|experience|next_available, verified only, paginated; GET /api/v1/doctors/{id}.
 - Seed CLI `arogyax demo seed-doctors --count 20` (synthetic, is_demo=true, clearly labelled).
 - Frontend: doctor application page; admin /admin/doctors verification queue.
-Tests: unverified never appears in search; reg no uniqueness; role change on verify; storage presign (moto or MinIO in tests — allowed dev dep moto).
+Tests: unverified never appears in search; reg no uniqueness; role change on verify; storage presign (moto or SeaweedFS in tests — allowed dev dep moto).
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make api-gen && make fe-test
 ```
@@ -59,7 +59,7 @@ Tests: a rule 23:30–00:30 Dhaka creates slots spanning UTC date boundary corre
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 curl -X POST -H "X-Jobs-Secret: $JOBS_SECRET" "localhost:8000/api/v1/internal/jobs/run?name=slots"
@@ -90,7 +90,7 @@ Tests first.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test     # concurrency tests included
 ```
@@ -106,9 +106,9 @@ git push
 
 ### - [ ] Task 11.4 — Notifications: in-app inbox, email, web push, reminders
 
-**🧑 You do first**
-- Generate VAPID keys: `npx web-push generate-vapid-keys` → put in `.env` (staging/prod in Task 16.1) (`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT=mailto:<project email>`).
-- Jobs run locally by hand during the build: `curl -X POST -H "X-Jobs-Secret: $JOBS_SECRET" "http://localhost:8000/api/v1/internal/jobs/run?name=slots"` (and `name=reminders`). The **cron-job.org** schedules are created at deployment (Task 16.1).
+**🤖 Claude Code sets up first**
+- Generates VAPID keys (`npx web-push generate-vapid-keys`) and writes them into `.env` (staging/prod in Task 16.1) (`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT=mailto:<project email>`).
+- Claude Code runs the jobs locally by hand during the build: `curl -X POST -H "X-Jobs-Secret: $JOBS_SECRET" "http://localhost:8000/api/v1/internal/jobs/run?name=slots"` (and `name=reminders`). The **cron-job.org** schedules are created at deployment (Task 16.1).
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -124,7 +124,7 @@ Tests: reminder windows (no duplicates across overlapping cron runs), email outb
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make fe-test
 # local: book an appointment 2h10m ahead; run reminders job; see Mailpit email + browser push + inbox item
@@ -154,7 +154,7 @@ Component tests + Playwright: book online; book offline → pending → online �
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev && cd frontend && pnpm test:e2e && cd ..
 ```
@@ -180,7 +180,7 @@ Component tests + one e2e: doctor creates rule → patient sees slots.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```

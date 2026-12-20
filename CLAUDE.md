@@ -22,7 +22,14 @@ ArogyaX is an offline-first, multilingual (Bangla / English / Banglish / mixed) 
 
 ## GIT RULE
 - Never run `git commit`, `push`, `checkout`, `switch`, `merge`, `rebase`, `reset`, or any `gh pr` command. The owner does all git.
-- Read-only git is allowed: `git status`, `git diff`, `git log`.
+- Read-only git is allowed: `git status`, `git diff`, `git log`. Read-only GitHub CLI is allowed after the owner pushes: `gh run watch`, `gh run view`, `gh pr checks`.
+
+## EXECUTION RULE (who runs what)
+- Start of every task: take the task number from the prompt (e.g. `Task 0.4`) and open that task's section in `docs/production-plan/phase-NN-*.md` (NN = the number before the dot). Read its 🤖 setup, 🧑 owner and ✅ Verify blocks — the pasted prompt does not include them. If no task number is given, ask which task it is.
+- Claude Code runs every non-git command a task needs: installing tools and requirements (Homebrew, uv, pnpm, Docker images, CLIs), creating `.env` from `.env.example`, generating local dev secrets (written straight into `.env`, never printed), starting/stopping the local stack, migrations, and **every command in the task's ✅ Verify block**. Report each command and its result.
+- Long installs/downloads run in the background; check they finished before continuing.
+- The owner does only: git (the 🔀 blocks and Start/Finish blocks), and steps Claude Code cannot do — typing a password or sudo prompt, accepting licence/terms, creating accounts on websites, pasting API keys/secrets, decisions at gates, doctor sessions, collecting data, and checks that need human eyes or a real phone. When one of these blocks a step, stop, give the exact one-line instruction, and continue after the owner confirms.
+- Steps on another machine (the owner's GPU PC) are run by the owner unless an SSH host is set up; give exact commands.
 
 ## SCOPE RULE
 - Only touch files the current task names or clearly implies.
@@ -40,8 +47,7 @@ ArogyaX is an offline-first, multilingual (Bangla / English / Banglish / mixed) 
 - For logic: write failing tests first, run them and see them fail, then implement, then run the full test suite of the touched package.
 
 ## LONG JOBS RULE
-- Never start model training, large downloads, or anything expected to take > 5 minutes.
-- Write the script, run a tiny smoke version, and give the owner the exact command to run.
+- Model training, large dataset downloads, or anything expected to take > 5 minutes: write the script, run a tiny smoke version, then ask the owner for a go-ahead and run it in the background (or give the command if it must run on the GPU PC). Installs are not long jobs: just run them in the background.
 
 ## MEDICAL SAFETY RULE
 - Never write patient-facing medical text as final.
@@ -54,7 +60,7 @@ ArogyaX is an offline-first, multilingual (Bangla / English / Banglish / mixed) 
 ## END-OF-TASK REPORT
 End every task with:
 - **(a) Files changed**
-- **(b) Commands you ran + results**
-- **(c) Commands the owner must run to verify**
+- **(b) Commands you ran + results** — including installs and every ✅ Verify command (pass/fail, key output)
+- **(c) What the owner must do** — the git commands for this task, plus any step only the owner can do (password, terms, account, secret, human/phone check)
 - **(d) Open questions / follow-ups**
 - **(e) Suggested commit message** (Conventional Commits: `type(scope): summary`; types `feat, fix, test, docs, chore, ci, refactor, perf, data, ml`)

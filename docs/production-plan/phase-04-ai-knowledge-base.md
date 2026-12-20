@@ -51,7 +51,7 @@ Tests first with small fixture content dirs (valid, broken cross-ref, banned phr
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run pytest -k content && uv run arogya-ml content validate ../content && cd ..
 ```
@@ -85,7 +85,7 @@ Do NOT invent medical facts beyond naming symptoms; this is vocabulary.
 END-OF-TASK REPORT including counts per body_system and per language variant.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - Open `content/ontology/symptoms.json`; read 30 random entries — are the Banglish variants how people actually type? Add/fix.
 - `cd ml && uv run arogya-ml content validate ../content`
 - Send `review_symptoms.xlsx` to the doctor for an early informal look (formal approval happens in-app in Task 4.8).
@@ -123,7 +123,7 @@ Task 4.3 — safety rules. Read design §6.1 step 8, Global Constraints, Review 
 Tests first. END-OF-TASK REPORT listing every rule id with one-line description.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run pytest -k safety && cd ..
 cd frontend && pnpm vitest run src/ai/safety && cd ..
@@ -162,7 +162,7 @@ Task 4.4 — workflow + templates. Read design §6.1 steps 9–12.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - Read every Bangla template out loud. Fix anything a non-technical villager would not understand.
 - `cd ml && uv run arogya-ml content validate ../content`
 
@@ -195,7 +195,7 @@ For each slug create content/guidance/<slug>/en.md and bn.md with guidance.schem
 Run `arogya-ml content validate` and fix. END-OF-TASK REPORT listing per slug: sources used, word counts, any claim you could not source (left out).
 ````
 
-**✅ Verify (you, each batch)**
+**✅ Verify (Claude Code runs these, each batch)**
 - Spot-check 2 topics per batch against the sources yourself.
 - `cd ml && uv run arogya-ml content validate ../content`
 
@@ -226,7 +226,7 @@ Tests first: import idempotent; changed file → new version in queue; reviewer-
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make be-lint && make api-gen
 docker compose -f infra/docker-compose.yml exec api uv run arogyax content import --path /content   # adjust mount per compose
@@ -254,7 +254,7 @@ Tests: rule-to-sentence renderer (unit), decision flow (component with MSW).
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test && make dev
 # create a reviewer account locally: uv run arogyax set-role --email doc@test.local --role reviewer ; review a few items
@@ -272,8 +272,8 @@ git push
 ### - [ ] Task 4.8 — Doctor review round & content pack v1 (decision gate G1)
 
 **🧑 You do (manual)**
-1. Run the review **locally** (deployment happens in Phase 16): `make dev`, then either sit with the doctor at your machine or run `make share` and send them the HTTPS URL for the session.
-2. Import content locally; create the doctor's account; set role `reviewer` and BMDC number.
+1. Run the review **locally** (deployment happens in Phase 16): Claude Code runs `make dev` (and `make share` if the doctor is remote); you sit with the doctor at your machine or send them the HTTPS URL.
+2. Claude Code imports content locally and creates the doctor's account (the doctor sets their own password); set role `reviewer` and BMDC number.
 3. Walk the doctor through the UI (15 min). Doctor reviews: ontology → safety rules → workflow → templates → guidance → consent texts.
 4. For every "changes requested": paste the comments into Claude Code with the prompt below, re-import, doctor re-reviews. Repeat until 100% approved.
 5. Export approvals and build/publish pack v1.0.0.
@@ -285,7 +285,7 @@ Task 4.8 — apply doctor review comments. Here are the comments (item id → co
 Edit ONLY the referenced content files to address each comment exactly. Do not change approved items. Run `arogya-ml content validate`. Report per comment what you changed (quote before/after) so I can show the doctor.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd backend && uv run arogyax content export-approvals --out ../content/approvals/ && cd ..
 cd ml && uv run arogya-ml content approvals-status ../content     # → 0 unapproved

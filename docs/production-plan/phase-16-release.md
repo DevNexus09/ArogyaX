@@ -40,17 +40,20 @@ Task 16.1 — staging deploy. Read ADR-0001.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**🔀 Git (you, before the staging checks — the deploy runs on push)**
 ```bash
-make check
 git add -A && git commit -m "ci(deploy): staging deploy to Railway with health and smoke test" && git push -u origin phase-16/release
-gh run watch                                   # deploy-staging must go green
 ```
-Then on staging, follow `docs/ops/bootstrap-staging.md`, and:
-- Open the Pages URL on a real phone: register (real Brevo mail), log in, install, run the five patient journeys once.
-- Telemedicine: two devices on different networks (phone on mobile data + laptop on Wi-Fi) connect via TURN.
+
+**✅ Verify (Claude Code runs these)**
+```bash
+make check                                     # before your push
+gh run watch                                   # after your push: deploy-staging must go green
+```
+Then Claude Code runs `docs/ops/bootstrap-staging.md` against staging (where a step needs a secret or a website account, it stops and asks you), and:
 - Load test Scenario B (Task 15.3) once against staging at a LOW rate — 2 rps for 2 min (free-tier etiquette).
-- Railway Metrics: peak memory under 0.5 GB during an OCR run and a prescription PDF render.
+- Railway memory: peak under 0.5 GB during an OCR run and a prescription PDF render (Claude Code reads it with the Railway CLI, or asks you to read Railway Metrics).
+- **You (needs a real phone):** open the Pages URL, register (real Brevo mail), log in, install, run the five patient journeys once; telemedicine on two devices on different networks (phone on mobile data + laptop on Wi-Fi) connects via TURN.
 
 If anything fails because of a free-tier limit (RAM, WebSocket, sleep, credit), stop and revisit ADR-0001 before Task 16.2.
 
@@ -73,7 +76,7 @@ Task 16.2 — production deploy.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -105,7 +108,7 @@ Task 16.3 — observability & backups. Allowed deps: sentry-sdk[fastapi], @sentr
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 gh workflow run backup.yml && gh run watch       # after merge to main (workflow must exist on default branch)
@@ -135,7 +138,7 @@ Task 16.4 — docs (keep each focused; link, don't duplicate):
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - Read the user guide in Bangla; ask the doctor to read the doctor/reviewer parts.
 
 **🔀 Git**
@@ -172,7 +175,7 @@ gh release create v1.0.0 --title "ArogyaX v1.0.0" --notes-file docs/CHANGELOG.md
 Production issue during v1.0.0 bootstrap. Here is the failing step and output: <paste>. Diagnose using docs/ops runbooks and logs I paste; propose the smallest fix as a hotfix (branch hotfix/<slug> from main — I will create it), with a test reproducing the failure. Do not change unrelated code.
 ````
 
-**✅ Verify (you) — production acceptance checklist**
+**✅ Verify (Claude Code runs these) — production acceptance checklist**
 - [ ] Install PWA on a phone from the prod URL; AI pack downloads; airplane mode → assistant scenario works.
 - [ ] Register patient, verify email (real inbox), book demo doctor, receive email + push reminder.
 - [ ] Doctor account joins call with patient on two networks; prescription issued, QR verifies.

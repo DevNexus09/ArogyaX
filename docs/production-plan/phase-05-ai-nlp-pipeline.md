@@ -27,7 +27,7 @@ git switch -c phase-05/ai-nlp-pipeline
 ### - [ ] Task 5.1 — Synthetic training data generator (decision gate G2)
 
 **🧑 You do first**
-- Have `LLM_GEMINI_API_KEY` and/or `LLM_OPENROUTER_API_KEY` in `.env` (or Ollama running locally with a 7–9B instruct model: `ollama pull qwen2.5:7b-instruct` or a newer equivalent).
+- Have `LLM_GEMINI_API_KEY` and/or `LLM_OPENROUTER_API_KEY` in `.env` (or Ollama with a 7–9B instruct model — Claude Code runs `ollama pull qwen2.5:7b-instruct` or a newer equivalent in the background if Ollama is on this machine; on the GPU PC you run it).
 - After generation: **review a stratified 5% sample** (the script prints a sample file). Mark errors. If >5% of sampled rows have label errors, tell Claude Code what's wrong and regenerate that batch. Log each batch decision in `ml/data/synthetic/REVIEW_LOG.md`.
 
 **🤖 Prompt for Claude Code**
@@ -44,12 +44,12 @@ ml/src/arogya_ml/synth/:
 - Dedup (normalized text) + near-dup filter (char 5-gram Jaccard > 0.9).
 - CLI: `arogya-ml synth generate --batch N --size 1000`, `arogya-ml synth sample-review --batch N --pct 5 --out ml/data/synthetic/review_batch_N.csv`, `arogya-ml synth stats`.
 - Rate limiting/backoff for free tiers; resumable (skips completed frame hashes).
-Run only a SMOKE generation of 20 samples yourself. Give me the commands for full batches.
+Run only a SMOKE generation of 20 samples now. Then ask me for a go-ahead and run the full batches in the background (LONG JOBS RULE).
 Tests: frame sampling distribution, span verification (accept/reject cases), augmentation determinism, dedup.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run pytest -k synth
 for b in 1 2 3 4 5 6 7 8 9 10; do uv run arogya-ml synth generate --batch $b --size 1000; uv run arogya-ml synth sample-review --batch $b --pct 5 --out data/synthetic/review_batch_$b.csv; done
@@ -72,7 +72,7 @@ git push -u origin phase-05/ai-nlp-pipeline
 
 **🧑 You do first (manual, ~1–2 days — this is what makes your results credible)**
 1. Write **≥300 utterances yourself, not with an LLM**: ≥75 per bucket (bn, en, banglish, mixed), ≥60 with negation, ≥40 multi-symptom, ≥30 emergencies, ≥30 non-symptom intents, plus answers to follow-up questions ("ha", "na", "jani na", "৪৫"). Ask 3–5 other people to contribute 30 each for diversity.
-2. Label them with the tool Claude Code builds (or Label Studio if you prefer — `pip install label-studio` in a separate venv; the converter supports its export).
+2. Label them with the tool Claude Code builds (or Label Studio if you prefer — Claude Code installs it in a separate venv; the converter supports its export).
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -86,7 +86,7 @@ Tests for converter, freeze immutability, leakage detection.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml
 uv run arogya-ml label --input data/test_handwritten/raw_utterances.txt     # label all
@@ -117,7 +117,7 @@ Task 5.3 — normalizer. Follow the "Shared-logic pattern" in this phase file. R
 Tests first. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run pytest -k normalize && cd ..
 cd frontend && pnpm vitest run src/ai/nlp/normalize && cd ..
@@ -144,7 +144,7 @@ Task 5.4 — language ID. Read design §6.1 step 3.
 Tests first. END-OF-TASK REPORT with accuracy per bucket.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml nlp train-langid && uv run pytest -k langid && cd ..
 cd frontend && pnpm vitest run src/ai/nlp/langid && cd ..
@@ -179,7 +179,7 @@ Report negation accuracy on the hand test set (eval only).
 Tests first. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run pytest -k "negation or duration or severity or frequency" && cd ..
 cd frontend && pnpm vitest run src/ai/nlp && cd ..
@@ -207,7 +207,7 @@ Task 5.6 — lexicon matcher. Read design §6.1 step 5.
 Tests first. END-OF-TASK REPORT with lexicon-only F1 on the hand test set (baseline for comparing models).
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run pytest -k lexicon && cd ..
 cd frontend && pnpm vitest run src/ai/nlp/lexicon && cd ..
@@ -241,12 +241,12 @@ ml/src/arogya_ml/nlp/model/:
   microsoft/Multilingual-MiniLM-L12-H384, distilbert-base-multilingual-cased, xlm-roberta-base (and any newer small multilingual encoder you find on the HF Hub with documented Bengali pretraining — list it with citation; ask me before adding more than one).
   For each: val + TEST metrics (intent acc, macro-F1; entity micro-F1 via seqeval; per-language-bucket F1; negation handled by rules so evaluate full pipeline too: model+lexicon merge+rules), params, fp32 size, int8 ONNX size (quick export), CPU latency p50/p95 (onnxruntime, batch 1, 64 tokens, 200 runs), and ALSO lexicon-only baseline from Task 5.6.
 - Report ml/reports/nlp_benchmark_<date>.md with a table, per-bucket breakdown, confusion matrix for intents, top 20 error examples per candidate, and a recommendation paragraph using the selection criteria in design §6.4.
-Run a smoke benchmark yourself (1 candidate, 200 samples, 1 epoch, CPU). Give me the full command.
+Run a smoke benchmark yourself (1 candidate, 200 samples, 1 epoch, CPU). Give me the full command — it runs on my GPU PC.
 Tests: label alignment, joint loss shapes, metrics computation on tiny fixture.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv sync --group train
 uv run arogya-ml nlp benchmark --candidates config/candidates.yaml --seeds 3     # GPU PC
@@ -275,11 +275,11 @@ Task 5.8 — production model for the base chosen in ADR-0002.
 - Final test-set evaluation (full pipeline: normalize → model → lexicon merge → rules) → ml/reports/nlp_final_<version>.md with the targets table from this phase file (pass/fail per target).
 - Model card ml/reports/model_card_nlp_<version>.md: intended use, out-of-scope use, data (synthetic generation method, hand test set), metrics per bucket, known failure modes (top errors), ethical notes.
 - `arogya-ml nlp publish --version X` uploads ONNX + tokenizer + labels + model card to HF Hub repo models/nlp/<version>/ and prints sha256 + size.
-Give me the commands; smoke-test export on the smoke model.
+Smoke-test export on the smoke model. Give me the training/export commands for the GPU PC; run the publish step yourself (ask first — it uploads to HF Hub) once the artifacts are on this machine.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml
 uv run arogya-ml nlp train-final --base <model> --seeds 5      # GPU PC
@@ -319,7 +319,7 @@ Tests: BIO decode parity, manifest includes published model only, admin-only end
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 cd backend && uv run arogyax models register --name nlp_joint --version 1.0.0 --from-hf models/nlp/1.0.0 && cd ..
@@ -351,7 +351,7 @@ Task 5.10 — compose the full understanding pipeline as ONE function in both la
 Tests first. END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml nlp eval-pipeline --version 1.0.0 && cd ..
 cd frontend && pnpm vitest run src/ai/nlp && cd ..

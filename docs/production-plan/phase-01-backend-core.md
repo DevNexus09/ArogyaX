@@ -15,8 +15,8 @@ git switch -c phase-01/backend-core
 
 ### - [ ] Task 1.1 — Users, password auth, JWT + rotating refresh tokens
 
-**🧑 You do first**
-- Generate a strong `JWT_SECRET` for local `.env`: `python -c "import secrets;print(secrets.token_urlsafe(64))"`.
+**🤖 Claude Code sets up first**
+- Generates a strong local `JWT_SECRET` (`python -c "import secrets;print(secrets.token_urlsafe(64))"`) and writes it straight into `.env` without printing it.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -42,7 +42,7 @@ Tests first (backend/tests/auth/): register happy path + duplicate email (409) +
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make be-lint
 make migrate
@@ -74,7 +74,7 @@ Tests: each role hitting an admin endpoint (only admin 200); ensure_owner_or_rol
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 docker compose -f infra/docker-compose.yml exec api uv run arogyax create-admin --email you@example.com
@@ -109,7 +109,7 @@ Tests: profile create/update, version conflict 409 returns server copy, BD phone
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make be-lint
 ```
@@ -137,7 +137,7 @@ Tests: write paths from Tasks 1.2/1.3 now produce audit rows; trigger blocks upd
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 ```
@@ -167,7 +167,7 @@ Tests for each behaviour (rate limit returns 429 with error envelope; CORS prefl
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make be-lint
 ```
@@ -194,7 +194,7 @@ Task 1.6 — typed contract.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make api-gen && git status        # openapi.json + schema.d.ts updated
 make check

@@ -1,6 +1,6 @@
 # ArogyaX — Production Implementation Plan
 
-> **For agentic workers (Claude Code):** You are executing ONE task at a time from the phase files below. Read `CLAUDE.md` (repo root, created in Task 0.1) and `docs/production-plan/00-design.md` before every task. The owner handles **all git operations** — never run `git commit`, `git push`, `git checkout`, `git merge` or `gh pr …` yourself.
+> **For agentic workers (Claude Code):** You are executing ONE task at a time from the phase files below. Read `CLAUDE.md` (repo root, created in Task 0.1) and `docs/production-plan/00-design.md` before every task. The owner handles **all git operations** — never run `git commit`, `git push`, `git checkout`, `git merge` or `gh pr …` yourself. **You run everything else**: installs, setup and every ✅ Verify command (rule EXECUTION in `CLAUDE.md`).
 
 **Goal:** Build ArogyaX — an offline-first, multilingual (Bangla / English / Banglish) healthcare PWA with five connected modules — from an empty repo to a production deployment on free tiers.
 
@@ -21,15 +21,18 @@
 
 ### 1.2 Per task (never batch tasks)
 ```
-┌─ 1. 🧑 Manual work  ── do everything in "You do first" (data, accounts, decisions)
+┌─ 1. 🧑 Manual work  ── only what needs you: accounts, secrets, data, decisions, doctor
 ├─ 2. 🤖 Prompt       ── paste the task's prompt into Claude Code (NOT auto mode)
 │                         approve/deny each tool call; answer its questions
-├─ 3. 🔍 Review       ── git status · git diff --stat · git diff  (read it!)
-├─ 4. ✅ Verify       ── run the task's verify commands yourself; all must pass
+├─ 3. 🤖 Build+verify ── Claude Code installs what the task needs, implements, and runs
+│                         every ✅ Verify command itself, reporting results
+├─ 4. 🔍 Review       ── git status · git diff --stat · git diff  (read it!) + its report
 ├─ 5. 🔀 Commit+push  ── run the task's git block (one commit per task)
 └─ 6. 📝 Tick         ── tick the task's checkbox in the phase file (include in next commit)
 ```
-If verification fails: tell Claude Code exactly what failed (paste the output) in the **same** session, and repeat 3–4. Do not commit red work.
+**✅ Verify blocks are run by Claude Code**, not by you. Lines in them that need a human (a real phone, your judgement, the doctor) or a step only you can do (Mac password, accepting terms, pasting a secret) are the exception: Claude Code stops, tells you exactly what to do, and continues after you confirm. Machine setup in a "🧑 You do first" block (installs, `.env`, keys you can generate locally) is done by Claude Code too.
+
+If verification fails, Claude Code fixes it in the **same** session and re-runs the checks. Do not commit red work.
 
 If Claude Code wants to deviate from the design, add a dependency not named in the prompt, or upgrade a major version: it must **stop and ask** (rule in `CLAUDE.md`). If you accept, it writes an ADR in `docs/decisions/` that you commit with the task.
 
@@ -66,9 +69,9 @@ git commit --amend --no-edit      # fix the last commit BEFORE pushing only
 ## 3. Human-in-the-loop map
 
 ### 3.1 Roles
-- **Owner (you)** — git, accounts, secrets, data collection, model picks, every verify step, merges.
+- **Owner (you)** — git, accounts, secrets, passwords/terms prompts, data collection, model picks, human checks (real phone, doctor), merges.
 - **Doctor (reviewer)** — gets a `reviewer` account in the app (Phase 4). Approves medical content. Nothing medical reaches patients with status ≠ `approved` (enforced in code).
-- **Claude Code** — writes code, tests, scripts, docs; runs tests; never does git; stops at decision points.
+- **Claude Code** — installs tools, writes code, tests, scripts, docs; runs tests and every verify command; never does git; stops at decision points and at steps only you can do.
 
 ### 3.2 Decision gates (you must decide before the task continues)
 | Gate | Task | Decision | Recorded in |

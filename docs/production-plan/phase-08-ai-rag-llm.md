@@ -15,10 +15,10 @@ git switch -c phase-08/ai-rag-llm
 
 ### - [ ] Task 8.1 — LLM provider adapter, settings, health & fallback
 
-**🧑 You do first (your PC)**
+**🧑 You do first (your GPU PC — a different machine, so you run these; Claude Code gives exact commands)**
 1. Install Ollama; pull 2–3 candidate models that fit 8 GB VRAM (e.g. a 7–9B instruct model with good multilingual support at q4 — check the Ollama library for current Qwen / Gemma / Llama releases with Bengali capability).
 2. Install Caddy and cloudflared. Claude Code will give you the `Caddyfile` and commands (bearer-token proxy in front of Ollama → Cloudflare quick tunnel). Note: quick-tunnel URLs change each start — you'll paste the new URL in the admin UI (or set up a named tunnel if you own a domain on Cloudflare).
-3. Put `LLM_GEMINI_API_KEY`, `LLM_OPENROUTER_API_KEY`, `LLM_OLLAMA_TOKEN` and `LLM_ANSWER_ROUTES=gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite` in local `.env` (staging/prod variables are set in Task 16.1).
+3. Put `LLM_GEMINI_API_KEY` and `LLM_OPENROUTER_API_KEY` in local `.env` yourself; Claude Code generates `LLM_OLLAMA_TOKEN` and sets `LLM_ANSWER_ROUTES=gemini:gemini-3.5-flash-lite,openrouter:nvidia/nemotron-3.5-super-vl:free,gemini:gemini-3.1-flash-lite` in local `.env` (staging/prod variables are set in Task 16.1).
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -35,7 +35,7 @@ Tests (respx/httpx mocks — allowed dev dep respx): fallback on timeout, circui
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 bash infra/ollama/start-ollama-tunnel.sh      # on your GPU PC; copy URL
@@ -68,7 +68,7 @@ Tests: RRF math, approved-only guarantee (chunks only from published pack), boos
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml rag benchmark-embeddings && cd ..
 # decide → ADR-0004
@@ -98,7 +98,7 @@ Tests first in both languages on the same fixtures.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && cd frontend && pnpm vitest run src/ai/guardrails && cd ..
 ```
@@ -129,7 +129,7 @@ Tests (mock LLMRouter): emergency short-circuit; no-match; validation fail → r
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make api-gen
 # local: /docs → call /assistant/answer with a Banglish diabetes question using each provider
@@ -159,7 +159,7 @@ Tests: mode resolver, each response mode, timeout fallback, consent card flow, P
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test
 make dev   # chat online (cloud chain), then set primary = Self-hosted in /admin/llm, then turn Ollama off mid-chat → still answers (cloud fallback)
@@ -193,7 +193,7 @@ Make sure free-tier rate limits are respected (sleep/backoff; resumable cache in
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd backend && uv run arogyax rag evaluate --routes "$LLM_ANSWER_ROUTES,ollama:<model>" && cd ..
 # doctor fills rating sheet

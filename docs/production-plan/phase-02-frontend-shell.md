@@ -30,7 +30,7 @@ Task 2.1 — design system + shell. Read CLAUDE.md, design C2, §9 (accessibilit
 Tests first. END-OF-TASK REPORT including a screenshot description of the shell at 375px and 1280px (run the dev server and use Playwright to save screenshots to frontend/test-results/ — do not commit them).
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test && make fe-lint
 cd frontend && pnpm dev     # click through at phone width in browser devtools
@@ -63,7 +63,7 @@ Tests: useOnlineStatus with mocked fetch/online events; Playwright e2e: build+pr
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test
 cd frontend && pnpm build && pnpm preview
@@ -97,7 +97,7 @@ Tests (fake-indexeddb as dev dep): refresh single-flight, retry after refresh, l
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test && make fe-lint
 ```
@@ -124,7 +124,7 @@ Tests: component tests per page for validation + submit; Playwright e2e against 
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev
 make fe-test && cd frontend && pnpm test:e2e && cd ..
@@ -144,8 +144,8 @@ git push
 
 > Deployment (staging + production) is done at the end of the build, in **Phase 16** (Task 16.1). Until then everything runs locally; this task makes the local stack reachable from a phone over HTTPS.
 
-**🧑 You do first (manual)**
-1. Install `cloudflared` (`brew install cloudflared`). Quick tunnels need no Cloudflare account.
+**🤖 Claude Code sets up first**
+- Installs `cloudflared` (`brew install cloudflared`). Quick tunnels need no Cloudflare account.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -158,7 +158,7 @@ Task 2.5 — local device preview (no deployment; that is Task 16.1).
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 make dev                      # in one terminal

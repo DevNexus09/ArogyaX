@@ -35,7 +35,7 @@ Tests first: duplicate op_id; conflict returns server row; append-only update re
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make be-lint && make api-gen
 ```
@@ -65,7 +65,7 @@ Tests (fake-indexeddb + MSW as dev dep for API mocking): write offline then sync
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test && make fe-lint
 ```
@@ -95,7 +95,7 @@ Task 3.3 — make sync visible and prove it end-to-end.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev && cd frontend && pnpm test:e2e && cd ..
 ```
@@ -126,7 +126,7 @@ Tests: round-trip encrypt/decrypt; wrong PIN fails; logout wipes; fields actuall
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test
 # manual: DevTools → Application → IndexedDB → arogyax → personal_notes: body shows {iv, ct}
@@ -153,7 +153,7 @@ Tests for the skew calculation and diagnostics rendering.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```

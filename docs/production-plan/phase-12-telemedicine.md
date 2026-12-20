@@ -29,7 +29,7 @@ Tests (starlette TestClient websocket): unauthorized ticket, wrong user, outside
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 ```
@@ -55,7 +55,7 @@ Tests with respx mocks: success, Cloudflare failure → fallback, auth.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test
 ```
@@ -83,7 +83,7 @@ Unit tests for the negotiation state machine with mocked RTCPeerConnection; Play
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm test:e2e -g consult && cd ..
 # real test: two devices on different networks (phone on mobile data + laptop on Wi-Fi) through `make share` (signaling via the tunnel, media via TURN); repeated on staging in Task 16.1
@@ -111,7 +111,7 @@ Tests: expiry, revoke, other doctor denied, audit on view, consent required.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -127,8 +127,8 @@ git push
 
 ### - [ ] Task 12.5 — Doctor notes, prescriptions, test requests, signing, PDF, verification
 
-**🧑 You do first**
-- Generate the signing key **outside the repo**: Claude Code adds `arogyax keys generate --out <path>`; keep it locally under `~/.arogyax/` (it becomes a Railway variable, base64, in Task 16.1). Back it up in your password manager.
+**🤖 Claude Code sets up first**
+- Adds `arogyax keys generate --out <path>` and runs it to create the signing key **outside the repo**, under `~/.arogyax/` (it becomes a Railway variable, base64, in Task 16.1). **You:** back the key file up in your password manager.
 
 **🤖 Prompt for Claude Code**
 ````text
@@ -143,7 +143,7 @@ Tests: signature verify/round-trip, tamper → invalid, key rotation, amendment 
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make be-test && make fe-test
 # local: doctor issues prescription → patient Records shows it → scan QR with phone → verify page "valid"
@@ -170,7 +170,7 @@ Playwright: prepare notes offline → go online → doctor sees shared notes dur
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check && cd frontend && pnpm test:e2e && cd ..
 ```

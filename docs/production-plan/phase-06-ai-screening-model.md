@@ -26,7 +26,7 @@ Tests: schema map, duplicate grouping.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml screening fetch && uv run arogya-ml screening eda && uv run pytest -k screening && cd ..
 ```
@@ -54,7 +54,7 @@ Do not tune on all data. Seeded and reproducible.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml screening compare && cd ..
 ```
@@ -88,7 +88,7 @@ Task 6.3 — calibration and bands for the chosen model (<model from 6.2>).
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml screening calibrate && uv run arogya-ml content validate ../content && cd ..
 ```
@@ -118,7 +118,7 @@ Task 6.4.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml screening export --version 1.0.0 && uv run pytest -k screening && uv run arogya-ml screening publish --version 1.0.0 && cd ..
 cd backend && uv run arogyax models register --name diabetes_screening --version 1.0.0 --from-hf models/screening/diabetes/1.0.0 && cd ..
@@ -146,7 +146,7 @@ Task 6.5 — frontend/src/ai/screening/.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm vitest run src/ai/screening && cd ..
 ```

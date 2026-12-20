@@ -1,0 +1,3 @@
+Async Alembic migrations. Run from backend/:  uv run alembic upgrade head
+New migration:  uv run alembic revision --autogenerate -m "msg"   (or `make revision m="msg"` from the repo root)
+URL: DATABASE_URL_DIRECT if set, else DATABASE_URL (see app/core/config.py).

@@ -37,7 +37,7 @@ Tests: validator, import upsert & price history, catalog endpoint.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml nutrition validate && cd ..
 cd backend && uv run arogyax nutrition import --foods ../ml/data/nutrition/foods.csv --prices ../ml/data/nutrition/prices.csv && cd ..
@@ -65,7 +65,7 @@ Doctor reviews nutrition_rules in the review UI.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm vitest run src/features/nutrition/engine && cd ..
 cd ml && uv run arogya-ml content validate ../content && cd ..
@@ -98,7 +98,7 @@ Tests: property tests (fast-check) over random profiles/budgets/preferences: eve
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - Read ADR-0008 numbers → decide → reply "Use <library>, proceed with Step B".
 ```bash
 cd frontend && pnpm vitest run src/features/nutrition && cd ..
@@ -127,7 +127,7 @@ Component tests + Playwright: offline plan generation after catalog cached.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 make dev   # create plans with tight budgets (e.g., 80 BDT/day) to see the infeasibility explanation
@@ -150,7 +150,7 @@ Task 10.5 — `pnpm nutrition:eval` script (Node, runs the engine headless) over
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm nutrition:eval && cd ..
 ```

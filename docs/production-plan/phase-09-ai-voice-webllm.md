@@ -36,7 +36,7 @@ Smoke test with 5 clips; give me the full command.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd ml && uv run arogya-ml asr benchmark && cd ..
 ```
@@ -65,7 +65,7 @@ Tests: recorder resampling unit test; gate logic; UI states (mock worker). Dev p
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 - On your phone (through `make share` — HTTPS is needed for the microphone and service worker): install the voice pack, go offline, speak 10 sentences; note RTF from `/dev/asr-bench` in the ADR.
 ```bash
 make fe-test
@@ -91,7 +91,7 @@ Tests: size/type validation, consent required, provider fallback (mocked), resol
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -123,7 +123,7 @@ Tests: gating, fallback on violation/timeout, never-in-emergency rule.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test
 cd frontend && pnpm exec playwright test e2e/webllm-check.spec.ts --headed && cd ..   # on a WebGPU machine

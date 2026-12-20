@@ -28,7 +28,7 @@ Tests (MSW + fake caches): sha mismatch rejected; resume after interruption; quo
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test
 make dev   # in the app: install AI pack, then DevTools → Application → Cache Storage shows arogyax-ai-v…
@@ -56,7 +56,7 @@ Tests: worker logic tested by importing the module functions directly (not via W
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make fe-test && cd frontend && pnpm test:e2e && cd ..
 ```
@@ -94,7 +94,7 @@ Tests first — table-driven tests for every rule above, plus property test: any
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm vitest run src/ai/dialogue --coverage && cd ..
 ```
@@ -126,7 +126,7 @@ Tests: retrieval returns diabetes chunk for "amar bar bar prosrab hoy" via ontol
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm vitest run src/ai/retrieval src/ai/compose && cd ..
 ```
@@ -161,7 +161,7 @@ Component tests + one Playwright e2e using fixture assets: proposal scenario con
 END-OF-TASK REPORT with screenshots at 375px (not committed).
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev
 # Install AI pack, then DevTools → Network "Offline", run the scenario conversation in Banglish, Bangla and English.
@@ -191,7 +191,7 @@ Tests: append-only rejects edits server-side; local_only never reaches outbox; r
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check && make api-gen
 ```
@@ -221,7 +221,7 @@ Task 7.7 — golden multi-turn tests.
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 cd frontend && pnpm vitest run content-conversations && pnpm test:e2e && cd ..
 ```

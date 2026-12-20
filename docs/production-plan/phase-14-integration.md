@@ -30,7 +30,7 @@ Task 14.1 — journey wiring. Read proposal §7 "Typical journey" (5 steps) and 
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make dev && cd frontend && pnpm test:e2e -g journey && cd ..
 ```
@@ -60,7 +60,7 @@ Tests: export contains all user tables and nothing from other users; deletion jo
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -90,7 +90,7 @@ Tests: role gating for every admin route; rollback manifest behaviour; feedback 
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
@@ -116,7 +116,7 @@ Task 14.4 — apply docs/ux/polish-notes.md. Rules: change UI copy only via i18n
 END-OF-TASK REPORT.
 ````
 
-**✅ Verify (you)**
+**✅ Verify (Claude Code runs these)**
 ```bash
 make check
 ```
