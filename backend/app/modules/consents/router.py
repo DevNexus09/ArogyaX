@@ -3,6 +3,7 @@ from datetime import datetime
 from fastapi import APIRouter, HTTPException, Request, status
 from pydantic import BaseModel, Field
 
+from app.core.errors import AUTH_ERRORS
 from app.core.security import hash_ip
 from app.modules.audit import service as audit_service
 from app.modules.auth.deps import CurrentUser, SessionDep
@@ -10,7 +11,7 @@ from app.modules.consents.models import Consent, ConsentKind
 from app.modules.consents.service import approved_texts, is_approved_version, latest_consents
 from app.modules.users.models import Locale
 
-router = APIRouter(prefix="/me", tags=["consent"])
+router = APIRouter(prefix="/me", tags=["consent"], responses=AUTH_ERRORS)
 
 
 class ConsentTextOut(BaseModel):

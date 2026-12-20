@@ -1,12 +1,13 @@
 from fastapi import APIRouter, HTTPException, status
 from sqlalchemy import select
 
+from app.core.errors import AUTH_ERRORS, error_responses
 from app.modules.audit import service as audit_service
 from app.modules.auth.deps import CurrentUser, SessionDep
 from app.modules.profiles.models import PatientProfile
 from app.modules.profiles.schemas import ProfileFields, ProfileIn, ProfileOut
 
-router = APIRouter(prefix="/me", tags=["profile"])
+router = APIRouter(prefix="/me", tags=["profile"], responses=AUTH_ERRORS)
 _FIELDS = tuple(ProfileFields.model_fields)
 
 
@@ -17,7 +18,7 @@ async def _own_profile(session: SessionDep, user: CurrentUser) -> PatientProfile
     return (await session.execute(stmt.with_for_update())).scalar_one_or_none()
 
 
-@router.get("/profile")
+@router.get("/profile", responses=error_responses(404))
 async def get_profile(user: CurrentUser, session: SessionDep) -> ProfileOut:
     profile = await _own_profile(session, user)
     if profile is None:
@@ -25,7 +26,7 @@ async def get_profile(user: CurrentUser, session: SessionDep) -> ProfileOut:
     return ProfileOut.model_validate(profile)
 
 
-@router.put("/profile")
+@router.put("/profile", responses=error_responses(409))
 async def put_profile(body: ProfileIn, user: CurrentUser, session: SessionDep) -> ProfileOut:
     profile = await _own_profile(session, user)
     server_version = profile.version if profile else 0

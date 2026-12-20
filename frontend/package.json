@@ -11,7 +11,8 @@
     "test:e2e": "playwright test",
     "lint": "eslint . && prettier --check .",
     "typecheck": "tsc --noEmit",
-    "i18n:check": "node scripts/check-i18n.ts"
+    "i18n:check": "node scripts/check-i18n.ts",
+    "api:gen": "openapi-typescript src/api/openapi.json -o src/api/schema.d.ts"
   },
   "devEngines": {
     "runtime": {
@@ -25,6 +26,7 @@
     "@tanstack/react-query": "^5.108.9",
     "clsx": "^2.1.1",
     "i18next": "^27.2.15",
+    "openapi-fetch": "^0.17.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^18.0.3",
@@ -45,6 +47,7 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react-hooks": "^7.1.1",
     "jsdom": "^31.3.0",
+    "openapi-typescript": "^7.13.0",
     "prettier": "^3.10.3",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.76.0",

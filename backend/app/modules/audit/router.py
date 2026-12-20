@@ -9,12 +9,13 @@ from pydantic import AwareDatetime, BaseModel, ConfigDict
 from sqlalchemy import select, tuple_
 
 from app.core.authz import require_roles
+from app.core.errors import AUTH_ERRORS
 from app.modules.audit.models import AuditLog
 from app.modules.auth.deps import SessionDep
 from app.modules.users.models import User, UserRole
 
 # Read-only by design: there are no write endpoints for the audit log.
-router = APIRouter(prefix="/admin/audit", tags=["admin"])
+router = APIRouter(prefix="/admin/audit", tags=["admin"], responses=AUTH_ERRORS)
 AdminUser = Annotated[User, Depends(require_roles(UserRole.ADMIN))]
 
 

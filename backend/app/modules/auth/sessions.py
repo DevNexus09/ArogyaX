@@ -8,11 +8,12 @@ from pydantic import BaseModel
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import aliased
 
+from app.core.errors import AUTH_ERRORS, error_responses
 from app.models.base import utcnow
 from app.modules.auth.deps import CurrentUser, SessionDep
 from app.modules.users.models import RefreshToken
 
-router = APIRouter(prefix="/me/sessions", tags=["sessions"])
+router = APIRouter(prefix="/me/sessions", tags=["sessions"], responses=AUTH_ERRORS)
 
 
 class SessionOut(BaseModel):
@@ -67,7 +68,9 @@ async def list_sessions(user: CurrentUser, session: SessionDep) -> list[SessionO
     ]
 
 
-@router.delete("/{family_id}", status_code=status.HTTP_204_NO_CONTENT)
+@router.delete(
+    "/{family_id}", status_code=status.HTTP_204_NO_CONTENT, responses=error_responses(404)
+)
 async def revoke_session(family_id: uuid.UUID, user: CurrentUser, session: SessionDep) -> None:
     revoked = await _revoke(
         session, RefreshToken.user_id == user.id, RefreshToken.family_id == family_id

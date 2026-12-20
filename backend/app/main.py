@@ -7,7 +7,7 @@ from slowapi.errors import RateLimitExceeded
 
 from app.core.config import get_settings
 from app.core.db import get_engine
-from app.core.errors import register_error_handlers
+from app.core.errors import error_responses, register_error_handlers
 from app.core.http import MAX_BODY_BYTES, SecurityHeadersMiddleware
 from app.core.logging import configure_logging, request_id_middleware
 from app.core.ratelimit import default_rate_limit, limiter, rate_limit_exceeded
@@ -37,6 +37,8 @@ def create_app() -> FastAPI:
         lifespan=lifespan,
         max_body_size=MAX_BODY_BYTES,  # 1 MB, also for chunked bodies
         dependencies=[Depends(default_rate_limit)],
+        responses=error_responses(422, 429),  # the envelope, not FastAPI's default 422 shape
+        generate_unique_id_function=lambda route: route.name,  # operationId = function name
     )
     # Middleware: the last added runs first. Outer -> inner: security headers, CORS, request id.
     app.state.limiter = limiter

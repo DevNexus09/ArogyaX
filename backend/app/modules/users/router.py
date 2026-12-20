@@ -6,12 +6,13 @@ from pydantic import BaseModel, ConfigDict, model_validator
 from sqlalchemy import func, select
 
 from app.core.authz import require_roles
+from app.core.errors import AUTH_ERRORS, error_responses
 from app.modules.audit import service as audit_service
 from app.modules.auth.deps import SessionDep
 from app.modules.users.models import User, UserRole, UserStatus
 from app.modules.users.schemas import UserOut
 
-router = APIRouter(prefix="/admin/users", tags=["admin"])
+router = APIRouter(prefix="/admin/users", tags=["admin"], responses=AUTH_ERRORS)
 AdminUser = Annotated[User, Depends(require_roles(UserRole.ADMIN))]
 
 
@@ -62,7 +63,7 @@ async def list_users(
     return UserPage(items=items, total=total or 0, limit=limit, offset=offset)
 
 
-@router.patch("/{user_id}")
+@router.patch("/{user_id}", responses=error_responses(404, 409))
 async def update_user(
     user_id: uuid.UUID, body: UserPatch, admin: AdminUser, session: SessionDep
 ) -> UserOut:

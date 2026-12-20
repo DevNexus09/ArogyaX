@@ -10,6 +10,7 @@ from sqlalchemy.exc import IntegrityError
 
 from app.core import mailer
 from app.core.config import get_settings
+from app.core.errors import AUTH_ERRORS, error_responses
 from app.core.ids import uuid7
 from app.core.ratelimit import (
     FORGOT_PASSWORD_LIMIT,
@@ -95,7 +96,7 @@ async def _issue_tokens(
     return out, row
 
 
-@router.post("/register", status_code=status.HTTP_201_CREATED)
+@router.post("/register", status_code=status.HTTP_201_CREATED, responses=error_responses(409))
 @limiter.limit(REGISTER_LIMIT, key_func=per_ip)
 async def register(request: Request, body: RegisterIn, session: SessionDep) -> UserOut:
     user = User(email=body.email, password_hash=hash_password(body.password), locale=body.locale)
@@ -117,7 +118,7 @@ async def register(request: Request, body: RegisterIn, session: SessionDep) -> U
     return UserOut.model_validate(user)
 
 
-@router.post("/verify-email")
+@router.post("/verify-email", responses=error_responses(400))
 async def verify_email(body: VerifyEmailIn, session: SessionDep) -> UserOut:
     try:
         user_id = decode_email_token(body.token)
@@ -136,7 +137,7 @@ async def verify_email(body: VerifyEmailIn, session: SessionDep) -> UserOut:
     return out
 
 
-@router.post("/login")
+@router.post("/login", responses=error_responses(401, 403))
 @limiter.limit(LOGIN_LIMIT, key_func=per_ip)
 async def login(request: Request, body: LoginIn, session: SessionDep) -> TokenOut:
     user = (
@@ -209,7 +210,9 @@ async def forgot_password(
         background.add_task(_send_quietly, user.email, subject, text)
 
 
-@router.post("/reset-password", status_code=status.HTTP_204_NO_CONTENT)
+@router.post(
+    "/reset-password", status_code=status.HTTP_204_NO_CONTENT, responses=error_responses(400)
+)
 async def reset_password(body: ResetPasswordIn, session: SessionDep) -> None:
     invalid = HTTPException(status.HTTP_400_BAD_REQUEST, "Invalid or expired token")
     try:
@@ -242,7 +245,7 @@ async def _token_row(session: SessionDep, raw: str) -> RefreshToken | None:
     return (await session.execute(stmt.with_for_update())).scalar_one_or_none()
 
 
-@router.post("/refresh")
+@router.post("/refresh", responses=error_responses(401))
 async def refresh(body: RefreshIn, session: SessionDep) -> TokenOut:
     invalid = HTTPException(status.HTTP_401_UNAUTHORIZED, "Invalid refresh token")
     row = await _token_row(session, body.refresh_token)
@@ -281,6 +284,6 @@ async def logout(body: RefreshIn, session: SessionDep) -> None:
         await session.commit()
 
 
-@router.get("/me")
+@router.get("/me", responses=AUTH_ERRORS)
 async def me(user: CurrentUser) -> UserOut:
     return UserOut.model_validate(user)
