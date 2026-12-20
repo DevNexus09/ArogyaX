@@ -17,11 +17,21 @@ dependencies = [
     "pyjwt>=2.15.1",
     "sqlalchemy[asyncio]>=2.1.10",
     "structlog>=26.1.0",
+    "typer>=0.29.5",
     "uvicorn[standard]>=0.58.0",
 ]
 
-[tool.uv]
-package = false
+[project.scripts]
+arogyax = "app.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# The package is the top-level app/ folder, not src/arogyax_backend.
+module-name = "app"
+module-root = ""
 
 [dependency-groups]
 dev = [

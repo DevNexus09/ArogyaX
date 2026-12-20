@@ -1,6 +1,6 @@
 import asyncio
 import os
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Awaitable, Callable
 from pathlib import Path
 
 import asyncpg
@@ -19,7 +19,9 @@ os.environ.setdefault("JOBS_SECRET", "test-only")
 
 from app.core.config import get_settings
 from app.core.db import build_engine, get_engine, get_session
+from app.core.security import create_access_token
 from app.main import create_app
+from app.modules.users.models import User, UserRole, UserStatus
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 TEST_DB = "arogyax_test"
@@ -90,3 +92,31 @@ async def db_client(db_engine: AsyncEngine, db_session: AsyncSession) -> AsyncIt
     app.dependency_overrides[get_session] = _session
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as c:
         yield c
+
+
+MakeUser = Callable[..., Awaitable[User]]
+
+
+@pytest.fixture
+def make_user(db_session: AsyncSession) -> MakeUser:
+    """Insert an active user straight into the test transaction (no password login needed)."""
+    counter = 0
+
+    async def _make(role: UserRole = UserRole.PATIENT, **fields: object) -> User:
+        nonlocal counter
+        counter += 1
+        defaults: dict[str, object] = {
+            "email": f"{role.value}{counter}@example.com",
+            "password_hash": "not-a-real-hash",
+            "status": UserStatus.ACTIVE,
+        }
+        user = User(role=role, **(defaults | fields))
+        db_session.add(user)
+        await db_session.flush()
+        return user
+
+    return _make
+
+
+def auth_header(user: User) -> dict[str, str]:
+    return {"Authorization": f"Bearer {create_access_token(user.id, user.role.value)}"}

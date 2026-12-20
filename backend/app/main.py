@@ -8,6 +8,7 @@ from app.core.errors import register_error_handlers
 from app.core.logging import configure_logging, request_id_middleware
 from app.modules.auth.router import router as auth_router
 from app.modules.health.router import router as health_router
+from app.modules.users.router import router as users_admin_router
 
 API_PREFIX = "/api/v1"
 
@@ -26,4 +27,5 @@ def create_app() -> FastAPI:
     register_error_handlers(app)
     app.include_router(health_router, prefix=API_PREFIX)
     app.include_router(auth_router, prefix=API_PREFIX)
+    app.include_router(users_admin_router, prefix=API_PREFIX)
     return app

@@ -6,6 +6,10 @@ ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=never
 WORKDIR /app
 COPY pyproject.toml uv.lock .python-version ./
 RUN --mount=type=cache,target=/root/.cache/uv uv sync --frozen --no-dev --no-install-project
+# Install the project itself (editable, so /app/app — also the dev bind mount — is what runs) for
+# the `arogyax` console script (ADR-0011). Kept after the deps layer so code edits stay cheap.
+COPY app ./app
+RUN --mount=type=cache,target=/root/.cache/uv uv sync --frozen --no-dev
 
 # ── runtime: only the venv + code, non-root (API must fit 0.5 GB RAM, ADR-0001) ──
 FROM python:3.12-slim AS runtime
