@@ -14,7 +14,7 @@ from sqlalchemy.pool import NullPool
 
 # CI has no .env file: give the required settings safe test-only values (a real env var still wins).
 os.environ.setdefault("DATABASE_URL", "postgresql+asyncpg://arogyax:arogyax@localhost:5433/arogyax")
-os.environ.setdefault("JWT_SECRET", "test-only")
+os.environ.setdefault("JWT_SECRET", "test-only-jwt-secret-at-least-32-bytes")
 os.environ.setdefault("JOBS_SECRET", "test-only")
 
 from app.core.config import get_settings

@@ -1,0 +1,77 @@
+import hashlib
+import secrets
+import uuid
+from datetime import timedelta
+from typing import Any
+
+import jwt
+from argon2 import PasswordHasher
+from argon2.exceptions import InvalidHashError, VerificationError
+
+from app.core.config import get_settings
+from app.models.base import utcnow
+
+_ALGORITHM = "HS256"
+_EMAIL_TOKEN_TTL = timedelta(hours=24)
+_hasher = PasswordHasher()  # argon2id with the library's current recommended parameters
+
+
+def hash_password(password: str) -> str:
+    return _hasher.hash(password)
+
+
+def verify_password(password: str, password_hash: str) -> bool:
+    try:
+        return _hasher.verify(password_hash, password)
+    except (VerificationError, InvalidHashError):
+        return False
+
+
+def _encode(sub: str, typ: str, ttl: timedelta, **claims: Any) -> str:
+    now = utcnow()
+    payload = {"sub": sub, "typ": typ, "iat": now, "exp": now + ttl, **claims}
+    return jwt.encode(payload, get_settings().jwt_secret.get_secret_value(), algorithm=_ALGORITHM)
+
+
+def _decode(token: str, typ: str, required: list[str]) -> dict[str, Any]:
+    """Raises jwt.InvalidTokenError on a bad signature, expiry, missing claim or wrong type."""
+    claims: dict[str, Any] = jwt.decode(
+        token,
+        get_settings().jwt_secret.get_secret_value(),
+        algorithms=[_ALGORITHM],
+        options={"require": ["sub", "typ", "iat", "exp", *required]},
+    )
+    # typ keeps an email-verification token from ever working as an access token, and back.
+    if claims["typ"] != typ:
+        raise jwt.InvalidTokenError("wrong token type")
+    return claims
+
+
+def create_access_token(user_id: uuid.UUID, role: str) -> str:
+    ttl = timedelta(minutes=get_settings().jwt_access_ttl_min)
+    return _encode(str(user_id), "access", ttl, role=role, jti=uuid.uuid4().hex)
+
+
+def decode_access_token(token: str) -> dict[str, Any]:
+    return _decode(token, "access", ["role", "jti"])
+
+
+def create_email_token(user_id: uuid.UUID) -> str:
+    return _encode(str(user_id), "verify_email", _EMAIL_TOKEN_TTL)
+
+
+def decode_email_token(token: str) -> uuid.UUID:
+    try:
+        return uuid.UUID(_decode(token, "verify_email", [])["sub"])
+    except ValueError as exc:
+        raise jwt.InvalidTokenError("bad subject") from exc
+
+
+def hash_token(raw: str) -> str:
+    return hashlib.sha256(raw.encode()).hexdigest()
+
+
+def new_refresh_token() -> tuple[str, str]:
+    """Returns (raw token for the client, sha256 hex to store)."""
+    raw = secrets.token_urlsafe(48)
+    return raw, hash_token(raw)

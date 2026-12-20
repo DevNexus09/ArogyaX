@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from app.core.db import get_engine
 from app.core.errors import register_error_handlers
 from app.core.logging import configure_logging, request_id_middleware
+from app.modules.auth.router import router as auth_router
 from app.modules.health.router import router as health_router
 
 API_PREFIX = "/api/v1"
@@ -24,4 +25,5 @@ def create_app() -> FastAPI:
     app.middleware("http")(request_id_middleware)
     register_error_handlers(app)
     app.include_router(health_router, prefix=API_PREFIX)
+    app.include_router(auth_router, prefix=API_PREFIX)
     return app
