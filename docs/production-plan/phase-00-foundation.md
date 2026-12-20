@@ -160,7 +160,7 @@ git push
 **Goal:** Vite + React + TS + Tailwind app with lint, unit tests and Playwright wired (no features).
 
 **🤖 Claude Code sets up first**
-- Installs Node 22 LTS (Homebrew `node@22`) and pnpm (`corepack enable && corepack prepare pnpm@latest --activate`); skips anything already installed.
+- Installs pnpm (`brew install pnpm`) and pins Node 22 LTS for the project with `pnpm runtime set node 22` (saved in `package.json` `devEngines.runtime`; pnpm downloads it), so a different global Node on the Mac is left alone. Skips anything already installed.
 
 **🤖 Prompt for Claude Code**
 ````text
