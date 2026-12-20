@@ -41,6 +41,10 @@ build/
 
 # ML artifacts & data
 *.onnx
-ml/artifacts/
-ml/data/raw/
-ml/data/cache/
+# folder contents ignored, but each folder's README is committed
+ml/artifacts/*
+!ml/artifacts/README.md
+ml/data/raw/*
+!ml/data/raw/README.md
+ml/data/cache/*
+!ml/data/cache/README.md

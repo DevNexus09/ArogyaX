@@ -1,8 +1,9 @@
 COMPOSE := docker compose -f infra/docker-compose.yml
 BE := cd backend &&
 FE := cd frontend &&
+ML := cd ml &&
 
-.PHONY: dev down logs be-test be-lint migrate revision fe-test fe-lint fe-e2e check
+.PHONY: dev down logs be-test be-lint migrate revision fe-test fe-lint fe-e2e ml-test ml-lint check
 
 dev:            ## start Postgres, SeaweedFS (S3), Mailpit and the API (http://localhost:8000/api/v1/health)
 	$(COMPOSE) up -d --build
@@ -35,4 +36,10 @@ fe-lint:        ## ESLint + Prettier check + TypeScript + bn/en key check
 fe-e2e:         ## Playwright smoke test against a production build
 	$(FE) pnpm test:e2e
 
-check: be-lint be-test fe-lint fe-test  ## everything CI runs (extended in later tasks)
+ml-test:        ## ml workspace tests
+	$(ML) uv run pytest
+
+ml-lint:        ## ruff lint + format check + mypy (ml)
+	$(ML) uv run ruff check . && uv run ruff format --check . && uv run mypy
+
+check: be-lint be-test fe-lint fe-test ml-lint ml-test  ## everything CI runs (extended in later tasks)
