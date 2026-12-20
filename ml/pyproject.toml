@@ -30,7 +30,8 @@ dev = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q"
+addopts = "-q --strict-markers"
+markers = ["gpu: needs a CUDA GPU; skipped in CI with -m \"not gpu\""]
 
 [tool.ruff]
 line-length = 100

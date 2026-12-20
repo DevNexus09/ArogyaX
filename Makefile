@@ -14,8 +14,8 @@ down:           ## stop the stack (data volumes are kept)
 logs:           ## follow logs of all services
 	$(COMPOSE) logs -f
 
-be-test:        ## backend tests (needs `make dev` for Postgres)
-	$(BE) uv run pytest
+be-test:        ## backend tests (needs `make dev` for Postgres); extra args: PYTEST_ARGS="..."
+	$(BE) uv run pytest $(PYTEST_ARGS)
 
 be-lint:        ## ruff lint + format check + mypy
 	$(BE) uv run ruff check . && uv run ruff format --check . && uv run mypy app

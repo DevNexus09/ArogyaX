@@ -1,0 +1,158 @@
+name: ci
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read # dorny/paths-filter reads the PR's changed files
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      backend: ${{ steps.filter.outputs.backend }}
+      frontend: ${{ steps.filter.outputs.frontend }}
+      ml: ${{ steps.filter.outputs.ml }}
+      content: ${{ steps.filter.outputs.content }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dorny/paths-filter@v4
+        id: filter
+        with:
+          # A change to CI itself (.github/**) runs every job.
+          filters: |
+            github: &github
+              - '.github/**'
+              - 'Makefile'
+            backend:
+              - *github
+              - 'backend/**'
+            frontend:
+              - *github
+              - 'frontend/**'
+            ml:
+              - *github
+              - 'ml/**'
+            content:
+              - *github
+              - 'content/**'
+              - 'ml/**'
+
+  backend:
+    needs: changes
+    if: needs.changes.outputs.backend == 'true'
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: arogyax
+          POSTGRES_PASSWORD: arogyax # CI-only throwaway database
+          POSTGRES_DB: arogyax
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U arogyax -d arogyax"
+          --health-interval 3s --health-timeout 3s --health-retries 20
+    env:
+      DATABASE_URL: postgresql+asyncpg://arogyax:arogyax@localhost:5432/arogyax
+      JWT_SECRET: ci-only-not-a-secret
+      JOBS_SECRET: ci-only-not-a-secret
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+      - run: cd backend && uv sync --frozen
+      - run: make be-lint
+      # TODO(Phase 1): raise to --cov-fail-under=80 scoped to app/modules once domain modules exist.
+      - run: make be-test PYTEST_ARGS="--cov=app --cov-report=term-missing --cov-fail-under=0"
+
+  frontend:
+    needs: changes
+    if: needs.changes.outputs.frontend == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm i18n:check
+      - run: pnpm test
+      - run: pnpm build
+      # Playwright only on main, to save Actions minutes.
+      - if: github.event_name == 'push'
+        run: pnpm exec playwright install --with-deps chromium
+      - if: github.event_name == 'push'
+        run: pnpm test:e2e
+
+  ml:
+    needs: changes
+    if: needs.changes.outputs.ml == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ml
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: ml/uv.lock
+      - run: uv sync --frozen
+      - run: uv run ruff check . && uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest -m "not gpu"
+
+  content:
+    needs: changes
+    if: needs.changes.outputs.content == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: ml/uv.lock
+      - name: Validate content
+        working-directory: ml
+        run: |
+          uv sync --frozen
+          # `arogya-ml content validate` arrives in Phase 4; until then there is nothing to run.
+          if uv run arogya-ml content --help >/dev/null 2>&1; then
+            uv run arogya-ml content validate ../content
+          else
+            echo "no validators yet"
+          fi
+
+  # The single required status check. Skipped jobs (path filters) count as success.
+  ci:
+    needs: [changes, backend, frontend, ml, content]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if any job failed or was cancelled
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: |
+          echo "One or more jobs failed: ${{ join(needs.*.result, ', ') }}"
+          exit 1
+      - run: echo "All required jobs passed or were skipped."
