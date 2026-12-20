@@ -1,0 +1,73 @@
+# Local dev stack. Run from the repo root with `make dev`.
+name: arogyax
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: arogyax
+      POSTGRES_PASSWORD: arogyax  # local dev only
+      POSTGRES_DB: arogyax
+    ports: ["5433:5432"]  # host 5433: a Homebrew Postgres may already own 5432
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U arogyax -d arogyax"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  # Local S3 stand-in for Cloudflare R2 (ADR-0010: MinIO images are no longer published).
+  s3:
+    image: chrislusf/seaweedfs:4.58
+    command: >
+      server -dir=/data -ip=s3 -ip.bind=0.0.0.0
+      -s3 -s3.port=9000 -s3.config=/etc/seaweedfs/s3.json
+    ports: ["9000:9000"]
+    volumes:
+      - s3data:/data
+      - ./seaweedfs/s3.json:/etc/seaweedfs/s3.json:ro  # local-dev keys only
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O-", "http://127.0.0.1:9000/healthz"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  s3-init:
+    image: chrislusf/seaweedfs:4.58
+    depends_on:
+      s3: { condition: service_healthy }
+    entrypoint: ["sh", "-c"]
+    command:
+      - >
+        out=$$(echo "s3.bucket.create -name arogyax-dev" | weed shell -master=s3:9333 2>&1);
+        echo "$$out" | grep -E "created bucket|already exists"
+    restart: "no"
+
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ["1025:1025", "8025:8025"]
+
+  api:
+    build: ../backend
+    depends_on:
+      postgres: { condition: service_healthy }
+    env_file: ../.env  # the single repo-root .env
+    environment:
+      # Inside the compose network the services are reached by name, not localhost.
+      DATABASE_URL: postgresql+asyncpg://arogyax:arogyax@postgres:5432/arogyax
+      DATABASE_URL_DIRECT: postgresql+asyncpg://arogyax:arogyax@postgres:5432/arogyax
+      S3_ENDPOINT: http://s3:9000
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+    command: >
+      sh -c "alembic upgrade head &&
+             exec uvicorn app.main:create_app --factory --host 0.0.0.0 --port 8000 --reload --reload-dir app"
+    ports: ["8000:8000"]
+    volumes:
+      - ../backend/app:/app/app
+      - ../backend/alembic:/app/alembic
+    mem_limit: 512m  # Railway Free gives 0.5 GB (ADR-0001): feel the limit locally
+
+volumes:
+  pgdata:
+  s3data:

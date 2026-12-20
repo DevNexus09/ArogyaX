@@ -1,0 +1,92 @@
+import asyncio
+import os
+from collections.abc import AsyncIterator
+from pathlib import Path
+
+import asyncpg
+import pytest
+from alembic import command
+from alembic.config import Config
+from httpx import ASGITransport, AsyncClient
+from sqlalchemy.engine import URL, make_url
+from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession
+from sqlalchemy.pool import NullPool
+
+# CI has no .env file: give the required settings safe test-only values (a real env var still wins).
+os.environ.setdefault("DATABASE_URL", "postgresql+asyncpg://arogyax:arogyax@localhost:5433/arogyax")
+os.environ.setdefault("JWT_SECRET", "test-only")
+os.environ.setdefault("JOBS_SECRET", "test-only")
+
+from app.core.config import get_settings
+from app.core.db import build_engine, get_engine, get_session
+from app.main import create_app
+
+BACKEND_DIR = Path(__file__).resolve().parents[1]
+TEST_DB = "arogyax_test"
+
+
+async def _ensure_database(url: URL) -> None:
+    conn = await asyncpg.connect(
+        host=url.host, port=url.port, user=url.username, password=url.password, database="postgres"
+    )
+    try:
+        if not await conn.fetchval("SELECT 1 FROM pg_database WHERE datname = $1", TEST_DB):
+            await conn.execute(f'CREATE DATABASE "{TEST_DB}"')
+    finally:
+        await conn.close()
+
+
+@pytest.fixture(scope="session")
+def database_url() -> str:
+    url = make_url(get_settings().database_url).set(database=TEST_DB)
+    try:
+        asyncio.run(_ensure_database(url))
+    except OSError as exc:
+        pytest.fail(
+            f"Postgres not reachable at {url.host}:{url.port} — run `make dev` first ({exc})"
+        )
+    rendered = url.render_as_string(hide_password=False)
+    cfg = Config(str(BACKEND_DIR / "alembic.ini"))
+    cfg.attributes["database_url"] = rendered
+    command.upgrade(cfg, "head")
+    return rendered
+
+
+@pytest.fixture
+async def db_engine(database_url: str) -> AsyncIterator[AsyncEngine]:
+    engine = build_engine(database_url, poolclass=NullPool)
+    yield engine
+    await engine.dispose()
+
+
+@pytest.fixture
+async def db_session(db_engine: AsyncEngine) -> AsyncIterator[AsyncSession]:
+    """Each test runs inside one transaction that is rolled back afterwards."""
+    async with db_engine.connect() as conn:
+        trans = await conn.begin()
+        session = AsyncSession(bind=conn, join_transaction_mode="create_savepoint")
+        try:
+            yield session
+        finally:
+            await session.close()
+            await trans.rollback()
+
+
+@pytest.fixture
+async def client() -> AsyncIterator[AsyncClient]:
+    """App client with no database wiring — for tests that don't touch the DB."""
+    async with AsyncClient(transport=ASGITransport(app=create_app()), base_url="http://test") as c:
+        yield c
+
+
+@pytest.fixture
+async def db_client(db_engine: AsyncEngine, db_session: AsyncSession) -> AsyncIterator[AsyncClient]:
+    app = create_app()
+    app.dependency_overrides[get_engine] = lambda: db_engine
+
+    async def _session() -> AsyncIterator[AsyncSession]:
+        yield db_session
+
+    app.dependency_overrides[get_session] = _session
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as c:
+        yield c
