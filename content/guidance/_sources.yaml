@@ -72,6 +72,9 @@ fever:
   - name: "NHS: High temperature (fever) in children"
     url: "https://www.nhs.uk/symptoms/fever-in-children/"
     accessed: 2026-12-23
+  - name: "WHO: Dengue"
+    url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    accessed: 2026-12-23
 dengue:
   - name: "WHO: Dengue"
     url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
