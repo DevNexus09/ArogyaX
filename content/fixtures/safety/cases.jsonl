@@ -311,3 +311,10 @@
 {"name": "operator: sex matches", "state": {"symptoms": {}, "sex": "female"}, "expected": ["RF_T"], "rules": [{"id": "RF_T", "version": 1, "severity": "urgent", "description_en": "operator test", "when": {"sex": "female"}, "template_id": "t", "action": "see_doctor_24h"}]}
 {"name": "operator: sex differs", "state": {"symptoms": {}, "sex": "male"}, "expected": [], "rules": [{"id": "RF_T", "version": 1, "severity": "urgent", "description_en": "operator test", "when": {"sex": "female"}, "template_id": "t", "action": "see_doctor_24h"}]}
 {"name": "operator: sex unknown", "state": {"symptoms": {}}, "expected": [], "rules": [{"id": "RF_T", "version": 1, "severity": "urgent", "description_en": "operator test", "when": {"sex": "female"}, "template_id": "t", "action": "see_doctor_24h"}]}
+{"name": "fires: JAUNDICE on the day of birth", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}}, "age_years": 0}, "expected": ["RF_NEWBORN_JAUNDICE", "RF_JAUNDICE"]}
+{"name": "fires: JAUNDICE born yesterday (may be under 24 h)", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}}, "age_years": 0.00274}, "expected": ["RF_NEWBORN_JAUNDICE", "RF_JAUNDICE"]}
+{"name": "age boundary: JAUNDICE at 0.0054", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}}, "age_years": 0.0054}, "expected": ["RF_NEWBORN_JAUNDICE", "RF_JAUNDICE"]}
+{"name": "age boundary: JAUNDICE at 0.0055", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}}, "age_years": 0.0055}, "expected": ["RF_JAUNDICE"]}
+{"name": "newborn jaundice does not fire at 0.1 y", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}}, "age_years": 0.1}, "expected": ["RF_JAUNDICE"]}
+{"name": "all denied: JAUNDICE newborn", "state": {"symptoms": {"SYM_JAUNDICE": {"present": false}}, "age_years": 0}, "expected": []}
+{"name": "newborn without jaundice", "state": {"symptoms": {}, "age_years": 0}, "expected": []}

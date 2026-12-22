@@ -4,7 +4,7 @@ title_bn: জন্ডিস ও হেপাটাইটিস
 title_en: Jaundice and hepatitis
 topic_group: digestive
 symptom_codes: [SYM_JAUNDICE, SYM_DARK_URINE, SYM_ITCHING, SYM_FEVER, SYM_LOSS_OF_APPETITE, SYM_NAUSEA, SYM_VOMITING, SYM_ABDOMINAL_PAIN, SYM_FATIGUE, SYM_JOINT_PAIN, SYM_CONFUSION]
-red_flag_rule_ids: [RF_JAUNDICE, RF_CONFUSION, RF_GI_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_CHILD_DANGER_SIGN]
+red_flag_rule_ids: [RF_NEWBORN_JAUNDICE, RF_JAUNDICE, RF_CONFUSION, RF_GI_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_CHILD_DANGER_SIGN]
 sources:
   - name: "WHO: Hepatitis A"
     url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
@@ -60,7 +60,7 @@ authoring_status: ready
 ## When to see a doctor
 চোখ বা চামড়া হলুদ দেখালে, ভালো বোধ করলেও, সেদিনই ডাক্তার দেখান। রক্ত পরীক্ষায় কারণ খুঁজতে সুবিধা হয়। <!-- src: NHS: Jaundice; rule RF_JAUNDICE -->
 
-নবজাতকের জন্ডিস প্রায়ই হয় এবং সাধারণত ক্ষতি করে না। তবু সেদিনই শিশুকে ডাক্তার দেখান। তবে জন্মের প্রথম ২৪ ঘণ্টায় জন্ডিস হলে সেটি জরুরি অবস্থা: এখনই হাসপাতালে যান। <!-- src: NHS: Jaundice in babies; rule RF_JAUNDICE -->
+নবজাতকের জন্ডিস প্রায়ই হয় এবং সাধারণত ক্ষতি করে না। তবু সেদিনই শিশুকে ডাক্তার দেখান। তবে জন্মের প্রথম ২৪ ঘণ্টায় জন্ডিস হলে সেটি জরুরি অবস্থা: এখনই হাসপাতালে যান। <!-- src: NHS: Jaundice in babies; rule RF_JAUNDICE; rule RF_NEWBORN_JAUNDICE -->
 
 অবস্থা খারাপ হতে থাকলে, বা ভালো হওয়ার পর আবার জন্ডিস হলে আবার ডাক্তারের কাছে যান। <!-- src: WHO: Hepatitis A -->
 
@@ -69,5 +69,5 @@ authoring_status: ready
 - রোগী গর্ভবতী <!-- src: WHO: Hepatitis E -->
 - এলোমেলো কথা, খুব ঘুম ঘুম ভাব, বা জাগানো কঠিন। লিভার কাজ করা বন্ধ করে দিতে পারে। <!-- src: NHS: Cirrhosis; rule RF_CONFUSION -->
 - বমিতে রক্ত বা কালো পায়খানা <!-- src: safety rule RF_GI_BLEEDING -->
-- শিশুর বয়স ২৪ ঘণ্টার কম, দুধ খায় না, খুব বেশি ঘুমায়, নেতিয়ে বা শক্ত হয়ে যায়, বা জ্বর থাকে <!-- src: NHS: Jaundice in babies; rule RF_CHILD_DANGER_SIGN -->
+- শিশুর বয়স ২৪ ঘণ্টার কম, দুধ খায় না, খুব বেশি ঘুমায়, নেতিয়ে বা শক্ত হয়ে যায়, বা জ্বর থাকে <!-- src: NHS: Jaundice in babies; rule RF_CHILD_DANGER_SIGN; rule RF_NEWBORN_JAUNDICE -->
 - পেটে তীব্র ব্যথা, বা বেশি জ্বর বা কাঁপুনি <!-- src: NHS: Gallstones -->

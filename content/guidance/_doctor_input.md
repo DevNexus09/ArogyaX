@@ -19,7 +19,7 @@ Below, each question has a **proposed answer from Claude (AI, not a doctor)**, a
 13. **Yellow eyes or dark urine while on TB medicine: same day?** *Proposed: yes. MedlinePlus says to call the doctor immediately. Also added: TB tests and treatment are free (National TB Control Programme).*
 14. **Snake bite: name drooping eyelids, and say a krait bite can be painless?** *Added, from the WHO South-East Asia guideline.*
 15. **Squeeze an animal bite?** NHS says gently; WHO only says wash for 15 minutes. *Proposed: keep it out. Washing is what matters, and squeezing may delay it.*
-16. **Jaundice in the first 24 hours of life is now an emergency in the text (NHS), but `RF_JAUNDICE` in `rules.json` is only "urgent" at any age.** *Proposed: add an emergency rule for newborns. Not done, because it changes the safety rules.*
+16. **Jaundice in the first 24 hours of life is an emergency (NHS). Is `RF_NEWBORN_JAUNDICE` right?** The app knows only the birth date, so it fires for a baby born today or yesterday. Older babies with jaundice get "see a doctor today". *Proposed: yes. Added at the owner's request.*
 
 ## Doctor's answers
 

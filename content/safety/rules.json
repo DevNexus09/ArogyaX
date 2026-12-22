@@ -322,6 +322,24 @@
       "action": "go_to_hospital_now"
     },
     {
+      "id": "RF_NEWBORN_JAUNDICE",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Jaundice in the first 24 hours of life (NHS). Only the birth date is known, so this covers babies born today or yesterday",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_JAUNDICE"
+          },
+          {
+            "age_lt": 0.0055
+          }
+        ]
+      },
+      "template_id": "emergency_child_danger",
+      "action": "go_to_hospital_now"
+    },
+    {
       "id": "RF_SEVERE_DEHYDRATION",
       "version": 1,
       "severity": "emergency",
