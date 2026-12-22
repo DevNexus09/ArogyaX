@@ -1,0 +1,19 @@
+[
+  {
+    "id": "RF_TEST_FEVER",
+    "version": 1,
+    "severity": "urgent",
+    "description_en": "Test rule: long or severe fever outside infancy",
+    "when": {
+      "all": [
+        {"any": [
+          {"symptom": "SYM_FEVER", "severity_gte": "severe"},
+          {"symptom": "SYM_FEVER", "duration_days_gte": 3}
+        ]},
+        {"not": {"age_lt": 1}}
+      ]
+    },
+    "template_id": "go_to_hospital",
+    "action": "go_to_hospital_now"
+  }
+]

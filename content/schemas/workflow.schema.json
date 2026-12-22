@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Screening workflow",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "title", "entry", "slots", "completion", "missing_required_template_id", "out_of_range_template_id", "cooldown_hours"],
+  "properties": {
+    "id": {"$ref": "#/$defs/key"},
+    "version": {"type": "integer", "minimum": 1},
+    "title": {"type": "string", "pattern": "\\S"},
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["any_n"],
+      "properties": {
+        "any_n": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["n", "symptoms"],
+          "properties": {
+            "n": {"type": "integer", "minimum": 1},
+            "symptoms": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^SYM_[A-Z0-9_]+$"}}
+          }
+        }
+      }
+    },
+    "slots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/slot"}},
+    "completion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action", "model_name"],
+      "properties": {"action": {"const": "run_model"}, "model_name": {"$ref": "#/$defs/key"}}
+    },
+    "missing_required_template_id": {"type": "string"},
+    "out_of_range_template_id": {"type": "string"},
+    "cooldown_hours": {"type": "number", "minimum": 0}
+  },
+  "$defs": {
+    "key": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "sources", "question_template_id", "required"],
+      "properties": {
+        "id": {"$ref": "#/$defs/key"},
+        "type": {"enum": ["bool", "int", "enum"]},
+        "sources": {
+          "description": "Tried in order",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^(symptom:SYM_[A-Z0-9_]+|profile:[a-z_]+|answer)$"}
+        },
+        "question_template_id": {"type": "string"},
+        "required": {"type": "boolean"},
+        "range": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {"min": {"type": "number"}, "max": {"type": "number"}}
+        },
+        "enum_values": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}}
+      },
+      "if": {"required": ["type"], "properties": {"type": {"const": "enum"}}},
+      "then": {"required": ["enum_values"]}
+    }
+  }
+}

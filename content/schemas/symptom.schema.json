@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Symptom ontology entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "label_en", "label_bn", "en_variants", "bn_variants", "banglish_variants", "body_system", "uci_feature", "topics"],
+  "properties": {
+    "code": {"type": "string", "pattern": "^SYM_[A-Z0-9_]+$"},
+    "label_en": {"$ref": "#/$defs/text"},
+    "label_bn": {"$ref": "#/$defs/text"},
+    "en_variants": {"$ref": "#/$defs/variants"},
+    "bn_variants": {"$ref": "#/$defs/variants"},
+    "banglish_variants": {"$ref": "#/$defs/variants"},
+    "body_system": {
+      "enum": ["general", "cardiovascular", "respiratory", "gastrointestinal", "neurological", "mental_health", "urinary", "reproductive", "skin", "eye", "ent", "musculoskeletal", "endocrine", "blood"]
+    },
+    "uci_feature": {
+      "enum": [null, "age", "gender", "polyuria", "polydipsia", "sudden_weight_loss", "weakness", "polyphagia", "genital_thrush", "visual_blurring", "itching", "irritability", "delayed_healing", "partial_paresis", "muscle_stiffness", "alopecia", "obesity"]
+    },
+    "topics": {
+      "description": "Guidance slugs",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"}
+    },
+    "notes": {"type": "string"}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "variants": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}}
+  }
+}

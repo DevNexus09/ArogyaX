@@ -41,6 +41,9 @@ jobs:
             ml:
               - *github
               - 'ml/**'
+              # read by the content tests
+              - 'content/**'
+              - 'frontend/src/api/openapi.json'
             content:
               - *github
               - 'content/**'
@@ -139,12 +142,7 @@ jobs:
         working-directory: ml
         run: |
           uv sync --frozen
-          # `arogya-ml content validate` arrives in Phase 4; until then there is nothing to run.
-          if uv run arogya-ml content --help >/dev/null 2>&1; then
-            uv run arogya-ml content validate ../content
-          else
-            echo "no validators yet"
-          fi
+          uv run arogya-ml content validate ../content
 
   # The single required status check. Skipped jobs (path filters) count as success.
   ci:

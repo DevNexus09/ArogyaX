@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Guidance front-matter",
+  "description": "Front-matter of guidance/<slug>/{bn,en}.md. The body must have the headings Overview, Common symptoms, Safe self-care, When to see a doctor, Danger signs, spelled in English in both languages: they are section keys.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "title_bn", "title_en", "topic_group", "symptom_codes", "red_flag_rule_ids", "sources", "authoring_status"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"},
+    "title_bn": {"type": "string", "pattern": "\\S"},
+    "title_en": {"type": "string", "pattern": "\\S"},
+    "topic_group": {"type": "string", "pattern": "\\S"},
+    "symptom_codes": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "red_flag_rule_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "contains": {"type": "object", "required": ["url"], "properties": {"url": {"type": "string", "pattern": "^https://"}}},
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "accessed"],
+        "properties": {
+          "name": {"type": "string", "pattern": "\\S"},
+          "url": {"type": "string", "pattern": "^https?://\\S+$"},
+          "accessed": {"type": "string", "format": "date"}
+        }
+      }
+    },
+    "authoring_status": {"enum": ["draft", "ready"]}
+  }
+}

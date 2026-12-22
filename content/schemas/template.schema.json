@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reply template",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "purpose", "slots", "text", "max_chars"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "purpose": {"type": "string", "pattern": "\\S"},
+    "slots": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"}},
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["bn", "en", "banglish"],
+      "properties": {
+        "bn": {"$ref": "#/$defs/text"},
+        "en": {"$ref": "#/$defs/text"},
+        "banglish": {"$ref": "#/$defs/text"}
+      }
+    },
+    "max_chars": {"description": "Limit for each language, before slots are filled", "type": "integer", "minimum": 1},
+    "allow_medical_terms": {"description": "Turns off the banned-phrase lint, e.g. for the disclaimer", "type": "boolean", "default": false}
+  },
+  "$defs": {"text": {"type": "string", "pattern": "\\S"}}
+}
