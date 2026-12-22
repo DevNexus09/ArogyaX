@@ -1,0 +1,300 @@
+# Sources for the guidance topics (Task 4.5). Links checked 2026-12-23 by Claude; the owner still has to
+# check that each page fits its topic. Drafts may use ONLY facts found in these sources.
+diabetes:
+  - name: "WHO: Diabetes"
+    url: "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+    accessed: 2026-12-23
+  - name: "NHS: Diabetes"
+    url: "https://www.nhs.uk/conditions/diabetes/"
+    accessed: 2026-12-23
+  - name: "DGHS: NCD case management desk guide for doctors (2015)"
+    url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
+    accessed: 2026-12-23
+hypertension:
+  - name: "WHO: Hypertension"
+    url: "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+    accessed: 2026-12-23
+  - name: "NHS: High blood pressure"
+    url: "https://www.nhs.uk/conditions/high-blood-pressure/"
+    accessed: 2026-12-23
+  - name: "DGHS: NCD case management desk guide for doctors (2015)"
+    url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
+    accessed: 2026-12-23
+asthma:
+  - name: "WHO: Asthma"
+    url: "https://www.who.int/news-room/fact-sheets/detail/asthma"
+    accessed: 2026-12-23
+  - name: "NHS: Asthma"
+    url: "https://www.nhs.uk/conditions/asthma/"
+    accessed: 2026-12-23
+anaemia:
+  - name: "WHO: Anaemia"
+    url: "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    accessed: 2026-12-23
+  - name: "NHS: Iron deficiency anaemia"
+    url: "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+    accessed: 2026-12-23
+heart-attack:
+  - name: "WHO: Cardiovascular diseases (CVDs)"
+    url: "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    accessed: 2026-12-23
+  - name: "NHS: Heart attack"
+    url: "https://www.nhs.uk/conditions/heart-attack/"
+    accessed: 2026-12-23
+stroke:
+  - name: "WHO: Stroke"
+    url: "https://www.who.int/news-room/fact-sheets/detail/stroke"
+    accessed: 2026-12-23
+  - name: "NHS: Symptoms of a stroke"
+    url: "https://www.nhs.uk/conditions/stroke/symptoms/"
+    accessed: 2026-12-23
+seizures:
+  - name: "WHO: Epilepsy"
+    url: "https://www.who.int/news-room/fact-sheets/detail/epilepsy"
+    accessed: 2026-12-23
+  - name: "NHS: What to do if someone has a seizure (fit)"
+    url: "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/"
+    accessed: 2026-12-23
+headache-migraine:
+  - name: "WHO: Migraine and other headache disorders"
+    url: "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
+    accessed: 2026-12-23
+  - name: "NHS: Headaches"
+    url: "https://www.nhs.uk/symptoms/headaches/"
+    accessed: 2026-12-23
+  - name: "NHS: Migraine"
+    url: "https://www.nhs.uk/conditions/migraine/"
+    accessed: 2026-12-23
+fever:
+  - name: "NHS: High temperature (fever) in adults"
+    url: "https://www.nhs.uk/symptoms/fever-in-adults/"
+    accessed: 2026-12-23
+  - name: "NHS: High temperature (fever) in children"
+    url: "https://www.nhs.uk/symptoms/fever-in-children/"
+    accessed: 2026-12-23
+dengue:
+  - name: "WHO: Dengue"
+    url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    accessed: 2026-12-23
+  - name: "NHS: Dengue"
+    url: "https://www.nhs.uk/conditions/dengue/"
+    accessed: 2026-12-23
+  - name: "DGHS: National Guidelines for Clinical Management of Dengue Syndrome, 4th ed. (2018)"
+    url: "https://medbox.org/index.php/dl/5e9d82924b9817284241d683"
+    accessed: 2026-12-23
+typhoid:
+  - name: "WHO: Typhoid"
+    url: "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+    accessed: 2026-12-23
+  - name: "NHS: Typhoid fever"
+    url: "https://www.nhs.uk/conditions/typhoid-fever/"
+    accessed: 2026-12-23
+tuberculosis:
+  - name: "WHO: Tuberculosis"
+    url: "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    accessed: 2026-12-23
+  - name: "NHS: Tuberculosis (TB)"
+    url: "https://www.nhs.uk/conditions/tuberculosis-tb/"
+    accessed: 2026-12-23
+cold-flu:
+  - name: "WHO: Influenza (seasonal)"
+    url: "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+    accessed: 2026-12-23
+  - name: "NHS: Common cold"
+    url: "https://www.nhs.uk/conditions/common-cold/"
+    accessed: 2026-12-23
+  - name: "NHS: Flu"
+    url: "https://www.nhs.uk/conditions/flu/"
+    accessed: 2026-12-23
+cough:
+  - name: "NHS: Cough"
+    url: "https://www.nhs.uk/symptoms/cough/"
+    accessed: 2026-12-23
+pneumonia:
+  - name: "WHO: Pneumonia in children"
+    url: "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
+    accessed: 2026-12-23
+  - name: "NHS: Pneumonia"
+    url: "https://www.nhs.uk/conditions/pneumonia/"
+    accessed: 2026-12-23
+diarrhoea-dehydration:
+  - name: "WHO: Cholera"
+    url: "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    accessed: 2026-12-23
+  - name: "WHO: Diarrhoeal disease"
+    url: "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+    accessed: 2026-12-23
+  - name: "NHS: Dehydration"
+    url: "https://www.nhs.uk/conditions/dehydration/"
+    accessed: 2026-12-23
+food-poisoning:
+  - name: "WHO: Food safety"
+    url: "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+    accessed: 2026-12-23
+  - name: "NHS: Food poisoning"
+    url: "https://www.nhs.uk/conditions/food-poisoning/"
+    accessed: 2026-12-23
+gastritis:
+  - name: "NHS: Gastritis"
+    url: "https://www.nhs.uk/conditions/gastritis/"
+    accessed: 2026-12-23
+  - name: "NHS: Heartburn and acid reflux"
+    url: "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+    accessed: 2026-12-23
+constipation-piles:
+  - name: "NHS: Constipation"
+    url: "https://www.nhs.uk/conditions/constipation/"
+    accessed: 2026-12-23
+  - name: "NHS: Piles (haemorrhoids)"
+    url: "https://www.nhs.uk/conditions/piles-haemorrhoids/"
+    accessed: 2026-12-23
+jaundice:
+  - name: "WHO: Hepatitis A"
+    url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
+    accessed: 2026-12-23
+  - name: "WHO: Hepatitis E"
+    url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-e"
+    accessed: 2026-12-23
+  - name: "NHS: Jaundice"
+    url: "https://www.nhs.uk/conditions/jaundice/"
+    accessed: 2026-12-23
+urinary-infection:
+  - name: "NHS: Urinary tract infections (UTIs)"
+    url: "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+    accessed: 2026-12-23
+kidney-stones:
+  - name: "NHS: Kidney stones"
+    url: "https://www.nhs.uk/conditions/kidney-stones/"
+    accessed: 2026-12-23
+  - name: "NHS: Kidney infection"
+    url: "https://www.nhs.uk/conditions/kidney-infection/"
+    accessed: 2026-12-23
+skin-fungal-infection:
+  - name: "WHO: Ringworm (tinea)"
+    url: "https://www.who.int/news-room/fact-sheets/detail/ringworm-(tinea)"
+    accessed: 2026-12-23
+  - name: "NHS: Ringworm"
+    url: "https://www.nhs.uk/conditions/ringworm/"
+    accessed: 2026-12-23
+scabies:
+  - name: "WHO: Scabies"
+    url: "https://www.who.int/news-room/fact-sheets/detail/scabies"
+    accessed: 2026-12-23
+  - name: "NHS: Scabies"
+    url: "https://www.nhs.uk/conditions/scabies/"
+    accessed: 2026-12-23
+allergy-itching:
+  - name: "NHS: Allergies"
+    url: "https://www.nhs.uk/conditions/allergies/"
+    accessed: 2026-12-23
+  - name: "NHS: Anaphylaxis"
+    url: "https://www.nhs.uk/conditions/anaphylaxis/"
+    accessed: 2026-12-23
+  - name: "NHS: Itchy skin"
+    url: "https://www.nhs.uk/symptoms/itchy-skin/"
+    accessed: 2026-12-23
+eye-problems:
+  - name: "WHO: Blindness and vision impairment"
+    url: "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment"
+    accessed: 2026-12-23
+  - name: "NHS: Conjunctivitis"
+    url: "https://www.nhs.uk/conditions/conjunctivitis/"
+    accessed: 2026-12-23
+  - name: "NHS: Eye injuries"
+    url: "https://www.nhs.uk/conditions/eye-injuries/"
+    accessed: 2026-12-23
+ear-problems:
+  - name: "WHO: Deafness and hearing loss"
+    url: "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+    accessed: 2026-12-23
+  - name: "NHS: Ear infections"
+    url: "https://www.nhs.uk/conditions/ear-infections/"
+    accessed: 2026-12-23
+  - name: "NHS: Earache"
+    url: "https://www.nhs.uk/symptoms/earache/"
+    accessed: 2026-12-23
+sore-throat:
+  - name: "NHS: Sore throat"
+    url: "https://www.nhs.uk/symptoms/sore-throat/"
+    accessed: 2026-12-23
+  - name: "NHS: Tonsillitis"
+    url: "https://www.nhs.uk/conditions/tonsillitis/"
+    accessed: 2026-12-23
+dental-problems:
+  - name: "WHO: Oral health"
+    url: "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+    accessed: 2026-12-23
+  - name: "NHS: Gum disease"
+    url: "https://www.nhs.uk/conditions/gum-disease/"
+    accessed: 2026-12-23
+  - name: "NHS: Toothache"
+    url: "https://www.nhs.uk/symptoms/toothache/"
+    accessed: 2026-12-23
+back-pain:
+  - name: "WHO: Low back pain"
+    url: "https://www.who.int/news-room/fact-sheets/detail/low-back-pain"
+    accessed: 2026-12-23
+  - name: "NHS: Back pain"
+    url: "https://www.nhs.uk/conditions/back-pain/"
+    accessed: 2026-12-23
+  - name: "NHS: Neck pain"
+    url: "https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/"
+    accessed: 2026-12-23
+joint-pain:
+  - name: "WHO: Osteoarthritis"
+    url: "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis"
+    accessed: 2026-12-23
+  - name: "NHS: Joint pain"
+    url: "https://www.nhs.uk/symptoms/joint-pain/"
+    accessed: 2026-12-23
+menstrual-problems:
+  - name: "NHS: Heavy periods"
+    url: "https://www.nhs.uk/conditions/heavy-periods/"
+    accessed: 2026-12-23
+  - name: "NHS: Irregular periods"
+    url: "https://www.nhs.uk/symptoms/irregular-periods/"
+    accessed: 2026-12-23
+  - name: "NHS: Period pain"
+    url: "https://www.nhs.uk/symptoms/period-pain/"
+    accessed: 2026-12-23
+anxiety-depression:
+  - name: "WHO: Anxiety disorders"
+    url: "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
+    accessed: 2026-12-23
+  - name: "WHO: Depressive disorder (depression)"
+    url: "https://www.who.int/news-room/fact-sheets/detail/depression"
+    accessed: 2026-12-23
+  - name: "NHS: Insomnia"
+    url: "https://www.nhs.uk/conditions/insomnia/"
+    accessed: 2026-12-23
+burns:
+  - name: "WHO: Burns"
+    url: "https://www.who.int/news-room/fact-sheets/detail/burns"
+    accessed: 2026-12-23
+  - name: "NHS: Burns and scalds"
+    url: "https://www.nhs.uk/conditions/burns-and-scalds/"
+    accessed: 2026-12-23
+wounds-bleeding:
+  - name: "WHO: Tetanus"
+    url: "https://www.who.int/news-room/fact-sheets/detail/tetanus"
+    accessed: 2026-12-23
+  - name: "NHS: Cuts and grazes"
+    url: "https://www.nhs.uk/conditions/cuts-and-grazes/"
+    accessed: 2026-12-23
+snake-animal-bites:
+  - name: "WHO: Rabies"
+    url: "https://www.who.int/news-room/fact-sheets/detail/rabies"
+    accessed: 2026-12-23
+  - name: "WHO: Snakebite envenoming"
+    url: "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+    accessed: 2026-12-23
+  - name: "NHS: Animal and human bites"
+    url: "https://www.nhs.uk/conditions/animal-and-human-bites/"
+    accessed: 2026-12-23
+heat-illness:
+  - name: "WHO: Heat and health"
+    url: "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health"
+    accessed: 2026-12-23
+  - name: "NHS: Heat exhaustion and heatstroke"
+    url: "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+    accessed: 2026-12-23
