@@ -1,0 +1,379 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "id": "emergency_unconscious",
+      "purpose": "Unconscious person",
+      "slots": [],
+      "text": {
+        "bn": "অজ্ঞান হলে এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। শ্বাস না চললে বুকের মাঝখানে জোরে জোরে চাপ দিন। শ্বাস চললে এক পাশে কাত করে শোয়ান। মুখে কিছু দেবেন না।",
+        "en": "Call 999 now or go to the nearest hospital. If they are not breathing, push hard and fast on the centre of the chest. If breathing, lay them on their side. Give nothing by mouth.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Shash na chole buker majhkhane jore jore chap din. Shash chole ek pashe kat kore showan. Mukhe kichu diben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_seizure",
+      "purpose": "Seizure",
+      "slots": [],
+      "text": {
+        "bn": "খিঁচুনি হলে এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। এক পাশে কাত করে শোয়ান। মুখে কিছু দেবেন না, চেপে ধরবেন না।",
+        "en": "Call 999 now or go to the nearest hospital. Lay them on their side. Do not put anything in the mouth or hold them down.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Ek pashe kat kore showan. Mukhe kichu diben na, chepe dhorben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_heart",
+      "purpose": "Possible heart attack",
+      "slots": [],
+      "text": {
+        "bn": "এটি হার্টের জরুরি অবস্থা হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। হাঁটাচলা বন্ধ করে বসে থাকুন। একা যাবেন না।",
+        "en": "This may be a heart emergency. Call 999 now or go to the nearest hospital. Sit down and rest. Do not go alone.",
+        "banglish": "Eta heart er joruri obostha hote pare. Ekhoni 999 e call korun ba kacher hospital e jan. Boshe thakun, hatben na. Eka jaben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_chest_pain",
+      "purpose": "Chest pain without other signs",
+      "slots": [],
+      "text": {
+        "bn": "বুকে ব্যথাকে হালকাভাবে নেবেন না। এখনই কাছের হাসপাতালে যান। ব্যথা বাড়লে, ঘাম বা শ্বাসকষ্ট হলে ৯৯৯-এ কল করুন।",
+        "en": "Do not ignore chest pain. Go to the nearest hospital now. If it gets worse, or with sweating or trouble breathing, call 999.",
+        "banglish": "Buke betha halka vabe niben na. Ekhoni kacher hospital e jan. Betha barle, gham ba shaskosto hole 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_stroke",
+      "purpose": "Possible stroke",
+      "slots": [],
+      "text": {
+        "bn": "এটি স্ট্রোক হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। কখন শুরু হয়েছে মনে রাখুন। মুখে কিছু খাওয়াবেন না।",
+        "en": "This may be a stroke. Call 999 now or go to the nearest hospital. Note the time it started. Do not give food or drink.",
+        "banglish": "Eta stroke hote pare. Ekhoni 999 e call korun ba kacher hospital e nin. Kokhon shuru hoyeche mone rakhun. Mukhe kichu khawaben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_severe_headache",
+      "purpose": "Sudden severe headache",
+      "slots": [],
+      "text": {
+        "bn": "হঠাৎ তীব্র মাথাব্যথা বিপদের লক্ষণ হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান।",
+        "en": "A sudden, very bad headache can be dangerous. Call 999 now or go to the nearest hospital.",
+        "banglish": "Hothat tibro matha betha bipoder lokkhon hote pare. Ekhoni 999 e call korun ba kacher hospital e jan."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_confusion",
+      "purpose": "Confusion or hard to wake",
+      "slots": [],
+      "text": {
+        "bn": "এলোমেলো কথা বলা বা ডাকলে সাড়া কম দেওয়া বিপদের লক্ষণ। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। একা রাখবেন না।",
+        "en": "Being confused or hard to wake is a danger sign. Call 999 now or go to the nearest hospital. Do not leave them alone.",
+        "banglish": "Elomelo kotha ba dakle shara kom dewa bipoder lokkhon. Ekhoni 999 e call korun ba kacher hospital e nin. Eka rakhben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_breathing",
+      "purpose": "Severe breathing difficulty",
+      "slots": [],
+      "text": {
+        "bn": "এটি জরুরি অবস্থা। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। সোজা হয়ে বসুন, কাপড় ঢিলা করুন।",
+        "en": "This is an emergency. Call 999 now or go to the nearest hospital. Sit upright and loosen tight clothes.",
+        "banglish": "Eta joruri obostha. Ekhoni 999 e call korun ba kacher hospital e jan. Shoja hoye boshun, kapor dhila korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_breathing_hospital",
+      "purpose": "Breathing difficulty",
+      "slots": [],
+      "text": {
+        "bn": "শ্বাসের কষ্ট হলে এখনই কাছের হাসপাতালে যান। কষ্ট বাড়লে বা ঠোঁট নীল হলে ৯৯৯-এ কল করুন।",
+        "en": "For trouble breathing, go to the nearest hospital now. If it gets worse or lips turn blue, call 999.",
+        "banglish": "Shash er koshto hole ekhoni kacher hospital e jan. Koshto barle ba thot nil hole 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_choking",
+      "purpose": "Choking",
+      "slots": [],
+      "text": {
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। কাশতে পারলে জোরে কাশতে বলুন। না পারলে সামনে ঝুঁকিয়ে পিঠের মাঝখানে ৫ বার জোরে চাপড় দিন।",
+        "en": "Call 999 now or go to the nearest hospital. If they can cough, tell them to keep coughing. If not, bend them forward and give 5 firm blows between the shoulder blades.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Kashte parle jore kashte bolun. Na parle shamne jhukiye pither majhkhane 5 bar jore chapor din."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_anaphylaxis",
+      "purpose": "Possible severe allergic reaction",
+      "slots": [],
+      "text": {
+        "bn": "মুখ, ঠোঁট বা জিহ্বা ফুলে গেলে শ্বাস বন্ধ হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান।",
+        "en": "Swelling of the face, lips or tongue can block breathing. Call 999 now or go to the nearest hospital.",
+        "banglish": "Mukh, thot ba jihba fule gele shash bondho hote pare. Ekhoni 999 e call korun ba kacher hospital e jan."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_child_danger",
+      "purpose": "Sick baby or young child",
+      "slots": [],
+      "text": {
+        "bn": "ছোট শিশুর জন্য এটি বিপদের লক্ষণ। এখনই কাছের হাসপাতালে নিন। যেতে দেরি হলে ৯৯৯-এ কল করুন।",
+        "en": "This is a danger sign in a young child. Go to the nearest hospital now. If you cannot get there quickly, call 999.",
+        "banglish": "Choto shishur jonno eta bipoder lokkhon. Ekhoni kacher hospital e nin. Jete deri hole 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_dehydration",
+      "purpose": "Severe dehydration",
+      "slots": [],
+      "text": {
+        "bn": "শরীরে পানি খুব কমে গেছে মনে হচ্ছে। এখনই কাছের হাসপাতালে যান। যেতে যেতে অল্প অল্প খাবার স্যালাইন খাওয়ান, যদি গিলতে পারে। দরকারে ৯৯৯-এ কল করুন।",
+        "en": "The body may be very low on water. Go to the nearest hospital now. On the way give small sips of ORS if they can swallow. Call 999 if needed.",
+        "banglish": "Shorire pani khub kome geche mone hocche. Ekhoni kacher hospital e jan. Jete jete olpo olpo khabar saline khawan, jodi gilte pare. Dorkare 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_internal_bleeding",
+      "purpose": "Possible internal bleeding",
+      "slots": [],
+      "text": {
+        "bn": "শরীরের ভেতরে রক্তপাত হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। কিছু খাবেন না।",
+        "en": "There may be bleeding inside the body. Call 999 now or go to the nearest hospital. Do not eat anything.",
+        "banglish": "Shorirer vitore roktopat hote pare. Ekhoni 999 e call korun ba kacher hospital e jan. Kichu khaben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_dengue",
+      "purpose": "Fever with danger signs",
+      "slots": [],
+      "text": {
+        "bn": "জ্বরের সাথে এটি বিপদের লক্ষণ, ডেঙ্গু বা অন্য মারাত্মক রোগ হতে পারে। এখনই কাছের হাসপাতালে যান। জ্বর কমলেও দেরি করবেন না। দরকারে ৯৯৯-এ কল করুন।",
+        "en": "With fever this is a danger sign and may be dengue or another serious illness. Go to the nearest hospital now, even if the fever drops. Call 999 if needed.",
+        "banglish": "Jorer sathe eta bipoder lokkhon, dengue ba onno marattok rog hote pare. Ekhoni kacher hospital e jan. Jor komleo deri korben na. Dorkare 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_fever_danger",
+      "purpose": "Possible severe infection",
+      "slots": [],
+      "text": {
+        "bn": "এটি মারাত্মক সংক্রমণের লক্ষণ হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। অপেক্ষা করবেন না।",
+        "en": "This may be a serious infection. Call 999 now or go to the nearest hospital. Do not wait.",
+        "banglish": "Eta marattok infection er lokkhon hote pare. Ekhoni 999 e call korun ba kacher hospital e jan. Opekkha korben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_abdominal_pain",
+      "purpose": "Severe abdominal pain",
+      "slots": [],
+      "text": {
+        "bn": "তীব্র পেটব্যথা হলে এখনই কাছের হাসপাতালে যান। ডাক্তার দেখানোর আগে কিছু না খাওয়াই ভালো। দাঁড়াতে না পারলে ৯৯৯-এ কল করুন।",
+        "en": "For severe belly pain, go to the nearest hospital now. It is better not to eat before a doctor sees you. If you cannot stand, call 999.",
+        "banglish": "Tibro pet betha hole ekhoni kacher hospital e jan. Doctor dekhanor age kichu na khawai valo. Darate na parle 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_pregnancy",
+      "purpose": "Danger sign in pregnancy",
+      "slots": [],
+      "text": {
+        "bn": "গর্ভাবস্থায় এটি বিপদের লক্ষণ। এখনই কাছের হাসপাতালে যান বা ৯৯৯-এ কল করুন। একা যাবেন না।",
+        "en": "This is a danger sign in pregnancy. Go to the nearest hospital now or call 999. Do not go alone.",
+        "banglish": "Gorbhabosthay eta bipoder lokkhon. Ekhoni kacher hospital e jan ba 999 e call korun. Eka jaben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_self_harm",
+      "purpose": "Suicidal thoughts or self-harm: helpline",
+      "slots": [],
+      "text": {
+        "bn": "আপনি একা নন, সাহায্য আছে। বিপদ মনে হলে এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। কথা বলতে ‘কান পেতে রই’: ০৯৬১২-১১৯৯১১ (বিকাল ৩টা–রাত ৩টা)। বিশ্বাসের কাউকে পাশে রাখুন।",
+        "en": "You are not alone. Help is available. If you are in danger, call 999 now or go to the nearest hospital. To talk, call Kaan Pete Roi: 09612-119911 (3 PM–3 AM). Stay with someone you trust.",
+        "banglish": "Apni eka non, shahajjo ache. Bipod mone hole ekhoni 999 e call korun ba kacher hospital e jan. Kotha bolte Kaan Pete Roi: 09612-119911 (bikal 3ta–rat 3ta). Bisshasher kauke pashe rakhun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_snake_bite",
+      "purpose": "Snake bite",
+      "slots": [],
+      "text": {
+        "bn": "এখনই কাছের হাসপাতালে যান বা ৯৯৯-এ কল করুন। কামড়ের জায়গা নাড়াবেন না। কাটবেন না, চুষবেন না, শক্ত করে বাঁধবেন না। ওঝার কাছে সময় নষ্ট করবেন না।",
+        "en": "Go to the nearest hospital now or call 999. Keep the bitten part still. Do not cut, suck or tie it tightly. Do not lose time with a traditional healer.",
+        "banglish": "Ekhoni kacher hospital e jan ba 999 e call korun. Kamorer jayga naraben na. Katben na, chushben na, shokto kore badhben na. Ojhar kache shomoy noshto korben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_animal_bite",
+      "purpose": "Animal bite, rabies risk",
+      "slots": [],
+      "text": {
+        "bn": "এখনই সাবান ও চলমান পানি দিয়ে ১৫ মিনিট ধুয়ে নিন। তারপর আজই কাছের হাসপাতালে যান, জলাতঙ্কের টিকা লাগতে পারে। রক্ত বন্ধ না হলে ৯৯৯-এ কল করুন।",
+        "en": "Wash the wound now with soap and running water for 15 minutes. Then go to the nearest hospital today: a rabies vaccine may be needed. If bleeding will not stop, call 999.",
+        "banglish": "Ekhoni saban ar pani diye 15 minute dhuye nin. Tarpor ajkei kacher hospital e jan, jolatonko tika lagte pare. Rokto bondho na hole 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_poisoning",
+      "purpose": "Swallowed poison",
+      "slots": [],
+      "text": {
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। বমি করানোর চেষ্টা করবেন না। বোতল বা প্যাকেট সাথে নিন।",
+        "en": "Call 999 now or go to the nearest hospital. Do not try to make them vomit. Take the bottle or packet with you.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Bomi koranor cheshta korben na. Botol ba packet shathe nin."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_heavy_bleeding",
+      "purpose": "Heavy bleeding",
+      "slots": [],
+      "text": {
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। পরিষ্কার কাপড় দিয়ে জোরে চেপে ধরে রাখুন, ছাড়বেন না।",
+        "en": "Call 999 now or go to the nearest hospital. Press hard on the wound with a clean cloth and keep pressing.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Porishkar kapor diye jore chepe dhore rakhun, charben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_head_injury",
+      "purpose": "Head injury with danger signs",
+      "slots": [],
+      "text": {
+        "bn": "মাথায় আঘাতের পর এটি বিপদের লক্ষণ। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। মাথা ও ঘাড় কম নাড়ান।",
+        "en": "After a head injury this is a danger sign. Call 999 now or go to the nearest hospital. Keep the head and neck still.",
+        "banglish": "Mathay aghater por eta bipoder lokkhon. Ekhoni 999 e call korun ba kacher hospital e nin. Matha ar ghar kom naran."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_heat_stroke",
+      "purpose": "Heat stroke",
+      "slots": [],
+      "text": {
+        "bn": "এটি হিট স্ট্রোক হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। ছায়ায় নিন, শরীরে পানি দিন ও বাতাস করুন।",
+        "en": "This may be heat stroke. Call 999 now or go to the nearest hospital. Move to shade, wet the skin and fan them.",
+        "banglish": "Eta heat stroke hote pare. Ekhoni 999 e call korun ba kacher hospital e nin. Chayay nin, shorire pani din ar batash korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_burn",
+      "purpose": "Serious burn",
+      "slots": [],
+      "text": {
+        "bn": "আগে পোড়া জায়গায় ২০ মিনিট ঠান্ডা চলমান পানি দিন। তারপর এখনই কাছের হাসপাতালে যান। বরফ, ডিম বা পেস্ট লাগাবেন না। পোড়া বড় হলে ৯৯৯-এ কল করুন।",
+        "en": "First hold the burn under cool running water for 20 minutes. Then go straight to the nearest hospital. Do not use ice, egg or toothpaste. For a large burn, call 999.",
+        "banglish": "Age pora jaygay 20 minute thanda pani dhalun. Tarpor shoja kacher hospital e jan. Borof, dim ba paste lagaben na. Pora boro hole 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_eye_injury",
+      "purpose": "Eye injury",
+      "slots": [],
+      "text": {
+        "bn": "এখনই কাছের হাসপাতালে যান। চোখ ঘষবেন না। কেমিক্যাল গেলে অনেকক্ষণ পরিষ্কার পানি দিয়ে ধুয়ে নিন। দরকারে ৯৯৯-এ কল করুন।",
+        "en": "Go to the nearest hospital now. Do not rub the eye. If a chemical got in, rinse with clean water for a long time. Call 999 if needed.",
+        "banglish": "Ekhoni kacher hospital e jan. Chokh ghoshben na. Chemical gele onekkhon porishkar pani diye dhuye nin. Dorkare 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_high_bp",
+      "purpose": "High blood pressure with danger signs",
+      "slots": [],
+      "text": {
+        "bn": "প্রেসার বেশি থাকার সাথে এটি বিপদের লক্ষণ। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। বসে বিশ্রাম নিন, একা যাবেন না।",
+        "en": "With high blood pressure this is a danger sign. Call 999 now or go to the nearest hospital. Sit and rest. Do not go alone.",
+        "banglish": "Pressure beshi thakar sathe eta bipoder lokkhon. Ekhoni 999 e call korun ba kacher hospital e jan. Boshe bisram nin, eka jaben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_diabetes_danger",
+      "purpose": "Possible diabetic emergency",
+      "slots": [],
+      "text": {
+        "bn": "এটি রক্তে সুগার খুব বেড়ে যাওয়ার লক্ষণ হতে পারে। এখনই কাছের হাসপাতালে যান। নিস্তেজ হয়ে পড়লে ৯৯৯-এ কল করুন।",
+        "en": "This may be a sign of very high blood sugar. Go to the nearest hospital now. If they become drowsy, call 999.",
+        "banglish": "Eta rokte sugar khub bere jawar lokkhon hote pare. Ekhoni kacher hospital e jan. Nistej hoye porle 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_head_injury_watch",
+      "purpose": "Head injury without danger signs",
+      "slots": [],
+      "text": {
+        "bn": "আজই ডাক্তার দেখান। ২৪ ঘণ্টা একা থাকবেন না। বমি, ঘুম ঘুম ভাব, এলোমেলো কথা বা খিঁচুনি হলে এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান।",
+        "en": "See a doctor today. Do not stay alone for 24 hours. With vomiting, drowsiness, confusion or a fit, call 999 or go to the nearest hospital at once.",
+        "banglish": "Ajkei doctor dekhan. 24 ghonta eka thakben na. Bomi, ghum ghum vab, elomelo kotha ba khichuni hole ekhoni 999 e call korun ba kacher hospital e jan."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_bone_injury",
+      "purpose": "Possible broken bone",
+      "slots": [],
+      "text": {
+        "bn": "এখনই কাছের হাসপাতালে যান। আঘাতের জায়গা নাড়াবেন না, টানবেন না, মালিশ করবেন না। হাড় বের হলে বা অনেক রক্ত গেলে ৯৯৯-এ কল করুন।",
+        "en": "Go to the nearest hospital now. Do not move, pull or massage the injured part. If bone is showing or it bleeds a lot, call 999.",
+        "banglish": "Ekhoni kacher hospital e jan. Aghater jayga naraben na, tanben na, malish korben na. Har ber hole ba onek rokto gele 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_hospital_now",
+      "purpose": "Needs hospital now",
+      "slots": [],
+      "text": {
+        "bn": "এটি দেরি করার মতো সমস্যা নয়। এখনই কাছের হাসপাতালে যান। যেতে না পারলে ৯৯৯-এ কল করুন।",
+        "en": "This should not wait. Go to the nearest hospital now. If you cannot get there, call 999.",
+        "banglish": "Eta deri korar moto shomossa na. Ekhoni kacher hospital e jan. Jete na parle 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_see_doctor_today",
+      "purpose": "See a doctor within 24 hours",
+      "slots": [],
+      "text": {
+        "bn": "২৪ ঘণ্টার মধ্যে ডাক্তার দেখান। অবস্থা খারাপ হলে কাছের হাসপাতালে যান বা ৯৯৯-এ কল করুন।",
+        "en": "See a doctor within 24 hours. If it gets worse, go to the nearest hospital or call 999.",
+        "banglish": "24 ghontar moddhe doctor dekhan. Obostha kharap hole kacher hospital e jan ba 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_see_doctor_soon",
+      "purpose": "See a doctor in the next few days",
+      "slots": [],
+      "text": {
+        "bn": "কয়েক দিনের মধ্যে ডাক্তার দেখান। অবস্থা খারাপ হলে কাছের হাসপাতালে যান বা ৯৯৯-এ কল করুন।",
+        "en": "See a doctor in the next few days. If it gets worse, go to the nearest hospital or call 999.",
+        "banglish": "Koyek diner moddhe doctor dekhan. Obostha kharap hole kacher hospital e jan ba 999 e call korun."
+      },
+      "max_chars": 260
+    }
+  ]
+}

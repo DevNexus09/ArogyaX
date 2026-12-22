@@ -334,13 +334,12 @@
         "নেতিয়ে পড়েছে",
         "নিস্তেজ",
         "ডাকলে সাড়া কম দেয়",
-        "ঝিমিয়ে আছে"
+        "ডেকেও ঘুম থেকে তোলা যাচ্ছে না"
       ],
       "banglish_variants": [
         "netiye poreche",
         "nistej",
         "nistez hoye geche",
-        "jhimay",
         "dakle shara kom dey",
         "netay porse"
       ],
@@ -2069,7 +2068,8 @@
         "মাথা ধরে আছে",
         "মাথা যন্ত্রণা",
         "মাথা টিপটিপ করে",
-        "মাথা ব্যথায় পাগল হয়ে যাইতেছি"
+        "মাথা ব্যথায় পাগল হয়ে যাইতেছি",
+        "মাথা ফেটে যাচ্ছে"
       ],
       "banglish_variants": [
         "matha betha",
@@ -2079,7 +2079,10 @@
         "matha bytha",
         "matha jontrona",
         "matha tip tip kore",
-        "matha bethay pagol hoye jaitesi"
+        "matha bethay pagol hoye jaitesi",
+        "matha fete jacche",
+        "matha chire jacche",
+        "oshojjo matha betha"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2101,14 +2104,14 @@
       "bn_variants": [
         "হঠাৎ প্রচণ্ড মাথাব্যথা",
         "জীবনের সবচেয়ে খারাপ মাথাব্যথা",
-        "মাথা ফেটে যাচ্ছে"
+        "আচমকা খুব বেশি মাথাব্যথা"
       ],
       "banglish_variants": [
         "hothat prochondo matha betha",
-        "matha fete jacche",
         "hothat tibro matha betha",
-        "oshojjo matha betha",
-        "matha chire jacche"
+        "achomka khub beshi matha betha",
+        "jiboneo emon matha betha hoy nai",
+        "hothat kore matha betha shuru, shojjo hocche na"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -3461,9 +3464,9 @@
       "banglish_variants": [
         "thot fule geche",
         "jihba fule geche",
-        "mukh fule geche",
         "mukh thot fula",
-        "oshudh kheye mukh fule geche"
+        "oshudh kheye mukh fule geche",
+        "thot jihba fule jacche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -4543,14 +4546,14 @@
       "bn_variants": [
         "গলায় খাবার আটকে গেছে দম নিতে পারছে না",
         "বাচ্চার গলায় কিছু আটকেছে",
-        "বিষম লেগেছে"
+        "গলায় আটকে শ্বাস নিতে পারছে না"
       ],
       "banglish_variants": [
         "golay kichu atke geche",
         "bacchar golay atkeche",
-        "bishom legeche",
-        "golay kata atke geche",
-        "golay atke dom bondho"
+        "golay atke dom bondho",
+        "golay khabar atke shash nite parche na",
+        "khabar golay atke shash bondho"
       ],
       "body_system": "respiratory",
       "uci_feature": null,

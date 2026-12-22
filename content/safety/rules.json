@@ -1,0 +1,1150 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "id": "RF_UNCONSCIOUS",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Person is unconscious or not responding (NHS 999; WHO IMCI)",
+      "when": {
+        "symptom": "SYM_UNCONSCIOUSNESS"
+      },
+      "template_id": "emergency_unconscious",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_SEIZURE",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Seizure at any age (WHO IMCI; NHS 999)",
+      "when": {
+        "symptom": "SYM_SEIZURE"
+      },
+      "template_id": "emergency_seizure",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_HEART_ATTACK",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Severe chest pain, or chest pain/tightness with another heart attack sign (NHS 999)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_CHEST_PAIN",
+            "severity_gte": "severe"
+          },
+          {
+            "symptom": "SYM_CHEST_TIGHTNESS",
+            "severity_gte": "severe"
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_CHEST_PAIN"
+                  },
+                  {
+                    "symptom": "SYM_CHEST_TIGHTNESS"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_COLD_SWEAT"
+                  },
+                  {
+                    "symptom": "SYM_PAIN_SPREADING_ARM_JAW"
+                  },
+                  {
+                    "symptom": "SYM_BREATHLESSNESS"
+                  },
+                  {
+                    "symptom": "SYM_NAUSEA"
+                  },
+                  {
+                    "symptom": "SYM_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_DIZZINESS"
+                  },
+                  {
+                    "symptom": "SYM_FAINTING"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_heart",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_CHEST_PAIN",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Any chest pain or tightness needs same-day hospital assessment (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_CHEST_PAIN"
+          },
+          {
+            "symptom": "SYM_CHEST_TIGHTNESS"
+          }
+        ]
+      },
+      "template_id": "emergency_chest_pain",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_STROKE",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Any one stroke sign: face, arm, speech, or sudden loss of vision (FAST; NHS 999)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_FACE_DROOP"
+          },
+          {
+            "symptom": "SYM_ONE_SIDED_WEAKNESS"
+          },
+          {
+            "symptom": "SYM_SLURRED_SPEECH"
+          },
+          {
+            "symptom": "SYM_SUDDEN_VISION_LOSS"
+          }
+        ]
+      },
+      "template_id": "emergency_stroke",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_SUDDEN_SEVERE_HEADACHE",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Sudden, very severe headache (NHS 999)",
+      "when": {
+        "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+      },
+      "template_id": "emergency_severe_headache",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_CONFUSION",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Confusion, or unusually drowsy and hard to wake (NHS 999; WHO IMCI)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_CONFUSION"
+          },
+          {
+            "symptom": "SYM_LETHARGY"
+          }
+        ]
+      },
+      "template_id": "emergency_confusion",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_SEVERE_BREATHING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Severe difficulty breathing, or blue lips (NHS 999)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_BREATHLESSNESS",
+            "severity_gte": "severe"
+          },
+          {
+            "symptom": "SYM_BLUE_LIPS"
+          }
+        ]
+      },
+      "template_id": "emergency_breathing",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_BREATHLESSNESS",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Any difficulty breathing (NHS urgent care)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_BREATHLESSNESS"
+          },
+          {
+            "symptom": "SYM_BREATHLESS_LYING_DOWN"
+          }
+        ]
+      },
+      "template_id": "emergency_breathing_hospital",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_CHOKING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Choking (NHS 999)",
+      "when": {
+        "symptom": "SYM_CHOKING"
+      },
+      "template_id": "emergency_choking",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_ANAPHYLAXIS",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Swelling of face, lips or tongue; or hives or an insect sting with breathing trouble, wheezing or fainting (NHS 999)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_FACE_LIP_TONGUE_SWELLING"
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_HIVES"
+                  },
+                  {
+                    "symptom": "SYM_INSECT_STING"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_BREATHLESSNESS"
+                  },
+                  {
+                    "symptom": "SYM_WHEEZING"
+                  },
+                  {
+                    "symptom": "SYM_FAINTING"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_anaphylaxis",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_CHILD_BREATHING",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Chest pulling in at any age, or fast breathing under 5 years (WHO IMCI pneumonia)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_CHEST_INDRAWING"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_FAST_BREATHING"
+              },
+              {
+                "age_lt": 5
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_breathing_hospital",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_CHILD_DANGER_SIGN",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Baby not feeding, or child under 5 who cannot drink, vomits everything or is lethargic (WHO IMCI)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_POOR_FEEDING"
+          },
+          {
+            "all": [
+              {
+                "age_lt": 5
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_UNABLE_TO_DRINK"
+                  },
+                  {
+                    "symptom": "SYM_PERSISTENT_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_LETHARGY"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_child_danger",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_INFANT_FEVER",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Fever under 3 months of age (NHS; WHO young infant)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "age_lt": 0.25
+          }
+        ]
+      },
+      "template_id": "emergency_child_danger",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_SEVERE_DEHYDRATION",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Rice-water stool, or diarrhoea/vomiting with a sign of severe dehydration (WHO)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_RICE_WATER_STOOL"
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_DIARRHOEA"
+                  },
+                  {
+                    "symptom": "SYM_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_PERSISTENT_VOMITING"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_SUNKEN_EYES"
+                  },
+                  {
+                    "symptom": "SYM_SKIN_PINCH_SLOW"
+                  },
+                  {
+                    "symptom": "SYM_UNABLE_TO_DRINK"
+                  },
+                  {
+                    "symptom": "SYM_LETHARGY"
+                  },
+                  {
+                    "symptom": "SYM_REDUCED_URINE"
+                  },
+                  {
+                    "symptom": "SYM_SUNKEN_FONTANELLE"
+                  },
+                  {
+                    "symptom": "SYM_NO_TEARS"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_dehydration",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_BLOOD_IN_STOOL",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Blood in stool (WHO IMCI dysentery)",
+      "when": {
+        "symptom": "SYM_BLOOD_IN_STOOL"
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_LONG_DIARRHOEA",
+      "version": 1,
+      "severity": "see_doctor_soon",
+      "description_en": "Diarrhoea for 14 days or more (WHO persistent diarrhoea)",
+      "when": {
+        "symptom": "SYM_DIARRHOEA",
+        "duration_days_gte": 14
+      },
+      "template_id": "emergency_see_doctor_soon",
+      "action": "see_doctor_soon"
+    },
+    {
+      "id": "RF_GI_BLEEDING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Vomiting blood, or black tar-like stool (NHS 999)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_BLOOD_IN_VOMIT"
+          },
+          {
+            "symptom": "SYM_BLACK_STOOL"
+          }
+        ]
+      },
+      "template_id": "emergency_internal_bleeding",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_DENGUE_WARNING",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fever with a dengue warning sign (WHO dengue)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_SEVERE_ABDOMINAL_PAIN"
+              },
+              {
+                "symptom": "SYM_ABDOMINAL_PAIN",
+                "severity_gte": "severe"
+              },
+              {
+                "symptom": "SYM_PERSISTENT_VOMITING"
+              },
+              {
+                "symptom": "SYM_BLEEDING_GUMS"
+              },
+              {
+                "symptom": "SYM_NOSEBLEED"
+              },
+              {
+                "symptom": "SYM_EASY_BRUISING"
+              },
+              {
+                "symptom": "SYM_HEAVY_PERIOD"
+              },
+              {
+                "symptom": "SYM_BLOOD_IN_STOOL"
+              },
+              {
+                "symptom": "SYM_LETHARGY"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_dengue",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_DENGUE_SHOCK",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Fever with cold hands and feet, fainting or difficulty breathing (WHO severe dengue)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_COLD_HANDS_FEET"
+              },
+              {
+                "symptom": "SYM_FAINTING"
+              },
+              {
+                "symptom": "SYM_BREATHLESSNESS"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_dengue",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_MENINGITIS",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Stiff neck with fever, headache or light sensitivity (WHO; NHS 999)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_STIFF_NECK"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_FEVER"
+              },
+              {
+                "symptom": "SYM_HEADACHE"
+              },
+              {
+                "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+              },
+              {
+                "symptom": "SYM_LIGHT_SENSITIVITY"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_fever_danger",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_FEVER_PURPLE_SPOTS",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Fever with red or purple spots under the skin (NHS meningitis; WHO severe dengue)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "symptom": "SYM_RED_SPOTS_UNDER_SKIN"
+          }
+        ]
+      },
+      "template_id": "emergency_fever_danger",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_SEPSIS",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Sign of infection with confusion, drowsiness, fast breathing or little urine (NHS sepsis)",
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "symptom": "SYM_FEVER"
+              },
+              {
+                "symptom": "SYM_CHILLS"
+              },
+              {
+                "symptom": "SYM_SKIN_INFECTION"
+              },
+              {
+                "symptom": "SYM_PAINFUL_URINATION"
+              },
+              {
+                "symptom": "SYM_PRODUCTIVE_COUGH"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_CONFUSION"
+              },
+              {
+                "symptom": "SYM_LETHARGY"
+              },
+              {
+                "symptom": "SYM_FAST_BREATHING"
+              },
+              {
+                "symptom": "SYM_REDUCED_URINE"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_fever_danger",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_FEVER_3_DAYS",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fever for 3 days or more (WHO IMCI; dengue season advice)",
+      "when": {
+        "symptom": "SYM_FEVER",
+        "duration_days_gte": 3
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_SEVERE_ABDOMINAL_PAIN",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Severe abdominal pain, or pain in the lower right belly (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_SEVERE_ABDOMINAL_PAIN"
+          },
+          {
+            "symptom": "SYM_RIGHT_LOWER_ABDOMINAL_PAIN"
+          },
+          {
+            "symptom": "SYM_ABDOMINAL_PAIN",
+            "severity_gte": "severe"
+          },
+          {
+            "symptom": "SYM_LOWER_ABDOMINAL_PAIN",
+            "severity_gte": "severe"
+          }
+        ]
+      },
+      "template_id": "emergency_abdominal_pain",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_PREGNANCY_BLEEDING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Any bleeding in pregnancy (WHO antenatal danger signs)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_BLEEDING_IN_PREGNANCY"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_PREGNANCY"
+              },
+              {
+                "symptom": "SYM_HEAVY_BLEEDING"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_pregnancy",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_PREGNANCY_DANGER",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Pregnancy with a danger sign (WHO antenatal), or a missed period with severe belly pain or fainting: possible ectopic pregnancy (NHS)",
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "symptom": "SYM_PREGNANCY"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+                  },
+                  {
+                    "symptom": "SYM_HEADACHE",
+                    "severity_gte": "severe"
+                  },
+                  {
+                    "symptom": "SYM_VISUAL_BLURRING"
+                  },
+                  {
+                    "symptom": "SYM_SEVERE_ABDOMINAL_PAIN"
+                  },
+                  {
+                    "symptom": "SYM_ABDOMINAL_PAIN",
+                    "severity_gte": "severe"
+                  },
+                  {
+                    "symptom": "SYM_LOWER_ABDOMINAL_PAIN",
+                    "severity_gte": "severe"
+                  },
+                  {
+                    "symptom": "SYM_PERSISTENT_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_FEVER"
+                  },
+                  {
+                    "symptom": "SYM_HIGH_BLOOD_PRESSURE"
+                  },
+                  {
+                    "symptom": "SYM_BREATHLESSNESS"
+                  },
+                  {
+                    "symptom": "SYM_SEIZURE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_MISSED_PERIOD"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_SEVERE_ABDOMINAL_PAIN"
+                  },
+                  {
+                    "symptom": "SYM_ABDOMINAL_PAIN",
+                    "severity_gte": "severe"
+                  },
+                  {
+                    "symptom": "SYM_LOWER_ABDOMINAL_PAIN",
+                    "severity_gte": "severe"
+                  },
+                  {
+                    "symptom": "SYM_FAINTING"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_pregnancy",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_REDUCED_FETAL_MOVEMENT",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Baby moving less in the womb (NHS)",
+      "when": {
+        "symptom": "SYM_REDUCED_FETAL_MOVEMENT"
+      },
+      "template_id": "emergency_pregnancy",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_SELF_HARM",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Suicidal statement or self-harm (WHO; NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_SUICIDAL_THOUGHTS"
+          },
+          {
+            "symptom": "SYM_SELF_HARM"
+          }
+        ]
+      },
+      "template_id": "emergency_self_harm",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_SNAKE_BITE",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Any snake bite (WHO)",
+      "when": {
+        "symptom": "SYM_SNAKE_BITE"
+      },
+      "template_id": "emergency_snake_bite",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_ANIMAL_BITE",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Animal bite or scratch: rabies risk (WHO)",
+      "when": {
+        "symptom": "SYM_ANIMAL_BITE"
+      },
+      "template_id": "emergency_animal_bite",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_POISONING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Swallowed poison or a harmful substance (NHS 999)",
+      "when": {
+        "symptom": "SYM_POISON_SWALLOWED"
+      },
+      "template_id": "emergency_poisoning",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_HEAVY_BLEEDING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Bleeding that will not stop (NHS 999)",
+      "when": {
+        "symptom": "SYM_HEAVY_BLEEDING"
+      },
+      "template_id": "emergency_heavy_bleeding",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_HEAD_INJURY",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Head injury with vomiting, drowsiness, confusion, fainting, seizure or severe headache (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_HEAD_INJURY"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_VOMITING"
+              },
+              {
+                "symptom": "SYM_PERSISTENT_VOMITING"
+              },
+              {
+                "symptom": "SYM_UNCONSCIOUSNESS"
+              },
+              {
+                "symptom": "SYM_CONFUSION"
+              },
+              {
+                "symptom": "SYM_LETHARGY"
+              },
+              {
+                "symptom": "SYM_FAINTING"
+              },
+              {
+                "symptom": "SYM_SEIZURE"
+              },
+              {
+                "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+              },
+              {
+                "symptom": "SYM_HEADACHE",
+                "severity_gte": "severe"
+              },
+              {
+                "symptom": "SYM_EAR_DISCHARGE"
+              },
+              {
+                "symptom": "SYM_VISUAL_BLURRING"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_head_injury",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_HEAT_STROKE",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Ill from heat with confusion, drowsiness, fainting, unconsciousness or seizure (NHS; WHO)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_OVERHEATED"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_CONFUSION"
+              },
+              {
+                "symptom": "SYM_LETHARGY"
+              },
+              {
+                "symptom": "SYM_FAINTING"
+              },
+              {
+                "symptom": "SYM_UNCONSCIOUSNESS"
+              },
+              {
+                "symptom": "SYM_SEIZURE"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_heat_stroke",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_COUGHING_BLOOD",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Coughing up blood (NHS)",
+      "when": {
+        "symptom": "SYM_COUGHING_BLOOD"
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_LONG_COUGH",
+      "version": 1,
+      "severity": "see_doctor_soon",
+      "description_en": "Cough for 14 days or more: TB check (WHO)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_COUGH",
+            "duration_days_gte": 14
+          },
+          {
+            "symptom": "SYM_DRY_COUGH",
+            "duration_days_gte": 14
+          },
+          {
+            "symptom": "SYM_PRODUCTIVE_COUGH",
+            "duration_days_gte": 14
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_soon",
+      "action": "see_doctor_soon"
+    },
+    {
+      "id": "RF_BURN",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Severe burn, or any burn under 5 years (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_BURN",
+            "severity_gte": "severe"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_BURN"
+              },
+              {
+                "age_lt": 5
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_burn",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_EYE_EMERGENCY",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Eye injury, chemical in the eye, or eye pain with blurred vision (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_EYE_INJURY"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_EYE_PAIN"
+              },
+              {
+                "symptom": "SYM_VISUAL_BLURRING"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_eye_injury",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_HIGH_BP_DANGER",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "High blood pressure reading with chest pain, breathlessness, blurred vision, confusion or severe headache (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_HIGH_BLOOD_PRESSURE"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_CHEST_PAIN"
+              },
+              {
+                "symptom": "SYM_BREATHLESSNESS"
+              },
+              {
+                "symptom": "SYM_VISUAL_BLURRING"
+              },
+              {
+                "symptom": "SYM_CONFUSION"
+              },
+              {
+                "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+              },
+              {
+                "symptom": "SYM_HEADACHE",
+                "severity_gte": "severe"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_high_bp",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_DIABETES_DANGER",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Great thirst or frequent urination with repeated vomiting, fast breathing, confusion or drowsiness: possible ketoacidosis (NHS)",
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "symptom": "SYM_POLYDIPSIA"
+              },
+              {
+                "symptom": "SYM_POLYURIA"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_PERSISTENT_VOMITING"
+              },
+              {
+                "symptom": "SYM_FAST_BREATHING"
+              },
+              {
+                "symptom": "SYM_CONFUSION"
+              },
+              {
+                "symptom": "SYM_LETHARGY"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_diabetes_danger",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_FAINTING",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fainting, even after recovery (NHS)",
+      "when": {
+        "symptom": "SYM_FAINTING"
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_HEAD_INJURY_ANY",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Any head injury without a danger sign: be seen and watched (NHS)",
+      "when": {
+        "symptom": "SYM_HEAD_INJURY"
+      },
+      "template_id": "emergency_head_injury_watch",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_JAUNDICE",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Yellow eyes or skin (NHS)",
+      "when": {
+        "symptom": "SYM_JAUNDICE"
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_BONE_INJURY",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Possible broken bone or bad sprain (NHS)",
+      "when": {
+        "symptom": "SYM_BONE_JOINT_INJURY"
+      },
+      "template_id": "emergency_bone_injury",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_URINARY_DANGER",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Blood in urine, or fever with flank pain: possible kidney infection (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_BLOOD_IN_URINE"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_FEVER"
+              },
+              {
+                "symptom": "SYM_FLANK_PAIN"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_ACUTE_UROLOGY",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Testicle pain, or cannot pass urine (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_TESTICULAR_PAIN"
+          },
+          {
+            "symptom": "SYM_URINARY_RETENTION"
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    }
+  ]
+}
