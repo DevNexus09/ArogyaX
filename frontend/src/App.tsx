@@ -1,35 +1,54 @@
-import { useTranslation } from "react-i18next";
 import { Route, Routes } from "react-router";
 
-function LanguageSwitch() {
-  const { t, i18n } = useTranslation();
-  const next = i18n.language === "bn" ? "en" : "bn";
-  return (
-    <button
-      type="button"
-      onClick={() => void i18n.changeLanguage(next)}
-      className="rounded-md border border-slate-300 px-3 py-1.5 text-sm hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
-    >
-      {t("app.switchLanguage")}
-    </button>
-  );
-}
-
-function HomePage() {
-  const { t } = useTranslation();
-  return (
-    <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-4 p-6">
-      <h1 className="text-3xl font-semibold text-emerald-700">{t("app.name")}</h1>
-      <p className="text-slate-600">{t("home.title")}</p>
-      <LanguageSwitch />
-    </main>
-  );
-}
+import { AppShell } from "./app/AppShell";
+import { RequireAuth, RequireRole } from "./auth/guards";
+import { AdminPage } from "./pages/AdminPage";
+import { ConflictsPage } from "./pages/ConflictsPage";
+import { DiagnosticsPage } from "./pages/DiagnosticsPage";
+import { ForgotPasswordPage } from "./pages/ForgotPasswordPage";
+import { HomePage } from "./pages/HomePage";
+import { LoginPage } from "./pages/LoginPage";
+import { MorePage } from "./pages/MorePage";
+import { NoteEditPage } from "./pages/NoteEditPage";
+import { NotesPage } from "./pages/NotesPage";
+import { OnboardingPage } from "./pages/OnboardingPage";
+import { NotFoundPage, PlaceholderPage } from "./pages/PlaceholderPage";
+import { ProfilePage } from "./pages/ProfilePage";
+import { RecordsPage } from "./pages/RecordsPage";
+import { RegisterPage } from "./pages/RegisterPage";
+import { ResetPasswordPage } from "./pages/ResetPasswordPage";
+import { SettingsPage } from "./pages/SettingsPage";
+import { VerifyEmailPage } from "./pages/VerifyEmailPage";
 
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<HomePage />} />
+      <Route element={<AppShell />}>
+        <Route index element={<HomePage />} />
+        <Route path="login" element={<LoginPage />} />
+        <Route path="register" element={<RegisterPage />} />
+        <Route path="verify-email" element={<VerifyEmailPage />} />
+        <Route path="forgot-password" element={<ForgotPasswordPage />} />
+        <Route path="reset-password" element={<ResetPasswordPage />} />
+        <Route path="assistant" element={<PlaceholderPage nameKey="nav.assistant" />} />
+        <Route path="appointments" element={<PlaceholderPage nameKey="nav.appointments" />} />
+        <Route path="more" element={<MorePage />} />
+        <Route element={<RequireAuth />}>
+          <Route path="onboarding" element={<OnboardingPage />} />
+          <Route path="profile" element={<ProfilePage />} />
+          <Route path="settings" element={<SettingsPage />} />
+          <Route path="records" element={<RecordsPage />} />
+          <Route path="records/notes" element={<NotesPage />} />
+          <Route path="records/notes/new" element={<NoteEditPage />} />
+          <Route path="records/notes/:id" element={<NoteEditPage />} />
+          <Route path="conflicts" element={<ConflictsPage />} />
+          <Route path="more/sync" element={<DiagnosticsPage />} />
+          <Route element={<RequireRole roles={["admin", "reviewer"]} />}>
+            <Route path="admin" element={<AdminPage />} />
+          </Route>
+        </Route>
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
     </Routes>
   );
 }

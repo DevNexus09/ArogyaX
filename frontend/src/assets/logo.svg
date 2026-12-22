@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ArogyaX">
+  <rect width="64" height="64" rx="16" fill="#0f766e"/>
+  <path d="M32 50C20 42 12 34.5 12 25.5 12 19.5 16.6 15 22.3 15c3.9 0 7.500 2 9.700 5.300C34.200 17 37.800 15 41.700 15 47.400 15 52 19.500 52 25.500 52 34.500 44 42 32 50z" fill="#ccfbf1"/>
+  <path d="M29 23h6v6h6v6h-6v6h-6v-6h-6v-6h6z" fill="#0f766e"/>
+</svg>
