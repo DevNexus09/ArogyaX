@@ -49,6 +49,14 @@ async def test_default_limit_is_per_user(db_client: AsyncClient, make_user: Make
     assert (await db_client.get("/api/v1/auth/me", headers=bob)).status_code == 200
 
 
+async def test_health_checks_do_not_use_up_the_shared_ip_budget(db_client: AsyncClient) -> None:
+    """Every open app polls /health without a token, and many share one carrier address."""
+    for _ in range(121):
+        res = await db_client.get("/api/v1/health")
+    assert res.status_code == 429  # still limited, on its own counter
+    assert (await login(db_client, "nobody@example.com")).status_code == 401
+
+
 # --- CORS -------------------------------------------------------------------
 
 

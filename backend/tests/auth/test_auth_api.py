@@ -1,6 +1,8 @@
+import uuid
 from datetime import UTC, datetime, timedelta
 
 import jwt
+import pytest
 from httpx import AsyncClient
 from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -188,6 +190,48 @@ async def test_refresh_reuse_revokes_whole_family(
     db_session.expire_all()
     rows = (await db_session.execute(select(RefreshToken))).scalars().all()
     assert rows and all(r.revoked_at is not None for r in rows)
+
+
+async def test_refresh_repeated_after_a_lost_answer(
+    db_client: AsyncClient, outbox: list[Mail]
+) -> None:
+    await register_verified(db_client, outbox, EMAIL)
+    first = (await login(db_client, EMAIL)).json()["refresh_token"]
+    url = "/api/v1/auth/refresh"
+    body = {"refresh_token": first, "request_id": str(uuid.uuid4())}
+
+    lost = (await db_client.post(url, json=body)).json()["refresh_token"]
+    again = await db_client.post(url, json=body)
+    assert again.status_code == 200
+    # The answer that never arrived is dead; using it counts as reuse.
+    assert (await db_client.post(url, json={"refresh_token": lost})).status_code == 401
+    token = again.json()["refresh_token"]
+    assert (await db_client.post(url, json={"refresh_token": token})).status_code == 401
+
+
+@pytest.mark.parametrize("other_id", [None, "0190aaaa-0000-7000-8000-000000000009"])
+async def test_refresh_reuse_without_the_same_request_id_is_theft(
+    db_client: AsyncClient, outbox: list[Mail], other_id: str | None
+) -> None:
+    await register_verified(db_client, outbox, EMAIL)
+    first = (await login(db_client, EMAIL)).json()["refresh_token"]
+    url = "/api/v1/auth/refresh"
+    body = {"refresh_token": first, "request_id": str(uuid.uuid4())}
+    second = (await db_client.post(url, json=body)).json()["refresh_token"]
+    assert (await db_client.post(url, json={**body, "request_id": other_id})).status_code == 401
+    assert (await db_client.post(url, json={"refresh_token": second})).status_code == 401
+
+
+async def test_refresh_cannot_be_repeated_once_the_new_token_was_used(
+    db_client: AsyncClient, outbox: list[Mail]
+) -> None:
+    await register_verified(db_client, outbox, EMAIL)
+    first = (await login(db_client, EMAIL)).json()["refresh_token"]
+    url = "/api/v1/auth/refresh"
+    body = {"refresh_token": first, "request_id": str(uuid.uuid4())}
+    second = (await db_client.post(url, json=body)).json()["refresh_token"]
+    assert (await db_client.post(url, json={"refresh_token": second})).status_code == 200
+    assert (await db_client.post(url, json=body)).status_code == 401
 
 
 async def test_refresh_unknown_or_expired_token_is_401(

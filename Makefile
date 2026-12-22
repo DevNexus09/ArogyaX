@@ -3,7 +3,7 @@ BE := cd backend &&
 FE := cd frontend &&
 ML := cd ml &&
 
-.PHONY: dev down logs be-test be-lint migrate revision api-gen fe-test fe-lint fe-e2e ml-test ml-lint check
+.PHONY: dev down logs be-test be-lint migrate revision api-gen fe-test fe-lint fe-e2e fe-e2e-api share ml-test ml-lint check
 
 dev:            ## start Postgres, SeaweedFS (S3), Mailpit and the API (http://localhost:8000/api/v1/health)
 	$(COMPOSE) up -d --build
@@ -37,8 +37,16 @@ fe-test:        ## frontend unit tests (Vitest)
 fe-lint:        ## ESLint + Prettier check + TypeScript + bn/en key check
 	$(FE) pnpm lint && pnpm typecheck && pnpm i18n:check
 
-fe-e2e:         ## Playwright smoke test against a production build
+fe-e2e:         ## Playwright against a production build: shell, offline, manifest (no API needed)
 	$(FE) pnpm test:e2e
+
+fe-e2e-api:     ## Playwright against the real local API: sign-up and sync (needs `make dev`)
+	$(FE) pnpm test:e2e:api
+
+share:          ## public HTTPS address for the dev server, to test on a phone (docs/setup/local-share.md)
+	@command -v cloudflared >/dev/null || (echo 'cloudflared is not installed: see docs/setup/local-share.md' && exit 1)
+	@echo 'Development data only. Open the https://….trycloudflare.com address below; Ctrl+C stops it.'
+	cloudflared tunnel --url http://localhost:5173
 
 ml-test:        ## ml workspace tests
 	$(ML) uv run pytest

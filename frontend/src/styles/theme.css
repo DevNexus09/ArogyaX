@@ -1,0 +1,106 @@
+/* Design tokens. Raw values live on :root so dark mode only swaps the variables. */
+:root {
+  color-scheme: light dark;
+  --ax-surface: #f7faf9;
+  --ax-raised: #ffffff;
+  --ax-line: #cbd8d5;
+  --ax-field: #7a8f8a;
+  --ax-ink: #12211e;
+  --ax-muted: #4a5f5a;
+  --ax-brand: #0f766e;
+  --ax-brand-strong: #115e59;
+  --ax-brand-soft: #d9f3ee;
+  --ax-on-brand: #ffffff;
+  --ax-success: #166534;
+  --ax-success-soft: #dcfce7;
+  --ax-warning: #854d0e;
+  --ax-warning-soft: #fef3c7;
+  --ax-danger: #b42318;
+  --ax-danger-soft: #fee4e2;
+  --ax-on-danger: #ffffff;
+  --ax-info: #1e4fa3;
+  --ax-info-soft: #dbeafe;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ax-surface: #0d1716;
+    --ax-raised: #15211f;
+    --ax-line: #2e413d;
+    --ax-field: #6f8a84;
+    --ax-ink: #e6f0ee;
+    --ax-muted: #a5bab5;
+    --ax-brand: #5eead4;
+    --ax-brand-strong: #99f6e4;
+    --ax-brand-soft: #123d38;
+    --ax-on-brand: #06231f;
+    --ax-success: #86efac;
+    --ax-success-soft: #14361f;
+    --ax-warning: #fcd34d;
+    --ax-warning-soft: #3d2e0a;
+    --ax-danger: #fda29b;
+    --ax-danger-soft: #4a1a16;
+    --ax-on-danger: #2a0b08;
+    --ax-info: #93c5fd;
+    --ax-info-soft: #172f55;
+  }
+}
+
+@theme inline {
+  --color-surface: var(--ax-surface);
+  --color-raised: var(--ax-raised);
+  --color-line: var(--ax-line);
+  --color-field: var(--ax-field);
+  --color-ink: var(--ax-ink);
+  --color-muted: var(--ax-muted);
+  --color-brand: var(--ax-brand);
+  --color-brand-strong: var(--ax-brand-strong);
+  --color-brand-soft: var(--ax-brand-soft);
+  --color-on-brand: var(--ax-on-brand);
+  --color-success: var(--ax-success);
+  --color-success-soft: var(--ax-success-soft);
+  --color-warning: var(--ax-warning);
+  --color-warning-soft: var(--ax-warning-soft);
+  --color-danger: var(--ax-danger);
+  --color-danger-soft: var(--ax-danger-soft);
+  --color-on-danger: var(--ax-on-danger);
+  --color-info: var(--ax-info);
+  --color-info-soft: var(--ax-info-soft);
+  /* Sync chips (StatusChip) */
+  --color-sync-local: var(--ax-muted);
+  --color-sync-pending: var(--ax-warning);
+  --color-sync-synced: var(--ax-success);
+  --color-sync-failed: var(--ax-danger);
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
+  --spacing-touch: 2.75rem; /* 44px: minimum touch target */
+}
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Noto Sans Bengali", sans-serif;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    line-height: 1.6;
+    background: var(--ax-surface);
+    color: var(--ax-ink);
+  }
+  html:lang(bn),
+  :lang(bn) {
+    font-family: "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ax-brand);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

@@ -15,7 +15,9 @@ OUT = Path(__file__).resolve().parents[2] / "frontend" / "src" / "api" / "openap
 def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     spec = create_app().openapi()
-    OUT.write_text(json.dumps(spec, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    OUT.write_text(
+        json.dumps(spec, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
+    )
     print(f"wrote {OUT}")
 
 

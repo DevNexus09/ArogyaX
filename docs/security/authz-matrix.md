@@ -20,6 +20,8 @@ patient share/consent · — denied (403)
 | List users, change role/status (`/admin/users`) | — | — | — | — | ✅ | `require_roles(ADMIN)` (Task 1.2) |
 | Change own role/status via API | — | — | — | — | — (use CLI) | 409 in `PATCH /admin/users/{id}` (Task 1.2) |
 | Patient profile, consents | 👤 | — | — | — | — | Task 1.3 |
+| Sync push / pull / status (`/sync/*`) | 👤 | 👤 | 👤 | 👤 | 👤 | Every query filters on the caller's `owner_id`; another owner's row id is rejected (Task 3.1) |
+| Personal notes (through sync only) | 👤 | 👤 | 👤 | 👤 | 👤 | as above (Task 3.1) |
 | Read audit log | — | — | — | — | ✅ | Task 1.4 |
 | **Arogya AI** | | | | | | |
 | Chat sessions, messages, screenings | 👤 | 🔗 | — | — | — | Phase 7 |

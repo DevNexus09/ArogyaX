@@ -5,12 +5,13 @@ from limits import parse
 from slowapi import Limiter
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
+from starlette.requests import HTTPConnection
 
 from app.core.errors import error_response
 from app.core.security import decode_access_token
 
 
-def user_or_ip(request: Request) -> str:
+def user_or_ip(request: HTTPConnection) -> str:
     """Per-user key when a valid access token is sent, else per client IP."""
     auth = request.headers.get("authorization", "")
     if auth.lower().startswith("bearer "):
@@ -18,7 +19,8 @@ def user_or_ip(request: Request) -> str:
             return "user:" + str(decode_access_token(auth[7:])["sub"])
         except jwt.InvalidTokenError:
             pass
-    return "ip:" + get_remote_address(request)
+    # Only reads .client, which WebSockets have too.
+    return "ip:" + get_remote_address(request)  # type: ignore[arg-type]
 
 
 # shortcut: in-memory limiter, move to Postgres/Redis if >1 instance
@@ -33,14 +35,17 @@ FORGOT_PASSWORD_LIMIT = "3/minute"  # noqa: S105 — a rate, not a password
 per_ip = get_remote_address
 
 
-async def default_rate_limit(request: Request) -> None:
+async def default_rate_limit(request: HTTPConnection) -> None:
     """App-wide dependency: 120/min per user (or per IP before login).
 
     Not slowapi's middleware: it cannot see routes FastAPI 0.168 keeps inside included routers,
     so it would silently limit nothing. Same storage as the decorators, so limiter.reset() clears
-    both.
+    both. Takes an HTTPConnection so that it also covers WebSocket handshakes.
     """
-    if not limiter.limiter.hit(_DEFAULT_LIMIT, "default", user_or_ip(request)):
+    # Every open app polls /health without a token, and many can share one IP (carrier NAT): on the
+    # common counter those polls would lock everyone there out of logging in.
+    bucket = "health" if request.url.path == "/api/v1/health" else "default"
+    if not limiter.limiter.hit(_DEFAULT_LIMIT, bucket, user_or_ip(request)):
         raise HTTPException(429, _TOO_MANY, headers={"Retry-After": "60"})
 
 

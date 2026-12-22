@@ -7,9 +7,12 @@ import en from "./en.json";
 export const LANGUAGES = ["bn", "en"] as const;
 export type Language = (typeof LANGUAGES)[number];
 
+const STORED = "arogyax.lang";
+const stored = localStorage.getItem(STORED);
+
 void i18n.use(initReactI18next).init({
   resources: { bn: { translation: bn }, en: { translation: en } },
-  lng: "bn",
+  lng: LANGUAGES.find((l) => l === stored) ?? "bn",
   fallbackLng: "bn",
   supportedLngs: LANGUAGES,
   interpolation: { escapeValue: false }, // React already escapes output
@@ -21,5 +24,11 @@ const syncLang = (lng: string) => {
 };
 syncLang(i18n.language);
 i18n.on("languageChanged", syncLang);
+
+/** The user's choice, remembered on this device. */
+export function setLanguage(lng: Language): void {
+  localStorage.setItem(STORED, lng);
+  void i18n.changeLanguage(lng);
+}
 
 export default i18n;

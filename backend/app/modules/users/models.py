@@ -66,3 +66,5 @@ class RefreshToken(UUIDPk, Base):
     replaced_by: Mapped[uuid.UUID | None] = mapped_column(
         ForeignKey("refresh_tokens.id", ondelete="SET NULL")
     )
+    # The client's id for the refresh that revoked this token: lets it repeat a lost answer.
+    rotated_by_request: Mapped[uuid.UUID | None] = mapped_column(Uuid)

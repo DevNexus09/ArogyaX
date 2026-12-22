@@ -1,9 +1,297 @@
 {
   "app": {
     "name": "ArogyaX",
-    "switchLanguage": "বাংলা"
+    "switchLanguage": "বাংলা",
+    "skipToContent": "Skip to content",
+    "updateReady": "A new version is available",
+    "reload": "Reload"
+  },
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "dismiss": "Dismiss",
+    "edit": "Edit",
+    "delete": "Delete",
+    "next": "Next",
+    "later": "Later",
+    "retry": "Try again",
+    "notGiven": "Not given",
+    "savedLocally": "Saved on this device"
+  },
+  "nav": {
+    "label": "Main menu",
+    "home": "Home",
+    "assistant": "Arogya AI",
+    "appointments": "Appointments",
+    "records": "Records",
+    "more": "More"
+  },
+  "network": {
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "offline": {
+    "title": "You are offline",
+    "text": "This part needs an internet connection. Everything saved on this device still works."
   },
   "home": {
-    "title": "Welcome"
+    "title": "Welcome",
+    "hello": "Hello, {{name}}",
+    "tagline": "Your health information in one place, even without internet.",
+    "finishProfile": "Complete your profile",
+    "finishProfileText": "It takes about two minutes, and you can change it at any time."
+  },
+  "placeholder": {
+    "title": "Coming soon",
+    "text": "We are still building this part."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "home": "Go to home"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Create account",
+    "logout": "Log out",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "passwordRepeat": "Repeat password",
+    "passwordHint": "At least {{min}} characters",
+    "haveAccount": "I already have an account",
+    "forgot": "Forgot password?",
+    "sendReset": "Send reset link",
+    "resetSent": "If an account exists for this email, we have sent a link. It works for 30 minutes.",
+    "resetTitle": "Set a new password",
+    "resetDone": "Your password was changed. Log in with the new one.",
+    "checkEmail": "Check your email",
+    "verificationSent": "We sent a link to {{email}}. Open it within 24 hours to activate your account.",
+    "verifyTitle": "Email verification",
+    "verified": "Your email is verified. You can log in now.",
+    "expired": "Your session has ended. Log in again to continue. Your unsynced changes are still on this device.",
+    "noAccess": "You do not have access to this page",
+    "logoutTitle": "Log out of this device?",
+    "logoutText": "Your information will be removed from this device. What is already synced stays in your account.",
+    "logoutUnsynced": "Changes not synced yet: {{count}}. Logging out will delete them.",
+    "otherAccountTitle": "Log in with a different account?",
+    "otherAccountText": "{{email}} has changes on this device that are not synced yet: {{count}}. Logging in with another account will delete them.",
+    "otherAccountConfirm": "Delete and log in"
+  },
+  "lock": {
+    "title": "ArogyaX is locked",
+    "pin": "PIN",
+    "unlock": "Unlock",
+    "continue": "Continue",
+    "offlineNoPin": "You were away for a while. You are offline and have no PIN, so you can continue directly. Set a PIN in Settings for better protection.",
+    "wrongPin": "Wrong PIN",
+    "wrongPassword": "Wrong password",
+    "wait": "Too many wrong tries. Wait {{seconds}} seconds.",
+    "forgotPin": "Forgot PIN? Log out",
+    "now": "Lock now"
+  },
+  "pin": {
+    "title": "App lock",
+    "about": "With a PIN, your information on this device stays encrypted until you enter it. The app locks after {{minutes}} minutes without use.",
+    "current": "Current PIN",
+    "new": "New PIN",
+    "repeat": "Repeat new PIN",
+    "hint": "At least {{min}} digits. If you forget it, you must log out, and unsynced changes are lost.",
+    "tooShort": "Use at least {{min}} digits",
+    "mismatch": "The PINs do not match",
+    "set": "Set PIN",
+    "change": "Change PIN",
+    "remove": "Remove PIN",
+    "saved": "PIN saved",
+    "removed": "PIN removed"
+  },
+  "profile": {
+    "title": "My profile",
+    "open": "Open profile",
+    "about": "About you",
+    "health": "Health",
+    "emergency": "Emergency contact",
+    "assistant": "Arogya AI",
+    "full_name": "Full name",
+    "date_of_birth": "Date of birth",
+    "age": "Age (years)",
+    "sex": "Sex",
+    "sexes": {
+      "undisclosed": "Prefer not to say",
+      "female": "Female",
+      "male": "Male",
+      "other": "Other"
+    },
+    "height_cm": "Height (cm)",
+    "weight_kg": "Weight (kg)",
+    "bmi": "BMI",
+    "district": "District",
+    "phone": "Mobile number",
+    "phoneHint": "For example 01712345678",
+    "emergency_contact_name": "Contact name",
+    "emergency_contact_phone": "Contact mobile number",
+    "known_conditions": "Known health conditions",
+    "allergies": "Allergies",
+    "listHint": "Separate with commas",
+    "preferred_reply_script": "Reply language of Arogya AI",
+    "scripts": {
+      "mirror": "Same as I write",
+      "bn": "Bangla",
+      "banglish": "Banglish (Bangla in English letters)",
+      "en": "English"
+    },
+    "conflictTitle": "Your profile changed on another device",
+    "conflictText": "Choose which version to keep."
+  },
+  "onboarding": {
+    "profile": "Your profile",
+    "consents": "Your choices",
+    "done": "All set",
+    "step": "Step {{number}} of {{total}}",
+    "profileText": "Fill in what you want to share. Every field is optional.",
+    "consentsText": "These are optional. You can change them at any time in Settings.",
+    "doneText": "Your profile is saved on this device and will sync when you are online."
+  },
+  "consents": {
+    "title": "Consent",
+    "online_ai": "Use the online AI assistant",
+    "voice_server": "Send voice for online transcription",
+    "record_share": "Share records with a doctor",
+    "research_feedback": "Help improve ArogyaX",
+    "notReady": "Not available yet: the text is still being reviewed."
+  },
+  "settings": {
+    "title": "Settings",
+    "preferences": "Preferences",
+    "language": "Language",
+    "sessions": "Logged-in devices",
+    "unknownDevice": "Unknown device",
+    "lastUsed": "Last used {{time}}",
+    "endSession": "End session",
+    "account": "Account"
+  },
+  "notes": {
+    "title": "My notes",
+    "intro": "Write down what you want to tell or ask your doctor. Notes work offline.",
+    "open": "Open notes",
+    "new": "New note",
+    "edit": "Edit note",
+    "empty": "No notes yet",
+    "noteTitle": "Title",
+    "body": "Note",
+    "tags": "Tags",
+    "fields": {
+      "title": "Title",
+      "body": "Note",
+      "tags": "Tags"
+    },
+    "gone": "This note no longer exists",
+    "deleteTitle": "Delete this note?",
+    "deleteText": "It will be deleted on all your devices.",
+    "deleted": "Note deleted"
+  },
+  "sync": {
+    "title": "Sync",
+    "now": "Sync now",
+    "upToDate": "Everything is synced",
+    "pendingCount": "Waiting to sync: {{count}}",
+    "needsAttention": "Needs your attention: {{count}}",
+    "lastSynced": "Last synced {{time}}",
+    "never": "Not synced yet",
+    "whenOnline": "Changes will be sent when you are online.",
+    "status": {
+      "local": "Saved on device",
+      "pending": "Waiting to sync",
+      "synced": "Synced",
+      "failed": "Needs attention"
+    }
+  },
+  "conflicts": {
+    "title": "Sync conflicts",
+    "none": "No conflicts",
+    "intro": "These items were changed on two devices. Choose what to keep.",
+    "review": "Review conflicts",
+    "noteNotice": "This note was also changed on another device.",
+    "field": "Field",
+    "mine": "This device",
+    "server": "Server",
+    "differs": "Different",
+    "deleted": "deleted",
+    "keepMine": "Keep mine",
+    "useServer": "Use server version",
+    "merge": "Merge manually",
+    "mergedText": "Merged note",
+    "mergeHint": "Both versions are below. Edit until it is right.",
+    "saveMerged": "Save merged note",
+    "resolved": "Conflict resolved",
+    "tables": {
+      "patient_profiles": "My profile",
+      "personal_notes": "Note"
+    }
+  },
+  "diagnostics": {
+    "title": "Sync & storage",
+    "outbox": "Waiting changes",
+    "outboxEmpty": "Nothing is waiting to be sent.",
+    "table": "Table",
+    "op": "Action",
+    "status": "Status",
+    "attempts": "Tries",
+    "lastError": "Last error",
+    "retryFailed": "Retry failed",
+    "cursor": "position {{cursor}}",
+    "storage": "Storage",
+    "usage": "{{used}} used of {{quota}} available",
+    "usageUnknown": "This browser does not report storage use.",
+    "persisted": "Protected from automatic cleanup",
+    "persistText": "When space runs low, the browser may delete app data. You can ask it not to.",
+    "persist": "Request persistent storage",
+    "persistRefused": "The browser did not agree. Installing the app often helps.",
+    "debug": "Debug file",
+    "debugText": "Contains only ids and statuses, no health information.",
+    "export": "Export debug JSON",
+    "clockAhead": "This device's clock is about {{minutes}} minutes ahead. Please correct it.",
+    "clockBehind": "This device's clock is about {{minutes}} minutes behind. Please correct it."
+  },
+  "install": {
+    "title": "Install the app",
+    "button": "Install ArogyaX",
+    "ios": "In Safari, tap Share, then “Add to Home Screen”.",
+    "menu": "Open your browser menu and choose “Install app” or “Add to Home screen”.",
+    "done": "The app is installed."
+  },
+  "admin": {
+    "title": "Administration",
+    "soon": "Coming soon",
+    "content": "Content review",
+    "users": "Users",
+    "doctors": "Doctor verification",
+    "models": "Models and content packs",
+    "llm": "AI provider",
+    "facilities": "Facilities and prices",
+    "audit": "Audit log"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalid": "This value is not valid",
+    "email": "Enter a valid email address",
+    "emailTaken": "This email already has an account",
+    "passwordShort": "Use at least {{min}} characters",
+    "passwordIsEmail": "The password must not be your email address",
+    "passwordCommon": "This password is too common. Choose another.",
+    "passwordRepeat": "The passwords do not match",
+    "login": "Wrong email or password, or the account is temporarily locked",
+    "notActive": "This account is not active. Check your email for the verification link.",
+    "badLink": "This link is not valid or has expired",
+    "network": "Could not reach the server. Check your connection and try again.",
+    "tooMany": "Too many tries. Wait a minute and try again.",
+    "generic": "Something went wrong. Please try again.",
+    "storage": "Could not save on this device. The storage may be full.",
+    "dateOfBirth": "Enter a date between 1900 and today",
+    "height": "Enter a height between 30 and 250 cm",
+    "weight": "Enter a weight between 1 and 400 kg",
+    "phone": "Enter a Bangladesh mobile number, like 01712345678",
+    "list": "Too many items, or one is too long"
   }
 }
