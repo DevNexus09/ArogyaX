@@ -829,6 +829,68 @@
       "action": "call_999"
     },
     {
+      "id": "RF_DEEP_WOUND",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Very deep wound or object stuck in it (NHS cuts and grazes)",
+      "when": {
+        "symptom": "SYM_DEEP_WOUND"
+      },
+      "template_id": "emergency_deep_wound",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_SERIOUS_BURN",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Electric, chemical, large, deep, face or genital burn (NHS; WHO)",
+      "when": {
+        "symptom": "SYM_SERIOUS_BURN"
+      },
+      "template_id": "emergency_serious_burn",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_TETANUS",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Possible tetanus: stiff jaw with a wound or other tetanus signs. A wound may not be remembered (WHO)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_JAW_STIFFNESS"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_WOUND"
+              },
+              {
+                "symptom": "SYM_DEEP_WOUND"
+              },
+              {
+                "symptom": "SYM_BURN"
+              },
+              {
+                "symptom": "SYM_SERIOUS_BURN"
+              },
+              {
+                "symptom": "SYM_ANIMAL_BITE"
+              },
+              {
+                "symptom": "SYM_MUSCLE_STIFFNESS"
+              },
+              {
+                "symptom": "SYM_DIFFICULTY_SWALLOWING"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
       "id": "RF_HEAD_INJURY",
       "version": 1,
       "severity": "emergency",
@@ -1120,6 +1182,17 @@
       },
       "template_id": "emergency_bone_injury",
       "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_JAW_STIFFNESS",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Stiff jaw without other signs. Often dental, but tetanus must be ruled out (WHO)",
+      "when": {
+        "symptom": "SYM_JAW_STIFFNESS"
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
     },
     {
       "id": "RF_URINARY_DANGER",

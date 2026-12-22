@@ -3399,7 +3399,7 @@
       "en_variants": [
         "cut my hand",
         "injury with bleeding",
-        "deep cut"
+        "small cut"
       ],
       "bn_variants": [
         "হাত কেটে গেছে",
@@ -3412,6 +3412,37 @@
         "chile geche",
         "kaita gese",
         "kata ghaa"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_DEEP_WOUND",
+      "label_en": "Deep wound or something stuck in it",
+      "label_bn": "গভীর ক্ষত বা ক্ষতে কিছু গেঁথে থাকা",
+      "en_variants": [
+        "deep cut",
+        "deep wound",
+        "something is stuck in the wound",
+        "glass stuck in my foot",
+        "stabbed with a knife"
+      ],
+      "bn_variants": [
+        "অনেক গভীর করে কেটে গেছে",
+        "ক্ষতে কাচ ঢুকে আছে",
+        "পায়ে পেরেক ঢুকে গেছে",
+        "ছুরি ঢুকে গেছে"
+      ],
+      "banglish_variants": [
+        "onek gobhir kore kete geche",
+        "gobhir khoto",
+        "kach dhuke ache",
+        "paye perek dhuke gese",
+        "churi dhuke geche",
+        "rod dhuke gese"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3440,6 +3471,38 @@
         "gorom pani te pure geche",
         "puira gese",
         "gorom tel e pure geche"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "burns"
+      ]
+    },
+    {
+      "code": "SYM_SERIOUS_BURN",
+      "label_en": "Electric, chemical, large or face burn",
+      "label_bn": "বিদ্যুৎ, রাসায়নিক, বড় বা মুখের পোড়া",
+      "en_variants": [
+        "electric burn",
+        "acid burn",
+        "chemical burn",
+        "burned my face",
+        "large burn",
+        "burned all over the body"
+      ],
+      "bn_variants": [
+        "কারেন্টে পুড়ে গেছে",
+        "অ্যাসিডে পুড়েছে",
+        "মুখ পুড়ে গেছে",
+        "শরীরের অনেকটা পুড়ে গেছে"
+      ],
+      "banglish_variants": [
+        "current e pure geche",
+        "acid e pure geche",
+        "mukh pure geche",
+        "sorir er onekta pure geche",
+        "pura sorir puira gese",
+        "chemical e pure geche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -4394,6 +4457,33 @@
       "topics": [
         "diabetes",
         "joint-pain"
+      ]
+    },
+    {
+      "code": "SYM_JAW_STIFFNESS",
+      "label_en": "Stiff jaw, mouth will not open",
+      "label_bn": "চোয়াল শক্ত হওয়া, মুখ খুলতে না পারা",
+      "en_variants": [
+        "jaw is stiff",
+        "cannot open my mouth",
+        "lockjaw"
+      ],
+      "bn_variants": [
+        "চোয়াল শক্ত হয়ে গেছে",
+        "মুখ খুলতে পারছি না",
+        "চোয়াল আটকে গেছে"
+      ],
+      "banglish_variants": [
+        "choyal shokto hoye geche",
+        "mukh khulte parchi na",
+        "choyal atke geche",
+        "mukh khulte partesi na",
+        "chowal lege gese"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
       ]
     },
     {

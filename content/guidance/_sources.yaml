@@ -76,6 +76,9 @@ seizures:
   - name: "NHS: What to do if someone has a seizure (fit)"
     url: "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/"
     accessed: 2026-12-23
+  - name: "NHS: Febrile seizures"
+    url: "https://www.nhs.uk/conditions/febrile-seizures/"
+    accessed: 2026-12-23
 headache-migraine:
   - name: "WHO: Migraine and other headache disorders"
     url: "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
@@ -204,6 +207,12 @@ gastritis:
   - name: "NHS: Heartburn and acid reflux"
     url: "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
     accessed: 2026-12-23
+  - name: "NHS: Stomach ulcer"
+    url: "https://www.nhs.uk/conditions/stomach-ulcer/"
+    accessed: 2026-12-23
+  - name: "NHS: Heart attack"
+    url: "https://www.nhs.uk/conditions/heart-attack/"
+    accessed: 2026-12-23
 constipation-piles:
   - name: "NHS: Constipation"
     url: "https://www.nhs.uk/conditions/constipation/"
@@ -240,12 +249,21 @@ urinary-infection:
   - name: "NHS: Urinary tract infections (UTIs)"
     url: "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
     accessed: 2026-12-23
+  - name: "NHS: Antibiotics"
+    url: "https://www.nhs.uk/medicines/antibiotics/"
+    accessed: 2026-12-23
+  - name: "NHS: Kidney infection"
+    url: "https://www.nhs.uk/conditions/kidney-infection/"
+    accessed: 2026-12-23
 kidney-stones:
   - name: "NHS: Kidney stones"
     url: "https://www.nhs.uk/conditions/kidney-stones/"
     accessed: 2026-12-23
   - name: "NHS: Kidney infection"
     url: "https://www.nhs.uk/conditions/kidney-infection/"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Kidney stones"
+    url: "https://medlineplus.gov/ency/article/000458.htm"
     accessed: 2026-12-23
 skin-fungal-infection:
   - name: "WHO: Ringworm (tinea)"
@@ -352,12 +370,21 @@ burns:
   - name: "NHS: Burns and scalds"
     url: "https://www.nhs.uk/conditions/burns-and-scalds/"
     accessed: 2026-12-23
+  - name: "MedlinePlus: Burns"
+    url: "https://medlineplus.gov/ency/article/000030.htm"
+    accessed: 2026-12-23
 wounds-bleeding:
   - name: "WHO: Tetanus"
     url: "https://www.who.int/news-room/fact-sheets/detail/tetanus"
     accessed: 2026-12-23
   - name: "NHS: Cuts and grazes"
     url: "https://www.nhs.uk/conditions/cuts-and-grazes/"
+    accessed: 2026-12-23
+  - name: "St John Ambulance: Severe bleeding"
+    url: "https://www.sja.org.uk/first-aid-advice/severe-bleeding/"
+    accessed: 2026-12-23
+  - name: "NHS: Nosebleed"
+    url: "https://www.nhs.uk/conditions/nosebleed/"
     accessed: 2026-12-23
 snake-animal-bites:
   - name: "WHO: Rabies"
@@ -384,4 +411,10 @@ heat-illness:
     accessed: 2026-12-23
   - name: "NHS: Heat exhaustion and heatstroke"
     url: "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Heat emergencies"
+    url: "https://medlineplus.gov/ency/article/000056.htm"
+    accessed: 2026-12-23
+  - name: "NHS: Kidney infection"
+    url: "https://www.nhs.uk/conditions/kidney-infection/"
     accessed: 2026-12-23

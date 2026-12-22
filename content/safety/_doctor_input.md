@@ -25,6 +25,7 @@ Claude reviewed its own draft at the owner's request. Every item still needs a r
 - Head injury: fluid from the ear and blurred vision added as danger signs.
 - Eye pain with blurred vision added to the eye rule.
 - Newborn jaundice: yellow eyes or skin in a baby born today or yesterday is now an emergency (`RF_NEWBORN_JAUNDICE`). Before, it was "see a doctor today" at any age.
+- Injuries: tetanus signs, deep wounds and serious burns (electric, chemical, large or face) are now emergencies, with two new messages. A stiff jaw alone is "see a doctor today".
 - New rules: high blood pressure with danger signs, possible diabetic emergency, fainting, any head injury, jaundice, possible broken bone, blood in urine or fever with flank pain.
 
 **False alarms reduced**

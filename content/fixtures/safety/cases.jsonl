@@ -318,3 +318,20 @@
 {"name": "newborn jaundice does not fire at 0.1 y", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}}, "age_years": 0.1}, "expected": ["RF_JAUNDICE"]}
 {"name": "all denied: JAUNDICE newborn", "state": {"symptoms": {"SYM_JAUNDICE": {"present": false}}, "age_years": 0}, "expected": []}
 {"name": "newborn without jaundice", "state": {"symptoms": {}, "age_years": 0}, "expected": []}
+{"name": "fires: SERIOUS_BURN", "state": {"symptoms": {"SYM_SERIOUS_BURN": {"present": true}}}, "expected": ["RF_SERIOUS_BURN"]}
+{"name": "all denied: SERIOUS_BURN", "state": {"symptoms": {"SYM_SERIOUS_BURN": {"present": false}}}, "expected": []}
+{"name": "serious burn in a small child fires both", "state": {"symptoms": {"SYM_SERIOUS_BURN": {"present": true}, "SYM_BURN": {"present": true}}, "age_years": 2}, "expected": ["RF_SERIOUS_BURN", "RF_BURN"]}
+{"name": "fires: DEEP_WOUND", "state": {"symptoms": {"SYM_DEEP_WOUND": {"present": true}}}, "expected": ["RF_DEEP_WOUND"]}
+{"name": "all denied: DEEP_WOUND", "state": {"symptoms": {"SYM_DEEP_WOUND": {"present": false}}}, "expected": []}
+{"name": "ordinary cut fires nothing", "state": {"symptoms": {"SYM_WOUND": {"present": true}}}, "expected": []}
+{"name": "fires: JAW_STIFFNESS+WOUND", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_WOUND": {"present": true}}}, "expected": ["RF_TETANUS", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS+MUSCLE_STIFFNESS, no wound remembered", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_MUSCLE_STIFFNESS": {"present": true}}}, "expected": ["RF_TETANUS", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS alone is urgent only", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}}}, "expected": ["RF_JAW_STIFFNESS"]}
+{"name": "jaw stiff, wound denied", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_WOUND": {"present": false}}}, "expected": ["RF_JAW_STIFFNESS"]}
+{"name": "all denied: JAW_STIFFNESS+WOUND", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": false}, "SYM_WOUND": {"present": false}}}, "expected": []}
+{"name": "wound with muscle stiffness, jaw fine", "state": {"symptoms": {"SYM_WOUND": {"present": true}, "SYM_MUSCLE_STIFFNESS": {"present": true}}}, "expected": []}
+{"name": "fires: JAW_STIFFNESS+DEEP_WOUND", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_DEEP_WOUND": {"present": true}}}, "expected": ["RF_DEEP_WOUND", "RF_TETANUS", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS+BURN", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_BURN": {"present": true}}}, "expected": ["RF_TETANUS", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS+SERIOUS_BURN", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_SERIOUS_BURN": {"present": true}}}, "expected": ["RF_SERIOUS_BURN", "RF_TETANUS", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS+ANIMAL_BITE", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_ANIMAL_BITE": {"present": true}}}, "expected": ["RF_TETANUS", "RF_ANIMAL_BITE", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS+DIFFICULTY_SWALLOWING", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_DIFFICULTY_SWALLOWING": {"present": true}}}, "expected": ["RF_TETANUS", "RF_JAW_STIFFNESS"]}

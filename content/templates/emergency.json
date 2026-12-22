@@ -288,6 +288,28 @@
       "max_chars": 260
     },
     {
+      "id": "emergency_serious_burn",
+      "purpose": "Electric, chemical, large or face burn",
+      "slots": [],
+      "text": {
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। বিদ্যুতে পুড়লে ছোঁয়ার আগে লাইন বন্ধ করুন। রাসায়নিকে পুড়লে অনেক পানি দিয়ে ধুয়ে ফেলুন। আগুনে পুড়লে চলমান ঠান্ডা পানি দিন। বরফ বা টুথপেস্ট দেবেন না।",
+        "en": "Call 999 now or go to the nearest hospital. For electricity, turn off the power before touching them. Rinse a chemical burn with lots of water. Cool a heat burn under running water. Do not use ice or toothpaste.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e jan. Current e purle choar age line bondho korun. Chemical e purle onek pani diye dhuye felun. Agune purle thanda pani dhalun. Borof ba toothpaste diben na."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_deep_wound",
+      "purpose": "Deep wound or object stuck in it",
+      "slots": [],
+      "text": {
+        "bn": "এখনই কাছের হাসপাতালে যান। ক্ষতে কিছু গেঁথে থাকলে টেনে বের করবেন না, তার দুই পাশে চাপ দিন। কিছু না থাকলে পরিষ্কার কাপড় দিয়ে ক্ষত চেপে ধরুন। বেশি রক্ত পড়লে ৯৯৯-এ কল করুন।",
+        "en": "Go to the nearest hospital now. If something is stuck in the wound, do not pull it out; press on both sides of it. If not, press on the wound with a clean cloth. If it bleeds a lot, call 999.",
+        "banglish": "Ekhoni kacher hospital e jan. Khote kichu gethe thakle tene ber korben na, dui pashe chap din. Kichu na thakle porishkar kapor diye chepe dhorun. Beshi rokto porle 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
       "id": "emergency_eye_injury",
       "purpose": "Eye injury",
       "slots": [],

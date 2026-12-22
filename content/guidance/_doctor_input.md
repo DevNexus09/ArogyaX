@@ -21,6 +21,12 @@ Below, each question has a **proposed answer from Claude (AI, not a doctor)**, a
 15. **Squeeze an animal bite?** NHS says gently; WHO only says wash for 15 minutes. *Proposed: keep it out. Washing is what matters, and squeezing may delay it.*
 16. **Jaundice in the first 24 hours of life is an emergency (NHS). Is `RF_NEWBORN_JAUNDICE` right?** The app knows only the birth date, so it fires for a baby born today or yesterday. Older babies with jaundice get "see a doctor today". *Proposed: yes. Added at the owner's request.*
 
+17. **Every seizure is an emergency in our rules, even with known epilepsy.** NHS says people with known epilepsy do not always need an ambulance. *Proposed: keep it. The text also tells them to follow their doctor's plan.*
+18. **Folk cures for a seizure, such as smelling a shoe or onion, are not named, because no source mentions them.** *Proposed: name them as "do not do this" if the doctor agrees.*
+19. **Burning urine with very little urine is an emergency (possible sepsis). Too strict?** *Proposed: keep it. Drinking too little can also cause it, so expect some false alarms.*
+20. **Very strong kidney stone pain: go to hospital now?** NHS says urgent, not emergency. *Proposed: keep it, to match our rule for severe belly pain.*
+21. **Are the four new rules right?** `RF_TETANUS` (stiff jaw with a wound or another tetanus sign), `RF_DEEP_WOUND` and `RF_SERIOUS_BURN` (electric, chemical, large or face burn) are emergencies. `RF_JAW_STIFFNESS` (stiff jaw alone) means "see a doctor today", because it is often a tooth problem, but WHO says a tetanus wound may be forgotten. *Proposed: yes. Added at the owner's request.*
+
 ## Doctor's answers
 
 <!-- Write the answers here, with the date. -->
@@ -58,3 +64,12 @@ Lines marked "reviewer to confirm" now have a named source, were reworded to mat
 - **Snake bite:** a krait bite may be painless and leave no mark; drooping eyelids added.
 - **ORS:** throw away what is left after 12 hours.
 - **Removed:** "several people who ate the same food", turmeric and oil on bites (WHO names chilli, plant juices, acids and alkalis), and "do not make ORS stronger or weaker".
+
+## AI review of batch 3, 2026-12-23 (NOT a doctor, NOT an approval)
+
+Seizures, burns, wounds and bleeding, heat illness, anaemia, urinary infection, kidney stones, gastritis. Every line names a source or a safety rule. MedlinePlus (US National Institutes of Health) and St John Ambulance are used where WHO and NHS did not cover the point.
+
+- **Fixed, wounds:** a deep wound, something stuck in it, or lost feeling was "same day". NHS says hospital now.
+- **Fixed, heat illness:** fainting in the heat was "same day" in one section and an emergency in another. It is now an emergency.
+- **Added, heat stroke:** do not give fever medicine.
+- **Checked, gastritis:** the text says a heart attack can feel like gastric pain (NHS).
