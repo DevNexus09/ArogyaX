@@ -6,6 +6,7 @@ from app.modules.audit import service as audit_service
 from app.modules.auth.deps import CurrentUser, SessionDep
 from app.modules.profiles.models import PatientProfile
 from app.modules.profiles.schemas import ProfileFields, ProfileIn, ProfileOut
+from app.modules.sync.changelog import lock_owner
 
 router = APIRouter(prefix="/me", tags=["profile"], responses=AUTH_ERRORS)
 _FIELDS = tuple(ProfileFields.model_fields)
@@ -28,6 +29,7 @@ async def get_profile(user: CurrentUser, session: SessionDep) -> ProfileOut:
 
 @router.put("/profile", responses=error_responses(409))
 async def put_profile(body: ProfileIn, user: CurrentUser, session: SessionDep) -> ProfileOut:
+    await lock_owner(session, user.id)  # same lock order as sync push
     profile = await _own_profile(session, user)
     server_version = profile.version if profile else 0
     if body.version != server_version:
