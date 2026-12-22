@@ -15,6 +15,15 @@ sources:
   - name: "DGHS: NCD case management desk guide for doctors (2015)"
     url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
     accessed: 2026-12-23
+  - name: "NHS: Amlodipine"
+    url: "https://www.nhs.uk/medicines/amlodipine/"
+    accessed: 2026-12-23
+  - name: "NHS: Pre-eclampsia"
+    url: "https://www.nhs.uk/conditions/pre-eclampsia/"
+    accessed: 2026-12-23
+  - name: "American Heart Association: When to call for high blood pressure"
+    url: "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/when-to-call-911-for-high-blood-pressure"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -39,14 +48,14 @@ Very high pressure can sometimes cause:
 - Lose weight if you are overweight.
 - Do not smoke or use tobacco. <!-- src: WHO: Hypertension + NHS: High blood pressure -->
 
-Check your pressure regularly. If a doctor has given you medicine, take it every day as told. Do not miss it or share it with others. Do not stop it because you feel well. <!-- src: WHO: Hypertension; last sentence: general safety advice, reviewer to confirm -->
+Check your pressure regularly. If a doctor has given you medicine, take it every day as told. Do not miss it or share it with others. Do not stop it because you feel well. Ask your doctor first. <!-- src: WHO: Hypertension + NHS: Amlodipine -->
 
 ## When to see a doctor
 Have your blood pressure checked if you are 40 or older, or if close relatives have high blood pressure. Also have it checked if you are overweight, smoke, or have diabetes or kidney disease. <!-- src: WHO: Hypertension + NHS: High blood pressure + DGHS: NCD case management desk guide for doctors (2015) -->
 
 See a doctor if a reading is 140/90 or more, or if you often have headaches or blurred vision. The doctor may measure it again on another day to be sure. <!-- src: WHO: Hypertension + NHS: High blood pressure -->
 
-If a reading is 180/120 or more but you feel well, see a doctor the same day. <!-- src: WHO: Hypertension; same-day timing: general safety advice, reviewer to confirm -->
+If a reading is 180/120 or more but you feel well, wait a few minutes and measure again. If it is still as high, see a doctor the same day. <!-- src: American Heart Association: When to call for high blood pressure -->
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if blood pressure is high and there is:
@@ -58,7 +67,7 @@ Call 999 or go to the nearest hospital now if blood pressure is high and there i
 
 A reading of about 180/120 or more with any of these signs is an emergency. <!-- src: WHO: Hypertension -->
 
-High blood pressure in pregnancy is also an emergency. Go to hospital now, even if you feel well. <!-- src: safety rule RF_PREGNANCY_DANGER -->
+High blood pressure in pregnancy is also an emergency. Go to hospital now, even if you feel well. <!-- src: NHS: Pre-eclampsia; rule RF_PREGNANCY_DANGER -->
 
 Also go at once for sudden weakness of the face, arm or leg, or slurred speech. These can be signs of a stroke. <!-- src: safety rule RF_STROKE -->
 

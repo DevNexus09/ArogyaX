@@ -15,6 +15,15 @@ sources:
   - name: "DGHS: NCD case management desk guide for doctors (2015)"
     url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
     accessed: 2026-12-23
+  - name: "NHS: Amlodipine"
+    url: "https://www.nhs.uk/medicines/amlodipine/"
+    accessed: 2026-12-23
+  - name: "NHS: Pre-eclampsia"
+    url: "https://www.nhs.uk/conditions/pre-eclampsia/"
+    accessed: 2026-12-23
+  - name: "American Heart Association: When to call for high blood pressure"
+    url: "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/when-to-call-911-for-high-blood-pressure"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -39,14 +48,14 @@ authoring_status: ready
 - ওজন বেশি হলে কমান।
 - ধূমপান বা তামাক ব্যবহার করবেন না। <!-- src: WHO: Hypertension + NHS: High blood pressure -->
 
-নিয়মিত প্রেশার মাপুন। ডাক্তার ওষুধ দিয়ে থাকলে তাঁর কথামতো প্রতিদিন খান। বাদ দেবেন না, অন্যকেও দেবেন না। ভালো লাগছে বলে ওষুধ বন্ধ করবেন না। <!-- src: WHO: Hypertension; last sentence: general safety advice, reviewer to confirm -->
+নিয়মিত প্রেশার মাপুন। ডাক্তার ওষুধ দিয়ে থাকলে তাঁর কথামতো প্রতিদিন খান। বাদ দেবেন না, অন্যকেও দেবেন না। ভালো লাগছে বলে ওষুধ বন্ধ করবেন না, আগে ডাক্তারকে জিজ্ঞেস করুন। <!-- src: WHO: Hypertension + NHS: Amlodipine -->
 
 ## When to see a doctor
 বয়স ৪০ বা তার বেশি হলে, বা কাছের আত্মীয়ের উচ্চ রক্তচাপ থাকলে প্রেশার মাপান। ওজন বেশি হলে, ধূমপান করলে, কিংবা ডায়াবেটিস বা কিডনির রোগ থাকলেও মাপান। <!-- src: WHO: Hypertension + NHS: High blood pressure + DGHS: NCD case management desk guide for doctors (2015) -->
 
 প্রেশার ১৪০/৯০ বা তার বেশি হলে, অথবা প্রায়ই মাথাব্যথা হলে বা ঝাপসা দেখলে ডাক্তার দেখান। নিশ্চিত হতে ডাক্তার অন্য দিন আবার মাপতে পারেন। <!-- src: WHO: Hypertension + NHS: High blood pressure -->
 
-প্রেশার ১৮০/১২০ বা তার বেশি, কিন্তু কোনো কষ্ট নেই, এমন হলেও সেদিনই ডাক্তার দেখান। <!-- src: WHO: Hypertension; same-day timing: general safety advice, reviewer to confirm -->
+প্রেশার ১৮০/১২০ বা তার বেশি, কিন্তু কোনো কষ্ট নেই, এমন হলে কয়েক মিনিট পরে আবার মাপুন। তখনও একই রকম বেশি থাকলে সেদিনই ডাক্তার দেখান। <!-- src: American Heart Association: When to call for high blood pressure -->
 
 ## Danger signs
 প্রেশার বেশি, আর সঙ্গে এগুলোর কোনোটি থাকলে এখনই ৯৯৯-এ ফোন করুন বা কাছের হাসপাতালে যান:
@@ -58,7 +67,7 @@ authoring_status: ready
 
 প্রেশার ১৮০/১২০-এর কাছাকাছি বা বেশি হলে আর এসব লক্ষণের কোনোটি থাকলে সেটি জরুরি অবস্থা। <!-- src: WHO: Hypertension -->
 
-গর্ভাবস্থায় প্রেশার বেশি হওয়াও জরুরি অবস্থা। ভালো বোধ করলেও এখনই হাসপাতালে যান। <!-- src: safety rule RF_PREGNANCY_DANGER -->
+গর্ভাবস্থায় প্রেশার বেশি হওয়াও জরুরি অবস্থা। ভালো বোধ করলেও এখনই হাসপাতালে যান। <!-- src: NHS: Pre-eclampsia; rule RF_PREGNANCY_DANGER -->
 
 হঠাৎ মুখ, হাত বা পা দুর্বল হয়ে গেলে, বা কথা জড়িয়ে গেলেও দেরি না করে হাসপাতালে যান। এগুলো স্ট্রোকের লক্ষণ হতে পারে। <!-- src: safety rule RF_STROKE -->
 

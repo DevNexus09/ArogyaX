@@ -15,6 +15,12 @@ sources:
   - name: "DGHS: NCD case management desk guide for doctors (2015)"
     url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
     accessed: 2026-12-23
+  - name: "NHS: Low blood sugar (hypoglycaemia)"
+    url: "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+    accessed: 2026-12-23
+  - name: "NHS: Metformin"
+    url: "https://www.nhs.uk/medicines/metformin/"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -40,7 +46,7 @@ authoring_status: ready
 
 পায়ের যত্ন নিন। পা ধুয়ে শুকিয়ে রাখুন, কোথাও কেটেছে কি না প্রায়ই দেখুন। খালি পায়ে হাঁটবেন না। <!-- src: DGHS: NCD case management desk guide for doctors (2015) -->
 
-ডায়াবেটিসের ওষুধ খান বা ইনসুলিন নেন, আর হঠাৎ হাত-পা কাঁপে, ঘাম হয়, খুব ক্ষুধা লাগে বা মাথা ঘোরে? তাহলে সুগার কমে গিয়ে থাকতে পারে। পুরো জ্ঞান থাকলে মিষ্টি পানীয় বা মিষ্টি কিছু খান, তারপর হালকা নাশতা করুন। তাড়াতাড়ি ভালো না লাগলে চিকিৎসা নিন। নিজে নিজে ওষুধ বদলাবেন না বা বন্ধ করবেন না। <!-- src: DGHS: NCD case management desk guide for doctors (2015); last two sentences: general safety advice, reviewer to confirm -->
+ডায়াবেটিসের ওষুধ খান বা ইনসুলিন নেন, আর হঠাৎ হাত-পা কাঁপে, ঘাম হয়, খুব ক্ষুধা লাগে বা মাথা ঘোরে? তাহলে সুগার কমে গিয়ে থাকতে পারে। পুরো জ্ঞান থাকলে মিষ্টি পানীয় বা মিষ্টি কিছু খান, তারপর হালকা নাশতা করুন। ১০ থেকে ১৫ মিনিটে ভালো না লাগলে আবার মিষ্টি পানীয় খান। তাতেও কাজ না হলে চিকিৎসা নিন। নিজে নিজে ওষুধ বদলাবেন না বা বন্ধ করবেন না। <!-- src: DGHS: NCD case management desk guide for doctors (2015) + NHS: Low blood sugar (hypoglycaemia) + NHS: Metformin -->
 
 ## When to see a doctor
 ওপরের কোনো লক্ষণ থাকলে শিগগির ডাক্তার দেখান। শিশুর এমন হলে সেদিনই নিয়ে যান। <!-- src: NHS: Diabetes -->
@@ -52,5 +58,5 @@ authoring_status: ready
 ## Danger signs
 এগুলোর কোনোটি হলে এখনই ৯৯৯-এ ফোন করুন বা কাছের হাসপাতালে যান:
 - খুব পিপাসা বা অনেক প্রস্রাবের সঙ্গে বারবার বমি, দ্রুত শ্বাস, এলোমেলো কথা বা অস্বাভাবিক ঘুম ঘুম ভাব <!-- src: safety rule RF_DIABETES_DANGER -->
-- অজ্ঞান হয়ে যাওয়া বা ডেকেও জাগানো না যাওয়া। এ অবস্থায় মুখে খাবার বা পানি দেবেন না। <!-- src: DGHS: NCD case management desk guide for doctors (2015); second sentence: general safety advice, reviewer to confirm -->
+- অজ্ঞান হয়ে যাওয়া বা ডেকেও জাগানো না যাওয়া। এ অবস্থায় মুখে খাবার বা পানি দেবেন না। <!-- src: DGHS: NCD case management desk guide for doctors (2015) + NHS: Low blood sugar (hypoglycaemia) -->
 - বুকে ব্যথার সঙ্গে ঘাম বা শ্বাসকষ্ট, অথবা হঠাৎ শরীরের এক পাশ দুর্বল হয়ে যাওয়া <!-- src: WHO: Diabetes + DGHS: NCD case management desk guide for doctors (2015) -->

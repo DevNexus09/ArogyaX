@@ -12,6 +12,9 @@ sources:
   - name: "NHS: Symptoms of a stroke"
     url: "https://www.nhs.uk/conditions/stroke/symptoms/"
     accessed: 2026-12-23
+  - name: "St John Ambulance: Stroke"
+    url: "https://www.sja.org.uk/first-aid-advice/stroke/"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -34,7 +37,7 @@ authoring_status: ready
 - সঙ্গে সঙ্গে ৯৯৯-এ ফোন করুন বা হাসপাতালে রওনা দিন।
 - লক্ষণ চলে যায় কি না দেখার জন্য অপেক্ষা করবেন না।
 - নিজে গাড়ি চালাবেন না। <!-- src: NHS: Symptoms of a stroke -->
-- মুখে খাবার, পানি বা ওষুধ দেবেন না। স্ট্রোকে গিলতে কষ্ট হতে পারে, খাবার ফুসফুসে চলে যেতে পারে। <!-- src: WHO: Stroke; advice drawn from its list of complications, reviewer to confirm -->
+- মুখে খাবার, পানি বা ওষুধ দেবেন না। স্ট্রোকে গিলতে কষ্ট হতে পারে, খাবার ফুসফুসে চলে যেতে পারে। <!-- src: St John Ambulance: Stroke + WHO: Stroke -->
 
 স্ট্রোকের ঝুঁকি কমাতে:
 - রক্তচাপ ও ডায়াবেটিস নিয়ন্ত্রণে রাখুন

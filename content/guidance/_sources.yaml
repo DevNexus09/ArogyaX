@@ -10,6 +10,12 @@ diabetes:
   - name: "DGHS: NCD case management desk guide for doctors (2015)"
     url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
     accessed: 2026-12-23
+  - name: "NHS: Low blood sugar (hypoglycaemia)"
+    url: "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+    accessed: 2026-12-23
+  - name: "NHS: Metformin"
+    url: "https://www.nhs.uk/medicines/metformin/"
+    accessed: 2026-12-23
 hypertension:
   - name: "WHO: Hypertension"
     url: "https://www.who.int/news-room/fact-sheets/detail/hypertension"
@@ -19,6 +25,15 @@ hypertension:
     accessed: 2026-12-23
   - name: "DGHS: NCD case management desk guide for doctors (2015)"
     url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
+    accessed: 2026-12-23
+  - name: "NHS: Amlodipine"
+    url: "https://www.nhs.uk/medicines/amlodipine/"
+    accessed: 2026-12-23
+  - name: "NHS: Pre-eclampsia"
+    url: "https://www.nhs.uk/conditions/pre-eclampsia/"
+    accessed: 2026-12-23
+  - name: "American Heart Association: When to call for high blood pressure"
+    url: "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/when-to-call-911-for-high-blood-pressure"
     accessed: 2026-12-23
 asthma:
   - name: "WHO: Asthma"
@@ -41,12 +56,18 @@ heart-attack:
   - name: "NHS: Heart attack"
     url: "https://www.nhs.uk/conditions/heart-attack/"
     accessed: 2026-12-23
+  - name: "NHLBI (US National Institutes of Health): Heart attack symptoms"
+    url: "https://www.nhlbi.nih.gov/health/heart-attack/symptoms"
+    accessed: 2026-12-23
 stroke:
   - name: "WHO: Stroke"
     url: "https://www.who.int/news-room/fact-sheets/detail/stroke"
     accessed: 2026-12-23
   - name: "NHS: Symptoms of a stroke"
     url: "https://www.nhs.uk/conditions/stroke/symptoms/"
+    accessed: 2026-12-23
+  - name: "St John Ambulance: Stroke"
+    url: "https://www.sja.org.uk/first-aid-advice/stroke/"
     accessed: 2026-12-23
 seizures:
   - name: "WHO: Epilepsy"
@@ -75,6 +96,9 @@ fever:
   - name: "WHO: Dengue"
     url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
     accessed: 2026-12-23
+  - name: "NHS: Antibiotics"
+    url: "https://www.nhs.uk/medicines/antibiotics/"
+    accessed: 2026-12-23
 dengue:
   - name: "WHO: Dengue"
     url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
@@ -92,12 +116,27 @@ typhoid:
   - name: "NHS: Typhoid fever"
     url: "https://www.nhs.uk/conditions/typhoid-fever/"
     accessed: 2026-12-23
+  - name: "NHS: Antibiotics"
+    url: "https://www.nhs.uk/medicines/antibiotics/"
+    accessed: 2026-12-23
+  - name: "WHO: Dengue"
+    url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    accessed: 2026-12-23
 tuberculosis:
   - name: "WHO: Tuberculosis"
     url: "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
     accessed: 2026-12-23
   - name: "NHS: Tuberculosis (TB)"
     url: "https://www.nhs.uk/conditions/tuberculosis-tb/"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Isoniazid"
+    url: "https://medlineplus.gov/druginfo/meds/a682401.html"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Coughing up blood"
+    url: "https://medlineplus.gov/ency/article/003073.htm"
+    accessed: 2026-12-23
+  - name: "Bangladesh National Tuberculosis Control Programme: Message from the Line Director"
+    url: "https://www.ntp.gov.bd/message-of-line-director/"
     accessed: 2026-12-23
 cold-flu:
   - name: "WHO: Influenza (seasonal)"
@@ -109,9 +148,21 @@ cold-flu:
   - name: "NHS: Flu"
     url: "https://www.nhs.uk/conditions/flu/"
     accessed: 2026-12-23
+  - name: "NHS: Dengue"
+    url: "https://www.nhs.uk/conditions/dengue/"
+    accessed: 2026-12-23
+  - name: "WHO: Dengue"
+    url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    accessed: 2026-12-23
 cough:
   - name: "NHS: Cough"
     url: "https://www.nhs.uk/symptoms/cough/"
+    accessed: 2026-12-23
+  - name: "WHO: Tobacco"
+    url: "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Coughing up blood"
+    url: "https://medlineplus.gov/ency/article/003073.htm"
     accessed: 2026-12-23
 pneumonia:
   - name: "WHO: Pneumonia in children"
@@ -129,6 +180,15 @@ diarrhoea-dehydration:
     accessed: 2026-12-23
   - name: "NHS: Dehydration"
     url: "https://www.nhs.uk/conditions/dehydration/"
+    accessed: 2026-12-23
+  - name: "NHS: Diarrhoea and vomiting"
+    url: "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/"
+    accessed: 2026-12-23
+  - name: "WHO: IMCI chart booklet (2014)"
+    url: "https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-chart-booklet.pdf"
+    accessed: 2026-12-23
+  - name: "Government of Canada: Rehydration"
+    url: "https://travel.gc.ca/travelling/health-safety/rehydration"
     accessed: 2026-12-23
 food-poisoning:
   - name: "WHO: Food safety"
@@ -160,6 +220,21 @@ jaundice:
     accessed: 2026-12-23
   - name: "NHS: Jaundice"
     url: "https://www.nhs.uk/conditions/jaundice/"
+    accessed: 2026-12-23
+  - name: "NHS: Hepatitis A"
+    url: "https://www.nhs.uk/conditions/hepatitis-a/"
+    accessed: 2026-12-23
+  - name: "NHS: Cirrhosis"
+    url: "https://www.nhs.uk/conditions/cirrhosis/"
+    accessed: 2026-12-23
+  - name: "NHS: Gallstones"
+    url: "https://www.nhs.uk/conditions/gallstones/"
+    accessed: 2026-12-23
+  - name: "NHS: Jaundice in babies"
+    url: "https://www.nhs.uk/conditions/jaundice-in-babies/"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Drug-induced liver injury"
+    url: "https://medlineplus.gov/ency/article/000226.htm"
     accessed: 2026-12-23
 urinary-infection:
   - name: "NHS: Urinary tract infections (UTIs)"
@@ -293,6 +368,15 @@ snake-animal-bites:
     accessed: 2026-12-23
   - name: "NHS: Animal and human bites"
     url: "https://www.nhs.uk/conditions/animal-and-human-bites/"
+    accessed: 2026-12-23
+  - name: "NHS: Snake bites"
+    url: "https://www.nhs.uk/conditions/snake-bites/"
+    accessed: 2026-12-23
+  - name: "WHO South-East Asia: Guidelines for the management of snakebites, 2nd ed. (2016)"
+    url: "https://www.who.int/publications/i/item/9789290225300"
+    accessed: 2026-12-23
+  - name: "WHO: Rabies (health topic)"
+    url: "https://www.who.int/health-topics/rabies"
     accessed: 2026-12-23
 heat-illness:
   - name: "WHO: Heat and health"

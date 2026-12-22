@@ -2,17 +2,24 @@
 
 **Status: EMPTY. No doctor has reviewed any topic yet.** The drafts come from the sources in `_sources.yaml`, plus our own safety rules.
 
-Ask the doctor:
+Below, each question has a **proposed answer from Claude (AI, not a doctor)**, and the drafts already follow it. The doctor only needs to say "agree" or correct it.
 
-1. Search the files for "reviewer to confirm". Is each of those lines right? No listed source states them directly.
-2. Fever: we say see a doctor the same day from day 3, because of dengue. NHS says 5 days for children. Is 3 right?
-3. Any fever, or any high blood pressure reading, in pregnancy is an emergency in our rules, even with no other sign. Too strict?
-4. We tell people with any fever to avoid ibuprofen and aspirin until a doctor says otherwise. Do you agree?
-5. A reading of 180/120 or more with no symptoms: is "see a doctor the same day" right?
-6. Heart attack: older people and people with diabetes may have little or no chest pain. Our sources do not say this, so it is left out. Add it?
-7. Aspirin for a suspected heart attack is left out because we never give doses. Keep it out?
-8. Dengue: DGHS advises tepid sponging, NHS advises against it for children, so it is left out. Which should we follow?
-9. Is the 2018 DGHS dengue guideline still the one to use?
+1. **Is this unsourced line right?** One is left (search for "reviewer to confirm"): go for the rabies vaccine even if the animal looks healthy. *Proposed: yes. Rabies is fatal, and a person cannot judge the animal safely.*
+2. **Fever: see a doctor the same day from day 3?** NHS says 5 days for children. *Proposed: keep 3. Dengue danger signs often come as the fever falls.*
+3. **Any fever, or any high blood pressure, in pregnancy is an emergency. Too strict?** *Proposed: keep it. The app cannot examine the patient. If it sends too many people, change fever without other signs to "same day".*
+4. **Avoid ibuprofen and aspirin for any fever until a doctor says otherwise?** *Proposed: yes. WHO, NHS and DGHS say to avoid them in dengue, and patients cannot tell early dengue apart.*
+5. **180/120 or more with no symptoms: measure again, then see a doctor the same day?** *Proposed: yes. The American Heart Association says to measure again and contact a professional as soon as possible.*
+6. **Heart attack with few or no signs in older people and people with diabetes?** *Added, from NHLBI.*
+7. **Aspirin for a suspected heart attack?** *Added without a dose: ask 999 or a doctor by phone, and never with an allergy. NHS says to take it. Our rule forbids doses.*
+8. **Tepid sponging in dengue?** DGHS 2018 advises it; NHS advises against it for children. *Proposed: keep it out. Rest, fluids and danger signs matter more.*
+9. **Is the 2018 DGHS dengue guideline still current?** *Not settled. News from June 2026 says the national guideline was updated, but the new text was not found. Please share it if you have it.*
+10. **Cough: see a doctor from 2 weeks?** NHS says 3. *Proposed: keep 2. TB is common here, and the DGHS desk guide uses 2 weeks for people with diabetes.*
+11. **Jaundice in pregnancy: go to hospital now?** *Proposed: keep it. WHO says up to 20 to 25% of women who get hepatitis E in the last three months may die.*
+12. **Confusion or unusual sleepiness with jaundice as an emergency?** *Proposed: yes. NHS lists confusion as a sign of serious liver disease.*
+13. **Yellow eyes or dark urine while on TB medicine: same day?** *Proposed: yes. MedlinePlus says to call the doctor immediately. Also added: TB tests and treatment are free (National TB Control Programme).*
+14. **Snake bite: name drooping eyelids, and say a krait bite can be painless?** *Added, from the WHO South-East Asia guideline.*
+15. **Squeeze an animal bite?** NHS says gently; WHO only says wash for 15 minutes. *Proposed: keep it out. Washing is what matters, and squeezing may delay it.*
+16. **Jaundice in the first 24 hours of life is now an emergency in the text (NHS), but `RF_JAUNDICE` in `rules.json` is only "urgent" at any age.** *Proposed: add an emergency rule for newborns. Not done, because it changes the safety rules.*
 
 ## Doctor's answers
 
@@ -30,3 +37,24 @@ Claude reviewed its own drafts at the owner's request. Every topic still needs a
 - **Asthma:** confusion or sleepiness added as a danger sign.
 - **Fever and dengue:** no ibuprofen or aspirin for any fever unless a doctor says so; no antibiotics (or, in dengue, steroids) on your own.
 - **Diarrhoea:** sunken eyes, little urine and no tears are now called danger signs where they are first listed; malnourished children added as high risk; do not make ORS stronger or weaker; vomiting that stops ORS staying down means same-day care.
+
+## AI review of batch 2, 2026-12-23 (NOT a doctor, NOT an approval)
+
+Done while drafting, against the sources and `rules.json`. Every topic still needs a real doctor.
+
+- **Pregnancy:** fever is an emergency in typhoid, pneumonia, cold and flu, and food poisoning; so is jaundice. Flu symptoms without fever mean same-day care.
+- **Pneumonia, cough, cold and flu:** fever with very fast breathing means hospital now, to match `RF_SEPSIS`.
+- **Cold and flu:** warns that dengue can start the same way.
+- **Food poisoning:** much less urine is an emergency, to match `RF_SEVERE_DEHYDRATION`. NHS only says ask a pharmacist.
+- **Tuberculosis:** yellow eyes or skin while on TB medicine means same-day care.
+- **Jaundice:** no medicine, even for fever, without asking a doctor; warns about herbal cures.
+- **Bites:** matches our emergency texts (no cutting, sucking or tight tying; 15 minutes of washing).
+
+## Open items closed, 2026-12-23 (AI work, NOT an approval)
+
+Lines marked "reviewer to confirm" now have a named source, were reworded to match one, or were removed; one is left (question 1). Some sources are outside WHO, DGHS, NHS and CDC, because those did not cover the point: NHLBI and MedlinePlus (US National Institutes of Health), American Heart Association, St John Ambulance, Government of Canada, and the Bangladesh National TB Control Programme.
+
+- **Newborn jaundice:** the draft said "same day" at any age. In the first 24 hours it is now an emergency.
+- **Snake bite:** a krait bite may be painless and leave no mark; drooping eyelids added.
+- **ORS:** throw away what is left after 12 hours.
+- **Removed:** "several people who ate the same food", turmeric and oil on bites (WHO names chilli, plant juices, acids and alkalis), and "do not make ORS stronger or weaker".

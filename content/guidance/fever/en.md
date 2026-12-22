@@ -15,6 +15,9 @@ sources:
   - name: "WHO: Dengue"
     url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
     accessed: 2026-12-23
+  - name: "NHS: Antibiotics"
+    url: "https://www.nhs.uk/medicines/antibiotics/"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -38,7 +41,7 @@ A thermometer in the armpit gives a good idea of the temperature. Keep the arm t
 - Do not wrap a child in too many clothes or blankets.
 - Check a sick child often, also at night. <!-- src: NHS: High temperature (fever) in adults + NHS: High temperature (fever) in children -->
 
-A doctor or pharmacist can advise on fever medicine. Never give aspirin to a child under 16. Any fever here could be dengue, so do not take aspirin or ibuprofen unless a doctor says so. Do not start antibiotics on your own. <!-- src: NHS: High temperature (fever) in children + WHO: Dengue; antibiotics: general safety advice, reviewer to confirm -->
+A doctor or pharmacist can advise on fever medicine. Never give aspirin to a child under 16. Any fever here could be dengue, so do not take aspirin or ibuprofen unless a doctor says so. Do not start antibiotics on your own. <!-- src: NHS: High temperature (fever) in children + WHO: Dengue + NHS: Antibiotics -->
 
 ## When to see a doctor
 See a doctor the same day if:

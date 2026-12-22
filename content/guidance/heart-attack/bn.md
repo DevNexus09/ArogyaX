@@ -12,6 +12,9 @@ sources:
   - name: "NHS: Heart attack"
     url: "https://www.nhs.uk/conditions/heart-attack/"
     accessed: 2026-12-23
+  - name: "NHLBI (US National Institutes of Health): Heart attack symptoms"
+    url: "https://www.nhlbi.nih.gov/health/heart-attack/symptoms"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -30,12 +33,15 @@ authoring_status: ready
 
 পুরুষের চেয়ে নারীদের শ্বাসকষ্ট, বমি, পিঠ বা চোয়ালে ব্যথা বেশি হয়। <!-- src: WHO: Cardiovascular diseases (CVDs) -->
 
+কখনো কখনো লক্ষণ খুব হালকা হয়, বা থাকেই না। বয়স্ক ও ডায়াবেটিস রোগীদের এমন বেশি হয়। <!-- src: NHLBI (US National Institutes of Health): Heart attack symptoms -->
+
 ## Safe self-care
 হার্ট অ্যাটাকের চিকিৎসা বাড়িতে হয় না। আগে ৯৯৯-এ ফোন করুন বা কাউকে হাসপাতালে নিয়ে যেতে বলুন। সেই সময়টুকু:
 - হাঁটু ভাঁজ করে, পিঠে ঠেস দিয়ে বসে বিশ্রাম নিন।
 - নিজে গাড়ি চালিয়ে হাসপাতালে যাবেন না।
 - একজন পাশে থাকুন। রোগীর জ্ঞান ও শ্বাস আছে কি না বারবার দেখুন।
-- রোগী সাড়া না দিলে এবং শ্বাস বন্ধ হয়ে গেলে, জানা থাকলে সিপিআর শুরু করুন। <!-- src: NHS: Heart attack -->
+- রোগী সাড়া না দিলে এবং শ্বাস বন্ধ হয়ে গেলে, জানা থাকলে সিপিআর শুরু করুন।
+- অ্যাসপিরিন খাবেন কি না, ৯৯৯ বা ডাক্তারকে ফোনে জিজ্ঞেস করুন। অ্যাসপিরিনে অ্যালার্জি থাকলে কখনো খাবেন না। <!-- src: NHS: Heart attack -->
 
 ভবিষ্যতে ঝুঁকি কমাতে ধূমপান ছাড়ুন, লবণ ও চর্বি কম খান, ফল ও শাকসবজি বেশি খান এবং শরীর সচল রাখুন। রক্তচাপ ও ডায়াবেটিস নিয়ন্ত্রণে রাখুন। <!-- src: WHO: Cardiovascular diseases (CVDs) + NHS: Heart attack -->
 

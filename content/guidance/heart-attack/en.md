@@ -12,6 +12,9 @@ sources:
   - name: "NHS: Heart attack"
     url: "https://www.nhs.uk/conditions/heart-attack/"
     accessed: 2026-12-23
+  - name: "NHLBI (US National Institutes of Health): Heart attack symptoms"
+    url: "https://www.nhlbi.nih.gov/health/heart-attack/symptoms"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -30,12 +33,15 @@ The risk is higher for people who smoke, or who have high blood pressure, diabet
 
 Women are more likely than men to have breathlessness, vomiting, or back or jaw pain. <!-- src: WHO: Cardiovascular diseases (CVDs) -->
 
+Some heart attacks cause only mild signs, or none. This is more common in older people and people with diabetes. <!-- src: NHLBI (US National Institutes of Health): Heart attack symptoms -->
+
 ## Safe self-care
 A heart attack cannot be treated at home. First call 999 or get someone to take you to hospital. While you wait:
 - Sit down and rest, with your back supported and knees bent.
 - Do not drive yourself to hospital.
 - Someone should stay and keep checking that the person is awake and breathing.
-- If the person stops responding and stops breathing, start CPR if you know how. <!-- src: NHS: Heart attack -->
+- If the person stops responding and stops breathing, start CPR if you know how.
+- Ask 999 or a doctor by phone whether to take aspirin. Never take it if you are allergic to it. <!-- src: NHS: Heart attack -->
 
 To lower the risk in future, stop smoking, eat less salt and fat, eat more fruit and vegetables, be active, and keep blood pressure and diabetes under control. <!-- src: WHO: Cardiovascular diseases (CVDs) + NHS: Heart attack -->
 

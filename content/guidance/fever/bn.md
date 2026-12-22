@@ -15,6 +15,9 @@ sources:
   - name: "WHO: Dengue"
     url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
     accessed: 2026-12-23
+  - name: "NHS: Antibiotics"
+    url: "https://www.nhs.uk/medicines/antibiotics/"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -38,7 +41,7 @@ authoring_status: ready
 - শিশুকে বেশি কাপড় বা কাঁথা-কম্বলে জড়াবেন না।
 - অসুস্থ শিশুকে বারবার দেখুন, রাতেও। <!-- src: NHS: High temperature (fever) in adults + NHS: High temperature (fever) in children -->
 
-জ্বরের ওষুধ নিয়ে ডাক্তার বা ফার্মাসিস্টের পরামর্শ নিন। ১৬ বছরের কম বয়সী কাউকে অ্যাসপিরিন দেবেন না। আমাদের দেশে যেকোনো জ্বরই ডেঙ্গু হতে পারে। তাই ডাক্তার না বললে অ্যাসপিরিন বা আইবুপ্রোফেন খাবেন না। নিজে নিজে অ্যান্টিবায়োটিক শুরু করবেন না। <!-- src: NHS: High temperature (fever) in children + WHO: Dengue; antibiotics: general safety advice, reviewer to confirm -->
+জ্বরের ওষুধ নিয়ে ডাক্তার বা ফার্মাসিস্টের পরামর্শ নিন। ১৬ বছরের কম বয়সী কাউকে অ্যাসপিরিন দেবেন না। আমাদের দেশে যেকোনো জ্বরই ডেঙ্গু হতে পারে। তাই ডাক্তার না বললে অ্যাসপিরিন বা আইবুপ্রোফেন খাবেন না। নিজে নিজে অ্যান্টিবায়োটিক শুরু করবেন না। <!-- src: NHS: High temperature (fever) in children + WHO: Dengue + NHS: Antibiotics -->
 
 ## When to see a doctor
 এমন হলে সেদিনই ডাক্তার দেখান:

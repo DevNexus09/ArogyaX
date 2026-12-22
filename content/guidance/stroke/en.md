@@ -12,6 +12,9 @@ sources:
   - name: "NHS: Symptoms of a stroke"
     url: "https://www.nhs.uk/conditions/stroke/symptoms/"
     accessed: 2026-12-23
+  - name: "St John Ambulance: Stroke"
+    url: "https://www.sja.org.uk/first-aid-advice/stroke/"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -34,7 +37,7 @@ A stroke cannot be treated at home. Get help first.
 - Call 999 or leave for hospital at once.
 - Do not wait to see if the signs go away.
 - Do not drive yourself. <!-- src: NHS: Symptoms of a stroke -->
-- Do not give food, drink or medicine by mouth. A stroke can make swallowing hard, and food can go into the lungs. <!-- src: WHO: Stroke; advice drawn from its list of complications, reviewer to confirm -->
+- Do not give food, drink or medicine by mouth. A stroke can make swallowing hard, and food can go into the lungs. <!-- src: St John Ambulance: Stroke + WHO: Stroke -->
 
 To lower the risk of a stroke:
 - keep blood pressure and diabetes under control

@@ -15,6 +15,15 @@ sources:
   - name: "NHS: Dehydration"
     url: "https://www.nhs.uk/conditions/dehydration/"
     accessed: 2026-12-23
+  - name: "NHS: Diarrhoea and vomiting"
+    url: "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/"
+    accessed: 2026-12-23
+  - name: "WHO: IMCI chart booklet (2014)"
+    url: "https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-chart-booklet.pdf"
+    accessed: 2026-12-23
+  - name: "Government of Canada: Rehydration"
+    url: "https://travel.gc.ca/travelling/health-safety/rehydration"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -35,7 +44,7 @@ authoring_status: ready
 চোখ বসে যাওয়া, প্রস্রাব কমে যাওয়া বা চোখে পানি না আসা বিপদের লক্ষণ। শেষের অংশটি দেখুন। <!-- src: safety rule RF_SEVERE_DEHYDRATION -->
 
 ## Safe self-care
-- শুরুতেই খাবার স্যালাইন (ওআরএস) খান। প্যাকেটে লেখা পরিমাণ পরিষ্কার পানিতে পুরো প্যাকেট একবারে গুলে নিন। বেশি ঘন বা পাতলা করবেন না। <!-- src: WHO: Diarrhoeal disease + WHO: Cholera; mixing instruction: general safety advice, reviewer to confirm -->
+- শুরুতেই খাবার স্যালাইন (ওআরএস) খান। প্যাকেটে লেখা পরিমাণ পরিষ্কার পানিতে পুরো প্যাকেট একবারে গুলে নিন। ১২ ঘণ্টা পরে যা বাকি থাকে ফেলে দিন। <!-- src: WHO: Diarrhoeal disease + WHO: Cholera + Government of Canada: Rehydration -->
 - বমি হলে অল্প অল্প চুমুক দিন, তারপর ধীরে ধীরে বাড়ান।
 - শিশুকে বুকের দুধ চালিয়ে যান, অল্প করে কিন্তু বেশি বার।
 - স্বাভাবিক পুষ্টিকর খাবার দিতে থাকুন।
@@ -51,7 +60,7 @@ authoring_status: ready
 - দাঁড়ালে মাথা ঘোরে এবং তা না কমলে
 - পানি বা স্যালাইন খাওয়ার পরও প্রস্রাব গাঢ় হলুদ থাকলে
 - অস্বাভাবিক ক্লান্ত লাগলে <!-- src: NHS: Dehydration -->
-- বমির কারণে স্যালাইন পেটে না থাকলে <!-- src: general safety advice, reviewer to confirm -->
+- বমির কারণে স্যালাইন পেটে না থাকলে <!-- src: NHS: Diarrhoea and vomiting -->
 
 ডায়রিয়া ১৪ দিন বা তার বেশি থাকলে শিগগির ডাক্তার দেখান। <!-- src: WHO: Diarrhoeal disease; rule RF_LONG_DIARRHOEA -->
 
@@ -67,4 +76,4 @@ authoring_status: ready
 - চামড়া ঠান্ডা, ফ্যাকাশে বা নীল হওয়া, বা দ্রুত শ্বাস <!-- src: NHS: Dehydration -->
 - ৫ বছরের কম বয়সী শিশুর বারবার বমি হওয়া <!-- src: safety rule RF_CHILD_DANGER_SIGN -->
 
-রোগীর জ্ঞান থাকলে এবং পান করতে পারলে পথে অল্প অল্প স্যালাইন খাওয়াতে থাকুন। <!-- src: WHO: Diarrhoeal disease; advice for the journey: general safety advice, reviewer to confirm -->
+রোগীর জ্ঞান থাকলে এবং পান করতে পারলে পথে অল্প অল্প স্যালাইন খাওয়াতে থাকুন। <!-- src: WHO: IMCI chart booklet (2014) -->

@@ -15,6 +15,12 @@ sources:
   - name: "DGHS: NCD case management desk guide for doctors (2015)"
     url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
     accessed: 2026-12-23
+  - name: "NHS: Low blood sugar (hypoglycaemia)"
+    url: "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+    accessed: 2026-12-23
+  - name: "NHS: Metformin"
+    url: "https://www.nhs.uk/medicines/metformin/"
+    accessed: 2026-12-23
 authoring_status: ready
 ---
 ## Overview
@@ -40,7 +46,7 @@ In type 2 diabetes the signs can be mild for years, and some people have none. A
 
 Look after your feet. Wash and dry them, and check them often for cuts. Do not walk barefoot. <!-- src: DGHS: NCD case management desk guide for doctors (2015) -->
 
-If you take diabetes medicine or insulin and suddenly feel shaky, sweaty, hungry or dizzy, your sugar may be too low. If you are fully awake, take a sugary drink or something sweet, then a snack. If you do not feel better soon, get medical help. Do not change or stop your medicine on your own. <!-- src: DGHS: NCD case management desk guide for doctors (2015); last two sentences: general safety advice, reviewer to confirm -->
+If you take diabetes medicine or insulin and suddenly feel shaky, sweaty, hungry or dizzy, your sugar may be too low. If you are fully awake, take a sugary drink or something sweet, then a snack. If you are no better after 10 to 15 minutes, have another sugary drink. If that does not help, get medical help. Do not change or stop your medicine on your own. <!-- src: DGHS: NCD case management desk guide for doctors (2015) + NHS: Low blood sugar (hypoglycaemia) + NHS: Metformin -->
 
 ## When to see a doctor
 See a doctor soon if you have any of the symptoms above. For a child, go the same day. <!-- src: NHS: Diabetes -->
@@ -52,5 +58,5 @@ If diabetes has already been found, go for regular checks of your eyes, kidneys 
 ## Danger signs
 Call 999 or go to the nearest hospital now if there is:
 - great thirst or a lot of urine, together with repeated vomiting, fast breathing, confusion or unusual sleepiness <!-- src: safety rule RF_DIABETES_DANGER -->
-- fainting, or the person cannot be woken. Do not put food or drink in the mouth. <!-- src: DGHS: NCD case management desk guide for doctors (2015); second sentence: general safety advice, reviewer to confirm -->
+- fainting, or the person cannot be woken. Do not put food or drink in the mouth. <!-- src: DGHS: NCD case management desk guide for doctors (2015) + NHS: Low blood sugar (hypoglycaemia) -->
 - chest pain with sweating or breathlessness, or sudden weakness on one side of the body <!-- src: WHO: Diabetes + DGHS: NCD case management desk guide for doctors (2015) -->
