@@ -138,6 +138,9 @@ def _own_rules(item: Item) -> Iterator[str]:
         for lang, text in data["text"].items():
             if len(text) > data["max_chars"]:
                 yield f"{lang} text is {len(text)} characters, max_chars is {data['max_chars']}"
+            # A patient would see a mistyped {slot} as is.
+            if set(re.findall(r"\{(.*?)\}", text)) != set(data["slots"]):
+                yield f"{lang} text does not use exactly the declared slots"
     elif item.type == "workflow":
         slot_ids = [slot["id"] for slot in data["slots"]]
         for slot_id in sorted({s for s in slot_ids if slot_ids.count(s) > 1}):

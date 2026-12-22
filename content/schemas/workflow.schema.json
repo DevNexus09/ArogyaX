@@ -59,10 +59,19 @@
           "required": ["min", "max"],
           "properties": {"min": {"type": "number"}, "max": {"type": "number"}}
         },
-        "enum_values": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}}
+        "enum_values": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+        "true_if_gte": {"description": "Cut-off that turns a numeric profile field (e.g. bmi) into yes/no", "type": "number"}
       },
-      "if": {"required": ["type"], "properties": {"type": {"const": "enum"}}},
-      "then": {"required": ["enum_values"]}
+      "allOf": [
+        {
+          "if": {"required": ["type"], "properties": {"type": {"const": "enum"}}},
+          "then": {"required": ["enum_values"]}
+        },
+        {
+          "if": {"required": ["type"], "properties": {"type": {"const": "bool"}, "sources": {"contains": {"pattern": "^profile:"}}}},
+          "then": {"required": ["true_if_gte"]}
+        }
+      ]
     }
   }
 }

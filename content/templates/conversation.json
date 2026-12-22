@@ -1,0 +1,142 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "id": "greet",
+      "purpose": "Greeting",
+      "slots": [],
+      "text": {
+        "bn": "আসসালামু আলাইকুম, আমি আরোগ্য। আপনার কী সমস্যা হচ্ছে, নিজের ভাষায় লিখুন।",
+        "en": "Hello, I am Arogya. Tell me what is bothering you, in your own words.",
+        "banglish": "Assalamu alaikum, ami Arogya. Apnar ki shomossa hocche, nijer bhashay likhun."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "ask_more",
+      "purpose": "Ask for more symptoms",
+      "slots": [],
+      "text": {
+        "bn": "আর কোনো সমস্যা আছে? কত দিন ধরে হচ্ছে?",
+        "en": "Is anything else bothering you? How long has it been going on?",
+        "banglish": "Ar kono shomossa ache? Koto din dhore hocche?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "clarify_unclear",
+      "purpose": "Message not understood",
+      "slots": [],
+      "text": {
+        "bn": "ঠিক বুঝতে পারিনি। একটু সহজ করে লিখবেন? যেমন: “৩ দিন ধরে জ্বর”।",
+        "en": "Sorry, I did not understand. Can you say it more simply? For example: “fever for 3 days”.",
+        "banglish": "Thik bujhte parini. Ektu shohoj kore likhben? Jemon: “3 din dhore jor”."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "clarify_low_confidence",
+      "purpose": "Model is not sure",
+      "slots": [],
+      "text": {
+        "bn": "নিশ্চিত হতে পারছি না। শরীরের কোথায় কষ্ট হচ্ছে, আর কেমন লাগছে?",
+        "en": "I am not sure I got that right. Where in your body is the problem, and how does it feel?",
+        "banglish": "Nishchit hote parchi na. Shorirer kothay koshto hocche, ar kemon lagche?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "confirm_symptoms_summary",
+      "purpose": "Check the symptoms before going on",
+      "slots": [
+        "symptoms",
+        "duration"
+      ],
+      "text": {
+        "bn": "আমি যা বুঝেছি: {symptoms}। কত দিন: {duration}। ঠিক আছে?",
+        "en": "This is what I understood: {symptoms}. For how long: {duration}. Is that right?",
+        "banglish": "Ami ja bujhechi: {symptoms}. Koto din: {duration}. Thik ache?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "out_of_scope",
+      "purpose": "Not a health question",
+      "slots": [],
+      "text": {
+        "bn": "এ বিষয়ে আমি সাহায্য করতে পারি না। শরীর বা মনের কোনো সমস্যা থাকলে বলুন।",
+        "en": "I cannot help with that. Please tell me about a problem with your body or mind.",
+        "banglish": "E bishoye ami shahajjo korte pari na. Shorir ba moner kono shomossa thakle bolun."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "smalltalk",
+      "purpose": "Friendly small talk",
+      "slots": [],
+      "text": {
+        "bn": "ধন্যবাদ, আমি আপনার স্বাস্থ্যের প্রশ্নে সাহায্য করতে আছি। আজ শরীর কেমন?",
+        "en": "Thank you. I am here to help with health questions. How are you feeling today?",
+        "banglish": "Dhonnobad, ami shastho niye proshne shahajjo korte achi. Aj shorir kemon?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "thanks",
+      "purpose": "Reply to thanks",
+      "slots": [],
+      "text": {
+        "bn": "আপনাকেও ধন্যবাদ। আর কিছু জানতে চাইলে লিখুন।",
+        "en": "You are welcome. Write again if you want to know anything else.",
+        "banglish": "Apnakeo dhonnobad. Ar kichu jante chaile likhun."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "goodbye",
+      "purpose": "Goodbye",
+      "slots": [],
+      "text": {
+        "bn": "ভালো থাকবেন। শরীর বেশি খারাপ হলে দেরি না করে ডাক্তার দেখান।",
+        "en": "Take care. If you feel worse, see a doctor without delay.",
+        "banglish": "Bhalo thakben. Shorir beshi kharap hole deri na kore doctor dekhan."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "route_book_doctor",
+      "purpose": "Offer to book a doctor",
+      "slots": [
+        "specialty"
+      ],
+      "text": {
+        "bn": "একজন ডাক্তার দেখানো ভালো হবে ({specialty})। এখন সময় খুঁজে দেখব?",
+        "en": "It would be good to see a doctor ({specialty}). Shall I look for a time now?",
+        "banglish": "Ekjon doctor dekhano bhalo hobe ({specialty}). Ekhon shomoy khuje dekhbo?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "route_nutrition",
+      "purpose": "Send to Nutrition",
+      "slots": [],
+      "text": {
+        "bn": "খাবারের পরিকল্পনার জন্য “পুষ্টি” অংশে যান। সেখানে যাব?",
+        "en": "For meal planning, use the Nutrition section. Shall we go there?",
+        "banglish": "Khabarer porikolponar jonno “Nutrition” ongshe jan. Shekhane jabo?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "route_cost",
+      "purpose": "Send to Facility and Cost",
+      "slots": [],
+      "text": {
+        "bn": "পরীক্ষা বা হাসপাতালের খরচ জানতে “খরচ” অংশে যান। সেখানে যাব?",
+        "en": "To see test or hospital costs, use the Cost section. Shall we go there?",
+        "banglish": "Porikkha ba hospital er khoroch jante “Cost” ongshe jan. Shekhane jabo?"
+      },
+      "max_chars": 100
+    }
+  ]
+}

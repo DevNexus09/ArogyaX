@@ -94,6 +94,11 @@ def test_hash_is_pinned() -> None:
         (RULES, lambda d: d[0].update(when={"symptom": "SYM_FEVER", "typo": 1}), "RF_TEST_FEVER"),
         (WORKFLOW, lambda d: d["slots"][0].update(type="enum"), "enum_values"),
         (WORKFLOW, lambda d: d["slots"][0].update(sources=["guess"]), "guess"),
+        (
+            WORKFLOW,
+            lambda d: d["slots"][1].update(sources=["profile:bmi", "answer"]),
+            "true_if_gte",
+        ),
         (TEMPLATES, lambda d: d[1]["text"].pop("banglish"), "banglish"),
         (TEMPLATES, lambda d: d[1]["text"].update(bn="  "), "go_to_hospital"),
     ],
@@ -187,6 +192,13 @@ def test_template_over_max_chars_is_reported(content: Path) -> None:
     assert "max_chars" in found
     assert "bn" in found  # 16 characters
     assert "banglish" not in found  # 13 characters
+
+
+@pytest.mark.parametrize(("slots", "text"), [([], "Hello {name}"), (["name"], "Hello")])
+def test_template_slot_mismatch_is_reported(content: Path, slots: list[str], text: str) -> None:
+    edit(content, TEMPLATES, lambda d: d[1].update(slots=slots))
+    edit(content, TEMPLATES, lambda d: d[1]["text"].update(dict.fromkeys(d[1]["text"], text)))
+    assert "slots" in messages(content)
 
 
 def test_missing_guidance_language_is_reported(content: Path) -> None:

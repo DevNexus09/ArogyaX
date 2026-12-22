@@ -1,0 +1,17 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "id": "disclaimer",
+      "purpose": "Ends every patient-facing answer",
+      "slots": [],
+      "text": {
+        "bn": "এটি সাধারণ তথ্য, রোগ নির্ণয় বা চিকিৎসা নয়। দরকার হলে ডাক্তার দেখান। জরুরি হলে ৯৯৯-এ কল করুন।",
+        "en": "This is general information, not a diagnosis or treatment. See a doctor if needed. In an emergency, call 999.",
+        "banglish": "Eta shadharon tottho, rog nirnoy ba chikitsha noy. Dorkar hole doctor dekhan. Joruri hole 999 e call korun."
+      },
+      "max_chars": 150,
+      "allow_medical_terms": true
+    }
+  ]
+}
