@@ -49,6 +49,11 @@ describe("network", () => {
     expect(await probe()).toBe(false);
   });
 
+  it("counts a rate-limited answer as reachable", async () => {
+    vi.stubGlobal("fetch", () => Promise.resolve(new Response("{}", { status: 429 })));
+    expect(await probe()).toBe(true);
+  });
+
   it("reacts to browser events and probes every 30 s", async () => {
     vi.useFakeTimers();
     answer('{"status":"ok"}');

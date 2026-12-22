@@ -46,6 +46,35 @@ describe("login", () => {
 });
 
 describe("refresh", () => {
+  it("repeats a refresh whose answer was lost under the same id, then uses a new one", async () => {
+    const ids: unknown[] = [];
+    let lose = true;
+    server.use(
+      http.post(url("/auth/refresh"), async ({ request }) => {
+        ids.push(((await request.clone().json()) as { request_id?: string }).request_id);
+        if (lose) return HttpResponse.error();
+        return undefined; // on to the normal handler
+      }),
+    );
+    await expect(refresh()).rejects.toThrow();
+    lose = false;
+    await refresh();
+    await refresh();
+    expect(ids[0]).toEqual(expect.any(String));
+    expect(ids[1]).toBe(ids[0]);
+    expect(ids[2]).not.toBe(ids[0]);
+  });
+
+  it("signs this tab out when another tab found the session ended", async () => {
+    await db.session.update("current", { refreshToken: null });
+    dropAccessToken();
+    expect(await refresh()).toBeNull();
+    expect(authStore.get()).toMatchObject({
+      status: "signedOut",
+      lastUser: { email: "rahima@example.com" },
+    });
+  });
+
   it("shares one refresh between concurrent 401s and repeats each request", async () => {
     ctx.api.validTokens.clear();
     const results = await Promise.all([pull(), pull(), pull()]);

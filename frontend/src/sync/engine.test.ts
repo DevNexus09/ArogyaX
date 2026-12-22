@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { db } from "../db";
 import { withLock } from "../lib/locks";
 import { onlineStore } from "../lib/network";
+import { sealRow } from "../security/crypto";
 import { http, HttpResponse, server, url } from "../test/server";
 import { setupFakeApi } from "../test/session";
 import { backoffMs, clockSkewMs, SyncEngine } from "./engine";
@@ -373,4 +374,17 @@ it("the debug export holds no health text", async () => {
   expect(text).toContain("personal_notes");
   expect(text).not.toContain("payload");
   expect(text).not.toContain('"ct"');
+});
+
+it("keeps the old base version when a pull lands while a save is being encrypted", async () => {
+  const id = await localWrite("personal_notes", NOTE);
+  await engine.syncNow();
+  const seen = await note(id);
+  const theirs = await sealRow("personal_notes", { ...NOTE, body: "other device" });
+  await Promise.all([
+    localWrite("personal_notes", { id, ...NOTE, body: "mine" }, { seen }),
+    db.personal_notes.update(id, { ...theirs, version: 2 }),
+  ]);
+  expect((await ops())[0]).toMatchObject({ base_version: 1 });
+  expect(await note(id)).toMatchObject({ body: "mine" });
 });

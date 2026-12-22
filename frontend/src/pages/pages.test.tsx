@@ -6,13 +6,13 @@ import { beforeEach, describe, expect, it } from "vitest";
 import App from "../App";
 import { Providers } from "../app/providers";
 import { AuthProvider } from "../auth/AuthProvider";
-import { authStore } from "../auth/session";
+import { authStore, restoreSession } from "../auth/session";
 import { db } from "../db";
 import i18n from "../i18n";
 import en from "../i18n/en.json";
 import { onlineStore } from "../lib/network";
 import { keyStateStore, setPin } from "../security/crypto";
-import { IDLE_LOCK_MS, lockIfIdle, markActive } from "../security/idle";
+import { idleLockStore, IDLE_LOCK_MS, lockIfIdle, lockNow, markActive } from "../security/idle";
 import { syncEngine } from "../sync/engine";
 import { localWrite, readRows } from "../sync/repository";
 import { envelope, http, HttpResponse, makeUser, PASSWORD, server, url } from "../test/server";
@@ -398,6 +398,94 @@ describe("logged in", () => {
     await unlock();
     expect(authStore.get().status).toBe("signedIn");
   });
+
+  it("accepts the PIN typed with Bangla digits", async () => {
+    await setPin("482913");
+    open("/more");
+    await type(en.lock.pin, "৪৮২৯১৩");
+    await click(en.lock.unlock);
+    await heading(en.nav.more);
+  });
+
+  it("stays locked by 'Lock now' when the page is reloaded without a PIN", async () => {
+    const page = open("/more");
+    await heading(en.nav.more);
+    lockNow();
+    await heading(en.lock.title);
+    page.unmount();
+    idleLockStore.set(false); // a reload forgets everything in memory
+    await restoreSession();
+    open("/more");
+    await heading(en.lock.title);
+  });
+
+  it.each([null, "482913"])("keeps a half-written note through the lock (PIN: %s)", async (pin) => {
+    const id = await localWrite("personal_notes", { title: "Visit", body: "old", tags: [] });
+    if (pin) {
+      await setPin(pin);
+      await restoreSession();
+    }
+    open(`/records/notes/${id}`);
+    if (pin) {
+      await type(en.lock.pin, pin);
+      await click(en.lock.unlock);
+    }
+    await type(en.notes.body, "half written");
+    await waitForDraft();
+    lockNow();
+    await heading(en.lock.title);
+    expect(document.body.innerHTML).not.toContain("half written");
+    onlineStore.set(false);
+    if (pin) await type(en.lock.pin, pin);
+    await click(pin ? en.lock.unlock : en.lock.continue);
+    await waitFor(() => expect(screen.getByLabelText(en.notes.body)).toHaveValue("half written"));
+
+    // Leaving the page on purpose still drops it.
+    await user.click(screen.getByRole("link", { name: en.common.cancel }));
+    await user.click(await screen.findByRole("link", { name: "Visit" }));
+    expect(await screen.findByLabelText(en.notes.body)).toHaveValue("old");
+  });
+
+  it("keeps a half-edited profile through the lock", async () => {
+    await localWrite("patient_profiles", {
+      ...{ full_name: "Rahima", date_of_birth: null, sex: "female", height_cm: null },
+      ...{ weight_kg: null, district: null, phone: null, emergency_contact_name: null },
+      ...{ emergency_contact_phone: null, known_conditions: [], allergies: [] },
+      preferred_reply_script: "mirror",
+    });
+    open("/profile");
+    await click(en.common.edit);
+    await type(en.profile.district, "Sylhet");
+    await waitForDraft();
+    lockNow();
+    await heading(en.lock.title);
+    onlineStore.set(false);
+    await click(en.lock.continue);
+    await waitFor(() => expect(screen.getByLabelText(en.profile.district)).toHaveValue("Sylhet"));
+  });
+
+  it("asks before another account's login deletes unsynced work", async () => {
+    await localWrite("personal_notes", { title: "unsynced", body: "", tags: [] });
+    await db.session.update("current", { refreshToken: null });
+    await restoreSession();
+    ctx.api.users.push(makeUser({ id: "other", email: "karim@example.com" }));
+    open("/login");
+    await type(en.auth.email, "karim@example.com");
+    await type(en.auth.password, PASSWORD);
+    await click(en.auth.login);
+    const dialog = await screen.findByRole("dialog");
+    await user.click(within(dialog).getByRole("button", { name: en.common.cancel }));
+    expect(await db.outbox.count()).toBe(1);
+    expect(authStore.get().status).toBe("signedOut");
+
+    await click(en.auth.login);
+    await click(en.auth.otherAccountConfirm);
+    await waitFor(() => expect(authStore.get().status).toBe("signedIn"));
+    expect(await db.outbox.count()).toBe(0);
+  });
+
+  /** Drafts are encrypted in the background after each keystroke. */
+  const waitForDraft = () => new Promise((resolve) => setTimeout(resolve, 50));
 
   async function unlock() {
     await type(en.lock.pin, "482913");

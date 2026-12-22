@@ -74,6 +74,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Upgrade notes (Phases 2 and 3)
 - Run `pnpm install` in `frontend/` and `uv sync` in `backend/`.
 - Migration 0005 runs on API start. It also adds existing profiles to the change log, so devices receive them on their first sync.
+- Migration 0006 runs on API start. It lets a device repeat a token refresh whose answer was lost without being logged out.
 - Windows without Docker: Python has no time zone database there, so the backend needs the `tzdata` package or `PYTHONTZPATH`. Adding it as a dependency is an open decision.
 
 ### Upgrade notes (Phase 1)

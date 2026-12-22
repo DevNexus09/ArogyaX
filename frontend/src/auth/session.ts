@@ -126,10 +126,17 @@ async function doRefresh(): Promise<string | null> {
   // tabs take turns, and the token is read inside it so each sees what the last one stored.
   return withLock("arogyax-refresh", async () => {
     const row = await db.session.get("current");
-    if (!row?.refreshToken) return null;
+    if (!row?.refreshToken) {
+      await expireSession(); // another tab found out first
+      return null;
+    }
+    // Stored before sending: if the answer gets lost, the server knows the repeat by this id and
+    // does not take the already replaced token for a stolen one.
+    const requestId = row.refreshId ?? crypto.randomUUID();
+    if (!row.refreshId) await db.session.update("current", { refreshId: requestId });
     const token = await openValue<string>("session", "refreshToken", row.refreshToken);
     const result = await publicApi.POST("/api/v1/auth/refresh", {
-      body: { refresh_token: token },
+      body: { refresh_token: token, request_id: requestId },
     });
     if (result.response.status === 401) {
       await expireSession();

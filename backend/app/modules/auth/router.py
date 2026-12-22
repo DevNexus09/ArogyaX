@@ -38,6 +38,7 @@ from app.modules.auth.passwords import password_problem
 from app.modules.auth.schemas import (
     ForgotPasswordIn,
     LoginIn,
+    LogoutIn,
     RefreshIn,
     RegisterIn,
     ResetPasswordIn,
@@ -245,6 +246,16 @@ async def _token_row(session: SessionDep, raw: str) -> RefreshToken | None:
     return (await session.execute(stmt.with_for_update())).scalar_one_or_none()
 
 
+async def _unused_replacement(
+    session: SessionDep, row: RefreshToken, request_id: uuid.UUID | None
+) -> RefreshToken | None:
+    """The token issued for `row` by this same request, if still unused: its answer was lost."""
+    if request_id is None or row.rotated_by_request != request_id or row.replaced_by is None:
+        return None
+    new = await session.get(RefreshToken, row.replaced_by, with_for_update=True)
+    return new if new is not None and new.revoked_at is None else None
+
+
 @router.post("/refresh", responses=error_responses(401))
 async def refresh(body: RefreshIn, session: SessionDep) -> TokenOut:
     invalid = HTTPException(status.HTTP_401_UNAUTHORIZED, "Invalid refresh token")
@@ -253,7 +264,8 @@ async def refresh(body: RefreshIn, session: SessionDep) -> TokenOut:
         raise invalid
 
     now = utcnow()
-    if row.revoked_at is not None:
+    lost = await _unused_replacement(session, row, body.request_id)
+    if row.revoked_at is not None and lost is None:
         # A revoked token came back: it was stolen or replayed. Kill the whole family.
         await session.execute(
             update(RefreshToken)
@@ -270,14 +282,17 @@ async def refresh(body: RefreshIn, session: SessionDep) -> TokenOut:
 
     out, new_row = await _issue_tokens(session, user, row.family_id, row.device_label)
     await session.flush()  # new row must exist before the old one points at it
+    if lost is not None:
+        lost.revoked_at = now
     row.revoked_at = now
     row.replaced_by = new_row.id
+    row.rotated_by_request = body.request_id
     await session.commit()
     return out
 
 
 @router.post("/logout", status_code=status.HTTP_204_NO_CONTENT)
-async def logout(body: RefreshIn, session: SessionDep) -> None:
+async def logout(body: LogoutIn, session: SessionDep) -> None:
     row = await _token_row(session, body.refresh_token)
     if row is not None and row.revoked_at is None:
         row.revoked_at = utcnow()

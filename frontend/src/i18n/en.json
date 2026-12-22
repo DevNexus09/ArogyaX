@@ -74,7 +74,10 @@
     "noAccess": "You do not have access to this page",
     "logoutTitle": "Log out of this device?",
     "logoutText": "Your information will be removed from this device. What is already synced stays in your account.",
-    "logoutUnsynced": "Changes not synced yet: {{count}}. Logging out will delete them."
+    "logoutUnsynced": "Changes not synced yet: {{count}}. Logging out will delete them.",
+    "otherAccountTitle": "Log in with a different account?",
+    "otherAccountText": "{{email}} has changes on this device that are not synced yet: {{count}}. Logging in with another account will delete them.",
+    "otherAccountConfirm": "Delete and log in"
   },
   "lock": {
     "title": "ArogyaX is locked",

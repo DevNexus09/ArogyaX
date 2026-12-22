@@ -25,6 +25,7 @@ export function lockIfIdle(now = Date.now()): boolean {
 }
 
 export function lockNow(): void {
+  markActive(1); // long ago: a reload, or another tab, must lock too
   dropAccessToken();
   if (hasPinStore.get()) lockKey();
   else idleLockStore.set(true);

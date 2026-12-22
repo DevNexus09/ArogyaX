@@ -415,7 +415,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RefreshIn"
+                "$ref": "#/components/schemas/LogoutIn"
               }
             }
           },
@@ -2041,6 +2041,20 @@
         ],
         "title": "LoginIn"
       },
+      "LogoutIn": {
+        "properties": {
+          "refresh_token": {
+            "type": "string",
+            "maxLength": 256,
+            "title": "Refresh Token"
+          }
+        },
+        "type": "object",
+        "required": [
+          "refresh_token"
+        ],
+        "title": "LogoutIn"
+      },
       "OpResult": {
         "properties": {
           "op_id": {
@@ -2492,6 +2506,18 @@
             "type": "string",
             "maxLength": 256,
             "title": "Refresh Token"
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Request Id"
           }
         },
         "type": "object",

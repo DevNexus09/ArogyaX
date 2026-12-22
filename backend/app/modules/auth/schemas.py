@@ -1,3 +1,4 @@
+import uuid
 from typing import Self
 
 from pydantic import BaseModel, EmailStr, Field, model_validator
@@ -39,8 +40,13 @@ class LoginIn(BaseModel):
     device_label: str | None = Field(default=None, max_length=100)
 
 
-class RefreshIn(BaseModel):
+class LogoutIn(BaseModel):
     refresh_token: str = Field(max_length=256)
+
+
+class RefreshIn(LogoutIn):
+    # Made and stored by the client before sending; a repeat after a lost answer sends it again.
+    request_id: uuid.UUID | None = None
 
 
 class TokenOut(BaseModel):

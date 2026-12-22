@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { Alert, Button, Card, Select, TextField } from "../components/ui";
 import { asciiDigits, normalizeBdPhone, profileErrors, splitList } from "../lib/validation";
+import { useDraft } from "../security/draft";
 import type { ProfileFields } from "../sync/tables";
 
 const SEXES = ["undisclosed", "female", "male", "other"] as const;
@@ -50,6 +51,11 @@ export function ProfileForm({
   const [errors, setErrors] = useState<ReturnType<typeof profileErrors>>({});
   const [failed, setFailed] = useState(false);
   const [busy, setBusy] = useState(false);
+  useDraft("profile-form", { text, sex, script }, (draft) => {
+    setText(draft.text);
+    setSex(draft.sex);
+    setScript(draft.script);
+  });
 
   async function submit(e: FormEvent) {
     e.preventDefault();

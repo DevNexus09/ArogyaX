@@ -22,7 +22,9 @@ export async function probe(): Promise<boolean> {
       cache: "no-store",
       signal: AbortSignal.timeout(PROBE_TIMEOUT_MS),
     });
-    reachable = res.ok && ((await res.json()) as { status?: string }).status === "ok";
+    // 429: the API itself answered, only too many apps behind this address are asking.
+    reachable =
+      res.status === 429 || (res.ok && ((await res.json()) as { status?: string }).status === "ok");
   } catch {
     reachable = false; // offline, timeout, or an HTML login page instead of JSON
   }

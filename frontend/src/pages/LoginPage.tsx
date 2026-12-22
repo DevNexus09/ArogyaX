@@ -6,7 +6,7 @@ import { ApiFailure } from "../api/client";
 import { authStore } from "../auth/session";
 import { useAuth } from "../auth/useAuth";
 import { Page } from "../components/Page";
-import { Alert, Button, Card, TextField } from "../components/ui";
+import { Alert, Button, Card, Dialog, TextField } from "../components/ui";
 import { db } from "../db";
 import { errorKeys } from "../lib/api-errors";
 import { useStore } from "../lib/store";
@@ -32,6 +32,7 @@ export function LoginPage() {
   const [password, setPassword] = useState("");
   const [errors, setErrors] = useState<{ form?: string; email?: string; password?: string }>({});
   const [busy, setBusy] = useState(false);
+  const [wouldDelete, setWouldDelete] = useState(0); // unsynced changes of the previous person
 
   if (user && !busy) return <Navigate to={from} replace />;
 
@@ -43,6 +44,15 @@ export function LoginPage() {
     };
     setErrors(problems);
     if (problems.email || problems.password) return;
+    if (lastUser && lastUser.email.toLowerCase() !== email.toLowerCase()) {
+      const unsynced = await db.outbox.count(); // includes failed changes and open conflicts
+      if (unsynced) return setWouldDelete(unsynced);
+    }
+    await send();
+  }
+
+  async function send() {
+    setWouldDelete(0);
     setBusy(true);
     try {
       releaseIdleLock(); // a fresh login is activity
@@ -93,6 +103,23 @@ export function LoginPage() {
           </div>
         </form>
       </Card>
+      <Dialog
+        open={wouldDelete > 0}
+        title={t("auth.otherAccountTitle")}
+        onClose={() => setWouldDelete(0)}
+        footer={
+          <>
+            <Button variant="secondary" onClick={() => setWouldDelete(0)}>
+              {t("common.cancel")}
+            </Button>
+            <Button variant="danger" onClick={() => void send()}>
+              {t("auth.otherAccountConfirm")}
+            </Button>
+          </>
+        }
+      >
+        <p>{t("auth.otherAccountText", { email: lastUser?.email, count: wouldDelete })}</p>
+      </Dialog>
     </Page>
   );
 }

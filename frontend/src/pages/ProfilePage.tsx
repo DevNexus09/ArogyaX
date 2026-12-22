@@ -6,6 +6,7 @@ import { Page } from "../components/Page";
 import { Button, Card, Dialog, Spinner, StatusChip } from "../components/ui";
 import { formatNumber } from "../lib/format";
 import { ageYears, bmi } from "../lib/health";
+import { useDraft } from "../security/draft";
 import { chipKind, useConflicts, useProfile } from "../sync/hooks";
 import { localWrite, resolveConflict, type Conflict } from "../sync/repository";
 import type { Row } from "../sync/tables";
@@ -86,6 +87,7 @@ export function ProfilePage() {
   const conflict = useConflicts()?.find((c) => c.table === "patient_profiles");
   // The row as it was when editing began; null = not editing.
   const [editing, setEditing] = useState<Row<"patient_profiles"> | null>(null);
+  useDraft("profile-editing", editing, setEditing);
 
   if (profile === undefined) return <Spinner label={t("common.loading")} />;
   if (profile === null) return <Navigate to="/onboarding" replace />;

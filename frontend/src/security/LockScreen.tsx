@@ -7,6 +7,7 @@ import logo from "../assets/logo.svg";
 import { Alert, Button, TextField } from "../components/ui";
 import { useOnlineStatus } from "../lib/network";
 import { useStore } from "../lib/store";
+import { asciiDigits } from "../lib/validation";
 import { hasPinStore, pinWaitMs, unlockWithPin } from "./crypto";
 import { markActive, releaseIdleLock } from "./idle";
 import { LogoutDialog } from "./LogoutDialog";
@@ -31,7 +32,7 @@ export function LockScreen() {
         markActive();
         const wait = await pinWaitMs();
         if (wait > 0) setError(t("lock.wait", { seconds: Math.ceil(wait / 1000) }));
-        else if (await unlockWithPin(secret)) releaseIdleLock();
+        else if (await unlockWithPin(asciiDigits(secret))) releaseIdleLock();
         else setError(t("lock.wrongPin"));
       } else {
         if (online) await reauthenticate(secret);

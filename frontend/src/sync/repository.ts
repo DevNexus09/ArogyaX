@@ -97,9 +97,11 @@ export async function localWrite<T extends SyncTable>(
   const changedElsewhere =
     seen && seen.version !== (before?.version ?? 0) && !(before && sameFields(table, before, seen));
 
-  await db.transaction("rw", writeTables(table), async () => {
+  const saved = await db.transaction("rw", writeTables(table), async () => {
     await assertKeyCurrent();
     const row = await store.get(id);
+    // Sync or another tab wrote the row while we were encrypting: `before` is out of date.
+    if (row?.version !== before?.version || row?.updated_at !== before?.updated_at) return false;
     const version = changedElsewhere ? seen.version : (row?.version ?? 0);
     const conflict = await db.conflicts.where("[table+row_id]").equals([table, id]).first();
     const status: SyncStatus = conflict ? "conflict" : "pending";
@@ -114,7 +116,9 @@ export async function localWrite<T extends SyncTable>(
     // While a conflict is open the edit only updates "my version"; resolving it queues the op.
     if (conflict) await db.conflicts.update(conflict.op_id, { local: conflictLocal });
     else await enqueue(newOp(table, id, "upsert", version, payload));
+    return true;
   });
+  if (!saved) return localWrite(table, { ...input, id }, { seen });
   notify();
   return id;
 }

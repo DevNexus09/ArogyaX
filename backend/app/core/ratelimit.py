@@ -42,7 +42,10 @@ async def default_rate_limit(request: HTTPConnection) -> None:
     so it would silently limit nothing. Same storage as the decorators, so limiter.reset() clears
     both. Takes an HTTPConnection so that it also covers WebSocket handshakes.
     """
-    if not limiter.limiter.hit(_DEFAULT_LIMIT, "default", user_or_ip(request)):
+    # Every open app polls /health without a token, and many can share one IP (carrier NAT): on the
+    # common counter those polls would lock everyone there out of logging in.
+    bucket = "health" if request.url.path == "/api/v1/health" else "default"
+    if not limiter.limiter.hit(_DEFAULT_LIMIT, bucket, user_or_ip(request)):
         raise HTTPException(429, _TOO_MANY, headers={"Retry-After": "60"})
 
 

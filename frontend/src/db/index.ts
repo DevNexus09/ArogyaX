@@ -20,6 +20,8 @@ export interface SessionRow {
   user: User;
   /** null once the server refused it: the data stays, but the user has to log in again. */
   refreshToken: Sealed | null;
+  /** Id of a refresh that was sent and not answered yet; the repeat must carry the same one. */
+  refreshId?: string;
   deviceLabel: string;
   lastOnlineAt: string;
 }

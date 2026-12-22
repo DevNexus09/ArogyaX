@@ -15,6 +15,7 @@ import {
   useToast,
 } from "../components/ui";
 import { NOTE_BODY_MAX, NOTE_TITLE_MAX, noteErrors, splitList } from "../lib/validation";
+import { useDraft } from "../security/draft";
 import { useRow } from "../sync/hooks";
 import { localDelete, localWrite } from "../sync/repository";
 import type { Row } from "../sync/tables";
@@ -23,13 +24,19 @@ function NoteForm({ note }: { note: Row<"personal_notes"> | null }) {
   const { t } = useTranslation();
   const { notify } = useToast();
   const navigate = useNavigate();
-  const [seen] = useState(note); // the note as it was when editing began
+  const [seen, setSeen] = useState(note); // the note as it was when editing began
   const [title, setTitle] = useState(note?.title ?? "");
   const [body, setBody] = useState(note?.body ?? "");
   const [tags, setTags] = useState(note?.tags.join(", ") ?? "");
   const [errors, setErrors] = useState<ReturnType<typeof noteErrors>>({});
   const [failed, setFailed] = useState(false);
   const [confirming, setConfirming] = useState(false);
+  useDraft(`note:${note?.id ?? "new"}`, { seen, title, body, tags }, (draft) => {
+    setSeen(draft.seen);
+    setTitle(draft.title);
+    setBody(draft.body);
+    setTags(draft.tags);
+  });
 
   async function run(action: () => Promise<unknown>, message: string) {
     setFailed(false);

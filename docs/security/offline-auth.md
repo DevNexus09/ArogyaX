@@ -32,7 +32,9 @@ cannot be recovered. Log out and in again; changes that had not synced are lost,
 
 ## Idle lock
 
-The screen locks after 10 minutes without activity, also when the app was closed in between.
+The screen locks after 10 minutes without activity, also when the app was closed in between. "Lock
+now" locks every open tab and survives a reload. A half-filled note or profile form is kept through
+the lock, encrypted and in memory only, so a reload drops it.
 
 | | Online | Offline |
 |---|---|---|
@@ -50,7 +52,11 @@ Anyone sharing a phone should set a PIN.
   not synced.
 - **Session ended by the server** (expired, revoked, password reset): the user must log in again, but
   the encrypted data stays so unsynced work is not lost. If a different account logs in, the previous
-  user's data is wiped before anything is shown.
+  user's data is wiped before anything is shown. If some of it had not synced, the login page asks
+  first.
+- **Answer to a token refresh lost** (weak network, page closed): the app repeats the refresh with
+  the same request id, and the server replaces the token nobody received. A replaced token sent
+  without that id still counts as stolen and ends the session.
 
 ## What this does not protect against
 

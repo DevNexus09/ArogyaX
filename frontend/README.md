@@ -13,13 +13,13 @@ make dev            # API, database and mail (repo root)
 pnpm install && pnpm dev   # http://localhost:5173, forwards /api to the API
 ```
 
-| Command | What it does |
-|---|---|
-| `pnpm test` | unit and page tests (Vitest, with a fake API and a fake IndexedDB) |
-| `pnpm lint && pnpm typecheck && pnpm i18n:check` | static checks |
-| `pnpm test:e2e` | browser tests of the production build; no API needed |
-| `pnpm test:e2e:api` | sign-up and sync against the real local API |
-| `pnpm icons` | regenerate the app icons from `public/logo.svg` |
+| Command                                          | What it does                                                       |
+| ------------------------------------------------ | ------------------------------------------------------------------ |
+| `pnpm test`                                      | unit and page tests (Vitest, with a fake API and a fake IndexedDB) |
+| `pnpm lint && pnpm typecheck && pnpm i18n:check` | static checks                                                      |
+| `pnpm test:e2e`                                  | browser tests of the production build; no API needed               |
+| `pnpm test:e2e:api`                              | sign-up and sync against the real local API                        |
+| `pnpm icons`                                     | regenerate the app icons from `public/logo.svg`                    |
 
 `PW_CHANNEL=chrome` runs the browser tests in an installed Chrome instead of Playwright's download.
 

@@ -496,6 +496,11 @@ export interface components {
             /** Device Label */
             device_label?: string | null;
         };
+        /** LogoutIn */
+        LogoutIn: {
+            /** Refresh Token */
+            refresh_token: string;
+        };
         /** OpResult */
         OpResult: {
             /**
@@ -629,6 +634,8 @@ export interface components {
         RefreshIn: {
             /** Refresh Token */
             refresh_token: string;
+            /** Request Id */
+            request_id?: string | null;
         };
         /** RegisterIn */
         RegisterIn: {
@@ -1142,7 +1149,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["RefreshIn"];
+                "application/json": components["schemas"]["LogoutIn"];
             };
         };
         responses: {
