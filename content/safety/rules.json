@@ -10,7 +10,8 @@
         "symptom": "SYM_UNCONSCIOUSNESS"
       },
       "template_id": "emergency_unconscious",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 2
     },
     {
       "id": "RF_SEIZURE",
@@ -21,7 +22,8 @@
         "symptom": "SYM_SEIZURE"
       },
       "template_id": "emergency_seizure",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 7
     },
     {
       "id": "RF_HEART_ATTACK",
@@ -170,7 +172,8 @@
         ]
       },
       "template_id": "emergency_breathing",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 4
     },
     {
       "id": "RF_BREATHLESSNESS",
@@ -199,13 +202,14 @@
         "symptom": "SYM_CHOKING"
       },
       "template_id": "emergency_choking",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 3
     },
     {
       "id": "RF_ANAPHYLAXIS",
       "version": 1,
       "severity": "emergency",
-      "description_en": "Swelling of face, lips or tongue; or hives or an insect sting with breathing trouble, wheezing or fainting (NHS 999)",
+      "description_en": "Swelling of face, lips or tongue; or hives or an insect sting with breathing trouble, wheezing, fainting, dizziness, vomiting or trouble swallowing (NHS 999)",
       "when": {
         "any": [
           {
@@ -233,6 +237,21 @@
                   },
                   {
                     "symptom": "SYM_FAINTING"
+                  },
+                  {
+                    "symptom": "SYM_DIZZINESS"
+                  },
+                  {
+                    "symptom": "SYM_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_PERSISTENT_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_DIFFICULTY_SWALLOWING"
+                  },
+                  {
+                    "symptom": "SYM_CANNOT_SWALLOW"
                   }
                 ]
               }
@@ -241,7 +260,8 @@
         ]
       },
       "template_id": "emergency_anaphylaxis",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 4
     },
     {
       "id": "RF_THROAT_DANGER",
@@ -475,11 +495,18 @@
       "id": "RF_DENGUE_WARNING",
       "version": 1,
       "severity": "urgent",
-      "description_en": "Fever with a dengue warning sign (WHO dengue)",
+      "description_en": "Fever now or in the last few days, with a dengue warning sign (WHO dengue)",
       "when": {
         "all": [
           {
-            "symptom": "SYM_FEVER"
+            "any": [
+              {
+                "symptom": "SYM_FEVER"
+              },
+              {
+                "symptom": "SYM_RECENT_FEVER"
+              }
+            ]
           },
           {
             "any": [
@@ -510,6 +537,13 @@
               },
               {
                 "symptom": "SYM_LETHARGY"
+              },
+              {
+                "symptom": "SYM_DIZZY_ON_STANDING"
+              },
+              {
+                "symptom": "SYM_WEAKNESS",
+                "severity_gte": "severe"
               }
             ]
           }
@@ -522,11 +556,18 @@
       "id": "RF_DENGUE_SHOCK",
       "version": 1,
       "severity": "emergency",
-      "description_en": "Fever with cold hands and feet, fainting or difficulty breathing (WHO severe dengue)",
+      "description_en": "Fever now or in the last few days, with cold hands and feet, fainting or difficulty breathing (WHO severe dengue)",
       "when": {
         "all": [
           {
-            "symptom": "SYM_FEVER"
+            "any": [
+              {
+                "symptom": "SYM_FEVER"
+              },
+              {
+                "symptom": "SYM_RECENT_FEVER"
+              }
+            ]
           },
           {
             "any": [
@@ -550,22 +591,36 @@
       "id": "RF_MENINGITIS",
       "version": 1,
       "severity": "emergency",
-      "description_en": "Stiff neck with fever, headache or light sensitivity (WHO; NHS 999)",
+      "description_en": "Stiff neck with fever, headache or light sensitivity, or fever with light hurting the eyes (WHO; NHS 999)",
       "when": {
-        "all": [
+        "any": [
           {
-            "symptom": "SYM_STIFF_NECK"
+            "all": [
+              {
+                "symptom": "SYM_STIFF_NECK"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_FEVER"
+                  },
+                  {
+                    "symptom": "SYM_HEADACHE"
+                  },
+                  {
+                    "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+                  },
+                  {
+                    "symptom": "SYM_LIGHT_SENSITIVITY"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "any": [
+            "all": [
               {
                 "symptom": "SYM_FEVER"
-              },
-              {
-                "symptom": "SYM_HEADACHE"
-              },
-              {
-                "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
               },
               {
                 "symptom": "SYM_LIGHT_SENSITIVITY"
@@ -758,13 +813,14 @@
         ]
       },
       "template_id": "emergency_pregnancy",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 5
     },
     {
       "id": "RF_PREGNANCY_DANGER",
       "version": 1,
       "severity": "emergency",
-      "description_en": "Pregnancy with a danger sign (WHO antenatal), or a missed period with severe belly pain or fainting: possible ectopic pregnancy (NHS)",
+      "description_en": "Pregnancy with a danger sign or fainting (WHO antenatal), or a missed period with severe belly pain or fainting: possible ectopic pregnancy (NHS)",
       "when": {
         "any": [
           {
@@ -812,6 +868,9 @@
                   },
                   {
                     "symptom": "SYM_JAUNDICE"
+                  },
+                  {
+                    "symptom": "SYM_FAINTING"
                   }
                 ]
               }
@@ -902,9 +961,16 @@
       "id": "RF_POISONING",
       "version": 1,
       "severity": "emergency",
-      "description_en": "Swallowed poison or a harmful substance (NHS 999)",
+      "description_en": "Swallowed poison or a harmful substance (NHS 999), or pesticide on the skin or breathed in",
       "when": {
-        "symptom": "SYM_POISON_SWALLOWED"
+        "any": [
+          {
+            "symptom": "SYM_POISON_SWALLOWED"
+          },
+          {
+            "symptom": "SYM_PESTICIDE_EXPOSURE"
+          }
+        ]
       },
       "template_id": "emergency_poisoning",
       "action": "call_999"
@@ -918,7 +984,8 @@
         "symptom": "SYM_HEAVY_BLEEDING"
       },
       "template_id": "emergency_heavy_bleeding",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 6
     },
     {
       "id": "RF_DEEP_WOUND",
@@ -1143,7 +1210,7 @@
       "id": "RF_EYE_EMERGENCY",
       "version": 1,
       "severity": "urgent",
-      "description_en": "Eye injury, chemical in the eye, eye pain with blurred vision, or red eye with changed vision, light hurting it or severe headache (NHS)",
+      "description_en": "Eye injury, chemical in the eye, very bad eye pain, eye pain with blurred vision, or red eye with changed vision, light hurting it or severe headache (NHS)",
       "when": {
         "any": [
           {
@@ -1179,6 +1246,10 @@
                 ]
               }
             ]
+          },
+          {
+            "symptom": "SYM_EYE_PAIN",
+            "severity_gte": "severe"
           }
         ]
       },
@@ -1566,7 +1637,7 @@
       "id": "RF_POSTPARTUM_DANGER",
       "version": 1,
       "severity": "emergency",
-      "description_en": "Danger sign in the 6 weeks after giving birth: heavy bleeding, infection or high blood pressure (WHO)",
+      "description_en": "Danger sign in the 6 weeks after giving birth: infection, high blood pressure, fainting or severe pain (WHO)",
       "when": {
         "all": [
           {
@@ -1574,12 +1645,6 @@
           },
           {
             "any": [
-              {
-                "symptom": "SYM_HEAVY_BLEEDING"
-              },
-              {
-                "symptom": "SYM_SOAKING_PADS"
-              },
               {
                 "symptom": "SYM_FEVER"
               },
@@ -1635,7 +1700,8 @@
         "symptom": "SYM_ELECTRIC_SHOCK"
       },
       "template_id": "emergency_electric_shock",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 1
     },
     {
       "id": "RF_DROWNING",
@@ -1646,7 +1712,8 @@
         "symptom": "SYM_NEAR_DROWNING"
       },
       "template_id": "emergency_drowning",
-      "action": "call_999"
+      "action": "call_999",
+      "first_aid_order": 1
     },
     {
       "id": "RF_JAUNDICE_DANGER",
@@ -1835,6 +1902,120 @@
       },
       "template_id": "emergency_see_doctor_today",
       "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_POSTPARTUM_BLEEDING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Heavy bleeding in the 6 weeks after giving birth (WHO)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_RECENT_BIRTH"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_HEAVY_BLEEDING"
+              },
+              {
+                "symptom": "SYM_SOAKING_PADS"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_birth_bleeding",
+      "action": "call_999",
+      "first_aid_order": 5
+    },
+    {
+      "id": "RF_LOW_SUGAR",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Takes diabetes medicine and is shaky, sweaty or dizzy: possible low blood sugar (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_ON_DIABETES_MEDICINE"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_SHAKINESS"
+              },
+              {
+                "symptom": "SYM_COLD_SWEAT"
+              },
+              {
+                "symptom": "SYM_DIZZINESS"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_low_sugar",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_HEADACHE_VISION",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Headache with blurred vision (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_HEADACHE"
+          },
+          {
+            "symptom": "SYM_VISUAL_BLURRING"
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_SEVERE_FLANK_PAIN",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Very strong pain in the side: possible kidney stone (NHS urgent)",
+      "when": {
+        "symptom": "SYM_FLANK_PAIN",
+        "severity_gte": "severe"
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_FEVER_RASH",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fever with a rash (NHS; dengue season advice)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "symptom": "SYM_RASH"
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_COUGHING_BLOOD_HEAVY",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Coughing up a lot of blood (NHS)",
+      "when": {
+        "symptom": "SYM_COUGHING_BLOOD",
+        "severity_gte": "severe"
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
     }
   ]
 }

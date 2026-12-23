@@ -396,6 +396,7 @@
       "outOfRange": "When an answer is out of range"
     },
     "field": {
+      "first_aid_order": "Shown first among emergencies (1 = first)",
       "code": "Code",
       "id": "ID",
       "version": "Version",

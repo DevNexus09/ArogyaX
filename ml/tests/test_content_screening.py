@@ -14,7 +14,7 @@ SCHEMA = json.loads((CONTENT / "schemas/symptom.schema.json").read_text("utf-8")
 UCI_FEATURES = set(SCHEMA["properties"]["uci_feature"]["enum"]) - {None}
 
 CATALOGUE = {
-    "conversation": """greet ask_more clarify_unclear clarify_low_confidence
+    "conversation": """greet ask_who ask_patient_age ask_more clarify_unclear clarify_low_confidence
         confirm_symptoms_summary out_of_scope smalltalk thanks goodbye
         route_book_doctor route_nutrition route_cost""",
     "screening": """offer_screening consent_screening answer_not_understood

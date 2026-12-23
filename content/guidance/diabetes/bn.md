@@ -4,7 +4,7 @@ title_bn: ডায়াবেটিস
 title_en: Diabetes
 topic_group: chronic_disease
 symptom_codes: [SYM_POLYDIPSIA, SYM_POLYURIA, SYM_FATIGUE, SYM_WEAKNESS, SYM_SUDDEN_WEIGHT_LOSS, SYM_VISUAL_BLURRING, SYM_DELAYED_HEALING, SYM_FOOT_ULCER, SYM_NUMBNESS, SYM_GENITAL_THRUSH, SYM_BOILS]
-red_flag_rule_ids: [RF_DIABETES_DANGER, RF_HEART_ATTACK, RF_STROKE, RF_UNCONSCIOUS, RF_CHILD_DIABETES, RF_FOOT_ULCER]
+red_flag_rule_ids: [RF_DIABETES_DANGER, RF_HEART_ATTACK, RF_STROKE, RF_UNCONSCIOUS, RF_CHILD_DIABETES, RF_FOOT_ULCER, RF_LOW_SUGAR]
 sources:
   - name: "WHO: Diabetes"
     url: "https://www.who.int/news-room/fact-sheets/detail/diabetes"

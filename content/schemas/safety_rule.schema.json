@@ -11,7 +11,12 @@
     "description_en": {"type": "string", "pattern": "\\S"},
     "when": {"$ref": "#/$defs/condition"},
     "template_id": {"type": "string"},
-    "action": {"enum": ["call_999", "go_to_hospital_now", "see_doctor_24h", "see_doctor_soon"]}
+    "action": {"enum": ["call_999", "go_to_hospital_now", "see_doctor_24h", "see_doctor_soon"]},
+    "first_aid_order": {
+      "description": "Among rules of the same severity, lower numbers are shown first. Rules without it come last",
+      "type": "integer",
+      "minimum": 1
+    }
   },
   "$defs": {
     "conditions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/condition"}},

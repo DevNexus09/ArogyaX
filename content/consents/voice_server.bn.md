@@ -2,7 +2,7 @@
 kind: voice_server
 version: 1
 locale: bn
-authoring_status: draft
+authoring_status: ready
 ---
 **অনলাইনে কণ্ঠস্বর থেকে লেখা**
 

@@ -68,7 +68,7 @@ Call 999 or go to the nearest hospital now if there is:
 - a stiff neck with a severe headache, or light hurts the eyes
 - a fit (seizure)
 - sudden confusion or change in behaviour
-- weakness, or loss of movement in part of the body <!-- src: NHS: Tuberculosis (TB) -->
+- weakness or loss of movement in part of the body <!-- src: NHS: Tuberculosis (TB) -->
 
 The last four can mean TB has reached the brain. <!-- src: NHS: Tuberculosis (TB) -->
 

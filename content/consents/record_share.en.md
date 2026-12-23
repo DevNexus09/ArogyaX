@@ -2,7 +2,7 @@
 kind: record_share
 version: 1
 locale: en
-authoring_status: draft
+authoring_status: ready
 ---
 **Share records with your doctor**
 

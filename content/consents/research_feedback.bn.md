@@ -2,7 +2,7 @@
 kind: research_feedback
 version: 1
 locale: bn
-authoring_status: draft
+authoring_status: ready
 ---
 **ArogyaX উন্নত করতে সাহায্য করুন**
 

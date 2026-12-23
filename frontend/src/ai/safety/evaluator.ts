@@ -35,6 +35,8 @@ export interface SafetyRule {
   when: Condition;
   template_id: string;
   action: SafetyAction;
+  /** Among rules of the same severity, lower is shown first; rules without it come last. */
+  first_aid_order?: number;
 }
 
 export interface SymptomState {
@@ -92,18 +94,21 @@ function holds(condition: Condition, state: SafetyState): boolean {
   throw new Error(`unknown condition: ${JSON.stringify(condition)}`);
 }
 
-/** Rules that fire, most severe first, then by rule id. */
+/** Rules that fire: most severe first, then by first_aid_order (rules without it last), then id. */
 export function evaluate(rules: SafetyRule[], state: SafetyState): Triggered[] {
   return rules
     .filter((rule) => holds(rule.when, state))
+    .sort(
+      (a, b) =>
+        SEVERITY_ORDER[a.severity] - SEVERITY_ORDER[b.severity] ||
+        (a.first_aid_order ?? Number.MAX_SAFE_INTEGER) -
+          (b.first_aid_order ?? Number.MAX_SAFE_INTEGER) ||
+        (a.id < b.id ? -1 : 1),
+    )
     .map(({ id, severity, action, template_id }) => ({
       rule_id: id,
       severity,
       action,
       template_id,
-    }))
-    .sort(
-      (a, b) =>
-        SEVERITY_ORDER[a.severity] - SEVERITY_ORDER[b.severity] || (a.rule_id < b.rule_id ? -1 : 1),
-    );
+    }));
 }

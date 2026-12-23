@@ -13,6 +13,28 @@
       "max_chars": 100
     },
     {
+      "id": "ask_who",
+      "purpose": "Ask who has the problem, so the right age is used",
+      "slots": [],
+      "text": {
+        "bn": "সমস্যাটি কার: আপনার, নাকি অন্য কারও?",
+        "en": "Who has this problem: you, or someone else?",
+        "banglish": "Shomossa ti kar: apnar, naki onno karo?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "ask_patient_age",
+      "purpose": "Ask the age when the patient is not the user",
+      "slots": [],
+      "text": {
+        "bn": "রোগীর বয়স কত? ছোট শিশু হলে কত দিন বা কত মাস, তা লিখুন।",
+        "en": "How old is the patient? For a baby, write the days or months.",
+        "banglish": "Rogir boyosh koto? Choto shishu hole koto din ba koto mash, ta likhun."
+      },
+      "max_chars": 120
+    },
+    {
       "id": "ask_more",
       "purpose": "Ask for more symptoms",
       "slots": [],

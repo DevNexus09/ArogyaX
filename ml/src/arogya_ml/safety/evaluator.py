@@ -5,6 +5,7 @@ content/fixtures/safety/cases.jsonl. Anything unknown (symptom not mentioned, no
 duration, age or sex) never satisfies a condition that asks for it.
 """
 
+import math
 from typing import Any, NotRequired, TypedDict
 
 SEVERITY_ORDER = {"emergency": 0, "urgent": 1, "see_doctor_soon": 2}
@@ -68,7 +69,8 @@ def _holds(condition: dict[str, Any], state: SafetyState) -> bool:
 
 
 def evaluate(rules: list[dict[str, Any]], state: SafetyState) -> list[Triggered]:
-    """Rules that fire, most severe first, then by rule id."""
+    """Rules that fire: by severity, then first_aid_order (rules without it last), then id."""
+    order = {rule["id"]: rule.get("first_aid_order", math.inf) for rule in rules}
     triggered = [
         Triggered(
             rule_id=rule["id"],
@@ -79,4 +81,6 @@ def evaluate(rules: list[dict[str, Any]], state: SafetyState) -> list[Triggered]
         for rule in rules
         if _holds(rule["when"], state)
     ]
-    return sorted(triggered, key=lambda t: (SEVERITY_ORDER[t["severity"]], t["rule_id"]))
+    return sorted(
+        triggered, key=lambda t: (SEVERITY_ORDER[t["severity"]], order[t["rule_id"]], t["rule_id"])
+    )

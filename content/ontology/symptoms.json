@@ -40,6 +40,36 @@
       ]
     },
     {
+      "code": "SYM_RECENT_FEVER",
+      "label_en": "Fever in the last few days, now gone",
+      "label_bn": "কয়েক দিন আগে জ্বর ছিল, এখন নেই",
+      "en_variants": [
+        "had a fever",
+        "fever has gone",
+        "fever went down"
+      ],
+      "bn_variants": [
+        "জ্বর ছিল",
+        "জ্বর কমে গেছে",
+        "জ্বর সেরে গেছে",
+        "জ্বর ছেড়ে গেছে"
+      ],
+      "banglish_variants": [
+        "jor chilo",
+        "jor kome geche",
+        "jor shere geche",
+        "jor chere geche",
+        "jor nai ekhon",
+        "jor komse"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "fever"
+      ]
+    },
+    {
       "code": "SYM_CHILLS",
       "label_en": "Chills and shivering",
       "label_bn": "কাঁপুনি দিয়ে শীত লাগা",
@@ -123,6 +153,32 @@
       "uci_feature": null,
       "topics": [
         "heart-attack"
+      ]
+    },
+    {
+      "code": "SYM_SHAKINESS",
+      "label_en": "Shaky or trembling",
+      "label_bn": "হাত-পা কাঁপা",
+      "en_variants": [
+        "shaky",
+        "hands are trembling",
+        "body is trembling"
+      ],
+      "bn_variants": [
+        "হাত কাঁপে",
+        "শরীর কাঁপছে",
+        "হাত পা কাঁপতেছে"
+      ],
+      "banglish_variants": [
+        "hat kape",
+        "shorir kapche",
+        "hat pa kapteche",
+        "gaa kaptese"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diabetes"
       ]
     },
     {
@@ -576,6 +632,32 @@
       ],
       "body_system": "endocrine",
       "uci_feature": "polyphagia",
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_ON_DIABETES_MEDICINE",
+      "label_en": "Takes diabetes medicine or insulin",
+      "label_bn": "ডায়াবেটিসের ওষুধ বা ইনসুলিন নেন",
+      "en_variants": [
+        "i take insulin",
+        "taking diabetes medicine",
+        "on sugar medicine"
+      ],
+      "bn_variants": [
+        "ইনসুলিন নিই",
+        "ডায়াবেটিসের ওষুধ খাই",
+        "সুগারের ওষুধ খাই"
+      ],
+      "banglish_variants": [
+        "insulin nei",
+        "diabetes er oshudh khai",
+        "sugar er oshudh khai",
+        "insulin nitesi"
+      ],
+      "body_system": "endocrine",
+      "uci_feature": null,
       "topics": [
         "diabetes"
       ]
@@ -2235,6 +2317,32 @@
       ]
     },
     {
+      "code": "SYM_DIZZY_ON_STANDING",
+      "label_en": "Dizzy on standing up",
+      "label_bn": "দাঁড়ালে মাথা ঘোরা",
+      "en_variants": [
+        "dizzy when i stand up",
+        "light headed on standing"
+      ],
+      "bn_variants": [
+        "উঠে দাঁড়ালে মাথা ঘোরে",
+        "দাঁড়ালে মাথা চক্কর দেয়",
+        "বসা থেকে উঠলে মাথা ঘোরে"
+      ],
+      "banglish_variants": [
+        "darale matha ghore",
+        "uthe darale matha ghure",
+        "bosha theke uthle matha ghore",
+        "daraile matha ghuray"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
       "code": "SYM_SPINNING_SENSATION",
       "label_en": "Room seems to spin",
       "label_bn": "চারপাশ ঘুরছে মনে হওয়া",
@@ -2495,18 +2603,21 @@
     },
     {
       "code": "SYM_ONE_SIDED_WEAKNESS",
-      "label_en": "Sudden weakness on one side of the body",
-      "label_bn": "শরীরের এক পাশ হঠাৎ অবশ হওয়া",
+      "label_en": "Sudden weakness or numbness on one side of the body",
+      "label_bn": "শরীরের এক পাশ হঠাৎ দুর্বল বা অবশ হওয়া",
       "en_variants": [
         "one arm is weak",
         "cannot lift one arm",
-        "one side paralysed"
+        "one side paralysed",
+        "one arm suddenly numb",
+        "one side suddenly numb"
       ],
       "bn_variants": [
         "এক পাশ অবশ",
         "এক হাত তুলতে পারছে না",
         "প্যারালাইসিস",
-        "এক সাইড পইড়া গেছে"
+        "এক সাইড পইড়া গেছে",
+        "এক হাত হঠাৎ অবশ"
       ],
       "banglish_variants": [
         "ek pash obosh",
@@ -2515,7 +2626,8 @@
         "ek pash paralised",
         "shorirer ek dik obosh",
         "peralaisis",
-        "ek pash porse"
+        "ek pash porse",
+        "ek hat hothat obosh"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -4878,6 +4990,30 @@
         "onek oshudh kheye feleche",
         "harpic kheyeche",
         "kerosin kheyeche"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_PESTICIDE_EXPOSURE",
+      "label_en": "Pesticide on the skin or breathed in",
+      "label_bn": "কীটনাশক গায়ে লাগা বা শ্বাসে ঢোকা",
+      "en_variants": [
+        "pesticide on my skin",
+        "breathed in pesticide",
+        "sick after spraying pesticide"
+      ],
+      "bn_variants": [
+        "গায়ে কীটনাশক লেগেছে",
+        "কীটনাশক ছিটানোর পর খারাপ লাগছে",
+        "বিষ ছিটানোর পর অসুস্থ"
+      ],
+      "banglish_variants": [
+        "gaye kitnashok legeche",
+        "kitnashok spray korar por kharap lagche",
+        "khete bish deyar por oshustho",
+        "gaye bish porse"
       ],
       "body_system": "general",
       "uci_feature": null,

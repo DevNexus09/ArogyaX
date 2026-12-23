@@ -105,20 +105,20 @@
       "purpose": "Choking",
       "slots": [],
       "text": {
-        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। কাশতে পারলে জোরে কাশতে বলুন। না পারলে সামনে ঝুঁকিয়ে পিঠের মাঝখানে ৫ বার জোরে চাপড় দিন। শিশু ১ বছরের কম হলে হাতের ওপর উপুড় করে চাপড় দিন।",
-        "en": "Call 999 now or go to the nearest hospital. If they can cough, tell them to keep coughing. If not, bend them forward and give 5 firm blows between the shoulder blades. Lay a baby face down along your arm for the blows.",
-        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Kashte parle jore kashte bolun. Na parle shamne jhukiye pither majhkhane 5 bar jore chapor din. 1 bochorer kom shishu hole hater upor upur kore chapor din."
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। কাশতে পারলে জোরে কাশতে বলুন। না পারলে সামনে ঝুঁকিয়ে পিঠের মাঝখানে ৫ বার জোরে চাপড় দিন। তাতেও না বের হলে পেছনে দাঁড়িয়ে নাভির ওপরে দুই হাতে ভেতরে ও ওপরের দিকে ৫ বার জোরে চাপ দিন। গর্ভবতী বা ১ বছরের কম শিশুকে এভাবে চাপ দেবেন না। ১ বছরের কম শিশুকে হাতের ওপর উপুড় করে ৫ বার চাপড় দিন, তারপর চিত করে বুকের মাঝখানে ৫ বার চাপ দিন। সাড়া না দিলে সিপিআর শুরু করুন।",
+        "en": "Call 999 now or go to the nearest hospital. If they can cough, tell them to keep coughing. If not, bend them forward and give 5 firm blows between the shoulder blades. If still stuck, stand behind them and pull sharply in and up above the belly button, up to 5 times. Never do this to a baby under 1 or in pregnancy. Baby under 1: lay face down along your arm for the 5 blows, then turn over and push 5 times on the centre of the chest. If they stop responding, start CPR.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Kashte parle jore kashte bolun. Na parle shamne jhukiye pither majhkhane 5 bar jore chapor din. Tateo na ber hole pichone dariye navir opore dui hate bhitore o oporer dike 5 bar jore chap din. Gorbhoboti ba 1 bochorer kom shishuke ebhabe chap deben na. 1 bochorer kom shishuke hater upor upur kore 5 bar chapor din, tarpor chit kore buker majhkhane 5 bar chap din. Shara na dile CPR shuru korun."
       },
-      "max_chars": 260
+      "max_chars": 520
     },
     {
       "id": "emergency_anaphylaxis",
       "purpose": "Possible severe allergic reaction",
       "slots": [],
       "text": {
-        "bn": "মুখ, ঠোঁট বা জিহ্বা ফুলে গেলে শ্বাস বন্ধ হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান।",
-        "en": "Swelling of the face, lips or tongue can block breathing. Call 999 now or go to the nearest hospital.",
-        "banglish": "Mukh, thot ba jihba fule gele shash bondho hote pare. Ekhoni 999 e call korun ba kacher hospital e jan."
+        "bn": "এটি মারাত্মক অ্যালার্জি হতে পারে। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। শুয়ে থাকুন, দাঁড়াবেন না বা হাঁটবেন না। শ্বাসকষ্ট হলে বসে থাকুন। অ্যাড্রেনালিন ইনজেক্টর থাকলে এখনই ব্যবহার করুন।",
+        "en": "This may be a severe allergic reaction. Call 999 now or go to the nearest hospital. Lie down; do not stand or walk. If breathing is hard, sit up. If you have an adrenaline injector, use it now.",
+        "banglish": "Eti marattok allergy hote pare. Ekhoni 999 e call korun ba kacher hospital e jan. Shuye thakun, daraben na ba hatben na. Shashkoshto hole boshe thakun. Adrenaline injector thakle ekhoni byabohar korun."
       },
       "max_chars": 260
     },
@@ -237,9 +237,9 @@
       "purpose": "Swallowed poison",
       "slots": [],
       "text": {
-        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। বমি করানোর চেষ্টা করবেন না। বোতল বা প্যাকেট সাথে নিন।",
-        "en": "Call 999 now or go to the nearest hospital. Do not try to make them vomit. Take the bottle or packet with you.",
-        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Bomi koranor cheshta korben na. Botol ba packet shathe nin."
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। বমি করানোর চেষ্টা করবেন না। বিষ গায়ে লাগলে সেই কাপড় খুলে সাবান ও অনেক পানি দিয়ে গা ধুয়ে দিন। বোতল বা প্যাকেট সাথে নিন।",
+        "en": "Call 999 now or go to the nearest hospital. Do not try to make them vomit. If poison got on the skin, take off those clothes and wash the skin with soap and lots of water. Take the bottle or packet with you.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Bomi koranor cheshta korben na. Bish gaye lagle shei kapor khule shaban o onek pani diye ga dhuye din. Botol ba packet shathe nin."
       },
       "max_chars": 260
     },
@@ -248,9 +248,9 @@
       "purpose": "Heavy bleeding",
       "slots": [],
       "text": {
-        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। পরিষ্কার কাপড় দিয়ে জোরে চেপে ধরে রাখুন, ছাড়বেন না।",
-        "en": "Call 999 now or go to the nearest hospital. Press hard on the wound with a clean cloth and keep pressing.",
-        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Porishkar kapor diye jore chepe dhore rakhun, charben na."
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। ক্ষত থেকে রক্ত পড়লে পরিষ্কার কাপড় দিয়ে জোরে চেপে ধরে রাখুন, ছাড়বেন না। অন্য কারণে বেশি রক্ত গেলে শুয়ে থাকুন, একা থাকবেন না।",
+        "en": "Call 999 now or go to the nearest hospital. If the blood is from a wound, press hard on it with a clean cloth and keep pressing. For other heavy bleeding, lie down and do not stay alone.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Khoto theke rokto porle porishkar kapor diye jore chepe dhore rakhun, charben na. Onno karone beshi rokto gele shuye thakun, eka thakben na."
       },
       "max_chars": 260
     },
@@ -418,6 +418,28 @@
         "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin, valo mone holeo. Shash na chole mukhe mukh diye shash din ar buke chap din. Veja kapor khule gorom rakhun. Mathay tule ghuraben na, pete chap diben na."
       },
       "max_chars": 260
+    },
+    {
+      "id": "emergency_birth_bleeding",
+      "purpose": "Heavy bleeding in the weeks after giving birth",
+      "slots": [],
+      "text": {
+        "bn": "সন্তান জন্মের পর বেশি রক্ত যাওয়া জরুরি অবস্থা। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। শুয়ে থাকুন, একা থাকবেন না। বাচ্চা কবে হয়েছে তা জানান।",
+        "en": "Heavy bleeding after giving birth is an emergency. Call 999 now or go to the nearest hospital. Lie down and do not stay alone. Tell them when the baby was born.",
+        "banglish": "Baccha howar por beshi rokto jawa joruri obostha. Ekhoni 999 e call korun ba kacher hospital e jan. Shuye thakun, eka thakben na. Baccha kobe hoyeche ta janan."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_low_sugar",
+      "purpose": "Possible low blood sugar in a person on diabetes medicine",
+      "slots": [],
+      "text": {
+        "bn": "রক্তে সুগার কমে গিয়ে থাকতে পারে। পুরো জ্ঞান থাকলে এখনই মিষ্টি পানীয় বা মিষ্টি কিছু খান। ১০ থেকে ১৫ মিনিটে ভালো না লাগলে আবার খান। তাতেও ভালো না হলে, বা নিস্তেজ লাগলে বা এলোমেলো কথা বললে ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান। পুরো জ্ঞান না থাকলে মুখে কিছু দেবেন না। ২৪ ঘণ্টার মধ্যে ডাক্তার দেখান।",
+        "en": "Your sugar may be too low. If fully awake, take a sugary drink or something sweet now. If no better after 10 to 15 minutes, take it again. If still no better, or drowsy or confused, call 999 or go to the nearest hospital. If not fully awake, give nothing by mouth. See a doctor within 24 hours.",
+        "banglish": "Rokte sugar kome giye thakte pare. Puro gyan thakle ekhoni mishti paniyo ba mishti kichu khan. 10 theke 15 minute e bhalo na lagle abar khan. Tateo bhalo na hole, ba nistej lagle ba elomelo kotha bolle 999 e call korun ba kacher hospital e jan. Puro gyan na thakle mukhe kichu deben na. 24 ghontar moddhe daktar dekhan."
+      },
+      "max_chars": 380
     }
   ]
 }

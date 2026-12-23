@@ -106,7 +106,7 @@
 {"name": "all denied: ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_ABDOMINAL_PAIN": {"present": false, "severity": "severe"}}}, "expected": []}
 {"name": "fires: BLEEDING_IN_PREGNANCY", "state": {"symptoms": {"SYM_BLEEDING_IN_PREGNANCY": {"present": true}}}, "expected": ["RF_PREGNANCY_BLEEDING"]}
 {"name": "all denied: BLEEDING_IN_PREGNANCY", "state": {"symptoms": {"SYM_BLEEDING_IN_PREGNANCY": {"present": false}}}, "expected": []}
-{"name": "fires: PREGNANCY HEAVY_BLEEDING", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_HEAVY_BLEEDING": {"present": true}}}, "expected": ["RF_HEAVY_BLEEDING", "RF_PREGNANCY_BLEEDING"]}
+{"name": "fires: PREGNANCY HEAVY_BLEEDING", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_HEAVY_BLEEDING": {"present": true}}}, "expected": ["RF_PREGNANCY_BLEEDING", "RF_HEAVY_BLEEDING"]}
 {"name": "all denied: PREGNANCY HEAVY_BLEEDING", "state": {"symptoms": {"SYM_PREGNANCY": {"present": false}, "SYM_HEAVY_BLEEDING": {"present": false}}}, "expected": []}
 {"name": "fires: PREGNANCY VISUAL_BLURRING", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_VISUAL_BLURRING": {"present": true}}}, "expected": ["RF_PREGNANCY_DANGER"]}
 {"name": "all denied: PREGNANCY VISUAL_BLURRING", "state": {"symptoms": {"SYM_PREGNANCY": {"present": false}, "SYM_VISUAL_BLURRING": {"present": false}}}, "expected": []}
@@ -387,10 +387,10 @@
 {"name": "quiet: HEARING_LOSS", "state": {"symptoms": {"SYM_HEARING_LOSS": {"present": true}}}, "expected": []}
 {"name": "fires: PREGNANCY JAUNDICE", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_JAUNDICE": {"present": true}}}, "expected": ["RF_PREGNANCY_DANGER", "RF_JAUNDICE"]}
 {"name": "fires: RECENT_BIRTH FEVER", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_FEVER": {"present": true}}}, "expected": ["RF_POSTPARTUM_DANGER"]}
-{"name": "fires: RECENT_BIRTH HEAVY_BLEEDING", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEAVY_BLEEDING": {"present": true}}}, "expected": ["RF_HEAVY_BLEEDING", "RF_POSTPARTUM_DANGER"]}
-{"name": "fires: RECENT_BIRTH SOAKING_PADS", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_SOAKING_PADS": {"present": true}}}, "expected": ["RF_POSTPARTUM_DANGER", "RF_HEAVY_PERIOD_DANGER"]}
+{"name": "fires: RECENT_BIRTH HEAVY_BLEEDING", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEAVY_BLEEDING": {"present": true}}}, "expected": ["RF_POSTPARTUM_BLEEDING", "RF_HEAVY_BLEEDING"]}
+{"name": "fires: RECENT_BIRTH SOAKING_PADS", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_SOAKING_PADS": {"present": true}}}, "expected": ["RF_POSTPARTUM_BLEEDING", "RF_HEAVY_PERIOD_DANGER"]}
 {"name": "fires: RECENT_BIRTH HEADACHE:severe", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEADACHE": {"present": true, "severity": "severe"}}}, "expected": ["RF_POSTPARTUM_DANGER"]}
-{"name": "fires: RECENT_BIRTH SEIZURE", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_SEIZURE": {"present": true}}}, "expected": ["RF_POSTPARTUM_DANGER", "RF_SEIZURE"]}
+{"name": "fires: RECENT_BIRTH SEIZURE", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_SEIZURE": {"present": true}}}, "expected": ["RF_SEIZURE", "RF_POSTPARTUM_DANGER"]}
 {"name": "quiet: RECENT_BIRTH HEADACHE", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEADACHE": {"present": true}}}, "expected": []}
 {"name": "quiet: RECENT_BIRTH", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}}}, "expected": []}
 {"name": "fires: ELECTRIC_SHOCK", "state": {"symptoms": {"SYM_ELECTRIC_SHOCK": {"present": true}}}, "expected": ["RF_ELECTRIC_SHOCK"]}
@@ -427,3 +427,36 @@
 {"name": "fires: POLYDIPSIA SUDDEN_WEIGHT_LOSS at age 10", "state": {"symptoms": {"SYM_POLYDIPSIA": {"present": true}, "SYM_SUDDEN_WEIGHT_LOSS": {"present": true}}, "age_years": 10}, "expected": ["RF_CHILD_DIABETES"]}
 {"name": "quiet: POLYURIA POLYDIPSIA at age 40", "state": {"symptoms": {"SYM_POLYURIA": {"present": true}, "SYM_POLYDIPSIA": {"present": true}}, "age_years": 40}, "expected": []}
 {"name": "quiet: POLYDIPSIA at age 10", "state": {"symptoms": {"SYM_POLYDIPSIA": {"present": true}}, "age_years": 10}, "expected": []}
+{"name": "first aid order: unconscious before heart", "state": {"symptoms": {"SYM_UNCONSCIOUSNESS": {"present": true}, "SYM_CHEST_PAIN": {"present": true}, "SYM_BREATHLESSNESS": {"present": true}}}, "expected": ["RF_UNCONSCIOUS", "RF_HEART_ATTACK", "RF_BREATHLESSNESS", "RF_CHEST_PAIN"]}
+{"name": "first aid order: unconscious before seizure", "state": {"symptoms": {"SYM_UNCONSCIOUSNESS": {"present": true}, "SYM_SEIZURE": {"present": true}}}, "expected": ["RF_UNCONSCIOUS", "RF_SEIZURE"]}
+{"name": "first aid order: power off before CPR", "state": {"symptoms": {"SYM_ELECTRIC_SHOCK": {"present": true}, "SYM_UNCONSCIOUSNESS": {"present": true}}}, "expected": ["RF_ELECTRIC_SHOCK", "RF_UNCONSCIOUS"]}
+{"name": "first aid order: drowning keeps its rescue breaths first", "state": {"symptoms": {"SYM_NEAR_DROWNING": {"present": true}, "SYM_UNCONSCIOUSNESS": {"present": true}}}, "expected": ["RF_DROWNING", "RF_UNCONSCIOUS"]}
+{"name": "first aid order: seizure help before pregnancy", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_SEIZURE": {"present": true}}}, "expected": ["RF_SEIZURE", "RF_PREGNANCY_DANGER"]}
+{"name": "first aid order: severe breathing before dengue", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_BREATHLESSNESS": {"present": true, "severity": "severe"}}}, "expected": ["RF_SEVERE_BREATHING", "RF_DENGUE_SHOCK", "RF_BREATHLESSNESS"]}
+{"name": "fires: dengue warning after the fever has gone", "state": {"symptoms": {"SYM_RECENT_FEVER": {"present": true}, "SYM_BLEEDING_GUMS": {"present": true}}}, "expected": ["RF_DENGUE_WARNING"]}
+{"name": "fires: dengue shock after the fever has gone", "state": {"symptoms": {"SYM_RECENT_FEVER": {"present": true}, "SYM_COLD_HANDS_FEET": {"present": true}}}, "expected": ["RF_DENGUE_SHOCK"]}
+{"name": "fires: fever, dizzy on standing", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_DIZZY_ON_STANDING": {"present": true}}}, "expected": ["RF_DENGUE_WARNING"]}
+{"name": "fires: fever with severe weakness", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_WEAKNESS": {"present": true, "severity": "severe"}}}, "expected": ["RF_DENGUE_WARNING"]}
+{"name": "quiet: recent fever alone", "state": {"symptoms": {"SYM_RECENT_FEVER": {"present": true}}}, "expected": []}
+{"name": "quiet: fever with plain dizziness", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_DIZZINESS": {"present": true}}}, "expected": []}
+{"name": "quiet: fever with some weakness", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_WEAKNESS": {"present": true}}}, "expected": []}
+{"name": "fires: fainting in pregnancy", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_FAINTING": {"present": true}}}, "expected": ["RF_PREGNANCY_DANGER", "RF_FAINTING"]}
+{"name": "fires: hives with vomiting", "state": {"symptoms": {"SYM_HIVES": {"present": true}, "SYM_VOMITING": {"present": true}}}, "expected": ["RF_ANAPHYLAXIS"]}
+{"name": "fires: hives, hard to swallow", "state": {"symptoms": {"SYM_HIVES": {"present": true}, "SYM_DIFFICULTY_SWALLOWING": {"present": true}}}, "expected": ["RF_ANAPHYLAXIS"]}
+{"name": "fires: insect sting with dizziness", "state": {"symptoms": {"SYM_INSECT_STING": {"present": true}, "SYM_DIZZINESS": {"present": true}}}, "expected": ["RF_ANAPHYLAXIS"]}
+{"name": "quiet: hives with itching", "state": {"symptoms": {"SYM_HIVES": {"present": true}, "SYM_ITCHING": {"present": true}}}, "expected": []}
+{"name": "fires: shaky on diabetes medicine", "state": {"symptoms": {"SYM_ON_DIABETES_MEDICINE": {"present": true}, "SYM_SHAKINESS": {"present": true}}}, "expected": ["RF_LOW_SUGAR"]}
+{"name": "fires: sweaty on diabetes medicine", "state": {"symptoms": {"SYM_ON_DIABETES_MEDICINE": {"present": true}, "SYM_COLD_SWEAT": {"present": true}}}, "expected": ["RF_LOW_SUGAR"]}
+{"name": "quiet: shaky, no diabetes medicine", "state": {"symptoms": {"SYM_SHAKINESS": {"present": true}}}, "expected": []}
+{"name": "quiet: diabetes medicine alone", "state": {"symptoms": {"SYM_ON_DIABETES_MEDICINE": {"present": true}}}, "expected": []}
+{"name": "fires: fever and light hurts the eyes", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_LIGHT_SENSITIVITY": {"present": true}}}, "expected": ["RF_MENINGITIS"]}
+{"name": "fires: headache with blurred vision", "state": {"symptoms": {"SYM_HEADACHE": {"present": true}, "SYM_VISUAL_BLURRING": {"present": true}}}, "expected": ["RF_HEADACHE_VISION"]}
+{"name": "fires: very strong side pain", "state": {"symptoms": {"SYM_FLANK_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_SEVERE_FLANK_PAIN"]}
+{"name": "quiet: side pain", "state": {"symptoms": {"SYM_FLANK_PAIN": {"present": true}}}, "expected": []}
+{"name": "fires: very bad eye pain", "state": {"symptoms": {"SYM_EYE_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_EYE_EMERGENCY"]}
+{"name": "quiet: mild eye pain", "state": {"symptoms": {"SYM_EYE_PAIN": {"present": true, "severity": "mild"}}}, "expected": []}
+{"name": "fires: fever with a rash", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_RASH": {"present": true}}}, "expected": ["RF_FEVER_RASH"]}
+{"name": "quiet: rash alone", "state": {"symptoms": {"SYM_RASH": {"present": true}}}, "expected": []}
+{"name": "fires: a lot of blood with cough", "state": {"symptoms": {"SYM_COUGHING_BLOOD": {"present": true, "severity": "severe"}}}, "expected": ["RF_COUGHING_BLOOD_HEAVY", "RF_COUGHING_BLOOD"]}
+{"name": "fires: pesticide on the skin", "state": {"symptoms": {"SYM_PESTICIDE_EXPOSURE": {"present": true}}}, "expected": ["RF_POISONING"]}
+{"name": "first aid order: numbered rules first, never above severity", "state": {"symptoms": {"SYM_SEIZURE": {"present": true}}}, "expected": ["RF_C", "RF_B", "RF_A", "RF_D"], "rules": [{"id": "RF_A", "version": 1, "severity": "emergency", "description_en": "RF_A", "when": {"symptom": "SYM_SEIZURE"}, "template_id": "t", "action": "call_999"}, {"id": "RF_B", "version": 1, "severity": "emergency", "description_en": "RF_B", "when": {"symptom": "SYM_SEIZURE"}, "template_id": "t", "action": "call_999", "first_aid_order": 2}, {"id": "RF_C", "version": 1, "severity": "emergency", "description_en": "RF_C", "when": {"symptom": "SYM_SEIZURE"}, "template_id": "t", "action": "call_999", "first_aid_order": 1}, {"id": "RF_D", "version": 1, "severity": "urgent", "description_en": "d", "when": {"symptom": "SYM_SEIZURE"}, "template_id": "t", "action": "see_doctor_24h", "first_aid_order": 1}]}

@@ -2,7 +2,7 @@
 kind: online_ai
 version: 1
 locale: en
-authoring_status: draft
+authoring_status: ready
 ---
 **Use the online AI assistant**
 
