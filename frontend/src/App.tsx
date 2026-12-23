@@ -17,6 +17,9 @@ import { ProfilePage } from "./pages/ProfilePage";
 import { RecordsPage } from "./pages/RecordsPage";
 import { RegisterPage } from "./pages/RegisterPage";
 import { ResetPasswordPage } from "./pages/ResetPasswordPage";
+import { ReviewItemPage } from "./pages/review/ReviewItemPage";
+import { ReviewProgressPage } from "./pages/review/ReviewProgressPage";
+import { ReviewQueuePage } from "./pages/review/ReviewQueuePage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { VerifyEmailPage } from "./pages/VerifyEmailPage";
 
@@ -45,6 +48,9 @@ export default function App() {
           <Route path="more/sync" element={<DiagnosticsPage />} />
           <Route element={<RequireRole roles={["admin", "reviewer"]} />}>
             <Route path="admin" element={<AdminPage />} />
+            <Route path="admin/review" element={<ReviewQueuePage />} />
+            <Route path="admin/review/progress" element={<ReviewProgressPage />} />
+            <Route path="admin/review/items/:id" element={<ReviewItemPage />} />
           </Route>
         </Route>
         <Route path="*" element={<NotFoundPage />} />
