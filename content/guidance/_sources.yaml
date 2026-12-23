@@ -333,6 +333,12 @@ ear-problems:
   - name: "NHS: Earache"
     url: "https://www.nhs.uk/symptoms/earache/"
     accessed: 2026-12-23
+  - name: "NHS: Hearing loss"
+    url: "https://www.nhs.uk/conditions/hearing-loss/"
+    accessed: 2026-12-23
+  - name: "NHS: Mastoiditis"
+    url: "https://www.nhs.uk/conditions/mastoiditis/"
+    accessed: 2026-12-23
 sore-throat:
   - name: "NHS: Sore throat"
     url: "https://www.nhs.uk/symptoms/sore-throat/"
@@ -353,6 +359,12 @@ dental-problems:
   - name: "NHS: Toothache"
     url: "https://www.nhs.uk/symptoms/toothache/"
     accessed: 2026-12-23
+  - name: "NHS: Dental abscess"
+    url: "https://www.nhs.uk/conditions/dental-abscess/"
+    accessed: 2026-12-23
+  - name: "NHS: Symptoms of mouth cancer"
+    url: "https://www.nhs.uk/conditions/mouth-cancer/symptoms/"
+    accessed: 2026-12-23
 back-pain:
   - name: "WHO: Low back pain"
     url: "https://www.who.int/news-room/fact-sheets/detail/low-back-pain"
@@ -370,6 +382,15 @@ joint-pain:
   - name: "NHS: Joint pain"
     url: "https://www.nhs.uk/symptoms/joint-pain/"
     accessed: 2026-12-23
+  - name: "NHS: Septic arthritis"
+    url: "https://www.nhs.uk/conditions/septic-arthritis/"
+    accessed: 2026-12-23
+  - name: "NHS: Gout"
+    url: "https://www.nhs.uk/conditions/gout/"
+    accessed: 2026-12-23
+  - name: "WHO: Dengue"
+    url: "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    accessed: 2026-12-23
 menstrual-problems:
   - name: "NHS: Heavy periods"
     url: "https://www.nhs.uk/conditions/heavy-periods/"
@@ -379,6 +400,15 @@ menstrual-problems:
     accessed: 2026-12-23
   - name: "NHS: Period pain"
     url: "https://www.nhs.uk/symptoms/period-pain/"
+    accessed: 2026-12-23
+  - name: "NHS: Postmenopausal bleeding"
+    url: "https://www.nhs.uk/symptoms/post-menopausal-bleeding/"
+    accessed: 2026-12-23
+  - name: "NHS: Symptoms of an ectopic pregnancy"
+    url: "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Vaginal or uterine bleeding"
+    url: "https://medlineplus.gov/ency/article/007496.htm"
     accessed: 2026-12-23
 anxiety-depression:
   - name: "WHO: Anxiety disorders"

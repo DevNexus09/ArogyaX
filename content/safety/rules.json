@@ -735,7 +735,14 @@
                 "symptom": "SYM_PREGNANCY"
               },
               {
-                "symptom": "SYM_HEAVY_BLEEDING"
+                "any": [
+                  {
+                    "symptom": "SYM_HEAVY_BLEEDING"
+                  },
+                  {
+                    "symptom": "SYM_SOAKING_PADS"
+                  }
+                ]
               }
             ]
           }
@@ -1358,6 +1365,141 @@
       },
       "template_id": "emergency_hospital_now",
       "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_SPINE_EMERGENCY",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Possible pressure on the spinal nerves: numbness around the genitals or anus, both legs weak, or back pain with weakness or loss of bladder or bowel control (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_SADDLE_NUMBNESS"
+          },
+          {
+            "symptom": "SYM_BOTH_LEGS_WEAK"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_BACK_PAIN"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_LOSS_OF_BLADDER_BOWEL_CONTROL"
+                  },
+                  {
+                    "symptom": "SYM_PARTIAL_PARESIS"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_DENTAL_DANGER",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Toothache with a mouth that will not open: possible spreading dental abscess (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_TOOTHACHE"
+          },
+          {
+            "symptom": "SYM_JAW_STIFFNESS"
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_HEAVY_PERIOD_DANGER",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Soaking a pad every hour, or a heavy period with fainting, dizziness or severe weakness (MedlinePlus)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_SOAKING_PADS"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_HEAVY_PERIOD"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_FAINTING"
+                  },
+                  {
+                    "symptom": "SYM_DIZZINESS"
+                  },
+                  {
+                    "symptom": "SYM_WEAKNESS",
+                    "severity_gte": "severe"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_JOINT_INFECTION",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Joint pain or swelling with fever: possible joint infection or dengue (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_JOINT_PAIN"
+              },
+              {
+                "symptom": "SYM_JOINT_SWELLING"
+              },
+              {
+                "symptom": "SYM_KNEE_PAIN"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_EAR_DANGER",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fluid or pus from the ear, or sudden hearing loss (NHS)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_EAR_DISCHARGE"
+          },
+          {
+            "symptom": "SYM_SUDDEN_HEARING_LOSS"
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
     }
   ]
 }

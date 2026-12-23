@@ -132,7 +132,7 @@
 {"name": "all denied: HEAD_INJURY VOMITING", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": false}, "SYM_VOMITING": {"present": false}}}, "expected": []}
 {"name": "fires: HEAD_INJURY HEADACHE:severe", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": true}, "SYM_HEADACHE": {"present": true, "severity": "severe"}}}, "expected": ["RF_HEAD_INJURY", "RF_HEAD_INJURY_ANY"]}
 {"name": "all denied: HEAD_INJURY HEADACHE:severe", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": false}, "SYM_HEADACHE": {"present": false, "severity": "severe"}}}, "expected": []}
-{"name": "fires: HEAD_INJURY EAR_DISCHARGE", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": true}, "SYM_EAR_DISCHARGE": {"present": true}}}, "expected": ["RF_HEAD_INJURY", "RF_HEAD_INJURY_ANY"]}
+{"name": "fires: HEAD_INJURY EAR_DISCHARGE", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": true}, "SYM_EAR_DISCHARGE": {"present": true}}}, "expected": ["RF_HEAD_INJURY", "RF_EAR_DANGER", "RF_HEAD_INJURY_ANY"]}
 {"name": "all denied: HEAD_INJURY EAR_DISCHARGE", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": false}, "SYM_EAR_DISCHARGE": {"present": false}}}, "expected": []}
 {"name": "fires: HEAD_INJURY", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": true}}}, "expected": ["RF_HEAD_INJURY_ANY"]}
 {"name": "all denied: HEAD_INJURY", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": false}}}, "expected": []}
@@ -359,3 +359,29 @@
 {"name": "ordinary constipation with bloating fires nothing", "state": {"symptoms": {"SYM_CONSTIPATION": {"present": true}, "SYM_BLOATING": {"present": true}}}, "expected": []}
 {"name": "NO_STOOL_OR_GAS alone fires nothing", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": true}}}, "expected": []}
 {"name": "all denied: NO_STOOL_OR_GAS+ABDOMINAL_SWELLING", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": false}, "SYM_ABDOMINAL_SWELLING": {"present": false}}}, "expected": []}
+{"name": "fires: SADDLE_NUMBNESS", "state": {"symptoms": {"SYM_SADDLE_NUMBNESS": {"present": true}}}, "expected": ["RF_SPINE_EMERGENCY"]}
+{"name": "fires: BOTH_LEGS_WEAK", "state": {"symptoms": {"SYM_BOTH_LEGS_WEAK": {"present": true}}}, "expected": ["RF_SPINE_EMERGENCY"]}
+{"name": "fires: BACK_PAIN LOSS_OF_BLADDER_BOWEL_CONTROL", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}, "SYM_LOSS_OF_BLADDER_BOWEL_CONTROL": {"present": true}}}, "expected": ["RF_SPINE_EMERGENCY"]}
+{"name": "fires: BACK_PAIN PARTIAL_PARESIS", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}, "SYM_PARTIAL_PARESIS": {"present": true}}}, "expected": ["RF_SPINE_EMERGENCY"]}
+{"name": "fires: BACK_PAIN URINARY_RETENTION", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}, "SYM_URINARY_RETENTION": {"present": true}}}, "expected": ["RF_ACUTE_UROLOGY"]}
+{"name": "quiet: BACK_PAIN", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}}}, "expected": []}
+{"name": "quiet: BACK_PAIN LEG_PAIN NUMBNESS", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}, "SYM_LEG_PAIN": {"present": true}, "SYM_NUMBNESS": {"present": true}}}, "expected": []}
+{"name": "quiet: LOSS_OF_BLADDER_BOWEL_CONTROL", "state": {"symptoms": {"SYM_LOSS_OF_BLADDER_BOWEL_CONTROL": {"present": true}}}, "expected": []}
+{"name": "fires: TOOTHACHE JAW_STIFFNESS", "state": {"symptoms": {"SYM_TOOTHACHE": {"present": true}, "SYM_JAW_STIFFNESS": {"present": true}}}, "expected": ["RF_DENTAL_DANGER", "RF_JAW_STIFFNESS"]}
+{"name": "quiet: TOOTHACHE", "state": {"symptoms": {"SYM_TOOTHACHE": {"present": true}}}, "expected": []}
+{"name": "fires: SOAKING_PADS", "state": {"symptoms": {"SYM_SOAKING_PADS": {"present": true}}}, "expected": ["RF_HEAVY_PERIOD_DANGER"]}
+{"name": "fires: HEAVY_PERIOD DIZZINESS", "state": {"symptoms": {"SYM_HEAVY_PERIOD": {"present": true}, "SYM_DIZZINESS": {"present": true}}}, "expected": ["RF_HEAVY_PERIOD_DANGER"]}
+{"name": "fires: HEAVY_PERIOD FAINTING", "state": {"symptoms": {"SYM_HEAVY_PERIOD": {"present": true}, "SYM_FAINTING": {"present": true}}}, "expected": ["RF_FAINTING", "RF_HEAVY_PERIOD_DANGER"]}
+{"name": "quiet: HEAVY_PERIOD", "state": {"symptoms": {"SYM_HEAVY_PERIOD": {"present": true}}}, "expected": []}
+{"name": "quiet: HEAVY_PERIOD WEAKNESS", "state": {"symptoms": {"SYM_HEAVY_PERIOD": {"present": true}, "SYM_WEAKNESS": {"present": true}}}, "expected": []}
+{"name": "fires: HEAVY_PERIOD WEAKNESS:severe", "state": {"symptoms": {"SYM_HEAVY_PERIOD": {"present": true}, "SYM_WEAKNESS": {"present": true, "severity": "severe"}}}, "expected": ["RF_HEAVY_PERIOD_DANGER"]}
+{"name": "fires: PREGNANCY SOAKING_PADS", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_SOAKING_PADS": {"present": true}}}, "expected": ["RF_PREGNANCY_BLEEDING", "RF_HEAVY_PERIOD_DANGER"]}
+{"name": "fires: FEVER JOINT_SWELLING", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_JOINT_SWELLING": {"present": true}}}, "expected": ["RF_JOINT_INFECTION"]}
+{"name": "fires: FEVER JOINT_PAIN", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_JOINT_PAIN": {"present": true}}}, "expected": ["RF_JOINT_INFECTION"]}
+{"name": "fires: FEVER KNEE_PAIN", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_KNEE_PAIN": {"present": true}}}, "expected": ["RF_JOINT_INFECTION"]}
+{"name": "quiet: JOINT_PAIN JOINT_SWELLING", "state": {"symptoms": {"SYM_JOINT_PAIN": {"present": true}, "SYM_JOINT_SWELLING": {"present": true}}}, "expected": []}
+{"name": "quiet: FEVER BODY_ACHE", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_BODY_ACHE": {"present": true}}}, "expected": []}
+{"name": "fires: EAR_DISCHARGE", "state": {"symptoms": {"SYM_EAR_DISCHARGE": {"present": true}}}, "expected": ["RF_EAR_DANGER"]}
+{"name": "fires: SUDDEN_HEARING_LOSS", "state": {"symptoms": {"SYM_SUDDEN_HEARING_LOSS": {"present": true}}}, "expected": ["RF_EAR_DANGER"]}
+{"name": "quiet: EAR_PAIN", "state": {"symptoms": {"SYM_EAR_PAIN": {"present": true}}}, "expected": []}
+{"name": "quiet: HEARING_LOSS", "state": {"symptoms": {"SYM_HEARING_LOSS": {"present": true}}}, "expected": []}

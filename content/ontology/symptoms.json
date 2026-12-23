@@ -2026,6 +2026,33 @@
       ]
     },
     {
+      "code": "SYM_LOSS_OF_BLADDER_BOWEL_CONTROL",
+      "label_en": "Passing urine or stool without control",
+      "label_bn": "অজান্তে প্রস্রাব বা পায়খানা হয়ে যাওয়া",
+      "en_variants": [
+        "wet myself without knowing",
+        "cannot control my stool",
+        "lost control of my bladder"
+      ],
+      "bn_variants": [
+        "অজান্তে প্রস্রাব হয়ে যায়",
+        "কাপড়ে পায়খানা হয়ে যায়",
+        "পায়খানা ধরে রাখতে পারি না"
+      ],
+      "banglish_variants": [
+        "ojante prosrab hoye jay",
+        "kapore paykhana hoye jay",
+        "paykhana dhore rakhte pari na",
+        "kapore prosrab hoye jay",
+        "ter pai na prosrab hoye jay"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
       "code": "SYM_DARK_URINE",
       "label_en": "Dark yellow urine",
       "label_bn": "গাঢ় হলুদ প্রস্রাব",
@@ -2524,6 +2551,32 @@
       ]
     },
     {
+      "code": "SYM_BOTH_LEGS_WEAK",
+      "label_en": "Weakness in both legs",
+      "label_bn": "দুই পায়েই দুর্বলতা",
+      "en_variants": [
+        "both legs are weak",
+        "both legs are numb",
+        "cannot move my legs"
+      ],
+      "bn_variants": [
+        "দুই পায়ে জোর পাই না",
+        "দুই পা অবশ",
+        "দুই পা নাড়াতে পারি না"
+      ],
+      "banglish_variants": [
+        "dui paye jor pai na",
+        "dui pa obosh",
+        "dui pa narate pari na",
+        "duita pa e obosh hoye geche"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
       "code": "SYM_NUMBNESS",
       "label_en": "Numbness or tingling",
       "label_bn": "ঝিনঝিন বা অবশ ভাব",
@@ -2552,6 +2605,32 @@
       "topics": [
         "diabetes",
         "stroke"
+      ]
+    },
+    {
+      "code": "SYM_SADDLE_NUMBNESS",
+      "label_en": "Numbness around the genitals or anus",
+      "label_bn": "যৌনাঙ্গ বা পায়খানার রাস্তার চারপাশ অবশ",
+      "en_variants": [
+        "numb between the legs",
+        "numb genitals",
+        "numb around the anus"
+      ],
+      "bn_variants": [
+        "দুই পায়ের মাঝখানে অবশ",
+        "পায়খানার রাস্তা অবশ লাগে",
+        "প্রস্রাবের জায়গা অবশ লাগে"
+      ],
+      "banglish_variants": [
+        "dui payer majhkhane obosh",
+        "paykhanar rasta obosh lage",
+        "prosraber jayga obosh lage",
+        "goponango obosh lage"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
       ]
     },
     {
@@ -2955,6 +3034,30 @@
       "topics": [
         "menstrual-problems",
         "anaemia"
+      ]
+    },
+    {
+      "code": "SYM_SOAKING_PADS",
+      "label_en": "Soaking a pad every hour",
+      "label_bn": "প্রতি ঘণ্টায় প্যাড ভিজে যাওয়া",
+      "en_variants": [
+        "soaking a pad every hour",
+        "changing pads every hour"
+      ],
+      "bn_variants": [
+        "ঘণ্টায় ঘণ্টায় প্যাড বদলাতে হয়",
+        "এক ঘণ্টায় প্যাড ভিজে যায়"
+      ],
+      "banglish_variants": [
+        "ghontay ghontay pad bodlate hoy",
+        "ek ghontay pad vije jay",
+        "proti ghontay pad change korte hoy",
+        "ghontay ekta pad lage"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems"
       ]
     },
     {
@@ -4223,6 +4326,31 @@
         "kan bondho lage",
         "kane kom suni",
         "kane tala legeche"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_SUDDEN_HEARING_LOSS",
+      "label_en": "Sudden hearing loss",
+      "label_bn": "হঠাৎ কানে না শোনা",
+      "en_variants": [
+        "suddenly cannot hear",
+        "sudden deafness",
+        "hearing went suddenly"
+      ],
+      "bn_variants": [
+        "হঠাৎ কানে শুনি না",
+        "হঠাৎ কান বন্ধ হয়ে গেছে"
+      ],
+      "banglish_variants": [
+        "hothat kane shuni na",
+        "hothat kan bondho hoye geche",
+        "hotat kane shunte parchi na",
+        "ghum theke uthe kane shuni na"
       ],
       "body_system": "ent",
       "uci_feature": null,

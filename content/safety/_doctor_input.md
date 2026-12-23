@@ -41,3 +41,5 @@ Claude reviewed its own draft at the owner's request. Every item still needs a r
 **Fever for 3 days** is now "urgent", to match its "see a doctor within 24 hours" action.
 
 **Left as they were, on purpose:** chest pain alone, any breathlessness, and fever with cold hands and feet still send the patient to hospital. They will cause some unnecessary visits. Loosening them is the doctor's decision.
+
+**Added with the last guidance topics, 2026-12-23:** `RF_SPINE_EMERGENCY`, `RF_DENTAL_DANGER`, `RF_HEAVY_PERIOD_DANGER`, `RF_JOINT_INFECTION` and `RF_EAR_DANGER`. `RF_PREGNANCY_BLEEDING` now also covers soaking a pad every hour. See questions 28 to 31 in `content/guidance/_doctor_input.md`.

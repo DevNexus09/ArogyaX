@@ -33,6 +33,11 @@ Below, each question has a **proposed answer from Claude (AI, not a doctor)**, a
 25. **Ringworm: no steroid or mixed steroid cream unless a doctor says so (CDC).** *Proposed: yes.* The CDC page refused our tool, so this was read from a search result. Please check it.
 26. **Helpline: Kaan Pete Roi 09612-119911, 3 PM to 3 AM.** The number is on their contact page; the hours were not. *Please call to confirm before release.*
 27. **Are these rules right?** `RF_THROAT_DANGER` (cannot swallow at all, or sore throat with a mouth that will not open) is an emergency. `RF_BOWEL_BLOCKAGE` (no stool or gas, with a swollen belly or vomiting) and a red eye with changed sight, light hurting it or a severe headache mean "hospital now". `RF_NEWBORN_EYE` (red or sticky eyes under 1 month) means "see a doctor today". People may say "gilte pari na" when it only hurts to swallow, so expect some false alarms. *Proposed: yes. Added at the owner's request.*
+28. **Is `RF_SPINE_EMERGENCY` right?** Hospital now for numbness around the genitals or anus, both legs weak, or back pain with weakness or loss of urine or stool control. "Cannot hold urine" (prosrab dhore rakhte pari na) stays a urine-infection sign, so with back pain it raises no alert. *Proposed: yes (NHS). Please say if back pain with that phrase should also go to hospital.*
+29. **Is `RF_DENTAL_DANGER` right?** Toothache with a mouth that will not open means hospital now (NHS). *Proposed: yes.*
+30. **Is `RF_HEAVY_PERIOD_DANGER` right?** Soaking a pad every hour, or a heavy period with fainting, dizziness or severe weakness, means hospital now. In pregnancy, soaking pads is an emergency. MedlinePlus only says contact a doctor. *Proposed: yes. A patient at home cannot measure blood loss.*
+31. **Are `RF_JOINT_INFECTION` and `RF_EAR_DANGER` right?** Joint pain or swelling with fever, pus from the ear, or sudden hearing loss mean "see a doctor today". *Proposed: yes (NHS). Many viral fevers bring joint pain, and many people have had a running ear for months, so expect some extra visits.*
+32. **Common home habits not named, because our sources do not mention them:** hot oil in the ear, and hormone pills taken without advice to stop or bring on a period. *Proposed: name both as "do not do this" if the doctor agrees.*
 
 ## Doctor's answers
 
@@ -89,3 +94,13 @@ Headache and migraine, allergy and itching, stress, anxiety and low mood, consti
 - **Fixed, piles:** very bad pain is now "hospital now" (NHS).
 - **Added, eyes:** a yearly eye check in diabetes (DGHS desk guide).
 - **Checked, low mood:** the helpline and 999 come first in the danger signs, and chest pain is never put down to worry.
+
+## AI review of batch 5, 2026-12-23 (NOT a doctor, NOT an approval)
+
+Ear problems, tooth and gum problems, back and neck pain, joint and muscle pain, period problems. All 37 topics now have a draft. Every line names a source or a safety rule.
+
+- **Sources added:** NHS pages on hearing loss, mastoiditis, dental abscess, mouth cancer, septic arthritis, gout, postmenopausal bleeding and ectopic pregnancy; MedlinePlus on vaginal bleeding; WHO on dengue.
+- **Fixed, periods:** breathlessness was listed as an ordinary sign of heavy periods and also as a danger sign. It is now only a danger sign.
+- **Added, periods:** lower belly pain when pregnancy is possible means same-day care.
+- **Added, joint pain:** no ibuprofen or aspirin with fever unless a doctor says so, because of dengue.
+- **Added, teeth:** jaw pain with chest pain may be a heart attack; bleeding gums with fever may be dengue.
