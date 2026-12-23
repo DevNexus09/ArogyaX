@@ -27,6 +27,13 @@ Below, each question has a **proposed answer from Claude (AI, not a doctor)**, a
 20. **Very strong kidney stone pain: go to hospital now?** NHS says urgent, not emergency. *Proposed: keep it, to match our rule for severe belly pain.*
 21. **Are the four new rules right?** `RF_TETANUS` (stiff jaw with a wound or another tetanus sign), `RF_DEEP_WOUND` and `RF_SERIOUS_BURN` (electric, chemical, large or face burn) are emergencies. `RF_JAW_STIFFNESS` (stiff jaw alone) means "see a doctor today", because it is often a tooth problem, but WHO says a tetanus wound may be forgotten. *Proposed: yes. Added at the owner's request.*
 
+22. **Painkillers for headache on no more than 2 days a week (NHS, for migraine).** *Proposed: keep it. It is a limit on how often, not a dose.*
+23. **Blood in the stool: see a doctor the same day, even if it looks like piles.** NHS allows longer. *Proposed: keep it, to match `RF_BLOOD_IN_STOOL`.*
+24. **No stool or gas with a swollen belly or repeated vomiting: hospital now?** MedlinePlus says contact a doctor. *Proposed: yes, it may be a blocked bowel.*
+25. **Ringworm: no steroid or mixed steroid cream unless a doctor says so (CDC).** *Proposed: yes.* The CDC page refused our tool, so this was read from a search result. Please check it.
+26. **Helpline: Kaan Pete Roi 09612-119911, 3 PM to 3 AM.** The number is on their contact page; the hours were not. *Please call to confirm before release.*
+27. **Are these rules right?** `RF_THROAT_DANGER` (cannot swallow at all, or sore throat with a mouth that will not open) is an emergency. `RF_BOWEL_BLOCKAGE` (no stool or gas, with a swollen belly or vomiting) and a red eye with changed sight, light hurting it or a severe headache mean "hospital now". `RF_NEWBORN_EYE` (red or sticky eyes under 1 month) means "see a doctor today". People may say "gilte pari na" when it only hurts to swallow, so expect some false alarms. *Proposed: yes. Added at the owner's request.*
+
 ## Doctor's answers
 
 <!-- Write the answers here, with the date. -->
@@ -73,3 +80,12 @@ Seizures, burns, wounds and bleeding, heat illness, anaemia, urinary infection, 
 - **Fixed, heat illness:** fainting in the heat was "same day" in one section and an emergency in another. It is now an emergency.
 - **Added, heat stroke:** do not give fever medicine.
 - **Checked, gastritis:** the text says a heart attack can feel like gastric pain (NHS).
+
+## AI review of batch 4, 2026-12-23 (NOT a doctor, NOT an approval)
+
+Headache and migraine, allergy and itching, stress, anxiety and low mood, constipation and piles, ringworm, scabies, eye problems, sore throat. Every line names a source or a safety rule.
+
+- **Fixed, headache:** blurred or double vision is now an emergency (NHS). A migraine over 3 days, flashing lights over 1 hour, or migraine in pregnancy is "same day".
+- **Fixed, piles:** very bad pain is now "hospital now" (NHS).
+- **Added, eyes:** a yearly eye check in diabetes (DGHS desk guide).
+- **Checked, low mood:** the helpline and 999 come first in the danger signs, and chest pain is never put down to worry.

@@ -220,6 +220,18 @@ constipation-piles:
   - name: "NHS: Piles (haemorrhoids)"
     url: "https://www.nhs.uk/conditions/piles-haemorrhoids/"
     accessed: 2026-12-23
+  - name: "NHS: Bleeding from the bottom"
+    url: "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+    accessed: 2026-12-23
+  - name: "NIDDK (US National Institutes of Health): Constipation symptoms and causes"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes"
+    accessed: 2026-12-23
+  - name: "MedlinePlus: Intestinal obstruction"
+    url: "https://medlineplus.gov/ency/article/000260.htm"
+    accessed: 2026-12-23
+  - name: "NHS: Constipation in children"
+    url: "https://www.nhs.uk/baby/health/constipation-in-children/"
+    accessed: 2026-12-23
 jaundice:
   - name: "WHO: Hepatitis A"
     url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
@@ -272,6 +284,9 @@ skin-fungal-infection:
   - name: "NHS: Ringworm"
     url: "https://www.nhs.uk/conditions/ringworm/"
     accessed: 2026-12-23
+  - name: "CDC: Treatment of ringworm"
+    url: "https://www.cdc.gov/ringworm/treatment/index.html"
+    accessed: 2026-12-23
 scabies:
   - name: "WHO: Scabies"
     url: "https://www.who.int/news-room/fact-sheets/detail/scabies"
@@ -289,6 +304,9 @@ allergy-itching:
   - name: "NHS: Itchy skin"
     url: "https://www.nhs.uk/symptoms/itchy-skin/"
     accessed: 2026-12-23
+  - name: "NHS: Hives"
+    url: "https://www.nhs.uk/conditions/hives/"
+    accessed: 2026-12-23
 eye-problems:
   - name: "WHO: Blindness and vision impairment"
     url: "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment"
@@ -298,6 +316,12 @@ eye-problems:
     accessed: 2026-12-23
   - name: "NHS: Eye injuries"
     url: "https://www.nhs.uk/conditions/eye-injuries/"
+    accessed: 2026-12-23
+  - name: "NHS: Red eye"
+    url: "https://www.nhs.uk/symptoms/red-eye/"
+    accessed: 2026-12-23
+  - name: "DGHS: NCD case management desk guide for doctors (2015)"
+    url: "https://extranet.who.int/ncdccs/Data/BGD_D1_BGD_NCD%20Desk%20Guide_2015.pdf"
     accessed: 2026-12-23
 ear-problems:
   - name: "WHO: Deafness and hearing loss"
@@ -315,6 +339,9 @@ sore-throat:
     accessed: 2026-12-23
   - name: "NHS: Tonsillitis"
     url: "https://www.nhs.uk/conditions/tonsillitis/"
+    accessed: 2026-12-23
+  - name: "NHS: Antibiotics"
+    url: "https://www.nhs.uk/medicines/antibiotics/"
     accessed: 2026-12-23
 dental-problems:
   - name: "WHO: Oral health"
@@ -362,6 +389,9 @@ anxiety-depression:
     accessed: 2026-12-23
   - name: "NHS: Insomnia"
     url: "https://www.nhs.uk/conditions/insomnia/"
+    accessed: 2026-12-23
+  - name: "NHS: Panic disorder"
+    url: "https://www.nhs.uk/mental-health/conditions/panic-disorder/"
     accessed: 2026-12-23
 burns:
   - name: "WHO: Burns"

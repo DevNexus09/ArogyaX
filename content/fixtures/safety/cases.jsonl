@@ -335,3 +335,27 @@
 {"name": "fires: JAW_STIFFNESS+SERIOUS_BURN", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_SERIOUS_BURN": {"present": true}}}, "expected": ["RF_SERIOUS_BURN", "RF_TETANUS", "RF_JAW_STIFFNESS"]}
 {"name": "fires: JAW_STIFFNESS+ANIMAL_BITE", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_ANIMAL_BITE": {"present": true}}}, "expected": ["RF_TETANUS", "RF_ANIMAL_BITE", "RF_JAW_STIFFNESS"]}
 {"name": "fires: JAW_STIFFNESS+DIFFICULTY_SWALLOWING", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_DIFFICULTY_SWALLOWING": {"present": true}}}, "expected": ["RF_TETANUS", "RF_JAW_STIFFNESS"]}
+{"name": "fires: CANNOT_SWALLOW", "state": {"symptoms": {"SYM_CANNOT_SWALLOW": {"present": true}}}, "expected": ["RF_THROAT_DANGER"]}
+{"name": "all denied: CANNOT_SWALLOW", "state": {"symptoms": {"SYM_CANNOT_SWALLOW": {"present": false}}}, "expected": []}
+{"name": "fires: SORE_THROAT+JAW_STIFFNESS", "state": {"symptoms": {"SYM_SORE_THROAT": {"present": true}, "SYM_JAW_STIFFNESS": {"present": true}}}, "expected": ["RF_THROAT_DANGER", "RF_JAW_STIFFNESS"]}
+{"name": "fires: JAW_STIFFNESS+CANNOT_SWALLOW", "state": {"symptoms": {"SYM_JAW_STIFFNESS": {"present": true}, "SYM_CANNOT_SWALLOW": {"present": true}}}, "expected": ["RF_TETANUS", "RF_THROAT_DANGER", "RF_JAW_STIFFNESS"]}
+{"name": "ordinary sore throat with painful swallowing", "state": {"symptoms": {"SYM_SORE_THROAT": {"present": true}, "SYM_DIFFICULTY_SWALLOWING": {"present": true}}}, "expected": []}
+{"name": "fires: RED_EYE+VISUAL_BLURRING", "state": {"symptoms": {"SYM_RED_EYE": {"present": true}, "SYM_VISUAL_BLURRING": {"present": true}}}, "expected": ["RF_EYE_EMERGENCY"]}
+{"name": "fires: RED_EYE+LIGHT_SENSITIVITY", "state": {"symptoms": {"SYM_RED_EYE": {"present": true}, "SYM_LIGHT_SENSITIVITY": {"present": true}}}, "expected": ["RF_EYE_EMERGENCY"]}
+{"name": "fires: RED_EYE+HEADACHE:severe", "state": {"symptoms": {"SYM_RED_EYE": {"present": true}, "SYM_HEADACHE": {"present": true, "severity": "severe"}}}, "expected": ["RF_EYE_EMERGENCY"]}
+{"name": "boundary: RED_EYE+HEADACHE:moderate", "state": {"symptoms": {"SYM_RED_EYE": {"present": true}, "SYM_HEADACHE": {"present": true, "severity": "moderate"}}}, "expected": []}
+{"name": "all denied: RED_EYE+VISUAL_BLURRING", "state": {"symptoms": {"SYM_RED_EYE": {"present": false}, "SYM_VISUAL_BLURRING": {"present": false}}}, "expected": []}
+{"name": "ordinary conjunctivitis fires nothing", "state": {"symptoms": {"SYM_RED_EYE": {"present": true}, "SYM_EYE_DISCHARGE": {"present": true}, "SYM_WATERY_EYES": {"present": true}}, "age_years": 30}, "expected": []}
+{"name": "fires: RED_EYE newborn", "state": {"symptoms": {"SYM_RED_EYE": {"present": true}}, "age_years": 0.02}, "expected": ["RF_NEWBORN_EYE"]}
+{"name": "fires: EYE_DISCHARGE newborn", "state": {"symptoms": {"SYM_EYE_DISCHARGE": {"present": true}}, "age_years": 0.02}, "expected": ["RF_NEWBORN_EYE"]}
+{"name": "age boundary: EYE_DISCHARGE at 0.0829", "state": {"symptoms": {"SYM_EYE_DISCHARGE": {"present": true}}, "age_years": 0.0829}, "expected": ["RF_NEWBORN_EYE"]}
+{"name": "age boundary: EYE_DISCHARGE at 0.083", "state": {"symptoms": {"SYM_EYE_DISCHARGE": {"present": true}}, "age_years": 0.083}, "expected": []}
+{"name": "all denied: EYE_DISCHARGE newborn", "state": {"symptoms": {"SYM_EYE_DISCHARGE": {"present": false}, "SYM_RED_EYE": {"present": false}}, "age_years": 0.02}, "expected": []}
+{"name": "fires: NO_STOOL_OR_GAS+ABDOMINAL_SWELLING", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": true}, "SYM_ABDOMINAL_SWELLING": {"present": true}}}, "expected": ["RF_BOWEL_BLOCKAGE"]}
+{"name": "fires: NO_STOOL_OR_GAS+PERSISTENT_VOMITING", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": true}, "SYM_PERSISTENT_VOMITING": {"present": true}}}, "expected": ["RF_BOWEL_BLOCKAGE"]}
+{"name": "fires: NO_STOOL_OR_GAS+BLOATING", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": true}, "SYM_BLOATING": {"present": true}}}, "expected": ["RF_BOWEL_BLOCKAGE"]}
+{"name": "fires: NO_STOOL_OR_GAS+VOMITING", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": true}, "SYM_VOMITING": {"present": true}}}, "expected": ["RF_BOWEL_BLOCKAGE"]}
+{"name": "fires: CONSTIPATION+ABDOMINAL_SWELLING+PERSISTENT_VOMITING", "state": {"symptoms": {"SYM_CONSTIPATION": {"present": true}, "SYM_ABDOMINAL_SWELLING": {"present": true}, "SYM_PERSISTENT_VOMITING": {"present": true}}}, "expected": ["RF_BOWEL_BLOCKAGE"]}
+{"name": "ordinary constipation with bloating fires nothing", "state": {"symptoms": {"SYM_CONSTIPATION": {"present": true}, "SYM_BLOATING": {"present": true}}}, "expected": []}
+{"name": "NO_STOOL_OR_GAS alone fires nothing", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": true}}}, "expected": []}
+{"name": "all denied: NO_STOOL_OR_GAS+ABDOMINAL_SWELLING", "state": {"symptoms": {"SYM_NO_STOOL_OR_GAS": {"present": false}, "SYM_ABDOMINAL_SWELLING": {"present": false}}}, "expected": []}

@@ -244,6 +244,31 @@
       "action": "call_999"
     },
     {
+      "id": "RF_THROAT_DANGER",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Cannot swallow at all, or a sore throat with a mouth that will not open; possible throat abscess (NHS 999)",
+      "when": {
+        "any": [
+          {
+            "symptom": "SYM_CANNOT_SWALLOW"
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_SORE_THROAT"
+              },
+              {
+                "symptom": "SYM_JAW_STIFFNESS"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
       "id": "RF_CHILD_BREATHING",
       "version": 1,
       "severity": "urgent",
@@ -647,6 +672,54 @@
       "action": "go_to_hospital_now"
     },
     {
+      "id": "RF_BOWEL_BLOCKAGE",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Possible blocked bowel: no stool or gas, with a swollen belly or vomiting (NIDDK; MedlinePlus)",
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "symptom": "SYM_NO_STOOL_OR_GAS"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_ABDOMINAL_SWELLING"
+                  },
+                  {
+                    "symptom": "SYM_BLOATING"
+                  },
+                  {
+                    "symptom": "SYM_VOMITING"
+                  },
+                  {
+                    "symptom": "SYM_PERSISTENT_VOMITING"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_CONSTIPATION"
+              },
+              {
+                "symptom": "SYM_ABDOMINAL_SWELLING"
+              },
+              {
+                "symptom": "SYM_PERSISTENT_VOMITING"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
       "id": "RF_PREGNANCY_BLEEDING",
       "version": 1,
       "severity": "emergency",
@@ -882,6 +955,9 @@
               },
               {
                 "symptom": "SYM_DIFFICULTY_SWALLOWING"
+              },
+              {
+                "symptom": "SYM_CANNOT_SWALLOW"
               }
             ]
           }
@@ -1042,7 +1118,7 @@
       "id": "RF_EYE_EMERGENCY",
       "version": 1,
       "severity": "urgent",
-      "description_en": "Eye injury, chemical in the eye, or eye pain with blurred vision (NHS)",
+      "description_en": "Eye injury, chemical in the eye, eye pain with blurred vision, or red eye with changed vision, light hurting it or severe headache (NHS)",
       "when": {
         "any": [
           {
@@ -1057,11 +1133,57 @@
                 "symptom": "SYM_VISUAL_BLURRING"
               }
             ]
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_RED_EYE"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_VISUAL_BLURRING"
+                  },
+                  {
+                    "symptom": "SYM_LIGHT_SENSITIVITY"
+                  },
+                  {
+                    "symptom": "SYM_HEADACHE",
+                    "severity_gte": "severe"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
       "template_id": "emergency_eye_injury",
       "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_NEWBORN_EYE",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Red or sticky eyes in a baby under about 1 month (NHS: under 30 days)",
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "symptom": "SYM_RED_EYE"
+              },
+              {
+                "symptom": "SYM_EYE_DISCHARGE"
+              }
+            ]
+          },
+          {
+            "age_lt": 0.083
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
     },
     {
       "id": "RF_HIGH_BP_DANGER",

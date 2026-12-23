@@ -1597,6 +1597,33 @@
       ]
     },
     {
+      "code": "SYM_NO_STOOL_OR_GAS",
+      "label_en": "No stool or gas passing",
+      "label_bn": "পায়খানা বা বায়ু কিছুই বের না হওয়া",
+      "en_variants": [
+        "cannot pass gas",
+        "no stool or gas",
+        "not passing any gas"
+      ],
+      "bn_variants": [
+        "বায়ু বের হচ্ছে না",
+        "পায়খানা বায়ু কিছুই হচ্ছে না",
+        "পেটের গ্যাস বের হয় না"
+      ],
+      "banglish_variants": [
+        "bayu ber hoy na",
+        "paykhana bayu kichui hoy na",
+        "gas ber hocche na",
+        "pet er gas ber hoy na",
+        "bayu o hoy na paykhana o hoy na"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "constipation-piles"
+      ]
+    },
+    {
       "code": "SYM_PILES_LUMP",
       "label_en": "Lump at the anus",
       "label_bn": "পায়খানার রাস্তায় গোটা",
@@ -3877,21 +3904,48 @@
       "label_en": "Difficulty swallowing",
       "label_bn": "গিলতে কষ্ট",
       "en_variants": [
-        "cannot swallow",
+        "pain when swallowing",
         "food gets stuck",
         "hard to swallow"
       ],
       "bn_variants": [
-        "খাবার গিলতে পারি না",
+        "খাবার গিলতে কষ্ট হয়",
         "খাবার গলায় আটকায়",
         "ঢোক গিলতে কষ্ট"
       ],
       "banglish_variants": [
         "gilte kosto",
-        "gilte pari na",
+        "gilte betha lage",
         "khabar golay atkay",
         "dhok gilte kosto",
         "khabar gilte koshto hoy"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "sore-throat"
+      ]
+    },
+    {
+      "code": "SYM_CANNOT_SWALLOW",
+      "label_en": "Cannot swallow at all, even saliva",
+      "label_bn": "একেবারেই গিলতে না পারা, লালাও না",
+      "en_variants": [
+        "cannot swallow",
+        "cannot swallow my saliva",
+        "drooling and cannot swallow"
+      ],
+      "bn_variants": [
+        "গিলতে পারি না",
+        "থুতুও গিলতে পারছি না",
+        "লালা পড়ছে, গিলতে পারছে না"
+      ],
+      "banglish_variants": [
+        "gilte pari na",
+        "gilte parchi na",
+        "thutu o gilte pari na",
+        "lala portese gilte pare na",
+        "dhok gilte partesi na"
       ],
       "body_system": "ent",
       "uci_feature": null,
