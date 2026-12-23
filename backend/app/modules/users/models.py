@@ -44,6 +44,9 @@ class User(UUIDPk, Timestamps, Base):
     locale: Mapped[Locale] = mapped_column(
         pg_enum(Locale, "user_locale"), default=Locale.BN, server_default="bn"
     )
+    # Shown on and copied into medical-content decisions; set by an admin.
+    full_name: Mapped[str | None] = mapped_column(String(120))
+    bmdc_reg_no: Mapped[str | None] = mapped_column(String(32))
     email_verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     failed_login_count: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
     locked_until: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))

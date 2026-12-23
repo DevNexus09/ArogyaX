@@ -24,6 +24,8 @@ export function makeUser(overrides: Partial<User> = {}): User {
     role: "patient",
     status: "active",
     locale: "bn",
+    full_name: null,
+    bmdc_reg_no: null,
     email_verified_at: "2026-12-01T00:00:00Z",
     created_at: "2026-12-01T00:00:00Z",
     ...overrides,

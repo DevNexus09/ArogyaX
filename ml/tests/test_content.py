@@ -78,6 +78,12 @@ def test_hash_is_pinned() -> None:
     )
 
 
+def test_fixture_hashes_are_pinned() -> None:
+    # Drift guard: backend/tests/content checks its own copy of the hashing code on the same file.
+    pinned = json.loads((FIXTURE.parent / "content_hashes.json").read_text("utf-8"))
+    assert {f"{i.type}:{i.id}": i.hash for i in load_items(FIXTURE)[0]} == pinned
+
+
 # --- schema validity ---------------------------------------------------------
 
 

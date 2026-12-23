@@ -1,6 +1,8 @@
-"""Admin CLI: `arogyax create-admin`, `arogyax set-role`, `arogyax seed-consents`."""
+"""Admin CLI: `arogyax create-admin`, `set-role`, `seed-consents` and `content …`."""
 
 import asyncio
+import subprocess
+from collections.abc import Awaitable, Callable
 from pathlib import Path
 from typing import Annotated
 
@@ -16,9 +18,13 @@ from app.models.base import utcnow
 from app.modules.audit import service as audit_service
 from app.modules.auth.passwords import password_problem
 from app.modules.consents.seed import CONSENTS_DIR, SeedError, seed_consent_texts
+from app.modules.content import pack, service
+from app.modules.content.hashing import ContentError
 from app.modules.users.models import User, UserRole, UserStatus
 
 app = typer.Typer(no_args_is_help=True, help="ArogyaX admin tools.")
+content_app = typer.Typer(no_args_is_help=True, help="Doctor-reviewed content and content packs.")
+app.add_typer(content_app, name="content")
 
 
 def _sessions() -> async_sessionmaker[AsyncSession]:
@@ -70,17 +76,22 @@ def create_admin(
 def set_role(
     email: Annotated[str, typer.Option(help="Existing account email")],
     role: Annotated[UserRole, typer.Option(help="New role")],
+    name: Annotated[str | None, typer.Option(help="Full name (reviewers need one)")] = None,
+    bmdc: Annotated[str | None, typer.Option(help="BMDC number (reviewers need one)")] = None,
 ) -> None:
-    """Change an existing account's role."""
+    """Change an existing account's role, and a reviewer's name and BMDC number."""
 
     async def run() -> None:
         async with _sessions()() as session:
             user = await _find(session, email)
             if user is None:
                 raise _fail(f"No account with email {email}")
-            user.role = role
+            changes = {"role": role, "full_name": name, "bmdc_reg_no": bmdc}
+            changes = {k: v for k, v in changes.items() if v}
+            for field, value in changes.items():
+                setattr(user, field, value)
             await audit_service.record_audit(
-                session, None, "user.update", "user", user.id, meta={"fields": ["role"]}
+                session, None, "user.update", "user", user.id, meta={"fields": sorted(changes)}
             )
             await session.commit()
 
@@ -105,3 +116,82 @@ def seed_consents(
     except SeedError as exc:
         raise _fail(str(exc)) from exc
     typer.echo(f"Consent texts: {counts['created']} created, {counts['updated']} updated.")
+
+
+def _content[T](work: Callable[[AsyncSession], Awaitable[T]]) -> T:
+    """Run one content command in its own session; a ContentError becomes a plain message."""
+
+    async def run() -> T:
+        async with _sessions()() as session:
+            return await work(session)
+
+    try:
+        return asyncio.run(run())
+    except ContentError as exc:
+        raise _fail(str(exc)) from exc
+
+
+def _git_commit(path: Path) -> str | None:
+    """The commit the files come from ("-dirty" if edited since), or None outside a checkout."""
+    cmd = ["git", "-C", str(path), "describe", "--always", "--abbrev=40", "--dirty", "--exclude=*"]
+    try:
+        out = subprocess.run(cmd, capture_output=True, text=True, check=True)  # noqa: S603
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return out.stdout.strip()
+
+
+ExistingDir = typer.Option(exists=True, file_okay=False)
+
+
+@content_app.command("import")
+def content_import(
+    path: Annotated[Path, ExistingDir],
+    retire_missing: Annotated[
+        bool, typer.Option("--retire-missing", help="Retire items that are no longer in the files")
+    ] = False,
+) -> None:
+    """Load new and changed content files into the review queue. Never deletes anything."""
+    commit = _git_commit(path)
+    result = _content(lambda s: service.import_content(s, path, commit, retire_missing))
+    typer.echo(f"{result.new_items} new items, {result.new_versions} new versions.")
+    for item in result.retired:
+        typer.echo(f"retired: {item}")
+    for item in result.missing:
+        typer.echo(f"not in the files, still in use (--retire-missing retires it): {item}")
+
+
+@content_app.command("export-approvals")
+def content_export_approvals(out: Annotated[Path, typer.Option(file_okay=False)]) -> None:
+    """Write every review decision to its own JSON file, to commit to git."""
+    typer.echo(f"{_content(lambda s: service.export_approvals(s, out))} decisions in {out}.")
+
+
+@content_app.command("load-approvals")
+def content_load_approvals(path: Annotated[Path, ExistingDir]) -> None:
+    """Load decisions from git into this database (import the content first)."""
+    result = _content(lambda s: service.load_approvals(s, path))
+    typer.echo(f"{result.loaded} decisions loaded, {result.unknown} for wording not imported here.")
+
+
+@content_app.command("build-pack")
+def content_build_pack(
+    out: Annotated[Path, typer.Option(file_okay=False)],
+    version: Annotated[str, typer.Option(help="X.Y.Z")],
+) -> None:
+    """Build content-pack-X.Y.Z.json from approved items only."""
+    file, built = _content(lambda s: pack.write_pack(s, version, out))
+    typer.echo(f"{file}: {built.item_count} items.")
+    if built.left_out:
+        typer.secho(f"{len(built.left_out)} left out, not approved:", fg=typer.colors.YELLOW)
+        for item in built.left_out:
+            typer.echo(f"  {item}")
+
+
+@content_app.command("publish-pack")
+def content_publish_pack(
+    file: Annotated[Path, typer.Option(exists=True, dir_okay=False)],
+) -> None:
+    """Upload a pack to Hugging Face and make it the one in /manifest."""
+    row = _content(lambda s: pack.publish_pack(s, file))
+    typer.echo(f"Published {row.version}: {row.url}")

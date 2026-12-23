@@ -1,0 +1,11 @@
+{
+  "symptom:SYM_FEVER": "ef79068526150e2b48bc9f803ce9cb77934625e00abedd7005d8f5a4abb43f15",
+  "symptom:SYM_POLYURIA": "5cbc577ba3ea138058d730fa327d08aa65775b0e589b805a36a5b6339a5dac60",
+  "safety_rule:RF_TEST_FEVER": "dc55b8e1525193bf87d5c720e6fd720c34d94f4dcfa0d2f2bf9aada12460c5ee",
+  "workflow:demo_screening": "02d8bc0dde4e1e64e01eadc041ed0dbbf48b86aac4477f2c1e415d095524594f",
+  "template:disclaimer": "9c0b093b438226ebaf1810d0108cf75fc957e35fc49a1f2c18828828817e26eb",
+  "template:go_to_hospital": "5a6681cefee713b8e689a65d081eb3fdbd57e516bbb290b7dbc3ab0631ab6b13",
+  "template:q_demo": "564bd84fd5b36a1bebc47ba94d356d7ea428b709436e99fb2e2ae5eaf89f12ef",
+  "guidance:fever.bn": "3a6b27b44eaa892457deeda2e01d6d41720ca9866a44078948e1d0707649029a",
+  "guidance:fever.en": "f34e4beb5a15af3e24a314c9db9e65f35a899b79430fcb82c1aa2f34baa76419"
+}
