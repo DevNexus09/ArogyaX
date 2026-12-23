@@ -59,10 +59,12 @@ export async function restoreSession(): Promise<void> {
   else authStore.set({ status: "signedIn", user: row.user });
 }
 
-async function saveTokens(user: User, refreshToken: string): Promise<void> {
+/** With `refreshId`, saves only if no newer login came in since that refresh began (else false). */
+async function saveTokens(user: User, refreshToken: string, refreshId?: string): Promise<boolean> {
   const sealed = await sealValue("session", "refreshToken", refreshToken);
-  await db.transaction("rw", db.session, db.kv, async () => {
+  return db.transaction("rw", db.session, db.kv, async () => {
     await assertKeyCurrent();
+    if (refreshId && (await db.session.get("current"))?.refreshId !== refreshId) return false;
     await db.session.put({
       id: "current",
       user,
@@ -70,6 +72,7 @@ async function saveTokens(user: User, refreshToken: string): Promise<void> {
       deviceLabel: deviceLabel(),
       lastOnlineAt: new Date().toISOString(),
     });
+    return true;
   });
 }
 
@@ -113,37 +116,48 @@ export async function reauthenticate(password: string): Promise<void> {
   }
 }
 
-/** The server ended this session. Local data stays (it may hold unsynced work), tokens go. */
-async function expireSession(): Promise<void> {
+/**
+ * The server ended this session. Local data stays (it may hold unsynced work), tokens go.
+ *
+ * Logging in does not wait for a running refresh, so the bad news may be about an older login.
+ * `refreshId` names the refresh that failed (a login clears it); without one, no token was stored.
+ * If a newer login is there by now it is left alone, and its access token is returned.
+ */
+async function expireSession(refreshId?: string): Promise<string | null> {
+  const ended = await db.transaction("rw", db.session, async () => {
+    const row = await db.session.get("current");
+    if (row?.refreshToken && (!refreshId || row.refreshId !== refreshId)) return null;
+    await db.session.update("current", { refreshToken: null });
+    return { lastUser: row?.user ?? null };
+  });
+  if (!ended) return accessToken;
   accessToken = null;
-  await db.session.update("current", { refreshToken: null });
-  const row = await db.session.get("current");
-  authStore.set({ status: "signedOut", lastUser: row?.user ?? null });
+  authStore.set({ status: "signedOut", ...ended });
+  return null;
 }
 
 async function doRefresh(): Promise<string | null> {
   // Tabs share one refresh token, and the server treats a reused one as stolen. The lock makes
   // tabs take turns, and the token is read inside it so each sees what the last one stored.
   return withLock("arogyax-refresh", async () => {
-    const row = await db.session.get("current");
-    if (!row?.refreshToken) {
-      await expireSession(); // another tab found out first
-      return null;
-    }
     // Stored before sending: if the answer gets lost, the server knows the repeat by this id and
-    // does not take the already replaced token for a stolen one.
-    const requestId = row.refreshId ?? crypto.randomUUID();
-    if (!row.refreshId) await db.session.update("current", { refreshId: requestId });
+    // does not take the already replaced token for a stolen one. One transaction, so that the id
+    // cannot end up on a login that came in after the read.
+    const newId = crypto.randomUUID();
+    const row = await db.transaction("rw", db.session, async () => {
+      const stored = await db.session.get("current");
+      if (stored && !stored.refreshId) await db.session.update("current", { refreshId: newId });
+      return stored;
+    });
+    if (!row?.refreshToken) return expireSession(); // another tab found out first
+    const requestId = row.refreshId ?? newId;
     const token = await openValue<string>("session", "refreshToken", row.refreshToken);
     const result = await publicApi.POST("/api/v1/auth/refresh", {
       body: { refresh_token: token, request_id: requestId },
     });
-    if (result.response.status === 401) {
-      await expireSession();
-      return null;
-    }
+    if (result.response.status === 401) return expireSession(requestId);
     const tokens = unwrap(result); // 429/5xx: throws, and the session is kept
-    await saveTokens(tokens.user, tokens.refresh_token);
+    if (!(await saveTokens(tokens.user, tokens.refresh_token, requestId))) return accessToken;
     accessToken = tokens.access_token;
     authStore.set({ status: "signedIn", user: tokens.user });
     return accessToken;
