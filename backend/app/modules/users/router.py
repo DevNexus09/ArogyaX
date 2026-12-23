@@ -2,7 +2,7 @@ import uuid
 from typing import Annotated, Literal, Self
 
 from fastapi import APIRouter, Depends, HTTPException, Query, status
-from pydantic import BaseModel, ConfigDict, model_validator
+from pydantic import BaseModel, ConfigDict, StringConstraints, model_validator
 from sqlalchemy import func, select
 
 from app.core.authz import require_roles
@@ -29,11 +29,18 @@ class UserPatch(BaseModel):
     role: UserRole | None = None
     # pending_verification is reached only by registering, never set by hand.
     status: Literal[UserStatus.ACTIVE, UserStatus.SUSPENDED] | None = None
+    full_name: (
+        Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
+        | None
+    ) = None
+    bmdc_reg_no: (
+        Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=32)] | None
+    ) = None
 
     @model_validator(mode="after")
     def _not_empty(self) -> Self:
-        if self.role is None and self.status is None:
-            raise ValueError("Give role and/or status")
+        if not self.model_dump(exclude_none=True):
+            raise ValueError("Give at least one field to change")
         return self
 
 

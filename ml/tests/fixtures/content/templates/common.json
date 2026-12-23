@@ -1,0 +1,24 @@
+[
+  {
+    "id": "disclaimer",
+    "purpose": "Test disclaimer",
+    "slots": [],
+    "text": {"bn": "এটি পরীক্ষার লেখা।", "en": "This is not a diagnosis.", "banglish": "Eta diagnosis noy."},
+    "max_chars": 60,
+    "allow_medical_terms": true
+  },
+  {
+    "id": "go_to_hospital",
+    "purpose": "Test emergency text",
+    "slots": [],
+    "text": {"bn": "এখনই হাসপাতালে যান।", "en": "Go to hospital now.", "banglish": "Ekhoni hospital e jan."},
+    "max_chars": 60
+  },
+  {
+    "id": "q_demo",
+    "purpose": "Test question",
+    "slots": [],
+    "text": {"bn": "পরীক্ষার প্রশ্ন?", "en": "Test question?", "banglish": "Test proshno?"},
+    "max_chars": 60
+  }
+]

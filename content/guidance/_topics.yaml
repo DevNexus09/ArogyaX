@@ -1,0 +1,187 @@
+# Guidance topics to write in Task 4.5. Titles are drafts; the doctor approves each topic.
+# priority: 1 = write first, 3 = write last.
+- slug: diabetes
+  title_en: "Diabetes"
+  title_bn: "ডায়াবেটিস"
+  topic_group: chronic_disease
+  priority: 1
+- slug: hypertension
+  title_en: "High blood pressure"
+  title_bn: "উচ্চ রক্তচাপ"
+  topic_group: chronic_disease
+  priority: 1
+- slug: asthma
+  title_en: "Asthma and breathing trouble"
+  title_bn: "হাঁপানি ও শ্বাসকষ্ট"
+  topic_group: chronic_disease
+  priority: 1
+- slug: anaemia
+  title_en: "Anaemia"
+  title_bn: "রক্তশূন্যতা"
+  topic_group: chronic_disease
+  priority: 2
+- slug: heart-attack
+  title_en: "Heart attack warning signs"
+  title_bn: "হার্ট অ্যাটাকের সতর্ক সংকেত"
+  topic_group: heart_brain
+  priority: 1
+- slug: stroke
+  title_en: "Stroke warning signs"
+  title_bn: "স্ট্রোকের সতর্ক সংকেত"
+  topic_group: heart_brain
+  priority: 1
+- slug: seizures
+  title_en: "Seizures (fits)"
+  title_bn: "খিঁচুনি"
+  topic_group: heart_brain
+  priority: 2
+- slug: headache-migraine
+  title_en: "Headache and migraine"
+  title_bn: "মাথাব্যথা ও মাইগ্রেন"
+  topic_group: heart_brain
+  priority: 1
+- slug: fever
+  title_en: "Fever"
+  title_bn: "জ্বর"
+  topic_group: infection
+  priority: 1
+- slug: dengue
+  title_en: "Dengue"
+  title_bn: "ডেঙ্গু"
+  topic_group: infection
+  priority: 1
+- slug: typhoid
+  title_en: "Typhoid"
+  title_bn: "টাইফয়েড"
+  topic_group: infection
+  priority: 1
+- slug: tuberculosis
+  title_en: "Tuberculosis (TB)"
+  title_bn: "যক্ষ্মা (টিবি)"
+  topic_group: infection
+  priority: 2
+- slug: cold-flu
+  title_en: "Cold and flu"
+  title_bn: "সর্দি ও ফ্লু"
+  topic_group: respiratory
+  priority: 1
+- slug: cough
+  title_en: "Cough"
+  title_bn: "কাশি"
+  topic_group: respiratory
+  priority: 1
+- slug: pneumonia
+  title_en: "Pneumonia"
+  title_bn: "নিউমোনিয়া"
+  topic_group: respiratory
+  priority: 1
+- slug: diarrhoea-dehydration
+  title_en: "Diarrhoea and dehydration"
+  title_bn: "ডায়রিয়া ও পানিশূন্যতা"
+  topic_group: digestive
+  priority: 1
+- slug: food-poisoning
+  title_en: "Food poisoning"
+  title_bn: "খাদ্যে বিষক্রিয়া"
+  topic_group: digestive
+  priority: 2
+- slug: gastritis
+  title_en: "Gastritis and acidity"
+  title_bn: "গ্যাস্ট্রিক ও অ্যাসিডিটি"
+  topic_group: digestive
+  priority: 1
+- slug: constipation-piles
+  title_en: "Constipation and piles"
+  title_bn: "কোষ্ঠকাঠিন্য ও পাইলস"
+  topic_group: digestive
+  priority: 2
+- slug: jaundice
+  title_en: "Jaundice and hepatitis"
+  title_bn: "জন্ডিস ও হেপাটাইটিস"
+  topic_group: digestive
+  priority: 2
+- slug: urinary-infection
+  title_en: "Urinary tract infection"
+  title_bn: "প্রস্রাবের সংক্রমণ"
+  topic_group: urinary
+  priority: 1
+- slug: kidney-stones
+  title_en: "Kidney stones"
+  title_bn: "কিডনিতে পাথর"
+  topic_group: urinary
+  priority: 3
+- slug: skin-fungal-infection
+  title_en: "Fungal skin infection (ringworm)"
+  title_bn: "দাদ ও ছত্রাক সংক্রমণ"
+  topic_group: skin
+  priority: 2
+- slug: scabies
+  title_en: "Scabies"
+  title_bn: "খোসপাঁচড়া (স্ক্যাবিস)"
+  topic_group: skin
+  priority: 2
+- slug: allergy-itching
+  title_en: "Allergy and itching"
+  title_bn: "অ্যালার্জি ও চুলকানি"
+  topic_group: skin
+  priority: 1
+- slug: eye-problems
+  title_en: "Eye problems"
+  title_bn: "চোখের সমস্যা"
+  topic_group: eye_ent_dental
+  priority: 2
+- slug: ear-problems
+  title_en: "Ear problems"
+  title_bn: "কানের সমস্যা"
+  topic_group: eye_ent_dental
+  priority: 3
+- slug: sore-throat
+  title_en: "Sore throat"
+  title_bn: "গলাব্যথা"
+  topic_group: eye_ent_dental
+  priority: 2
+- slug: dental-problems
+  title_en: "Tooth and gum problems"
+  title_bn: "দাঁত ও মাড়ির সমস্যা"
+  topic_group: eye_ent_dental
+  priority: 3
+- slug: back-pain
+  title_en: "Back and neck pain"
+  title_bn: "কোমর ও ঘাড়ব্যথা"
+  topic_group: pain
+  priority: 2
+- slug: joint-pain
+  title_en: "Joint and muscle pain"
+  title_bn: "জোড়া ও মাংসপেশির ব্যথা"
+  topic_group: pain
+  priority: 2
+- slug: menstrual-problems
+  title_en: "Period problems"
+  title_bn: "মাসিকের সমস্যা"
+  topic_group: womens_health
+  priority: 2
+- slug: anxiety-depression
+  title_en: "Stress, anxiety, low mood and sleep"
+  title_bn: "মানসিক চাপ, দুশ্চিন্তা, মন খারাপ ও ঘুম"
+  topic_group: mental_health
+  priority: 1
+- slug: burns
+  title_en: "First aid: burns"
+  title_bn: "প্রাথমিক চিকিৎসা: পোড়া"
+  topic_group: first_aid
+  priority: 2
+- slug: wounds-bleeding
+  title_en: "First aid: wounds and bleeding"
+  title_bn: "প্রাথমিক চিকিৎসা: কাটা ও রক্তপাত"
+  topic_group: first_aid
+  priority: 1
+- slug: snake-animal-bites
+  title_en: "First aid: snake and animal bites"
+  title_bn: "প্রাথমিক চিকিৎসা: সাপ ও প্রাণীর কামড়"
+  topic_group: first_aid
+  priority: 1
+- slug: heat-illness
+  title_en: "Heat exhaustion and heat stroke"
+  title_bn: "গরমে অসুস্থতা ও হিট স্ট্রোক"
+  topic_group: first_aid
+  priority: 3

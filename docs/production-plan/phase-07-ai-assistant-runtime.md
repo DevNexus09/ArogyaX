@@ -82,7 +82,8 @@ Types:
 
 step(state, analysis, ctx: {profile, now, workflows, rules}) -> {state, actions[]}:
  1. Merge analysis entities into symptomState (negated → present:false; later positive mention overrides earlier negation and vice versa — latest wins; keep history).
- 2. evaluateSafety(rules, symptomState + profile age/sex). Any trigger → mode emergency, emit emergency action FIRST and stop (no screening, no retrieval). In emergency mode, subsequent turns keep repeating the emergency guidance + route to nearest facility unless user says it's resolved (then a doctor-soon reminder).
+ 1b. Patient identity: the profile age/sex apply only when the patient is the user. If the message is about someone else, or a symptom used by an age-limited rule (age_lt) is present and it is not known who the patient is, ask ask_who / ask_patient_age. Do not wait for the answer to run step 2: a rule that already fires always comes first.
+ 2. evaluateSafety(rules, symptomState + the PATIENT's age/sex, never the profile's for someone else). Any trigger → mode emergency, emit emergency action FIRST and stop (no screening, no retrieval). In emergency mode, subsequent turns keep repeating the emergency guidance + route to nearest facility unless user says it's resolved (then a doctor-soon reminder).
  3. If awaiting_slot: consume analysis.answer (yes/no/value/unknown) for pendingSlot; "unknown" for a required slot → missing_required template, workflow ends without screening; invalid → answer_not_understood (max 2 retries then end politely).
  4. Prefill slots from symptomState codes (present/negated) and profile (age, sex, bmi→obesity per bands/doctor rule); out-of-range age → out_of_range template, no screening; unsupported sex value → gender template.
  5. Entry check: if no active workflow and entry condition met and cooldown passed → offer_screening (awaiting_consent). Consent yes → ask next missing slot in workflow order; no → retrieval-based info.

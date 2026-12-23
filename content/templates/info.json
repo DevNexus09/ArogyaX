@@ -1,0 +1,60 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "id": "info_answer_intro",
+      "purpose": "Lead-in to approved guidance",
+      "slots": [],
+      "text": {
+        "bn": "ডাক্তারের দেখা তথ্য থেকে যা পেলাম:",
+        "en": "Here is what I found in information checked by a doctor:",
+        "banglish": "Doctor er dekha tottho theke ja pelam:"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "info_no_match",
+      "purpose": "No approved guidance found",
+      "slots": [],
+      "text": {
+        "bn": "এ বিষয়ে যাচাই করা তথ্য আমার কাছে নেই। আন্দাজে কিছু বলব না। একজন ডাক্তারের সাথে কথা বলুন।",
+        "en": "I do not have checked information about this, and I will not guess. Please talk to a doctor.",
+        "banglish": "E bishoye jachai kora tottho amar kache nei. Andaje kichu bolbo na. Ekjon doctor er shathe kotha bolun."
+      },
+      "max_chars": 150
+    },
+    {
+      "id": "sources_label",
+      "purpose": "Label above the sources",
+      "slots": [],
+      "text": {
+        "bn": "তথ্যের উৎস",
+        "en": "Sources",
+        "banglish": "Totther utsho"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "offline_notice",
+      "purpose": "Shown when offline",
+      "slots": [],
+      "text": {
+        "bn": "এখন ইন্টারনেট নেই। আপনার ফোনে রাখা তথ্য থেকে উত্তর দিচ্ছি।",
+        "en": "There is no internet now. I am answering from information saved on your phone.",
+        "banglish": "Ekhon internet nei. Apnar phone e rakha tottho theke uttor dicchi."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "online_enhanced_notice",
+      "purpose": "Shown when online AI wrote the answer",
+      "slots": [],
+      "text": {
+        "bn": "এই উত্তর লিখতে অনলাইন এআই ব্যবহার করা হয়েছে। এতে ভুল থাকতে পারে।",
+        "en": "An online AI helped write this answer. It may contain mistakes.",
+        "banglish": "Ei uttor likhte online AI babohar kora hoyeche. Ete bhul thakte pare."
+      },
+      "max_chars": 100
+    }
+  ]
+}

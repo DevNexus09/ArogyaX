@@ -1,0 +1,24 @@
+[
+  {
+    "code": "SYM_FEVER",
+    "label_en": "Fever",
+    "label_bn": "জ্বর",
+    "en_variants": ["high temperature"],
+    "bn_variants": ["গা গরম"],
+    "banglish_variants": ["jor", "jhor"],
+    "body_system": "general",
+    "uci_feature": null,
+    "topics": ["fever"]
+  },
+  {
+    "code": "SYM_POLYURIA",
+    "label_en": "Frequent urination",
+    "label_bn": "ঘন ঘন প্রস্রাব",
+    "en_variants": ["peeing a lot"],
+    "bn_variants": ["বারবার প্রস্রাব"],
+    "banglish_variants": ["bar bar prosrab"],
+    "body_system": "urinary",
+    "uci_feature": "polyuria",
+    "topics": []
+  }
+]

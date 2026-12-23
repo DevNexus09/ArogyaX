@@ -1,44 +1,14 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Fragment } from "react";
 import { useTranslation } from "react-i18next";
 
 import { api, unwrap } from "../api/client";
 import type { components } from "../api/schema";
+import { Markdown } from "../components/Markdown";
 import { OfflineNotice } from "../components/OfflineNotice";
 import { Alert, Button, Checkbox, Spinner } from "../components/ui";
 import { useOnlineStatus } from "../lib/network";
 
 type ConsentState = components["schemas"]["ConsentState"];
-
-const bold = (line: string) =>
-  line
-    .split(/\*\*(.+?)\*\*/)
-    .map((part, i) =>
-      i % 2 ? <strong key={i}>{part}</strong> : <Fragment key={i}>{part}</Fragment>,
-    );
-
-/** The approved consent texts use only paragraphs, "- " bullets and **bold**. */
-function ConsentText({ body, lang }: { body: string; lang: string }) {
-  return (
-    <div lang={lang} className="flex flex-col gap-1 text-sm text-muted">
-      {body
-        .split("\n")
-        .filter((line) => line.trim())
-        .map((line, i) =>
-          line.startsWith("- ") ? (
-            <p
-              key={i}
-              className="pl-4 before:-ml-4 before:inline-block before:w-4 before:content-['•']"
-            >
-              {bold(line.slice(2))}
-            </p>
-          ) : (
-            <p key={i}>{bold(line)}</p>
-          ),
-        )}
-    </div>
-  );
-}
 
 /** Consent is decided on the server only: never queued offline, so what is shown is what holds. */
 export function ConsentList() {
@@ -89,7 +59,13 @@ export function ConsentList() {
               disabled={answer.isPending || (!consent.text && !consent.granted)}
               onChange={(e) => answer.mutate({ consent, granted: e.target.checked })}
             />
-            {consent.text && <ConsentText body={consent.text.body} lang={consent.text.locale} />}
+            {consent.text && (
+              <Markdown
+                body={consent.text.body}
+                lang={consent.text.locale}
+                className="text-sm text-muted"
+              />
+            )}
           </li>
         ))}
       </ul>

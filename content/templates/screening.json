@@ -1,0 +1,311 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "id": "offer_screening",
+      "purpose": "Offer the diabetes screening",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কিছু লক্ষণ ডায়াবেটিসের সাথে মেলে। কয়েকটি প্রশ্নে ঝুঁকি কতটা দেখব?",
+        "en": "Some of your symptoms can go with diabetes. Shall we check your risk with a few questions?",
+        "banglish": "Apnar kichu lokkhon diabetes er shathe mele. Koyekta proshne jhuki koto ta dekhbo?"
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "consent_screening",
+      "purpose": "Explain and ask permission",
+      "slots": [],
+      "text": {
+        "bn": "মোট ১৬টি তথ্য লাগবে। কিছু তথ্য আপনার প্রোফাইল ও আগের কথা থেকে নেব। যেকোনো সময় থামতে পারেন। শুরু করব?",
+        "en": "This needs 16 pieces of information. Some come from your profile and what you already told me. You can stop at any time. Shall we start?",
+        "banglish": "Mot 16 ta tottho lagbe. Kichu tottho apnar profile ar ager kotha theke nebo. Jekono shomoy thamte paren. Shuru korbo?"
+      },
+      "max_chars": 150
+    },
+    {
+      "id": "q_age",
+      "purpose": "Ask age",
+      "slots": [],
+      "text": {
+        "bn": "আপনার বয়স কত বছর?",
+        "en": "How old are you, in years?",
+        "banglish": "Apnar boyosh koto bochor?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_gender",
+      "purpose": "Ask sex for the model",
+      "slots": [],
+      "text": {
+        "bn": "আপনি নারী, না পুরুষ?",
+        "en": "Are you female or male?",
+        "banglish": "Apni nari, na purush?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_polyuria",
+      "purpose": "Ask about frequent urination",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি বারবার বা বেশি প্রস্রাব হয়?",
+        "en": "Do you pass urine very often or in large amounts?",
+        "banglish": "Apnar ki bar bar ba beshi prosrab hoy?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_polydipsia",
+      "purpose": "Ask about thirst",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি খুব বেশি পিপাসা লাগে?",
+        "en": "Do you feel very thirsty much of the time?",
+        "banglish": "Apnar ki khub beshi pipasa lage?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_sudden_weight_loss",
+      "purpose": "Ask about weight loss",
+      "slots": [],
+      "text": {
+        "bn": "চেষ্টা না করেও কি হঠাৎ ওজন কমে গেছে?",
+        "en": "Did your weight drop suddenly without trying?",
+        "banglish": "Cheshta na koreo ki hothat ojon kome geche?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_weakness",
+      "purpose": "Ask about weakness",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি প্রায়ই শরীর দুর্বল লাগে?",
+        "en": "Do you often feel weak?",
+        "banglish": "Apnar ki prayi shorir durbol lage?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_polyphagia",
+      "purpose": "Ask about hunger",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি খুব বেশি খিদে লাগে, খাওয়ার পরেও?",
+        "en": "Do you feel very hungry, even after eating?",
+        "banglish": "Apnar ki khub beshi khide lage, khaoar poreo?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_genital_thrush",
+      "purpose": "Ask about genital fungal infection",
+      "slots": [],
+      "text": {
+        "bn": "গোপনাঙ্গে কি ছত্রাক, সাদা ছোপ বা বেশি চুলকানি আছে? হিসাবের জন্য এটি জানা দরকার।",
+        "en": "Is there a fungal infection, white patches or strong itching in your private parts? The estimate needs this.",
+        "banglish": "Gopon ongge ki fungus, shada chop ba beshi chulkani ache? Hishab er jonno eta jana dorkar."
+      },
+      "max_chars": 150
+    },
+    {
+      "id": "q_visual_blurring",
+      "purpose": "Ask about blurred vision",
+      "slots": [],
+      "text": {
+        "bn": "আপনি কি চোখে ঝাপসা দেখেন?",
+        "en": "Is your eyesight blurry?",
+        "banglish": "Apni ki chokhe jhapsa dekhen?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_itching",
+      "purpose": "Ask about itching",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি শরীরে অনেক চুলকানি হয়?",
+        "en": "Does your skin itch a lot?",
+        "banglish": "Apnar ki shorire onek chulkani hoy?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_irritability",
+      "purpose": "Ask about irritability",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি অল্পতেই রাগ বা বিরক্তি লাগে?",
+        "en": "Do you get angry or annoyed easily?",
+        "banglish": "Apnar ki olpotei rag ba birokti lage?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_delayed_healing",
+      "purpose": "Ask about slow healing",
+      "slots": [],
+      "text": {
+        "bn": "কাটা বা ঘা শুকাতে কি বেশি সময় লাগে?",
+        "en": "Do cuts or sores take a long time to heal?",
+        "banglish": "Kata ba gha shukate ki beshi shomoy lage?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_partial_paresis",
+      "purpose": "Ask about loss of muscle strength",
+      "slots": [],
+      "text": {
+        "bn": "হাত বা পায়ের জোর কি আগের চেয়ে কমে গেছে?",
+        "en": "Are your arms or legs less strong than before?",
+        "banglish": "Hat ba payer jor ki ager cheye kome geche?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_muscle_stiffness",
+      "purpose": "Ask about muscle stiffness",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি মাংসপেশি শক্ত বা টান টান লাগে?",
+        "en": "Do your muscles feel stiff or tight?",
+        "banglish": "Apnar ki mangshopeshi shokto ba tan tan lage?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_alopecia",
+      "purpose": "Ask about hair loss",
+      "slots": [],
+      "text": {
+        "bn": "আপনার কি অনেক চুল পড়ে?",
+        "en": "Do you lose a lot of hair?",
+        "banglish": "Apnar ki onek chul pore?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "q_obesity",
+      "purpose": "Ask about excess weight when BMI is unknown",
+      "slots": [],
+      "text": {
+        "bn": "উচ্চতার তুলনায় আপনার ওজন কি অনেক বেশি?",
+        "en": "Is your weight very high for your height?",
+        "banglish": "Ucchotar tulonay apnar ojon ki onek beshi?"
+      },
+      "max_chars": 50
+    },
+    {
+      "id": "answer_not_understood",
+      "purpose": "Answer to a question not understood",
+      "slots": [],
+      "text": {
+        "bn": "উত্তরটি বুঝতে পারিনি। “হ্যাঁ”, “না” বা “জানি না” লিখুন। বয়স হলে শুধু সংখ্যা লিখুন।",
+        "en": "I did not understand the answer. Write “yes”, “no” or “don't know”. For age, write only the number.",
+        "banglish": "Uttor ta bujhte parini. “Ha”, “na” ba “jani na” likhun. Boyosh hole shudhu shongkha likhun."
+      },
+      "max_chars": 100
+    },
+    {
+      "id": "screening_missing_required",
+      "purpose": "A needed answer is unknown",
+      "slots": [],
+      "text": {
+        "bn": "সব উত্তর ছাড়া ঝুঁকি হিসাব করা যায় না, তাই এখানে থামছি। লক্ষণ থাকলে ডাক্তার দেখান।",
+        "en": "The risk cannot be worked out without every answer, so I will stop here. If the symptoms go on, see a doctor.",
+        "banglish": "Shob uttor chara jhuki hishab kora jay na, tai ekhane thamchi. Lokkhon thakle doctor dekhan."
+      },
+      "max_chars": 150
+    },
+    {
+      "id": "screening_out_of_range",
+      "purpose": "Age outside the study range",
+      "slots": [],
+      "text": {
+        "bn": "এই হিসাব শুধু ১৬ থেকে ৯০ বছর বয়সের জন্য। তাই এটি করা যাচ্ছে না। লক্ষণ থাকলে ডাক্তার দেখান।",
+        "en": "This check only works for ages 16 to 90, so I cannot do it here. If there are symptoms, see a doctor.",
+        "banglish": "Ei hishab shudhu 16 theke 90 bochor boyosher jonno. Tai eta kora jacche na. Lokkhon thakle doctor dekhan."
+      },
+      "max_chars": 150
+    },
+    {
+      "id": "screening_gender_unsupported",
+      "purpose": "Model only knows female and male",
+      "slots": [],
+      "text": {
+        "bn": "এই হিসাবে শুধু নারী ও পুরুষের তথ্য আছে। আপনার শরীরের সাথে যেটি বেশি মেলে সেটি বেছে নেবেন, নাকি এটি বাদ দেব?",
+        "en": "This check only has data for women and men. Would you like to choose the one closest to your body, or skip the check?",
+        "banglish": "Ei hishabe shudhu nari ar purusher tottho ache. Apnar shorirer shathe jeta beshi mele sheta beche neben, naki eta bad debo?"
+      },
+      "max_chars": 150
+    },
+    {
+      "id": "result_low",
+      "purpose": "Low band",
+      "slots": [
+        "probability_pct",
+        "top_factors"
+      ],
+      "text": {
+        "bn": "ঝুঁকি কম মনে হচ্ছে। গবেষণায় একই রকম উত্তর দেওয়া ১০০ জনের মধ্যে প্রায় {probability_pct} জনের ডায়াবেটিস ছিল। যা বেশি প্রভাব ফেলেছে: {top_factors}। তবু লক্ষণ থাকলে ডাক্তার দেখান।",
+        "en": "The risk looks low. In the study, about {probability_pct} out of 100 people with similar answers had diabetes. What mattered most: {top_factors}. If symptoms go on, still see a doctor.",
+        "banglish": "Jhuki kom mone hocche. Gobeshonay eki rokom uttor dewa 100 joner moddhe pray {probability_pct} joner diabetes chilo. Ja beshi probhab feleche: {top_factors}. Tobu lokkhon thakle doctor dekhan."
+      },
+      "max_chars": 200
+    },
+    {
+      "id": "result_moderate",
+      "purpose": "Moderate band",
+      "slots": [
+        "probability_pct",
+        "top_factors"
+      ],
+      "text": {
+        "bn": "ঝুঁকি মাঝারি মনে হচ্ছে। গবেষণায় একই রকম উত্তর দেওয়া ১০০ জনের মধ্যে প্রায় {probability_pct} জনের ডায়াবেটিস ছিল। যা বেশি প্রভাব ফেলেছে: {top_factors}। কয়েক দিনের মধ্যে ডাক্তার দেখান।",
+        "en": "The risk looks moderate. In the study, about {probability_pct} out of 100 people with similar answers had diabetes. What mattered most: {top_factors}. See a doctor in the next few days.",
+        "banglish": "Jhuki majhari mone hocche. Gobeshonay eki rokom uttor dewa 100 joner moddhe pray {probability_pct} joner diabetes chilo. Ja beshi probhab feleche: {top_factors}. Koyek diner moddhe doctor dekhan."
+      },
+      "max_chars": 200
+    },
+    {
+      "id": "result_high",
+      "purpose": "High band",
+      "slots": [
+        "probability_pct",
+        "top_factors"
+      ],
+      "text": {
+        "bn": "ঝুঁকি বেশি মনে হচ্ছে। গবেষণায় একই রকম উত্তর দেওয়া ১০০ জনের মধ্যে প্রায় {probability_pct} জনের ডায়াবেটিস ছিল। যা বেশি প্রভাব ফেলেছে: {top_factors}। ভয় পাবেন না, তবে দ্রুত ডাক্তার দেখান।",
+        "en": "The risk looks high. In the study, about {probability_pct} out of 100 people with similar answers had diabetes. What mattered most: {top_factors}. Do not panic, but see a doctor soon.",
+        "banglish": "Jhuki beshi mone hocche. Gobeshonay eki rokom uttor dewa 100 joner moddhe pray {probability_pct} joner diabetes chilo. Ja beshi probhab feleche: {top_factors}. Bhoy paben na, tobe druto doctor dekhan."
+      },
+      "max_chars": 200
+    },
+    {
+      "id": "result_limitations",
+      "purpose": "Fixed limits text shown with every result",
+      "slots": [],
+      "text": {
+        "bn": "এটি শুধু একটি কম্পিউটারের হিসাব। সিলেটের একটি হাসপাতালের মাত্র ৫২০ জনের উত্তর থেকে এটি তৈরি, তাই সবার জন্য সঠিক নাও হতে পারে। ডায়াবেটিস আছে কি নেই, এটি বলতে পারে না। সেটি শুধু ডাক্তার পরীক্ষা করে বলতে পারেন।",
+        "en": "This is only a computer estimate. It was built from the answers of just 520 people at one hospital in Sylhet, so it may not be right for everyone. It cannot tell whether someone has diabetes. Only a doctor can, after tests.",
+        "banglish": "Eta shudhu ekta computer er hishab. Sylhet er ekta hospital er matro 520 joner uttor theke eta toiri, tai shobar jonno shothik nao hote pare. Diabetes ache ki nei, eta bolte pare na. Sheta shudhu doctor porikkha kore bolte paren."
+      },
+      "max_chars": 250
+    },
+    {
+      "id": "recommend_test",
+      "purpose": "Suggest seeing a doctor who may order tests",
+      "slots": [],
+      "text": {
+        "bn": "একজন ডাক্তার দেখান। দরকার হলে তিনি রক্তে সুগারের পরীক্ষা দেবেন। নিজে নিজে ওষুধ শুরু করবেন না।",
+        "en": "Please see a doctor, who may ask for a blood sugar test if needed. Do not start any medicine on your own.",
+        "banglish": "Ekjon doctor dekhan. Dorkar hole tini rokte sugar er porikkha deben. Nije nije oshudh shuru korben na."
+      },
+      "max_chars": 150
+    }
+  ]
+}

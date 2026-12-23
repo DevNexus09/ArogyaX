@@ -1,0 +1,194 @@
+{
+  "id": "diabetes_screening",
+  "version": 1,
+  "title": "Diabetes risk screening",
+  "entry": {
+    "any_n": {
+      "n": 2,
+      "symptoms": [
+        "SYM_POLYURIA",
+        "SYM_POLYDIPSIA",
+        "SYM_POLYPHAGIA",
+        "SYM_SUDDEN_WEIGHT_LOSS"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "id": "age",
+      "type": "int",
+      "sources": [
+        "profile:age_years",
+        "answer"
+      ],
+      "question_template_id": "q_age",
+      "required": true,
+      "range": {
+        "min": 16,
+        "max": 90
+      }
+    },
+    {
+      "id": "gender",
+      "type": "enum",
+      "sources": [
+        "profile:sex",
+        "answer"
+      ],
+      "question_template_id": "q_gender",
+      "required": true,
+      "enum_values": [
+        "female",
+        "male"
+      ]
+    },
+    {
+      "id": "polyuria",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_POLYURIA",
+        "answer"
+      ],
+      "question_template_id": "q_polyuria",
+      "required": true
+    },
+    {
+      "id": "polydipsia",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_POLYDIPSIA",
+        "answer"
+      ],
+      "question_template_id": "q_polydipsia",
+      "required": true
+    },
+    {
+      "id": "sudden_weight_loss",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_SUDDEN_WEIGHT_LOSS",
+        "answer"
+      ],
+      "question_template_id": "q_sudden_weight_loss",
+      "required": true
+    },
+    {
+      "id": "weakness",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_WEAKNESS",
+        "answer"
+      ],
+      "question_template_id": "q_weakness",
+      "required": true
+    },
+    {
+      "id": "polyphagia",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_POLYPHAGIA",
+        "answer"
+      ],
+      "question_template_id": "q_polyphagia",
+      "required": true
+    },
+    {
+      "id": "genital_thrush",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_GENITAL_THRUSH",
+        "answer"
+      ],
+      "question_template_id": "q_genital_thrush",
+      "required": true
+    },
+    {
+      "id": "visual_blurring",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_VISUAL_BLURRING",
+        "answer"
+      ],
+      "question_template_id": "q_visual_blurring",
+      "required": true
+    },
+    {
+      "id": "itching",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_ITCHING",
+        "answer"
+      ],
+      "question_template_id": "q_itching",
+      "required": true
+    },
+    {
+      "id": "irritability",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_IRRITABILITY",
+        "answer"
+      ],
+      "question_template_id": "q_irritability",
+      "required": true
+    },
+    {
+      "id": "delayed_healing",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_DELAYED_HEALING",
+        "answer"
+      ],
+      "question_template_id": "q_delayed_healing",
+      "required": true
+    },
+    {
+      "id": "partial_paresis",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_PARTIAL_PARESIS",
+        "answer"
+      ],
+      "question_template_id": "q_partial_paresis",
+      "required": true
+    },
+    {
+      "id": "muscle_stiffness",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_MUSCLE_STIFFNESS",
+        "answer"
+      ],
+      "question_template_id": "q_muscle_stiffness",
+      "required": true
+    },
+    {
+      "id": "alopecia",
+      "type": "bool",
+      "sources": [
+        "symptom:SYM_ALOPECIA",
+        "answer"
+      ],
+      "question_template_id": "q_alopecia",
+      "required": true
+    },
+    {
+      "id": "obesity",
+      "type": "bool",
+      "sources": [
+        "profile:bmi",
+        "answer"
+      ],
+      "question_template_id": "q_obesity",
+      "required": true,
+      "true_if_gte": 27.5
+    }
+  ],
+  "completion": {
+    "action": "run_model",
+    "model_name": "diabetes_screening"
+  },
+  "missing_required_template_id": "screening_missing_required",
+  "out_of_range_template_id": "screening_out_of_range",
+  "cooldown_hours": 24
+}

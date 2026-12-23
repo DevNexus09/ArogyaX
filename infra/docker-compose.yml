@@ -66,6 +66,7 @@ services:
     volumes:
       - ../backend/app:/app/app
       - ../backend/alembic:/app/alembic
+      - ../content:/content:ro  # arogyax content import --path /content
     mem_limit: 512m  # Railway Free gives 0.5 GB (ADR-0001): feel the limit locally
 
 volumes:

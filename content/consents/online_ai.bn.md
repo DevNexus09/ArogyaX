@@ -2,7 +2,7 @@
 kind: online_ai
 version: 1
 locale: bn
-authoring_status: draft
+authoring_status: ready
 ---
 **অনলাইন এআই সহকারী ব্যবহার**
 

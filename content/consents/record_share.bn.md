@@ -2,7 +2,7 @@
 kind: record_share
 version: 1
 locale: bn
-authoring_status: draft
+authoring_status: ready
 ---
 **ডাক্তারের সঙ্গে তথ্য শেয়ার করা**
 

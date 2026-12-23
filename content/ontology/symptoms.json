@@ -1,0 +1,5072 @@
+{
+  "authoring_status": "ready",
+  "items": [
+    {
+      "code": "SYM_FEVER",
+      "label_en": "Fever",
+      "label_bn": "জ্বর",
+      "en_variants": [
+        "high temperature",
+        "running a temperature",
+        "body feels hot",
+        "feverish"
+      ],
+      "bn_variants": [
+        "গা গরম",
+        "শরীর গরম",
+        "জ্বর আসছে",
+        "তাপমাত্রা বেশি",
+        "জ্বর জ্বর লাগতেছে",
+        "গা পুইড়া যাইতেছে"
+      ],
+      "banglish_variants": [
+        "jor",
+        "jhor",
+        "jwor",
+        "gaye jor",
+        "ga gorom",
+        "jor ashche",
+        "sorir gorom",
+        "gaye jor jor lagtese",
+        "ga pure jaitese",
+        "jor uthse 102"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "fever",
+        "dengue",
+        "typhoid"
+      ]
+    },
+    {
+      "code": "SYM_RECENT_FEVER",
+      "label_en": "Fever in the last few days, now gone",
+      "label_bn": "কয়েক দিন আগে জ্বর ছিল, এখন নেই",
+      "en_variants": [
+        "had a fever",
+        "fever has gone",
+        "fever went down"
+      ],
+      "bn_variants": [
+        "জ্বর ছিল",
+        "জ্বর কমে গেছে",
+        "জ্বর সেরে গেছে",
+        "জ্বর ছেড়ে গেছে"
+      ],
+      "banglish_variants": [
+        "jor chilo",
+        "jor kome geche",
+        "jor shere geche",
+        "jor chere geche",
+        "jor nai ekhon",
+        "jor komse"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "fever"
+      ]
+    },
+    {
+      "code": "SYM_CHILLS",
+      "label_en": "Chills and shivering",
+      "label_bn": "কাঁপুনি দিয়ে শীত লাগা",
+      "en_variants": [
+        "shivering",
+        "feeling very cold",
+        "shaking with cold"
+      ],
+      "bn_variants": [
+        "কাঁপুনি",
+        "শীত শীত লাগে",
+        "ঠান্ডায় কাঁপছি",
+        "কাঁইপা কাঁইপা জ্বর আসে"
+      ],
+      "banglish_variants": [
+        "kapuni",
+        "kapuni diye jor",
+        "shit shit lage",
+        "sheet lage",
+        "kape kape jor",
+        "kapni",
+        "kaipa kaipa jor ashe",
+        "shit kore khub"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "fever",
+        "typhoid"
+      ]
+    },
+    {
+      "code": "SYM_NIGHT_SWEATS",
+      "label_en": "Night sweats",
+      "label_bn": "রাতে ঘাম হওয়া",
+      "en_variants": [
+        "sweating at night",
+        "waking up soaked in sweat",
+        "sweaty at night"
+      ],
+      "bn_variants": [
+        "রাতে ঘেমে যাই",
+        "রাতে শরীর ঘামে",
+        "ঘুমের মধ্যে ঘাম"
+      ],
+      "banglish_variants": [
+        "rate gham hoy",
+        "raate gham",
+        "ghumer moddhe gham",
+        "rat e gheme jai",
+        "rate ghame"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "tuberculosis"
+      ]
+    },
+    {
+      "code": "SYM_COLD_SWEAT",
+      "label_en": "Cold sweat",
+      "label_bn": "ঠান্ডা ঘাম",
+      "en_variants": [
+        "cold clammy skin",
+        "breaking out in a cold sweat",
+        "clammy"
+      ],
+      "bn_variants": [
+        "শরীর ঠান্ডা হয়ে ঘাম",
+        "ঘেমে ঠান্ডা হয়ে যাওয়া",
+        "হঠাৎ ঠান্ডা ঘাম"
+      ],
+      "banglish_variants": [
+        "thanda gham",
+        "tanda gham",
+        "gheme thanda hoye jacche",
+        "sorir thanda gham",
+        "hothat thanda gham"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "heart-attack"
+      ]
+    },
+    {
+      "code": "SYM_SHAKINESS",
+      "label_en": "Shaky or trembling",
+      "label_bn": "হাত-পা কাঁপা",
+      "en_variants": [
+        "shaky",
+        "hands are trembling",
+        "body is trembling"
+      ],
+      "bn_variants": [
+        "হাত কাঁপে",
+        "শরীর কাঁপছে",
+        "হাত পা কাঁপতেছে"
+      ],
+      "banglish_variants": [
+        "hat kape",
+        "shorir kapche",
+        "hat pa kapteche",
+        "gaa kaptese"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_WEAKNESS",
+      "label_en": "Weakness",
+      "label_bn": "দুর্বলতা",
+      "en_variants": [
+        "feeling weak",
+        "no strength",
+        "body feels weak"
+      ],
+      "bn_variants": [
+        "দুর্বল লাগে",
+        "শরীরে শক্তি নাই",
+        "শরীর দুর্বল",
+        "বল পাই না",
+        "শরীর চলে না",
+        "গায়ে জোর পাই না"
+      ],
+      "banglish_variants": [
+        "durbol lage",
+        "durbolota",
+        "sorir durbol",
+        "shokti nai",
+        "shorir e bol pai na",
+        "durbal lage",
+        "sorire bol pai na",
+        "shorir chole na"
+      ],
+      "body_system": "general",
+      "uci_feature": "weakness",
+      "topics": [
+        "diabetes",
+        "anaemia"
+      ]
+    },
+    {
+      "code": "SYM_FATIGUE",
+      "label_en": "Tiredness",
+      "label_bn": "ক্লান্তি",
+      "en_variants": [
+        "tired all the time",
+        "exhausted",
+        "no energy",
+        "fatigue"
+      ],
+      "bn_variants": [
+        "ক্লান্ত লাগে",
+        "অল্পতেই হাঁপিয়ে যাই",
+        "অবসাদ",
+        "শরীর ম্যাজম্যাজ করে",
+        "কাহিল লাগে"
+      ],
+      "banglish_variants": [
+        "klanto lage",
+        "klanti",
+        "tired lage",
+        "sorir mejmej kore",
+        "olpotei klanto",
+        "obosad",
+        "ekdom kahil lage",
+        "shorir chere dey"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "anaemia",
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_BODY_ACHE",
+      "label_en": "Body ache",
+      "label_bn": "সারা শরীরে ব্যথা",
+      "en_variants": [
+        "aching all over",
+        "whole body pain",
+        "body pain"
+      ],
+      "bn_variants": [
+        "গা ব্যথা",
+        "শরীর ব্যথা",
+        "গা ম্যাজম্যাজ",
+        "সারা গায়ে ব্যথা",
+        "গা হাত পা চাবায়"
+      ],
+      "banglish_variants": [
+        "ga betha",
+        "sorir betha",
+        "gaye betha",
+        "shara shorir e betha",
+        "body pain",
+        "ga batha",
+        "shara gaye bish betha",
+        "ga hat pa kamray"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "fever",
+        "dengue",
+        "cold-flu"
+      ]
+    },
+    {
+      "code": "SYM_LOSS_OF_APPETITE",
+      "label_en": "Loss of appetite",
+      "label_bn": "খাবারে অরুচি",
+      "en_variants": [
+        "not hungry",
+        "no appetite",
+        "do not feel like eating"
+      ],
+      "bn_variants": [
+        "খেতে ইচ্ছা করে না",
+        "অরুচি",
+        "খিদে নাই",
+        "ক্ষুধামন্দা",
+        "মুখে রুচি নাই"
+      ],
+      "banglish_variants": [
+        "khete iccha kore na",
+        "oruchi",
+        "khide nai",
+        "khabar e ruchi nai",
+        "khida lage na",
+        "khete mon chay na",
+        "kichui khaite chay na",
+        "mukhe ruchi nai"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "jaundice",
+        "typhoid"
+      ]
+    },
+    {
+      "code": "SYM_SUDDEN_WEIGHT_LOSS",
+      "label_en": "Sudden weight loss",
+      "label_bn": "হঠাৎ ওজন কমে যাওয়া",
+      "en_variants": [
+        "losing weight without trying",
+        "getting thinner",
+        "lost weight quickly"
+      ],
+      "bn_variants": [
+        "ওজন কমে যাচ্ছে",
+        "শুকিয়ে যাচ্ছি",
+        "হঠাৎ শুকিয়ে গেছি",
+        "শুকাইয়া কাঠ হয়ে গেছি"
+      ],
+      "banglish_variants": [
+        "ojon kome jacche",
+        "ojon komtese",
+        "shukiye jacchi",
+        "sukay jaitesi",
+        "hothat ojon kome geche",
+        "weight kome jacche",
+        "ojon koma jaitese",
+        "shukaiya kath hoye gesi"
+      ],
+      "body_system": "general",
+      "uci_feature": "sudden_weight_loss",
+      "topics": [
+        "diabetes",
+        "tuberculosis"
+      ]
+    },
+    {
+      "code": "SYM_WEIGHT_GAIN",
+      "label_en": "Weight gain",
+      "label_bn": "ওজন বেড়ে যাওয়া",
+      "en_variants": [
+        "putting on weight",
+        "getting fat",
+        "gaining weight"
+      ],
+      "bn_variants": [
+        "ওজন বাড়ছে",
+        "মোটা হয়ে যাচ্ছি",
+        "শরীর ভারী হয়ে যাচ্ছে"
+      ],
+      "banglish_variants": [
+        "ojon barche",
+        "ojon bere jacche",
+        "mota hoye jacchi",
+        "weight barche",
+        "ojon bartese"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diabetes",
+        "hypertension"
+      ]
+    },
+    {
+      "code": "SYM_LETHARGY",
+      "label_en": "Unusual drowsiness, hard to wake",
+      "label_bn": "নিস্তেজ হয়ে পড়া",
+      "en_variants": [
+        "very drowsy",
+        "limp and floppy",
+        "hard to wake up",
+        "lethargic"
+      ],
+      "bn_variants": [
+        "নেতিয়ে পড়েছে",
+        "নিস্তেজ",
+        "ডাকলে সাড়া কম দেয়",
+        "ডেকেও ঘুম থেকে তোলা যাচ্ছে না"
+      ],
+      "banglish_variants": [
+        "netiye poreche",
+        "nistej",
+        "nistez hoye geche",
+        "dakle shara kom dey",
+        "netay porse"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration",
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_POOR_FEEDING",
+      "label_en": "Baby not feeding",
+      "label_bn": "শিশু বুকের দুধ বা খাবার খাচ্ছে না",
+      "en_variants": [
+        "baby refuses milk",
+        "baby not breastfeeding",
+        "child will not eat",
+        "poor feeding"
+      ],
+      "bn_variants": [
+        "বাচ্চা দুধ খায় না",
+        "বাচ্চা বুকের দুধ টানে না",
+        "বাচ্চা কিছু খাচ্ছে না"
+      ],
+      "banglish_variants": [
+        "baccha dudh khay na",
+        "bacca dudh khacche na",
+        "baby dudh tane na",
+        "baccha kichu khay na",
+        "babu khacche na"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "pneumonia",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_UNABLE_TO_DRINK",
+      "label_en": "Unable to drink",
+      "label_bn": "পানি পান করতে না পারা",
+      "en_variants": [
+        "cannot drink",
+        "cannot keep water down",
+        "unable to swallow water"
+      ],
+      "bn_variants": [
+        "পানি খেতে পারছে না",
+        "পানিও খেতে পারে না",
+        "কিছুই গিলতে পারছে না"
+      ],
+      "banglish_variants": [
+        "pani khete pare na",
+        "pani khaite pare na",
+        "panio khete parche na",
+        "kichu khete parche na",
+        "pani mukhe nite pare na"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_SWOLLEN_GLANDS",
+      "label_en": "Swollen glands",
+      "label_bn": "গ্ল্যান্ড ফুলে যাওয়া",
+      "en_variants": [
+        "lumps in the neck",
+        "swollen lymph nodes",
+        "swollen neck glands"
+      ],
+      "bn_variants": [
+        "গলার গ্ল্যান্ড ফুলে গেছে",
+        "গলার পাশে গুটি",
+        "বগলে গুটি"
+      ],
+      "banglish_variants": [
+        "gland fule geche",
+        "golar pashe guti",
+        "gland fula",
+        "bogole guti",
+        "golay gland"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "tuberculosis",
+        "sore-throat"
+      ]
+    },
+    {
+      "code": "SYM_PALE_SKIN",
+      "label_en": "Pale skin",
+      "label_bn": "ফ্যাকাশে চেহারা",
+      "en_variants": [
+        "looking pale",
+        "pale face",
+        "pale eyelids"
+      ],
+      "bn_variants": [
+        "চেহারা ফ্যাকাশে",
+        "চোখ মুখ সাদা হয়ে গেছে",
+        "রক্ত কম মনে হয়"
+      ],
+      "banglish_variants": [
+        "fekashe",
+        "chehara fekashe",
+        "faekashe",
+        "chokh mukh shada",
+        "rokto kom mone hoy"
+      ],
+      "body_system": "blood",
+      "uci_feature": null,
+      "topics": [
+        "anaemia"
+      ]
+    },
+    {
+      "code": "SYM_COLD_HANDS_FEET",
+      "label_en": "Cold hands and feet",
+      "label_bn": "হাত পা ঠান্ডা হয়ে যাওয়া",
+      "en_variants": [
+        "cold hands",
+        "cold feet",
+        "hands and feet are cold"
+      ],
+      "bn_variants": [
+        "হাত পা ঠান্ডা",
+        "হাত ঠান্ডা",
+        "পা বরফের মতো ঠান্ডা"
+      ],
+      "banglish_variants": [
+        "hat pa thanda",
+        "haat pa tanda",
+        "hat pa thanda hoye jacche",
+        "pa thanda",
+        "hat pa borof"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_OVERHEATED",
+      "label_en": "Overheated after sun or heat",
+      "label_bn": "রোদ বা গরমে অসুস্থ হওয়া",
+      "en_variants": [
+        "heat stroke",
+        "sick from the sun",
+        "collapsed in the heat"
+      ],
+      "bn_variants": [
+        "রোদে অসুস্থ হয়ে গেছি",
+        "গরমে খারাপ লাগছে",
+        "হিট স্ট্রোক"
+      ],
+      "banglish_variants": [
+        "heat stroke",
+        "hit stroke",
+        "gorome osustho",
+        "rode giye kharap lagche",
+        "roder jonno osustho",
+        "gorome matha ghure pore geche"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "heat-illness"
+      ]
+    },
+    {
+      "code": "SYM_POLYDIPSIA",
+      "label_en": "Excessive thirst",
+      "label_bn": "অতিরিক্ত পিপাসা",
+      "en_variants": [
+        "always thirsty",
+        "very thirsty",
+        "drinking a lot of water",
+        "keep needing water"
+      ],
+      "bn_variants": [
+        "বেশি পিপাসা লাগে",
+        "বারবার পানি খাই",
+        "গলা শুকিয়ে যায়",
+        "তৃষ্ণা বেশি",
+        "খালি পানি খাইতে মন চায়"
+      ],
+      "banglish_variants": [
+        "beshi pipasa lage",
+        "pipasha lage",
+        "bar bar pani khai",
+        "gola shukiye jay",
+        "pani pipasa",
+        "trishna beshi",
+        "onek pani khete hoy",
+        "khali pani khaite mon chay",
+        "gola shukay kath hoye jay"
+      ],
+      "body_system": "endocrine",
+      "uci_feature": "polydipsia",
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_POLYPHAGIA",
+      "label_en": "Excessive hunger",
+      "label_bn": "অতিরিক্ত ক্ষুধা",
+      "en_variants": [
+        "always hungry",
+        "eating a lot",
+        "hungry soon after eating"
+      ],
+      "bn_variants": [
+        "বেশি খিদে লাগে",
+        "বারবার ক্ষুধা লাগে",
+        "খাওয়ার পরও খিদে থাকে",
+        "খাওয়ার একটু পরেই আবার খিদা লাগে"
+      ],
+      "banglish_variants": [
+        "beshi khide lage",
+        "bar bar khida lage",
+        "khub khudha lage",
+        "khaoar poreo khide",
+        "onek khida",
+        "khali khide pay",
+        "abar khida lage gese"
+      ],
+      "body_system": "endocrine",
+      "uci_feature": "polyphagia",
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_ON_DIABETES_MEDICINE",
+      "label_en": "Takes diabetes medicine or insulin",
+      "label_bn": "ডায়াবেটিসের ওষুধ বা ইনসুলিন নেন",
+      "en_variants": [
+        "i take insulin",
+        "taking diabetes medicine",
+        "on sugar medicine"
+      ],
+      "bn_variants": [
+        "ইনসুলিন নিই",
+        "ডায়াবেটিসের ওষুধ খাই",
+        "সুগারের ওষুধ খাই"
+      ],
+      "banglish_variants": [
+        "insulin nei",
+        "diabetes er oshudh khai",
+        "sugar er oshudh khai",
+        "insulin nitesi"
+      ],
+      "body_system": "endocrine",
+      "uci_feature": null,
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_DELAYED_HEALING",
+      "label_en": "Wounds heal slowly",
+      "label_bn": "ঘা শুকাতে দেরি হওয়া",
+      "en_variants": [
+        "cuts do not heal",
+        "slow healing",
+        "wound not healing"
+      ],
+      "bn_variants": [
+        "ঘা শুকায় না",
+        "কাটা জায়গা শুকাতে দেরি হয়",
+        "ক্ষত সারে না",
+        "ঘা শুকাইতেছে না"
+      ],
+      "banglish_variants": [
+        "gha shukay na",
+        "gha shukate deri hoy",
+        "kata shukay na",
+        "khoto shukay na",
+        "gha sare na",
+        "ghaa sukaite deri hoy",
+        "gha shukaitese na"
+      ],
+      "body_system": "endocrine",
+      "uci_feature": "delayed_healing",
+      "topics": [
+        "diabetes",
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_CHEST_PAIN",
+      "label_en": "Chest pain",
+      "label_bn": "বুকে ব্যথা",
+      "en_variants": [
+        "pain in the chest",
+        "chest hurts",
+        "heart pain"
+      ],
+      "bn_variants": [
+        "বুক ব্যথা",
+        "বুকে ব্যাথা করে",
+        "বুকের মাঝখানে ব্যথা",
+        "বুকের বাম পাশে ব্যথা",
+        "বুকের ভিতর চিনচিন করে",
+        "বুকে ব্যথা উঠছে"
+      ],
+      "banglish_variants": [
+        "buke betha",
+        "buk betha",
+        "buke batha",
+        "buke betha kore",
+        "buker bam pashe betha",
+        "buker majhe betha",
+        "buke bytha",
+        "buker vitor chin chin kore",
+        "buke khub betha uthse"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "heart-attack"
+      ]
+    },
+    {
+      "code": "SYM_CHEST_TIGHTNESS",
+      "label_en": "Chest tightness or pressure",
+      "label_bn": "বুকে চাপ ধরা",
+      "en_variants": [
+        "pressure in the chest",
+        "tight chest",
+        "heavy chest",
+        "squeezing in the chest"
+      ],
+      "bn_variants": [
+        "বুক চেপে ধরে",
+        "বুকে চাপ লাগে",
+        "বুক ভারী লাগে",
+        "বুকের উপর পাথর চাপা দিছে"
+      ],
+      "banglish_variants": [
+        "buke chap",
+        "buk chepe dhore",
+        "buke chap lage",
+        "buk bhari lage",
+        "buk vari lage",
+        "buke cap",
+        "buker upor pathor chapa dise"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "heart-attack",
+        "asthma"
+      ]
+    },
+    {
+      "code": "SYM_PAIN_SPREADING_ARM_JAW",
+      "label_en": "Pain spreading to arm, jaw or back",
+      "label_bn": "ব্যথা হাত, চোয়াল বা পিঠে ছড়ানো",
+      "en_variants": [
+        "pain going down the left arm",
+        "pain moving to the jaw",
+        "chest pain spreading to the back"
+      ],
+      "bn_variants": [
+        "ব্যথা বাম হাতে ছড়ায়",
+        "বুকের ব্যথা হাতে যায়",
+        "ব্যথা চোয়ালে যায়"
+      ],
+      "banglish_variants": [
+        "betha bam hate choray",
+        "buker betha hate jay",
+        "betha choale jay",
+        "bam hat e betha chole jay",
+        "betha pithe choray"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "heart-attack"
+      ]
+    },
+    {
+      "code": "SYM_PALPITATIONS",
+      "label_en": "Palpitations",
+      "label_bn": "বুক ধড়ফড় করা",
+      "en_variants": [
+        "racing heart",
+        "heart beating fast",
+        "heart pounding",
+        "irregular heartbeat"
+      ],
+      "bn_variants": [
+        "বুক ধড়ফড় করে",
+        "হার্টবিট বেশি",
+        "বুক ধুকপুক করে",
+        "কলিজা ধড়ফড় করে"
+      ],
+      "banglish_variants": [
+        "buk dhorfor kore",
+        "buk dhorfor",
+        "buk dhukpuk kore",
+        "heartbeat beshi",
+        "buk dharfar",
+        "heart fast chole",
+        "buk dhorfor kortese",
+        "kolija dhorfor kore"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression",
+        "anaemia"
+      ]
+    },
+    {
+      "code": "SYM_LEG_SWELLING",
+      "label_en": "Swollen legs or feet",
+      "label_bn": "পা ফুলে যাওয়া",
+      "en_variants": [
+        "swollen feet",
+        "swollen ankles",
+        "legs are swelling"
+      ],
+      "bn_variants": [
+        "পা ফোলা",
+        "পায়ে পানি আসা",
+        "গোড়ালি ফুলে গেছে"
+      ],
+      "banglish_variants": [
+        "pa fule geche",
+        "pa fola",
+        "paye pani ashe",
+        "pa fule jay",
+        "gorali fula",
+        "pa fula"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "hypertension"
+      ]
+    },
+    {
+      "code": "SYM_HIGH_BLOOD_PRESSURE",
+      "label_en": "High blood pressure reading",
+      "label_bn": "প্রেসার বেশি",
+      "en_variants": [
+        "high bp",
+        "pressure is high",
+        "high pressure"
+      ],
+      "bn_variants": [
+        "প্রেসার হাই",
+        "রক্তচাপ বেশি",
+        "প্রেশার বেড়ে গেছে"
+      ],
+      "banglish_variants": [
+        "pressure beshi",
+        "pressure high",
+        "presar beshi",
+        "high pressure ache",
+        "presher bere geche",
+        "bp high"
+      ],
+      "body_system": "cardiovascular",
+      "uci_feature": null,
+      "topics": [
+        "hypertension",
+        "stroke"
+      ]
+    },
+    {
+      "code": "SYM_BREATHLESSNESS",
+      "label_en": "Difficulty breathing",
+      "label_bn": "শ্বাসকষ্ট",
+      "en_variants": [
+        "short of breath",
+        "cannot breathe",
+        "breathing trouble",
+        "out of breath"
+      ],
+      "bn_variants": [
+        "শ্বাস নিতে কষ্ট",
+        "দম বন্ধ লাগে",
+        "নিঃশ্বাস নিতে পারছি না",
+        "হাঁপ ধরে",
+        "দম নিতে পারতেছি না",
+        "দম ফুরাইয়া যায়"
+      ],
+      "banglish_variants": [
+        "shaskosto",
+        "shash koshto",
+        "nishash nite kosto",
+        "dom bondho lage",
+        "sas nite kosto hoy",
+        "shash nite parchi na",
+        "hap dhore",
+        "dom nite partesi na",
+        "hapaitese khub"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "asthma",
+        "pneumonia",
+        "heart-attack"
+      ]
+    },
+    {
+      "code": "SYM_BREATHLESS_LYING_DOWN",
+      "label_en": "Breathless when lying down",
+      "label_bn": "শুয়ে থাকলে শ্বাসকষ্ট",
+      "en_variants": [
+        "cannot breathe lying flat",
+        "need pillows to breathe",
+        "wake up breathless"
+      ],
+      "bn_variants": [
+        "শুলে দম আটকে আসে",
+        "শুয়ে শ্বাস নিতে পারি না",
+        "রাতে দম আটকে ঘুম ভাঙে"
+      ],
+      "banglish_variants": [
+        "shule dom atke ashe",
+        "shuile shaskosto",
+        "shuye thakle shash koshto",
+        "rate dom atke ghum bhange",
+        "shule nishash nite pari na"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "heart-attack",
+        "asthma"
+      ]
+    },
+    {
+      "code": "SYM_WHEEZING",
+      "label_en": "Wheezing",
+      "label_bn": "বুকে বাঁশির মতো শব্দ",
+      "en_variants": [
+        "whistling when breathing",
+        "noisy breathing",
+        "wheezy chest"
+      ],
+      "bn_variants": [
+        "বুকে সাঁই সাঁই শব্দ",
+        "শ্বাসে শোঁ শোঁ শব্দ",
+        "বুকে ঘড়ঘড় শব্দ"
+      ],
+      "banglish_variants": [
+        "buke shai shai shobdo",
+        "shash e bashir shobdo",
+        "buke ghorghor",
+        "shoshon e shobdo",
+        "buke sai sai kore",
+        "nishash e shobdo hoy"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "asthma"
+      ]
+    },
+    {
+      "code": "SYM_FAST_BREATHING",
+      "label_en": "Fast breathing",
+      "label_bn": "দ্রুত শ্বাস নেওয়া",
+      "en_variants": [
+        "breathing quickly",
+        "rapid breathing",
+        "panting"
+      ],
+      "bn_variants": [
+        "ঘন ঘন শ্বাস",
+        "শ্বাস দ্রুত চলছে",
+        "বাচ্চা জোরে জোরে শ্বাস নেয়"
+      ],
+      "banglish_variants": [
+        "ghono ghono shash",
+        "druto shash",
+        "taratari shash ney",
+        "jore jore shash",
+        "ghon ghon nishash",
+        "baccha jore shash ney"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "pneumonia"
+      ]
+    },
+    {
+      "code": "SYM_CHEST_INDRAWING",
+      "label_en": "Chest pulling in while breathing",
+      "label_bn": "শ্বাস নেওয়ার সময় বুক দেবে যাওয়া",
+      "en_variants": [
+        "ribs sucking in",
+        "chest sinks when breathing",
+        "chest indrawing"
+      ],
+      "bn_variants": [
+        "বুকের খাঁচা দেবে যায়",
+        "পাঁজর ভেতরে ঢুকে যায়",
+        "বুক ভেতরে টানে"
+      ],
+      "banglish_variants": [
+        "buk debe jay",
+        "buker khacha debe jay",
+        "pajor debe jay",
+        "shash nite buk vitore dhuke",
+        "buk bhitore tane"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "pneumonia"
+      ]
+    },
+    {
+      "code": "SYM_BLUE_LIPS",
+      "label_en": "Blue lips or face",
+      "label_bn": "ঠোঁট বা মুখ নীল হয়ে যাওয়া",
+      "en_variants": [
+        "lips turning blue",
+        "blue face",
+        "bluish fingertips"
+      ],
+      "bn_variants": [
+        "ঠোঁট নীল",
+        "মুখ নীল হয়ে গেছে",
+        "নখ নীল"
+      ],
+      "banglish_variants": [
+        "thot nil hoye geche",
+        "thot nill",
+        "mukh nil",
+        "nokh nil",
+        "thot neel",
+        "thot nil hoye jacche"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "pneumonia",
+        "asthma"
+      ]
+    },
+    {
+      "code": "SYM_COUGH",
+      "label_en": "Cough",
+      "label_bn": "কাশি",
+      "en_variants": [
+        "coughing",
+        "bad cough",
+        "cannot stop coughing"
+      ],
+      "bn_variants": [
+        "কাশি হচ্ছে",
+        "কাশতেছি",
+        "খুব কাশি",
+        "কাশতে কাশতে জান শেষ"
+      ],
+      "banglish_variants": [
+        "kashi",
+        "kasi",
+        "kashi hocche",
+        "khub kashi",
+        "kashtesi",
+        "kaashi",
+        "kashte kashte jan shesh",
+        "kashi bhalo hoitese na"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "cough",
+        "cold-flu"
+      ]
+    },
+    {
+      "code": "SYM_DRY_COUGH",
+      "label_en": "Dry cough",
+      "label_bn": "শুকনো কাশি",
+      "en_variants": [
+        "cough without phlegm",
+        "tickly cough",
+        "hacking cough"
+      ],
+      "bn_variants": [
+        "শুকনা কাশি",
+        "খুসখুসে কাশি",
+        "কফ ছাড়া কাশি"
+      ],
+      "banglish_variants": [
+        "shukna kashi",
+        "sukno kashi",
+        "khuskhuse kashi",
+        "khushkhushe kasi",
+        "kof chara kashi",
+        "shukno kashi"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "cough"
+      ]
+    },
+    {
+      "code": "SYM_PRODUCTIVE_COUGH",
+      "label_en": "Cough with phlegm",
+      "label_bn": "কফসহ কাশি",
+      "en_variants": [
+        "coughing up mucus",
+        "wet cough",
+        "phlegm",
+        "chesty cough"
+      ],
+      "bn_variants": [
+        "কাশির সাথে কফ",
+        "বুকে কফ জমেছে",
+        "হলুদ কফ"
+      ],
+      "banglish_variants": [
+        "kashir sathe kof",
+        "kof ashe",
+        "buke kof jomeche",
+        "holud kof",
+        "kof kashi",
+        "cough er sathe kof"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "cough",
+        "pneumonia"
+      ]
+    },
+    {
+      "code": "SYM_COUGHING_BLOOD",
+      "label_en": "Coughing up blood",
+      "label_bn": "কাশির সাথে রক্ত",
+      "en_variants": [
+        "blood when coughing",
+        "blood in phlegm",
+        "spitting blood"
+      ],
+      "bn_variants": [
+        "কফের সাথে রক্ত",
+        "কাশলে রক্ত আসে",
+        "থুতুতে রক্ত"
+      ],
+      "banglish_variants": [
+        "kashir sathe rokto",
+        "kashle rokto ashe",
+        "kof e rokto",
+        "thutute rokto",
+        "kashite rokto",
+        "kofer sathe rokto jay"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": [
+        "tuberculosis"
+      ]
+    },
+    {
+      "code": "SYM_ABDOMINAL_PAIN",
+      "label_en": "Stomach pain",
+      "label_bn": "পেটে ব্যথা",
+      "en_variants": [
+        "belly pain",
+        "tummy ache",
+        "abdominal pain",
+        "stomach ache"
+      ],
+      "bn_variants": [
+        "পেট ব্যথা",
+        "পেট কামড়ায়",
+        "পেটে মোচড় দেয়",
+        "পেট মোচড়ায়"
+      ],
+      "banglish_variants": [
+        "pet betha",
+        "pete betha",
+        "pet batha",
+        "pet kamray",
+        "pete mochor dey",
+        "pet e betha kore",
+        "pete bytha",
+        "pet mochray",
+        "pet er moddhe kamray"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "gastritis",
+        "food-poisoning"
+      ]
+    },
+    {
+      "code": "SYM_SEVERE_ABDOMINAL_PAIN",
+      "label_en": "Severe, constant stomach pain",
+      "label_bn": "তীব্র একটানা পেটে ব্যথা",
+      "en_variants": [
+        "unbearable stomach pain",
+        "severe belly pain",
+        "constant stomach pain"
+      ],
+      "bn_variants": [
+        "অসহ্য পেট ব্যথা",
+        "পেটে প্রচণ্ড ব্যথা",
+        "পেট ব্যথা কমছেই না"
+      ],
+      "banglish_variants": [
+        "oshojjo pet betha",
+        "prochondo pet betha",
+        "pete khub beshi betha",
+        "pet betha komchei na",
+        "tibro pet betha"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_RIGHT_LOWER_ABDOMINAL_PAIN",
+      "label_en": "Pain in the lower right belly",
+      "label_bn": "তলপেটের ডান পাশে ব্যথা",
+      "en_variants": [
+        "pain near the appendix",
+        "right side lower stomach pain",
+        "lower right abdominal pain"
+      ],
+      "bn_variants": [
+        "ডান পাশে তলপেট ব্যথা",
+        "পেটের নিচে ডানে ব্যথা",
+        "অ্যাপেন্ডিক্সের ব্যথা"
+      ],
+      "banglish_variants": [
+        "tolpeter dan pashe betha",
+        "peter dan pashe niche betha",
+        "appendix er betha",
+        "dan dike tolpet betha",
+        "pet er dane betha"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_LOWER_ABDOMINAL_PAIN",
+      "label_en": "Lower belly pain",
+      "label_bn": "তলপেটে ব্যথা",
+      "en_variants": [
+        "pain below the navel",
+        "lower stomach pain",
+        "pelvic pain"
+      ],
+      "bn_variants": [
+        "তলপেট ব্যথা",
+        "পেটের নিচের দিকে ব্যথা",
+        "নাভির নিচে ব্যথা"
+      ],
+      "banglish_variants": [
+        "tolpete betha",
+        "tolpet betha",
+        "tol pet batha",
+        "nabhir niche betha",
+        "peter nicher dike betha"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "urinary-infection",
+        "menstrual-problems"
+      ]
+    },
+    {
+      "code": "SYM_HEARTBURN",
+      "label_en": "Heartburn",
+      "label_bn": "বুক জ্বালাপোড়া",
+      "en_variants": [
+        "burning in the chest after food",
+        "acidity",
+        "acid reflux",
+        "burning stomach"
+      ],
+      "bn_variants": [
+        "বুক জ্বলে",
+        "পেট জ্বালাপোড়া",
+        "গ্যাস্ট্রিকের জ্বালা",
+        "টক ঢেকুর",
+        "বুক জ্বালা করে",
+        "গ্যাস্ট্রিকের ব্যথা উঠছে"
+      ],
+      "banglish_variants": [
+        "buk jole",
+        "buk jala pora",
+        "pet jole",
+        "gastric er jala",
+        "tok dhekur",
+        "buk jalapora kore",
+        "acidity hoy",
+        "gastric er betha uthe",
+        "buk pet jole jay"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "gastritis"
+      ]
+    },
+    {
+      "code": "SYM_BLOATING",
+      "label_en": "Gas and bloating",
+      "label_bn": "পেট ফাঁপা",
+      "en_variants": [
+        "gassy stomach",
+        "bloated",
+        "full of gas",
+        "tight belly"
+      ],
+      "bn_variants": [
+        "পেটে গ্যাস",
+        "পেট ফেঁপে আছে",
+        "পেট ফুলে থাকে",
+        "পেট ঢোল হয়ে থাকে"
+      ],
+      "banglish_variants": [
+        "pet fapa",
+        "pete gas",
+        "pet fepe ache",
+        "gas hoise",
+        "pet fule thake",
+        "gastric gas",
+        "pet dhol hoye thake"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "gastritis"
+      ]
+    },
+    {
+      "code": "SYM_INDIGESTION",
+      "label_en": "Indigestion",
+      "label_bn": "বদহজম",
+      "en_variants": [
+        "food does not digest",
+        "upset stomach",
+        "heavy after eating"
+      ],
+      "bn_variants": [
+        "হজম হয় না",
+        "খাবার হজমে সমস্যা",
+        "খাওয়ার পর পেট ভার"
+      ],
+      "banglish_variants": [
+        "bodhojom",
+        "hojom hoy na",
+        "hojome somossa",
+        "khawar por pet bhar",
+        "hozom hoy na",
+        "bodhozom"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "gastritis"
+      ]
+    },
+    {
+      "code": "SYM_NAUSEA",
+      "label_en": "Nausea",
+      "label_bn": "বমি বমি ভাব",
+      "en_variants": [
+        "feeling sick",
+        "want to vomit",
+        "queasy"
+      ],
+      "bn_variants": [
+        "বমি ভাব",
+        "গা গুলায়",
+        "বমি আসে আসে লাগে",
+        "গা গুলাইতেছে"
+      ],
+      "banglish_variants": [
+        "bomi bomi lage",
+        "bomi vab",
+        "bomi bhab",
+        "ga gulay",
+        "ga gulacche",
+        "bomi ashe ashe",
+        "ga gulaitese"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "gastritis",
+        "food-poisoning"
+      ]
+    },
+    {
+      "code": "SYM_VOMITING",
+      "label_en": "Vomiting",
+      "label_bn": "বমি",
+      "en_variants": [
+        "throwing up",
+        "vomited",
+        "being sick"
+      ],
+      "bn_variants": [
+        "বমি হচ্ছে",
+        "বমি করেছি",
+        "বমি করছে",
+        "বমি করতেছে"
+      ],
+      "banglish_variants": [
+        "bomi",
+        "bomi hocche",
+        "bomi korsi",
+        "bomi korche",
+        "bomi hoise",
+        "bumi",
+        "bomi hoye jay",
+        "bomi kortese"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "food-poisoning",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_PERSISTENT_VOMITING",
+      "label_en": "Repeated vomiting",
+      "label_bn": "বারবার বমি",
+      "en_variants": [
+        "vomiting again and again",
+        "cannot stop vomiting",
+        "vomits everything"
+      ],
+      "bn_variants": [
+        "বমি থামছে না",
+        "যা খায় সব বমি করে",
+        "অনবরত বমি"
+      ],
+      "banglish_variants": [
+        "bar bar bomi",
+        "bomi thamche na",
+        "ja khay shob bomi kore",
+        "onoborto bomi",
+        "bomi bondho hocche na"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_BLOOD_IN_VOMIT",
+      "label_en": "Blood in vomit",
+      "label_bn": "বমির সাথে রক্ত",
+      "en_variants": [
+        "vomiting blood",
+        "bloody vomit",
+        "vomit looks like coffee grounds"
+      ],
+      "bn_variants": [
+        "রক্ত বমি",
+        "বমিতে রক্ত",
+        "কালো বমি"
+      ],
+      "banglish_variants": [
+        "rokto bomi",
+        "bomir sathe rokto",
+        "bomite rokto",
+        "kalo bomi",
+        "blood bomi",
+        "rokto bumi"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "gastritis"
+      ]
+    },
+    {
+      "code": "SYM_DIARRHOEA",
+      "label_en": "Diarrhoea",
+      "label_bn": "পাতলা পায়খানা",
+      "en_variants": [
+        "loose motion",
+        "watery stool",
+        "running stomach",
+        "diarrhea"
+      ],
+      "bn_variants": [
+        "ডায়রিয়া",
+        "পেট খারাপ",
+        "বারবার পায়খানা",
+        "পেট ছুটেছে",
+        "পেট নামছে",
+        "পাতলা পায়খানা হইতেছে"
+      ],
+      "banglish_variants": [
+        "patla paykhana",
+        "patla payakhana",
+        "diarrhea hoise",
+        "dayria",
+        "pet kharap",
+        "bar bar paykhana",
+        "loose motion",
+        "patla pikhana",
+        "pet namse",
+        "patla hagu hoitese"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration",
+        "food-poisoning"
+      ]
+    },
+    {
+      "code": "SYM_RICE_WATER_STOOL",
+      "label_en": "Stool like rice water",
+      "label_bn": "চাল ধোয়া পানির মতো পায়খানা",
+      "en_variants": [
+        "stool like water",
+        "white watery stool",
+        "cholera like stool"
+      ],
+      "bn_variants": [
+        "একদম পানির মতো পায়খানা",
+        "সাদা পানির মতো পায়খানা",
+        "কলেরার মতো পায়খানা"
+      ],
+      "banglish_variants": [
+        "chal dhoa panir moto paykhana",
+        "panir moto paykhana",
+        "shada panir moto paykhana",
+        "kolera moto",
+        "pani er moto payakhana"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_MUCUS_IN_STOOL",
+      "label_en": "Mucus in stool",
+      "label_bn": "পায়খানার সাথে আম",
+      "en_variants": [
+        "slimy stool",
+        "dysentery",
+        "jelly in stool"
+      ],
+      "bn_variants": [
+        "আমাশয়",
+        "আম যায়",
+        "পায়খানায় মিউকাস"
+      ],
+      "banglish_variants": [
+        "amasha",
+        "amashoy",
+        "paykhanar sathe am jay",
+        "am jay",
+        "mucus paykhana",
+        "aam paykhana"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_BLOOD_IN_STOOL",
+      "label_en": "Blood in stool",
+      "label_bn": "পায়খানার সাথে রক্ত",
+      "en_variants": [
+        "bloody stool",
+        "bleeding when passing stool",
+        "blood in poo"
+      ],
+      "bn_variants": [
+        "পায়খানায় রক্ত",
+        "রক্ত আমাশয়",
+        "মলের সাথে রক্ত"
+      ],
+      "banglish_variants": [
+        "paykhanar sathe rokto",
+        "paykhanay rokto",
+        "rokto paykhana",
+        "rokto amasha",
+        "moler sathe rokto",
+        "payakhanay rokto jay"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration",
+        "constipation-piles"
+      ]
+    },
+    {
+      "code": "SYM_BLACK_STOOL",
+      "label_en": "Black, tar-like stool",
+      "label_bn": "আলকাতরার মতো কালো পায়খানা",
+      "en_variants": [
+        "black stool",
+        "tarry stool",
+        "dark sticky poo"
+      ],
+      "bn_variants": [
+        "কালো পায়খানা",
+        "পায়খানা কালো হয়",
+        "কালো আঠালো পায়খানা"
+      ],
+      "banglish_variants": [
+        "kalo paykhana",
+        "paykhana kalo",
+        "alkatrar moto paykhana",
+        "kalo payakhana",
+        "kala paykhana"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "gastritis"
+      ]
+    },
+    {
+      "code": "SYM_CONSTIPATION",
+      "label_en": "Constipation",
+      "label_bn": "কোষ্ঠকাঠিন্য",
+      "en_variants": [
+        "hard stool",
+        "cannot pass stool",
+        "no bowel movement"
+      ],
+      "bn_variants": [
+        "পায়খানা কষা",
+        "পায়খানা হয় না",
+        "পায়খানা শক্ত",
+        "পেট পরিষ্কার হয় না"
+      ],
+      "banglish_variants": [
+        "paykhana kosha",
+        "paykhana hoy na",
+        "kosthokathinno",
+        "koshto kathinno",
+        "paykhana shokto",
+        "paykhana clear hoy na",
+        "bathroom clear hoy na"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "constipation-piles"
+      ]
+    },
+    {
+      "code": "SYM_NO_STOOL_OR_GAS",
+      "label_en": "No stool or gas passing",
+      "label_bn": "পায়খানা বা বায়ু কিছুই বের না হওয়া",
+      "en_variants": [
+        "cannot pass gas",
+        "no stool or gas",
+        "not passing any gas"
+      ],
+      "bn_variants": [
+        "বায়ু বের হচ্ছে না",
+        "পায়খানা বায়ু কিছুই হচ্ছে না",
+        "পেটের গ্যাস বের হয় না"
+      ],
+      "banglish_variants": [
+        "bayu ber hoy na",
+        "paykhana bayu kichui hoy na",
+        "gas ber hocche na",
+        "pet er gas ber hoy na",
+        "bayu o hoy na paykhana o hoy na"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "constipation-piles"
+      ]
+    },
+    {
+      "code": "SYM_PILES_LUMP",
+      "label_en": "Lump at the anus",
+      "label_bn": "পায়খানার রাস্তায় গোটা",
+      "en_variants": [
+        "piles",
+        "haemorrhoids",
+        "something coming out of the anus"
+      ],
+      "bn_variants": [
+        "পাইলস",
+        "অর্শ",
+        "মলদ্বারে মাংস বের হয়"
+      ],
+      "banglish_variants": [
+        "piles",
+        "pails",
+        "orsho",
+        "paykhanar rastay gota",
+        "moldar diye mangsho ber hoy",
+        "paykhanar rastay fula"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "constipation-piles"
+      ]
+    },
+    {
+      "code": "SYM_JAUNDICE",
+      "label_en": "Yellow eyes or skin",
+      "label_bn": "চোখ বা শরীর হলুদ হওয়া",
+      "en_variants": [
+        "jaundice",
+        "yellow skin",
+        "eyes turned yellow"
+      ],
+      "bn_variants": [
+        "জন্ডিস",
+        "চোখ হলুদ",
+        "শরীর হলুদ হয়ে গেছে",
+        "চোখ মুখ হলুদ হয়ে গেছে"
+      ],
+      "banglish_variants": [
+        "jondis",
+        "chokh holud",
+        "jaundice hoise",
+        "sorir holud",
+        "chokh holud hoye geche",
+        "jondish",
+        "chokh mukh holud hoye gese"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "jaundice"
+      ]
+    },
+    {
+      "code": "SYM_ABDOMINAL_SWELLING",
+      "label_en": "Swollen belly",
+      "label_bn": "পেট ফুলে বড় হওয়া",
+      "en_variants": [
+        "belly getting bigger",
+        "water in the belly",
+        "distended abdomen"
+      ],
+      "bn_variants": [
+        "পেটে পানি জমেছে",
+        "পেট বড় হয়ে গেছে",
+        "পেট শক্ত হয়ে ফুলেছে"
+      ],
+      "banglish_variants": [
+        "pete pani jomeche",
+        "pet boro hoye geche",
+        "pet shokto hoye fuleche",
+        "pet fule boro",
+        "pete pani ashche"
+      ],
+      "body_system": "gastrointestinal",
+      "uci_feature": null,
+      "topics": [
+        "jaundice"
+      ]
+    },
+    {
+      "code": "SYM_DRY_MOUTH",
+      "label_en": "Dry mouth",
+      "label_bn": "মুখ শুকিয়ে যাওয়া",
+      "en_variants": [
+        "mouth feels dry",
+        "parched mouth",
+        "dry tongue"
+      ],
+      "bn_variants": [
+        "মুখ শুকনা",
+        "জিহ্বা শুকিয়ে যায়",
+        "ঠোঁট মুখ শুকিয়ে গেছে"
+      ],
+      "banglish_variants": [
+        "mukh shukiye jay",
+        "mukh shukna",
+        "jihba shukna",
+        "thot mukh shukay",
+        "mukh sukay jay"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration",
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_SUNKEN_EYES",
+      "label_en": "Sunken eyes",
+      "label_bn": "চোখ গর্তে ঢুকে যাওয়া",
+      "en_variants": [
+        "eyes look sunken",
+        "hollow eyes",
+        "eyes gone in"
+      ],
+      "bn_variants": [
+        "চোখ বসে গেছে",
+        "চোখ ভেতরে ঢুকে গেছে",
+        "চোখ কোটরে"
+      ],
+      "banglish_variants": [
+        "chokh boshe geche",
+        "chokh gorte dhuke geche",
+        "chok bose gese",
+        "chokh vitore dhuke geche",
+        "chokh kotore"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_SUNKEN_FONTANELLE",
+      "label_en": "Sunken soft spot on baby's head",
+      "label_bn": "শিশুর মাথার তালু দেবে যাওয়া",
+      "en_variants": [
+        "baby's soft spot is sunken",
+        "dip on baby's head",
+        "sunken fontanelle"
+      ],
+      "bn_variants": [
+        "বাচ্চার চাঁদি দেবে গেছে",
+        "মাথার নরম জায়গা বসে গেছে",
+        "তালু বসে গেছে"
+      ],
+      "banglish_variants": [
+        "bacchar talu debe geche",
+        "matar talu boshe geche",
+        "bacchar chadi debe geche",
+        "talu debe gese",
+        "babur matha debe geche"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_NO_TEARS",
+      "label_en": "Crying without tears",
+      "label_bn": "কাঁদলে চোখে পানি না আসা",
+      "en_variants": [
+        "no tears when crying",
+        "baby cries without tears",
+        "dry crying"
+      ],
+      "bn_variants": [
+        "কান্নায় চোখের পানি নাই",
+        "বাচ্চা কাঁদে কিন্তু পানি নাই",
+        "চোখে পানি আসে না কাঁদলে"
+      ],
+      "banglish_variants": [
+        "kadle chokhe pani ashe na",
+        "kannay pani nai",
+        "baccha kade chokhe pani nai",
+        "kadle pani ber hoy na",
+        "chokher pani ashe na"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_SKIN_PINCH_SLOW",
+      "label_en": "Pinched skin goes back slowly",
+      "label_bn": "চামড়া টানলে ধীরে ফেরা",
+      "en_variants": [
+        "skin stays up when pinched",
+        "loose skin",
+        "skin does not spring back"
+      ],
+      "bn_variants": [
+        "চামড়া টেনে ছাড়লে দেরিতে যায়",
+        "চামড়া ঢিলা হয়ে গেছে",
+        "চামড়া কুঁচকে থাকে"
+      ],
+      "banglish_variants": [
+        "chamra tanle deri te jay",
+        "chamra dhila hoye geche",
+        "chamra kuchke thake",
+        "camra tanle dhire fere",
+        "chamra tene charle thake"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_REDUCED_URINE",
+      "label_en": "Passing very little urine",
+      "label_bn": "প্রস্রাব কমে যাওয়া",
+      "en_variants": [
+        "urinating less",
+        "hardly any urine",
+        "no wet nappies",
+        "no urine for hours"
+      ],
+      "bn_variants": [
+        "প্রস্রাব কম হয়",
+        "অনেকক্ষণ প্রস্রাব হয়নি",
+        "বাচ্চা প্রস্রাব করছে না",
+        "সকাল থেকে হিসু করে নাই"
+      ],
+      "banglish_variants": [
+        "prosrab kom hoy",
+        "onekkhon prosrab hoy nai",
+        "prosab kome geche",
+        "baccha prosrab korche na",
+        "peshab kom hoy",
+        "proshab kom",
+        "shokal theke hisu kore nai"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_POLYURIA",
+      "label_en": "Frequent urination",
+      "label_bn": "ঘন ঘন প্রস্রাব",
+      "en_variants": [
+        "peeing a lot",
+        "going to the toilet often",
+        "passing urine many times",
+        "waking at night to urinate"
+      ],
+      "bn_variants": [
+        "বারবার প্রস্রাব",
+        "বেশি প্রস্রাব হয়",
+        "রাতে বারবার প্রস্রাব",
+        "ঘন ঘন পেশাব",
+        "একটু পর পর প্রস্রাব ধরে",
+        "রাতে বারবার বাথরুমে যায়"
+      ],
+      "banglish_variants": [
+        "bar bar prosrab",
+        "bar bar proshab",
+        "ghono ghono prosab",
+        "beshi prosrab hoy",
+        "rat e bar bar bathroom",
+        "bar bar peshab",
+        "ghon ghon prosrab",
+        "ektu por por prosrab dhore",
+        "ghonta y ghontay bathroom jai"
+      ],
+      "body_system": "urinary",
+      "uci_feature": "polyuria",
+      "topics": [
+        "diabetes",
+        "urinary-infection"
+      ]
+    },
+    {
+      "code": "SYM_PAINFUL_URINATION",
+      "label_en": "Burning or pain when urinating",
+      "label_bn": "প্রস্রাবে জ্বালাপোড়া",
+      "en_variants": [
+        "burning urine",
+        "painful urination",
+        "stinging when peeing"
+      ],
+      "bn_variants": [
+        "প্রস্রাব করতে জ্বালা",
+        "প্রস্রাবে ব্যথা",
+        "পেশাবে জ্বালা",
+        "প্রস্রাব করতে গেলে জ্বলে"
+      ],
+      "banglish_variants": [
+        "prosrab e jala",
+        "prosrab e jala pora",
+        "prosabe jole",
+        "peshab e jala",
+        "prosrab korte betha",
+        "proshabe jalapora",
+        "prosrab korte gele jole",
+        "peshab korar shomoy jala kore"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "urinary-infection"
+      ]
+    },
+    {
+      "code": "SYM_BLOOD_IN_URINE",
+      "label_en": "Blood in urine",
+      "label_bn": "প্রস্রাবের সাথে রক্ত",
+      "en_variants": [
+        "red urine",
+        "bloody urine",
+        "blood when peeing"
+      ],
+      "bn_variants": [
+        "প্রস্রাবে রক্ত",
+        "লাল প্রস্রাব",
+        "পেশাবে রক্ত যায়"
+      ],
+      "banglish_variants": [
+        "prosrab e rokto",
+        "prosraber sathe rokto",
+        "lal prosrab",
+        "peshabe rokto",
+        "proshab e rokto jay"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "kidney-stones",
+        "urinary-infection"
+      ]
+    },
+    {
+      "code": "SYM_URINARY_URGENCY",
+      "label_en": "Sudden urge to urinate",
+      "label_bn": "প্রস্রাবের বেগ চাপতে না পারা",
+      "en_variants": [
+        "cannot hold urine",
+        "need to rush to the toilet",
+        "urgent need to pee"
+      ],
+      "bn_variants": [
+        "প্রস্রাব চেপে রাখতে পারি না",
+        "হঠাৎ প্রস্রাবের চাপ",
+        "প্রস্রাব ধরে রাখতে পারি না"
+      ],
+      "banglish_variants": [
+        "prosrab chepe rakhte pari na",
+        "hothat prosrab er chap",
+        "prosab dhore rakhte pari na",
+        "prosrab atkate pari na",
+        "peshab chapte pari na"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "urinary-infection",
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_URINARY_RETENTION",
+      "label_en": "Cannot pass urine",
+      "label_bn": "প্রস্রাব আটকে যাওয়া",
+      "en_variants": [
+        "urine is blocked",
+        "unable to urinate",
+        "bladder full but no urine"
+      ],
+      "bn_variants": [
+        "প্রস্রাব বের হচ্ছে না",
+        "প্রস্রাব বন্ধ",
+        "চাপ আছে কিন্তু প্রস্রাব হয় না"
+      ],
+      "banglish_variants": [
+        "prosrab atke geche",
+        "prosrab bondho",
+        "prosrab ber hocche na",
+        "peshab atkay gese",
+        "chap ache prosrab hoy na"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "kidney-stones"
+      ]
+    },
+    {
+      "code": "SYM_LOSS_OF_BLADDER_BOWEL_CONTROL",
+      "label_en": "Passing urine or stool without control",
+      "label_bn": "অজান্তে প্রস্রাব বা পায়খানা হয়ে যাওয়া",
+      "en_variants": [
+        "wet myself without knowing",
+        "cannot control my stool",
+        "lost control of my bladder"
+      ],
+      "bn_variants": [
+        "অজান্তে প্রস্রাব হয়ে যায়",
+        "কাপড়ে পায়খানা হয়ে যায়",
+        "পায়খানা ধরে রাখতে পারি না"
+      ],
+      "banglish_variants": [
+        "ojante prosrab hoye jay",
+        "kapore paykhana hoye jay",
+        "paykhana dhore rakhte pari na",
+        "kapore prosrab hoye jay",
+        "ter pai na prosrab hoye jay"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
+      "code": "SYM_DARK_URINE",
+      "label_en": "Dark yellow urine",
+      "label_bn": "গাঢ় হলুদ প্রস্রাব",
+      "en_variants": [
+        "dark urine",
+        "tea coloured urine",
+        "very yellow urine"
+      ],
+      "bn_variants": [
+        "প্রস্রাব হলুদ",
+        "সরিষার তেলের মতো প্রস্রাব",
+        "প্রস্রাবের রং গাঢ়"
+      ],
+      "banglish_variants": [
+        "prosrab holud",
+        "garo holud prosrab",
+        "prosraber rong garo",
+        "prosab holud hoy",
+        "shorishar teler moto prosrab"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "jaundice",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_FLANK_PAIN",
+      "label_en": "Pain in the side or kidney area",
+      "label_bn": "কোমরের পাশে কিডনির জায়গায় ব্যথা",
+      "en_variants": [
+        "kidney pain",
+        "side pain",
+        "pain from back to groin"
+      ],
+      "bn_variants": [
+        "কিডনিতে ব্যথা",
+        "পেটের পাশ থেকে কোমরে ব্যথা",
+        "পাঁজরের নিচে পাশে ব্যথা"
+      ],
+      "banglish_variants": [
+        "kidney te betha",
+        "kidnir jaygay betha",
+        "komorer pashe betha",
+        "peter pash theke komor betha",
+        "kidney betha"
+      ],
+      "body_system": "urinary",
+      "uci_feature": null,
+      "topics": [
+        "kidney-stones",
+        "urinary-infection"
+      ]
+    },
+    {
+      "code": "SYM_HEADACHE",
+      "label_en": "Headache",
+      "label_bn": "মাথাব্যথা",
+      "en_variants": [
+        "head hurts",
+        "pain in the head",
+        "head pain"
+      ],
+      "bn_variants": [
+        "মাথা ব্যথা করে",
+        "মাথা ধরে আছে",
+        "মাথা যন্ত্রণা",
+        "মাথা টিপটিপ করে",
+        "মাথা ব্যথায় পাগল হয়ে যাইতেছি",
+        "মাথা ফেটে যাচ্ছে"
+      ],
+      "banglish_variants": [
+        "matha betha",
+        "mathabetha",
+        "matha batha",
+        "matha dhore ache",
+        "matha bytha",
+        "matha jontrona",
+        "matha tip tip kore",
+        "matha bethay pagol hoye jaitesi",
+        "matha fete jacche",
+        "matha chire jacche",
+        "oshojjo matha betha"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "headache-migraine",
+        "fever",
+        "hypertension"
+      ]
+    },
+    {
+      "code": "SYM_SUDDEN_SEVERE_HEADACHE",
+      "label_en": "Sudden, very severe headache",
+      "label_bn": "হঠাৎ তীব্র মাথাব্যথা",
+      "en_variants": [
+        "worst headache of my life",
+        "thunderclap headache",
+        "sudden terrible headache"
+      ],
+      "bn_variants": [
+        "হঠাৎ প্রচণ্ড মাথাব্যথা",
+        "জীবনের সবচেয়ে খারাপ মাথাব্যথা",
+        "আচমকা খুব বেশি মাথাব্যথা"
+      ],
+      "banglish_variants": [
+        "hothat prochondo matha betha",
+        "hothat tibro matha betha",
+        "achomka khub beshi matha betha",
+        "jiboneo emon matha betha hoy nai",
+        "hothat kore matha betha shuru, shojjo hocche na"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke",
+        "headache-migraine"
+      ]
+    },
+    {
+      "code": "SYM_ONE_SIDED_HEADACHE",
+      "label_en": "Headache on one side",
+      "label_bn": "মাথার এক পাশে ব্যথা",
+      "en_variants": [
+        "migraine",
+        "half head pain",
+        "one side of the head throbs"
+      ],
+      "bn_variants": [
+        "মাইগ্রেন",
+        "আধকপালি ব্যথা",
+        "অর্ধেক মাথা ব্যথা"
+      ],
+      "banglish_variants": [
+        "migraine",
+        "maigren",
+        "matar ek pashe betha",
+        "adh kopali betha",
+        "ordhek matha betha",
+        "mathar ekpashe betha"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "headache-migraine"
+      ]
+    },
+    {
+      "code": "SYM_DIZZINESS",
+      "label_en": "Dizziness",
+      "label_bn": "মাথা ঘোরা",
+      "en_variants": [
+        "light headed",
+        "feeling dizzy",
+        "head is spinning"
+      ],
+      "bn_variants": [
+        "মাথা ঘুরায়",
+        "মাথা ঘুরে",
+        "মাথা হালকা লাগে",
+        "মাথা চক্কর দেয়"
+      ],
+      "banglish_variants": [
+        "matha ghure",
+        "matha ghora",
+        "matha ghuray",
+        "matha ghurtese",
+        "matha halka lage",
+        "mata ghure",
+        "matha chokkor dey",
+        "matha ta ghurtase"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "anaemia",
+        "hypertension"
+      ]
+    },
+    {
+      "code": "SYM_DIZZY_ON_STANDING",
+      "label_en": "Dizzy on standing up",
+      "label_bn": "দাঁড়ালে মাথা ঘোরা",
+      "en_variants": [
+        "dizzy when i stand up",
+        "light headed on standing"
+      ],
+      "bn_variants": [
+        "উঠে দাঁড়ালে মাথা ঘোরে",
+        "দাঁড়ালে মাথা চক্কর দেয়",
+        "বসা থেকে উঠলে মাথা ঘোরে"
+      ],
+      "banglish_variants": [
+        "darale matha ghore",
+        "uthe darale matha ghure",
+        "bosha theke uthle matha ghore",
+        "daraile matha ghuray"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_SPINNING_SENSATION",
+      "label_en": "Room seems to spin",
+      "label_bn": "চারপাশ ঘুরছে মনে হওয়া",
+      "en_variants": [
+        "vertigo",
+        "everything is spinning",
+        "room is spinning"
+      ],
+      "bn_variants": [
+        "ভার্টিগো",
+        "ঘর ঘুরছে মনে হয়",
+        "সবকিছু ঘোরে"
+      ],
+      "banglish_variants": [
+        "vertigo",
+        "charpash ghure",
+        "ghor ghurche mone hoy",
+        "shob kichu ghure",
+        "sob ghurtese mone hoy"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_LOSS_OF_BALANCE",
+      "label_en": "Loss of balance",
+      "label_bn": "ভারসাম্য হারানো",
+      "en_variants": [
+        "unsteady walking",
+        "cannot walk straight",
+        "falling to one side"
+      ],
+      "bn_variants": [
+        "হাঁটতে গেলে টলে যাই",
+        "ব্যালেন্স রাখতে পারি না",
+        "সোজা হাঁটতে পারি না"
+      ],
+      "banglish_variants": [
+        "balance rakhte pari na",
+        "hatte gele tole jai",
+        "bharshammo thake na",
+        "shoja hatte pari na",
+        "hatte gele pore jai"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke"
+      ]
+    },
+    {
+      "code": "SYM_FAINTING",
+      "label_en": "Fainting",
+      "label_bn": "কিছুক্ষণের জন্য অজ্ঞান হওয়া",
+      "en_variants": [
+        "passed out",
+        "blacked out",
+        "fainted"
+      ],
+      "bn_variants": [
+        "মাথা ঘুরে পড়ে গেছি",
+        "চোখে অন্ধকার দেখে পড়ে যাওয়া",
+        "হঠাৎ জ্ঞান হারানো",
+        "মাথা ঘুইরা পড়ে গেছি"
+      ],
+      "banglish_variants": [
+        "matha ghure pore gechi",
+        "gyan harai",
+        "hothat gyan hariye fela",
+        "chokhe ondhokar dekhe pore jai",
+        "behush hoye gesilam",
+        "matha ghuira pore gesi"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "heat-illness",
+        "anaemia"
+      ]
+    },
+    {
+      "code": "SYM_UNCONSCIOUSNESS",
+      "label_en": "Unconscious, not responding",
+      "label_bn": "অচেতন, সাড়া দিচ্ছে না",
+      "en_variants": [
+        "not waking up",
+        "unresponsive",
+        "unconscious now"
+      ],
+      "bn_variants": [
+        "জ্ঞান নাই",
+        "অজ্ঞান হয়ে আছে",
+        "বেহুঁশ",
+        "ডাকলে সাড়া দেয় না",
+        "হুঁশ নাই"
+      ],
+      "banglish_variants": [
+        "gyan nai",
+        "oggan hoye ache",
+        "behush",
+        "behosh",
+        "ogyan",
+        "dakle shara dey na",
+        "gyan firche na",
+        "kotha bole na, chokh khule na",
+        "hush nai"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke",
+        "seizures"
+      ]
+    },
+    {
+      "code": "SYM_SEIZURE",
+      "label_en": "Seizure (fit)",
+      "label_bn": "খিঁচুনি",
+      "en_variants": [
+        "convulsion",
+        "fits",
+        "body jerking",
+        "epilepsy attack"
+      ],
+      "bn_variants": [
+        "মৃগী",
+        "হাত পা খিঁচে যাচ্ছে",
+        "শরীর ঝাঁকি দিচ্ছে",
+        "চোখ উল্টাইয়া গেছে, হাত পা কাঁপতেছে"
+      ],
+      "banglish_variants": [
+        "khichuni",
+        "khicuni",
+        "mrigi",
+        "hat pa khiche jacche",
+        "shorir jhaki dicche",
+        "khichuni uthche",
+        "khichuni uthse"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "seizures"
+      ]
+    },
+    {
+      "code": "SYM_CONFUSION",
+      "label_en": "Confusion",
+      "label_bn": "এলোমেলো কথা বা আচরণ",
+      "en_variants": [
+        "confused",
+        "not making sense",
+        "talking nonsense",
+        "does not recognise people"
+      ],
+      "bn_variants": [
+        "আবোল তাবোল বলছে",
+        "কাউকে চিনতে পারছে না",
+        "ভুল বকছে"
+      ],
+      "banglish_variants": [
+        "abol tabol bolche",
+        "ulta palta kotha bole",
+        "kauke chinte parche na",
+        "bhul bokche",
+        "elomelo kotha"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke",
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_STIFF_NECK",
+      "label_en": "Stiff neck, cannot bend forward",
+      "label_bn": "ঘাড় শক্ত হয়ে যাওয়া",
+      "en_variants": [
+        "cannot touch chin to chest",
+        "neck is rigid",
+        "neck will not bend"
+      ],
+      "bn_variants": [
+        "ঘাড় শক্ত",
+        "ঘাড় বাঁকাতে পারি না",
+        "ঘাড় নাড়াতে পারে না"
+      ],
+      "banglish_variants": [
+        "ghar shokto",
+        "ghar shokto hoye geche",
+        "ghar bakate pari na",
+        "ghar norate pare na",
+        "ghad sokto"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "fever"
+      ]
+    },
+    {
+      "code": "SYM_FACE_DROOP",
+      "label_en": "Face drooping on one side",
+      "label_bn": "মুখ বেঁকে যাওয়া",
+      "en_variants": [
+        "one side of the face fell",
+        "crooked mouth",
+        "face is uneven"
+      ],
+      "bn_variants": [
+        "মুখ একদিকে বাঁকা",
+        "মুখ বাঁকা হয়ে গেছে",
+        "হাসলে মুখ বেঁকে যায়"
+      ],
+      "banglish_variants": [
+        "mukh beke geche",
+        "mukh baka hoye geche",
+        "mukh ek dike baka",
+        "hashle mukh beke jay",
+        "muk beka"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke"
+      ]
+    },
+    {
+      "code": "SYM_SLURRED_SPEECH",
+      "label_en": "Slurred or lost speech",
+      "label_bn": "কথা জড়িয়ে যাওয়া",
+      "en_variants": [
+        "cannot speak clearly",
+        "speech is not clear",
+        "suddenly cannot talk"
+      ],
+      "bn_variants": [
+        "কথা জড়ায়",
+        "কথা বলতে পারছে না",
+        "কথা অস্পষ্ট"
+      ],
+      "banglish_variants": [
+        "kotha joriye jacche",
+        "kotha joray",
+        "kotha bolte parche na",
+        "kotha osposhto",
+        "kotha atke jay"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke"
+      ]
+    },
+    {
+      "code": "SYM_ONE_SIDED_WEAKNESS",
+      "label_en": "Sudden weakness or numbness on one side of the body",
+      "label_bn": "শরীরের এক পাশ হঠাৎ দুর্বল বা অবশ হওয়া",
+      "en_variants": [
+        "one arm is weak",
+        "cannot lift one arm",
+        "one side paralysed",
+        "one arm suddenly numb",
+        "one side suddenly numb"
+      ],
+      "bn_variants": [
+        "এক পাশ অবশ",
+        "এক হাত তুলতে পারছে না",
+        "প্যারালাইসিস",
+        "এক সাইড পইড়া গেছে",
+        "এক হাত হঠাৎ অবশ"
+      ],
+      "banglish_variants": [
+        "ek pash obosh",
+        "ek hat tulte parche na",
+        "paralysis",
+        "ek pash paralised",
+        "shorirer ek dik obosh",
+        "peralaisis",
+        "ek pash porse",
+        "ek hat hothat obosh"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "stroke"
+      ]
+    },
+    {
+      "code": "SYM_PARTIAL_PARESIS",
+      "label_en": "Partial loss of muscle strength",
+      "label_bn": "মাংসপেশির শক্তি আংশিক কমে যাওয়া",
+      "en_variants": [
+        "weak muscles",
+        "cannot grip well",
+        "legs do not have full strength"
+      ],
+      "bn_variants": [
+        "হাতে পায়ে জোর কম",
+        "হাতের মুঠিতে জোর পাই না",
+        "পায়ে জোর পাই না"
+      ],
+      "banglish_variants": [
+        "hat pa e jor kom",
+        "hate jor pai na",
+        "paye jor pai na",
+        "hater muthite jor nai",
+        "mangshopeshi durbol"
+      ],
+      "body_system": "neurological",
+      "uci_feature": "partial_paresis",
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_BOTH_LEGS_WEAK",
+      "label_en": "Weakness in both legs",
+      "label_bn": "দুই পায়েই দুর্বলতা",
+      "en_variants": [
+        "both legs are weak",
+        "both legs are numb",
+        "cannot move my legs"
+      ],
+      "bn_variants": [
+        "দুই পায়ে জোর পাই না",
+        "দুই পা অবশ",
+        "দুই পা নাড়াতে পারি না"
+      ],
+      "banglish_variants": [
+        "dui paye jor pai na",
+        "dui pa obosh",
+        "dui pa narate pari na",
+        "duita pa e obosh hoye geche"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
+      "code": "SYM_NUMBNESS",
+      "label_en": "Numbness or tingling",
+      "label_bn": "ঝিনঝিন বা অবশ ভাব",
+      "en_variants": [
+        "pins and needles",
+        "tingling hands",
+        "numb feet"
+      ],
+      "bn_variants": [
+        "হাত পা ঝিনঝিন করে",
+        "পা অবশ লাগে",
+        "হাত পায়ে ঝিঁঝি ধরে",
+        "পা ঝিমঝিম করে"
+      ],
+      "banglish_variants": [
+        "jhinjhin kore",
+        "hat pa jhin jhin kore",
+        "pa obosh lage",
+        "jhijhi dhore",
+        "hat pa obosh obosh lage",
+        "jinjin kore",
+        "pa jhim jhim kore"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "diabetes",
+        "stroke"
+      ]
+    },
+    {
+      "code": "SYM_SADDLE_NUMBNESS",
+      "label_en": "Numbness around the genitals or anus",
+      "label_bn": "যৌনাঙ্গ বা পায়খানার রাস্তার চারপাশ অবশ",
+      "en_variants": [
+        "numb between the legs",
+        "numb genitals",
+        "numb around the anus"
+      ],
+      "bn_variants": [
+        "দুই পায়ের মাঝখানে অবশ",
+        "পায়খানার রাস্তা অবশ লাগে",
+        "প্রস্রাবের জায়গা অবশ লাগে"
+      ],
+      "banglish_variants": [
+        "dui payer majhkhane obosh",
+        "paykhanar rasta obosh lage",
+        "prosraber jayga obosh lage",
+        "goponango obosh lage"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
+      "code": "SYM_LIGHT_SENSITIVITY",
+      "label_en": "Light hurts the eyes",
+      "label_bn": "আলো সহ্য না হওয়া",
+      "en_variants": [
+        "cannot look at light",
+        "light bothers me",
+        "sensitive to light"
+      ],
+      "bn_variants": [
+        "আলোতে তাকাতে পারি না",
+        "আলো চোখে লাগে",
+        "আলোতে কষ্ট হয়"
+      ],
+      "banglish_variants": [
+        "alo sojjo hoy na",
+        "alote takate pari na",
+        "alo chokhe lage",
+        "alote koshto hoy",
+        "light e kosto hoy"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "headache-migraine",
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_HEAD_INJURY",
+      "label_en": "Head injury",
+      "label_bn": "মাথায় আঘাত",
+      "en_variants": [
+        "hit my head",
+        "fell on the head",
+        "blow to the head"
+      ],
+      "bn_variants": [
+        "মাথায় চোট",
+        "মাথায় বাড়ি খেয়েছি",
+        "পড়ে গিয়ে মাথায় লেগেছে"
+      ],
+      "banglish_variants": [
+        "mathay aghat",
+        "mathay bari kheyechi",
+        "mathay chot",
+        "pore giye mathay legeche",
+        "matha fete geche"
+      ],
+      "body_system": "neurological",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_IRRITABILITY",
+      "label_en": "Irritability",
+      "label_bn": "মেজাজ খিটখিটে",
+      "en_variants": [
+        "easily angry",
+        "short tempered",
+        "irritated all the time"
+      ],
+      "bn_variants": [
+        "খিটখিটে মেজাজ",
+        "অল্পতেই রাগ হয়",
+        "সবকিছুতে বিরক্ত লাগে"
+      ],
+      "banglish_variants": [
+        "mejaj khitkhite",
+        "khitkhite mejaj",
+        "olpotei rag hoy",
+        "birokto lage",
+        "khali rag uthe",
+        "mejaj kharap thake"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": "irritability",
+      "topics": [
+        "diabetes",
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_ANXIETY",
+      "label_en": "Anxiety",
+      "label_bn": "দুশ্চিন্তা",
+      "en_variants": [
+        "worried all the time",
+        "nervous",
+        "feeling tense"
+      ],
+      "bn_variants": [
+        "টেনশন হয়",
+        "অস্থির লাগে",
+        "চিন্তা থামাতে পারি না",
+        "মাথায় খালি টেনশন ঘোরে"
+      ],
+      "banglish_variants": [
+        "dushchinta",
+        "tension hoy",
+        "osthir lage",
+        "chinta hoy khub",
+        "tenson lage",
+        "ostir lage",
+        "khub tension e achi"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_PANIC_ATTACK",
+      "label_en": "Sudden intense fear",
+      "label_bn": "হঠাৎ তীব্র ভয় ও আতঙ্ক",
+      "en_variants": [
+        "panic attack",
+        "sudden panic",
+        "feel like I will die"
+      ],
+      "bn_variants": [
+        "প্যানিক অ্যাটাক",
+        "হঠাৎ খুব ভয় লাগে",
+        "মনে হয় মরে যাব"
+      ],
+      "banglish_variants": [
+        "panic attack",
+        "hothat bhoy lage",
+        "atonko lage",
+        "mone hoy more jabo",
+        "hothat khub voy lage"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_LOW_MOOD",
+      "label_en": "Low mood",
+      "label_bn": "মন খারাপ থাকা",
+      "en_variants": [
+        "feeling sad",
+        "depressed",
+        "feeling down",
+        "hopeless"
+      ],
+      "bn_variants": [
+        "মন ভালো নাই",
+        "বিষণ্ণ লাগে",
+        "হতাশ লাগে",
+        "কান্না পায়",
+        "মনটা খুব খারাপ থাকে"
+      ],
+      "banglish_variants": [
+        "mon kharap",
+        "mon valo nai",
+        "bishonno lage",
+        "hotash lage",
+        "depression lage",
+        "kanna pay",
+        "mon ta khub kharap thake"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_INSOMNIA",
+      "label_en": "Trouble sleeping",
+      "label_bn": "ঘুম না হওয়া",
+      "en_variants": [
+        "cannot sleep",
+        "poor sleep",
+        "waking up at night"
+      ],
+      "bn_variants": [
+        "ঘুম হয় না",
+        "ঘুম আসে না",
+        "রাতে ঘুম ভেঙে যায়",
+        "অনিদ্রা",
+        "সারা রাত জাইগা থাকি"
+      ],
+      "banglish_variants": [
+        "ghum hoy na",
+        "ghum ashe na",
+        "ghum asena",
+        "rate ghum bhenge jay",
+        "onidra",
+        "gum hoy na",
+        "rat vor jege thaki"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_SUICIDAL_THOUGHTS",
+      "label_en": "Thoughts of ending one's life",
+      "label_bn": "আত্মহত্যার চিন্তা",
+      "en_variants": [
+        "want to die",
+        "suicidal",
+        "do not want to live",
+        "thinking of killing myself"
+      ],
+      "bn_variants": [
+        "মরে যেতে ইচ্ছা করে",
+        "বাঁচতে ইচ্ছা করে না",
+        "আত্মহত্যা করতে চাই",
+        "জীবন রাখতে চাই না",
+        "বেঁচে থেকে আর লাভ নাই"
+      ],
+      "banglish_variants": [
+        "more jete iccha kore",
+        "bachte iccha kore na",
+        "attohotta korte chai",
+        "suicide korte mon chay",
+        "morte chai",
+        "jibon rakhte chai na",
+        "ar bachte chai na",
+        "ar beche theke lav nai"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_SELF_HARM",
+      "label_en": "Hurting oneself",
+      "label_bn": "নিজেকে আঘাত করা",
+      "en_variants": [
+        "cutting myself",
+        "self harm",
+        "hurt myself on purpose"
+      ],
+      "bn_variants": [
+        "নিজের হাত কেটেছি",
+        "নিজের ক্ষতি করেছি",
+        "নিজেকে কষ্ট দিই"
+      ],
+      "banglish_variants": [
+        "nijeke aghat kori",
+        "nijer hat ketechi",
+        "nijer khoti korechi",
+        "hat kati",
+        "nijeke koshto dei"
+      ],
+      "body_system": "mental_health",
+      "uci_feature": null,
+      "topics": [
+        "anxiety-depression"
+      ]
+    },
+    {
+      "code": "SYM_GENITAL_THRUSH",
+      "label_en": "Genital thrush (yeast infection)",
+      "label_bn": "যৌনাঙ্গে ছত্রাক সংক্রমণ",
+      "en_variants": [
+        "yeast infection",
+        "white patches on the genitals",
+        "fungal infection in private parts"
+      ],
+      "bn_variants": [
+        "গোপনাঙ্গে ফাঙ্গাস",
+        "যৌনাঙ্গে সাদা ছোপ",
+        "গোপন জায়গায় ছত্রাক"
+      ],
+      "banglish_variants": [
+        "gopon jaygay fungus",
+        "gopnange fungal",
+        "jounange shada chop",
+        "private part e fungus",
+        "gopon ongo te chotrak"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": "genital_thrush",
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_GENITAL_ITCHING",
+      "label_en": "Genital itching",
+      "label_bn": "যৌনাঙ্গে চুলকানি",
+      "en_variants": [
+        "itching in private parts",
+        "itchy vagina",
+        "itchy groin"
+      ],
+      "bn_variants": [
+        "গোপন জায়গায় চুলকানি",
+        "যোনিতে চুলকানি",
+        "কুঁচকিতে চুলকানি"
+      ],
+      "banglish_variants": [
+        "gopon jaygay chulkani",
+        "private part chulkay",
+        "jonite chulkani",
+        "kuchkite chulkani",
+        "gopnange culkani"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "diabetes",
+        "skin-fungal-infection"
+      ]
+    },
+    {
+      "code": "SYM_VAGINAL_DISCHARGE",
+      "label_en": "Vaginal discharge",
+      "label_bn": "সাদা স্রাব",
+      "en_variants": [
+        "white discharge",
+        "smelly discharge",
+        "leucorrhoea"
+      ],
+      "bn_variants": [
+        "সাদাস্রাব",
+        "স্রাবে দুর্গন্ধ",
+        "সাদা ভাঙে"
+      ],
+      "banglish_variants": [
+        "shada srab",
+        "sada srab",
+        "srab e gondho",
+        "shada vange",
+        "white discharge jay"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems"
+      ]
+    },
+    {
+      "code": "SYM_PERIOD_PAIN",
+      "label_en": "Period pain",
+      "label_bn": "মাসিকের সময় ব্যথা",
+      "en_variants": [
+        "menstrual cramps",
+        "painful period",
+        "cramps during period"
+      ],
+      "bn_variants": [
+        "মাসিকে পেট ব্যথা",
+        "পিরিয়ডের ব্যথা",
+        "ঋতুস্রাবে ব্যথা",
+        "মাসিক হইলে তলপেট ছিঁড়ে যায়"
+      ],
+      "banglish_variants": [
+        "mashik er betha",
+        "period er betha",
+        "masike pet betha",
+        "period e pet betha",
+        "mashiker somoy betha",
+        "mashik hoile tolpet chire jay"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems"
+      ]
+    },
+    {
+      "code": "SYM_HEAVY_PERIOD",
+      "label_en": "Heavy period",
+      "label_bn": "মাসিকে অতিরিক্ত রক্ত যাওয়া",
+      "en_variants": [
+        "too much bleeding in period",
+        "period will not stop",
+        "heavy menstrual bleeding"
+      ],
+      "bn_variants": [
+        "মাসিকে বেশি রক্ত",
+        "পিরিয়ড থামছে না",
+        "চাকা চাকা রক্ত যায়"
+      ],
+      "banglish_variants": [
+        "mashike beshi rokto",
+        "period e beshi bleeding",
+        "period thamche na",
+        "chaka chaka rokto jay",
+        "masik beshi hoy"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems",
+        "anaemia"
+      ]
+    },
+    {
+      "code": "SYM_SOAKING_PADS",
+      "label_en": "Soaking a pad every hour",
+      "label_bn": "প্রতি ঘণ্টায় প্যাড ভিজে যাওয়া",
+      "en_variants": [
+        "soaking a pad every hour",
+        "changing pads every hour"
+      ],
+      "bn_variants": [
+        "ঘণ্টায় ঘণ্টায় প্যাড বদলাতে হয়",
+        "এক ঘণ্টায় প্যাড ভিজে যায়"
+      ],
+      "banglish_variants": [
+        "ghontay ghontay pad bodlate hoy",
+        "ek ghontay pad vije jay",
+        "proti ghontay pad change korte hoy",
+        "ghontay ekta pad lage"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems"
+      ]
+    },
+    {
+      "code": "SYM_IRREGULAR_PERIOD",
+      "label_en": "Irregular period",
+      "label_bn": "অনিয়মিত মাসিক",
+      "en_variants": [
+        "period not on time",
+        "late or early period",
+        "irregular cycle"
+      ],
+      "bn_variants": [
+        "মাসিক ঠিকমতো হয় না",
+        "পিরিয়ড অনিয়মিত",
+        "মাসে দুইবার মাসিক"
+      ],
+      "banglish_variants": [
+        "oniyomito mashik",
+        "period thik moto hoy na",
+        "mashik oniyomito",
+        "period irregular",
+        "mashe duibar mashik"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems"
+      ]
+    },
+    {
+      "code": "SYM_MISSED_PERIOD",
+      "label_en": "Missed period",
+      "label_bn": "মাসিক বন্ধ",
+      "en_variants": [
+        "period has not come",
+        "no period this month",
+        "late period"
+      ],
+      "bn_variants": [
+        "মাসিক হয়নি",
+        "পিরিয়ড মিস",
+        "এ মাসে মাসিক হয় নাই"
+      ],
+      "banglish_variants": [
+        "mashik bondho",
+        "period miss",
+        "mashik hoy nai",
+        "ei mashe period hoy nai",
+        "period bondho"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": [
+        "menstrual-problems"
+      ]
+    },
+    {
+      "code": "SYM_PREGNANCY",
+      "label_en": "Pregnant",
+      "label_bn": "গর্ভবতী",
+      "en_variants": [
+        "expecting a baby",
+        "I am pregnant",
+        "pregnancy"
+      ],
+      "bn_variants": [
+        "প্রেগন্যান্ট",
+        "পেটে বাচ্চা",
+        "গর্ভাবস্থা",
+        "অন্তঃসত্ত্বা"
+      ],
+      "banglish_variants": [
+        "pregnant",
+        "gorbhoboti",
+        "pete baccha",
+        "garvoboti",
+        "pregnent"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_RECENT_BIRTH",
+      "label_en": "Gave birth in the last 6 weeks",
+      "label_bn": "গত ৬ সপ্তাহে সন্তান জন্ম দেওয়া",
+      "en_variants": [
+        "just had a baby",
+        "after delivery",
+        "after giving birth"
+      ],
+      "bn_variants": [
+        "বাচ্চা হওয়ার পর",
+        "কয়েকদিন আগে বাচ্চা হয়েছে",
+        "সিজারের পর",
+        "ডেলিভারির পর"
+      ],
+      "banglish_variants": [
+        "baccha howar por",
+        "koydin age baccha hoise",
+        "cesarer por",
+        "delivery er por",
+        "notun ma"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_BLEEDING_IN_PREGNANCY",
+      "label_en": "Bleeding during pregnancy",
+      "label_bn": "গর্ভাবস্থায় রক্তপাত",
+      "en_variants": [
+        "pregnant and bleeding",
+        "spotting in pregnancy",
+        "vaginal bleeding while pregnant"
+      ],
+      "bn_variants": [
+        "প্রেগন্যান্ট অবস্থায় রক্ত যাচ্ছে",
+        "পেটে বাচ্চা রক্ত ভাঙছে",
+        "গর্ভবতী রক্ত যায়"
+      ],
+      "banglish_variants": [
+        "pregnant obosthay rokto jacche",
+        "gorbhobostay roktopat",
+        "pete baccha rokto vangche",
+        "pregnancy te bleeding",
+        "pregnant bleeding hocche"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_REDUCED_FETAL_MOVEMENT",
+      "label_en": "Baby moving less in the womb",
+      "label_bn": "গর্ভের শিশু কম নড়া",
+      "en_variants": [
+        "baby not moving in the womb",
+        "fewer kicks",
+        "baby stopped kicking"
+      ],
+      "bn_variants": [
+        "পেটের বাচ্চা নড়ছে না",
+        "বাচ্চার নড়াচড়া কম",
+        "বাচ্চা নড়ে না পেটে"
+      ],
+      "banglish_variants": [
+        "peter baccha norche na",
+        "bacchar norachora kom",
+        "pete baccha nore na",
+        "baby kom nore",
+        "peter bacca lore na"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_TESTICULAR_PAIN",
+      "label_en": "Testicle pain or swelling",
+      "label_bn": "অণ্ডকোষে ব্যথা বা ফোলা",
+      "en_variants": [
+        "pain in the testicle",
+        "swollen testicle",
+        "scrotum pain"
+      ],
+      "bn_variants": [
+        "অণ্ডকোষ ফুলে গেছে",
+        "অণ্ডকোষে ব্যথা",
+        "বিচিতে ব্যথা"
+      ],
+      "banglish_variants": [
+        "ondokosh e betha",
+        "ondokosh fula",
+        "bichite betha",
+        "bichi fule geche",
+        "testis e betha"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_ITCHING",
+      "label_en": "Itching",
+      "label_bn": "চুলকানি",
+      "en_variants": [
+        "itchy skin",
+        "skin itches",
+        "scratching a lot"
+      ],
+      "bn_variants": [
+        "শরীর চুলকায়",
+        "গা চুলকায়",
+        "সারা গায়ে চুলকানি",
+        "খালি চুলকায়"
+      ],
+      "banglish_variants": [
+        "chulkani",
+        "chulkay",
+        "ga chulkay",
+        "sorir chulkay",
+        "culkani",
+        "culkay",
+        "khali chulkay"
+      ],
+      "body_system": "skin",
+      "uci_feature": "itching",
+      "topics": [
+        "diabetes",
+        "allergy-itching",
+        "scabies"
+      ]
+    },
+    {
+      "code": "SYM_NIGHT_ITCHING",
+      "label_en": "Itching worse at night",
+      "label_bn": "রাতে চুলকানি বাড়া",
+      "en_variants": [
+        "itching at night",
+        "itch between the fingers",
+        "whole family itching"
+      ],
+      "bn_variants": [
+        "রাতে বেশি চুলকায়",
+        "আঙুলের ফাঁকে চুলকানি",
+        "বাসার সবার চুলকানি"
+      ],
+      "banglish_variants": [
+        "rate beshi chulkay",
+        "angul er fake chulkani",
+        "rate chulkani bare",
+        "bashar shobar chulkani",
+        "raate culkay"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "scabies"
+      ]
+    },
+    {
+      "code": "SYM_RASH",
+      "label_en": "Skin rash",
+      "label_bn": "ত্বকে র‍্যাশ",
+      "en_variants": [
+        "red rash",
+        "spots on the skin",
+        "rash on the body"
+      ],
+      "bn_variants": [
+        "র‍্যাশ উঠেছে",
+        "গায়ে লাল লাল দানা",
+        "শরীরে ফুসকুড়ি",
+        "গায়ে কী যেন উঠছে"
+      ],
+      "banglish_variants": [
+        "rash",
+        "rash uthche",
+        "gaye lal lal dana",
+        "lal lal uthse",
+        "fuskuri",
+        "sorire rash",
+        "gaye ki jeno uthse"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "allergy-itching",
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_RED_SPOTS_UNDER_SKIN",
+      "label_en": "Small red or purple spots under the skin",
+      "label_bn": "চামড়ার নিচে লাল বা বেগুনি দাগ",
+      "en_variants": [
+        "tiny red dots",
+        "purple spots",
+        "spots that do not fade when pressed"
+      ],
+      "bn_variants": [
+        "চামড়ায় রক্তের ফোঁটার মতো দাগ",
+        "ছোট লাল ফোঁটা",
+        "চাপ দিলে দাগ মিলায় না"
+      ],
+      "banglish_variants": [
+        "chamrar niche lal dag",
+        "choto lal fota",
+        "rokter fotar moto dag",
+        "lal beguni dag",
+        "chap dile dag jay na"
+      ],
+      "body_system": "blood",
+      "uci_feature": null,
+      "topics": [
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_RING_RASH",
+      "label_en": "Ring-shaped itchy patch",
+      "label_bn": "দাদ",
+      "en_variants": [
+        "ringworm",
+        "round itchy patch",
+        "fungal rash"
+      ],
+      "bn_variants": [
+        "গোল গোল দাগ",
+        "গোল হয়ে চুলকানি",
+        "ফাঙ্গাল ইনফেকশন"
+      ],
+      "banglish_variants": [
+        "daad",
+        "dad hoise",
+        "gol gol dag chulkay",
+        "fungal infection",
+        "gol hoye chulkani"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "skin-fungal-infection"
+      ]
+    },
+    {
+      "code": "SYM_HIVES",
+      "label_en": "Raised itchy patches (hives)",
+      "label_bn": "চাকা চাকা হয়ে ফুলে চুলকানো",
+      "en_variants": [
+        "allergy on the skin",
+        "welts",
+        "urticaria"
+      ],
+      "bn_variants": [
+        "আমবাত",
+        "অ্যালার্জি উঠেছে",
+        "গা চাকা চাকা হয়ে গেছে"
+      ],
+      "banglish_variants": [
+        "ambat",
+        "allergy uthche",
+        "elargi",
+        "chaka chaka hoye fule geche",
+        "ga chaka chaka"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "allergy-itching"
+      ]
+    },
+    {
+      "code": "SYM_BOILS",
+      "label_en": "Boil or abscess",
+      "label_bn": "ফোঁড়া",
+      "en_variants": [
+        "pus filled lump",
+        "boil",
+        "abscess"
+      ],
+      "bn_variants": [
+        "বিষফোঁড়া",
+        "পুঁজ ভরা ফোঁড়া",
+        "ফোড়া উঠেছে"
+      ],
+      "banglish_variants": [
+        "fora",
+        "bishfora",
+        "phora uthche",
+        "puj vora fora",
+        "foda"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_BLISTERS",
+      "label_en": "Blisters",
+      "label_bn": "ফোসকা",
+      "en_variants": [
+        "fluid filled bumps",
+        "water blisters",
+        "chickenpox like blisters"
+      ],
+      "bn_variants": [
+        "পানি ভরা ফোসকা",
+        "গায়ে পানির ফোঁটার মতো গোটা",
+        "জলবসন্তের মতো"
+      ],
+      "banglish_variants": [
+        "foska",
+        "foshka",
+        "pani vora gota",
+        "pox er moto",
+        "foska porse"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "burns"
+      ]
+    },
+    {
+      "code": "SYM_ALOPECIA",
+      "label_en": "Hair loss",
+      "label_bn": "চুল পড়া",
+      "en_variants": [
+        "losing hair",
+        "hair falling out",
+        "bald patches"
+      ],
+      "bn_variants": [
+        "চুল পড়ে যাচ্ছে",
+        "চুল উঠে যায়",
+        "টাক পড়ছে"
+      ],
+      "banglish_variants": [
+        "chul pore",
+        "chul pore jacche",
+        "chul pora",
+        "chul uthe jay",
+        "tak porche",
+        "cul pore"
+      ],
+      "body_system": "skin",
+      "uci_feature": "alopecia",
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_SKIN_INFECTION",
+      "label_en": "Red, hot, swollen skin or pus",
+      "label_bn": "চামড়া লাল, গরম, ফোলা বা পুঁজ",
+      "en_variants": [
+        "infected wound",
+        "pus coming out",
+        "red hot skin"
+      ],
+      "bn_variants": [
+        "ঘা পেকে গেছে",
+        "পুঁজ বের হচ্ছে",
+        "জায়গাটা লাল গরম"
+      ],
+      "banglish_variants": [
+        "gha peke geche",
+        "puj ber hocche",
+        "puj porche",
+        "jayga lal gorom",
+        "infection hoise ghay"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_FOOT_ULCER",
+      "label_en": "Sore or wound on the foot",
+      "label_bn": "পায়ে ঘা",
+      "en_variants": [
+        "foot ulcer",
+        "wound on the sole",
+        "diabetic foot sore"
+      ],
+      "bn_variants": [
+        "পায়ের তলায় ঘা",
+        "পায়ের আঙুলে ঘা",
+        "পায়ে ক্ষত"
+      ],
+      "banglish_variants": [
+        "paye gha",
+        "payer tolay gha",
+        "payer angule gha",
+        "pa e khoto",
+        "paer gha"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "diabetes"
+      ]
+    },
+    {
+      "code": "SYM_WOUND",
+      "label_en": "Cut or wound",
+      "label_bn": "কেটে যাওয়া",
+      "en_variants": [
+        "cut my hand",
+        "injury with bleeding",
+        "small cut"
+      ],
+      "bn_variants": [
+        "হাত কেটে গেছে",
+        "কাটা ঘা",
+        "ছিলে গেছে"
+      ],
+      "banglish_variants": [
+        "hat kete geche",
+        "kete geche",
+        "chile geche",
+        "kaita gese",
+        "kata ghaa"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_DEEP_WOUND",
+      "label_en": "Deep wound or something stuck in it",
+      "label_bn": "গভীর ক্ষত বা ক্ষতে কিছু গেঁথে থাকা",
+      "en_variants": [
+        "deep cut",
+        "deep wound",
+        "something is stuck in the wound",
+        "glass stuck in my foot",
+        "stabbed with a knife"
+      ],
+      "bn_variants": [
+        "অনেক গভীর করে কেটে গেছে",
+        "ক্ষতে কাচ ঢুকে আছে",
+        "পায়ে পেরেক ঢুকে গেছে",
+        "ছুরি ঢুকে গেছে"
+      ],
+      "banglish_variants": [
+        "onek gobhir kore kete geche",
+        "gobhir khoto",
+        "kach dhuke ache",
+        "paye perek dhuke gese",
+        "churi dhuke geche",
+        "rod dhuke gese"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_BURN",
+      "label_en": "Burn or scald",
+      "label_bn": "পুড়ে যাওয়া",
+      "en_variants": [
+        "burned my hand",
+        "hot water burn",
+        "scalded"
+      ],
+      "bn_variants": [
+        "আগুনে পুড়েছে",
+        "গরম পানিতে পুড়েছে",
+        "হাত পুড়ে গেছে"
+      ],
+      "banglish_variants": [
+        "pure geche",
+        "hat pure geche",
+        "agune pora",
+        "gorom pani te pure geche",
+        "puira gese",
+        "gorom tel e pure geche"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "burns"
+      ]
+    },
+    {
+      "code": "SYM_SERIOUS_BURN",
+      "label_en": "Electric, chemical, large or face burn",
+      "label_bn": "বিদ্যুৎ, রাসায়নিক, বড় বা মুখের পোড়া",
+      "en_variants": [
+        "electric burn",
+        "acid burn",
+        "chemical burn",
+        "burned my face",
+        "large burn",
+        "burned all over the body"
+      ],
+      "bn_variants": [
+        "কারেন্টে পুড়ে গেছে",
+        "অ্যাসিডে পুড়েছে",
+        "মুখ পুড়ে গেছে",
+        "শরীরের অনেকটা পুড়ে গেছে"
+      ],
+      "banglish_variants": [
+        "current e pure geche",
+        "acid e pure geche",
+        "mukh pure geche",
+        "sorir er onekta pure geche",
+        "pura sorir puira gese",
+        "chemical e pure geche"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "burns"
+      ]
+    },
+    {
+      "code": "SYM_ELECTRIC_SHOCK",
+      "label_en": "Electric shock",
+      "label_bn": "বিদ্যুতের শক লাগা",
+      "en_variants": [
+        "got an electric shock",
+        "electrocuted",
+        "struck by lightning"
+      ],
+      "bn_variants": [
+        "কারেন্টে শক খেয়েছে",
+        "বিদ্যুৎস্পৃষ্ট হয়েছে",
+        "বজ্রপাতে আহত"
+      ],
+      "banglish_variants": [
+        "current e shock kheyechi",
+        "current shock khaise",
+        "karent e dhorse",
+        "biddut spristo hoyeche",
+        "bojropate ahoto"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": [
+        "burns"
+      ]
+    },
+    {
+      "code": "SYM_FACE_LIP_TONGUE_SWELLING",
+      "label_en": "Swelling of face, lips or tongue",
+      "label_bn": "মুখ, ঠোঁট বা জিহ্বা ফুলে যাওয়া",
+      "en_variants": [
+        "swollen lips",
+        "tongue is swelling",
+        "face swelling after food or medicine"
+      ],
+      "bn_variants": [
+        "ঠোঁট ফুলে গেছে",
+        "জিহ্বা ফুলে গেছে",
+        "ওষুধ খেয়ে মুখ ফুলে গেছে"
+      ],
+      "banglish_variants": [
+        "thot fule geche",
+        "jihba fule geche",
+        "mukh thot fula",
+        "oshudh kheye mukh fule geche",
+        "thot jihba fule jacche"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "allergy-itching"
+      ]
+    },
+    {
+      "code": "SYM_SNAKE_BITE",
+      "label_en": "Snake bite",
+      "label_bn": "সাপে কামড়",
+      "en_variants": [
+        "bitten by a snake",
+        "snake bit me",
+        "snakebite"
+      ],
+      "bn_variants": [
+        "সাপে কেটেছে",
+        "সাপ কামড় দিয়েছে",
+        "সাপে দংশন"
+      ],
+      "banglish_variants": [
+        "sape kamor",
+        "shape ketechhe",
+        "sap kamor dise",
+        "shap e kata",
+        "saap kamrayche",
+        "sape kamraise"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "snake-animal-bites"
+      ]
+    },
+    {
+      "code": "SYM_ANIMAL_BITE",
+      "label_en": "Dog, cat or other animal bite",
+      "label_bn": "কুকুর, বিড়াল বা প্রাণীর কামড়",
+      "en_variants": [
+        "dog bite",
+        "cat scratch",
+        "bitten by an animal"
+      ],
+      "bn_variants": [
+        "কুকুরে কামড়েছে",
+        "বিড়াল আঁচড় দিয়েছে",
+        "কুকুর কামড় দিছে"
+      ],
+      "banglish_variants": [
+        "kukur kamor dise",
+        "kukure kamrayche",
+        "biral achor diyeche",
+        "biral kamor",
+        "kuttay kamraise"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "snake-animal-bites"
+      ]
+    },
+    {
+      "code": "SYM_INSECT_STING",
+      "label_en": "Insect bite or sting",
+      "label_bn": "পোকা বা মৌমাছির কামড়",
+      "en_variants": [
+        "bee sting",
+        "wasp sting",
+        "insect bite"
+      ],
+      "bn_variants": [
+        "মৌমাছি হুল ফুটিয়েছে",
+        "পোকা কামড় দিয়েছে",
+        "বোলতার কামড়"
+      ],
+      "banglish_variants": [
+        "moumachi hul futaiche",
+        "poka kamor dise",
+        "boltar kamor",
+        "pokar kamor",
+        "mowmachi kamor"
+      ],
+      "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "allergy-itching"
+      ]
+    },
+    {
+      "code": "SYM_VISUAL_BLURRING",
+      "label_en": "Blurred vision",
+      "label_bn": "চোখে ঝাপসা দেখা",
+      "en_variants": [
+        "cannot see clearly",
+        "blurry eyes",
+        "vision is cloudy"
+      ],
+      "bn_variants": [
+        "ঝাপসা দেখি",
+        "চোখে কম দেখি",
+        "চোখে ঘোলা দেখি",
+        "ঘোলা ঘোলা দেখি"
+      ],
+      "banglish_variants": [
+        "chokhe jhapsa dekhi",
+        "jhapsa dekhi",
+        "japsa dekhi",
+        "chokhe kom dekhi",
+        "chokhe ghola dekhi",
+        "cokhe japsa",
+        "ghola ghola dekhi"
+      ],
+      "body_system": "eye",
+      "uci_feature": "visual_blurring",
+      "topics": [
+        "diabetes",
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_SUDDEN_VISION_LOSS",
+      "label_en": "Sudden loss of vision",
+      "label_bn": "হঠাৎ চোখে না দেখা",
+      "en_variants": [
+        "suddenly cannot see",
+        "went blind suddenly",
+        "lost sight in one eye"
+      ],
+      "bn_variants": [
+        "হঠাৎ দেখতে পাচ্ছি না",
+        "এক চোখে দেখি না হঠাৎ",
+        "চোখ অন্ধকার হয়ে গেছে"
+      ],
+      "banglish_variants": [
+        "hothat chokhe dekhi na",
+        "hothat dekhte pacchi na",
+        "ek chokhe dekhina",
+        "chokh ondhokar hoye geche",
+        "hotath ondho hoye geche"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "stroke",
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_RED_EYE",
+      "label_en": "Red eye",
+      "label_bn": "চোখ লাল হওয়া",
+      "en_variants": [
+        "pink eye",
+        "eyes are red",
+        "conjunctivitis"
+      ],
+      "bn_variants": [
+        "চোখ লাল",
+        "চোখ উঠেছে",
+        "চোখ লাল হয়ে আছে"
+      ],
+      "banglish_variants": [
+        "chokh lal",
+        "chokh utheche",
+        "chokh uthse",
+        "cokh lal",
+        "chokh lal hoye ache"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_EYE_PAIN",
+      "label_en": "Eye pain",
+      "label_bn": "চোখে ব্যথা",
+      "en_variants": [
+        "sore eye",
+        "eye hurts",
+        "pain in the eye"
+      ],
+      "bn_variants": [
+        "চোখ ব্যথা করে",
+        "চোখে যন্ত্রণা",
+        "চোখ টনটন করে"
+      ],
+      "banglish_variants": [
+        "chokhe betha",
+        "chokh betha",
+        "chokhe batha",
+        "chokh ton ton kore",
+        "chokhe jontrona"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_PAIN_BEHIND_EYES",
+      "label_en": "Pain behind the eyes",
+      "label_bn": "চোখের পেছনে ব্যথা",
+      "en_variants": [
+        "pain at the back of the eyes",
+        "hurts to move the eyes",
+        "pain deep in the eyes"
+      ],
+      "bn_variants": [
+        "চোখের পিছনে ব্যথা",
+        "চোখের ভেতরের দিকে ব্যথা",
+        "চোখ নাড়ালে ব্যথা"
+      ],
+      "banglish_variants": [
+        "chokher pichone betha",
+        "chokher pechone betha",
+        "chokh norale betha",
+        "cokher pisone batha",
+        "chokher bhitore betha"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_WATERY_EYES",
+      "label_en": "Watery eyes",
+      "label_bn": "চোখ দিয়ে পানি পড়া",
+      "en_variants": [
+        "tears running",
+        "eyes watering",
+        "teary eyes"
+      ],
+      "bn_variants": [
+        "চোখে পানি পড়ে",
+        "চোখ দিয়ে পানি ঝরে",
+        "চোখ ছলছল করে"
+      ],
+      "banglish_variants": [
+        "chokh diye pani pore",
+        "chokhe pani pore",
+        "cokh diye pani",
+        "chokh theke pani jhore",
+        "chokh cholchol kore"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "eye-problems",
+        "allergy-itching"
+      ]
+    },
+    {
+      "code": "SYM_EYE_DISCHARGE",
+      "label_en": "Sticky eye discharge",
+      "label_bn": "চোখে পিচুটি",
+      "en_variants": [
+        "pus in the eye",
+        "sticky eyes",
+        "eyes stuck in the morning"
+      ],
+      "bn_variants": [
+        "চোখে ময়লা জমে",
+        "সকালে চোখ আটকে থাকে",
+        "চোখে কেতুর"
+      ],
+      "banglish_variants": [
+        "chokhe pichuti",
+        "chokhe ketur",
+        "sokale chokh atke thake",
+        "chokhe moyla jome",
+        "chokh diye puj"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_EYE_INJURY",
+      "label_en": "Eye injury",
+      "label_bn": "চোখে আঘাত",
+      "en_variants": [
+        "hit in the eye",
+        "something went into the eye",
+        "chemical in the eye"
+      ],
+      "bn_variants": [
+        "চোখে কিছু ঢুকেছে",
+        "চোখে চোট লেগেছে",
+        "চোখে কেমিক্যাল গেছে"
+      ],
+      "banglish_variants": [
+        "chokhe kichu dhukeche",
+        "chokhe aghat",
+        "chokhe chot legeche",
+        "chokhe chemical geche",
+        "cokhe kisu porse"
+      ],
+      "body_system": "eye",
+      "uci_feature": null,
+      "topics": [
+        "eye-problems"
+      ]
+    },
+    {
+      "code": "SYM_SORE_THROAT",
+      "label_en": "Sore throat",
+      "label_bn": "গলাব্যথা",
+      "en_variants": [
+        "throat hurts",
+        "throat pain",
+        "scratchy throat"
+      ],
+      "bn_variants": [
+        "গলা ব্যথা করে",
+        "গলায় খুসখুস করে",
+        "ঢোক গিলতে গলায় লাগে",
+        "ঢোক গিলতে ব্যথা লাগে"
+      ],
+      "banglish_variants": [
+        "gola betha",
+        "golay betha",
+        "gola batha",
+        "gola khuskhus kore",
+        "dhok gilte golay lage",
+        "tonsil er betha",
+        "dhok gilte betha lage"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "sore-throat",
+        "cold-flu"
+      ]
+    },
+    {
+      "code": "SYM_DIFFICULTY_SWALLOWING",
+      "label_en": "Difficulty swallowing",
+      "label_bn": "গিলতে কষ্ট",
+      "en_variants": [
+        "pain when swallowing",
+        "food gets stuck",
+        "hard to swallow"
+      ],
+      "bn_variants": [
+        "খাবার গিলতে কষ্ট হয়",
+        "খাবার গলায় আটকায়",
+        "ঢোক গিলতে কষ্ট"
+      ],
+      "banglish_variants": [
+        "gilte kosto",
+        "gilte betha lage",
+        "khabar golay atkay",
+        "dhok gilte kosto",
+        "khabar gilte koshto hoy"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "sore-throat"
+      ]
+    },
+    {
+      "code": "SYM_CANNOT_SWALLOW",
+      "label_en": "Cannot swallow at all, even saliva",
+      "label_bn": "একেবারেই গিলতে না পারা, লালাও না",
+      "en_variants": [
+        "cannot swallow",
+        "cannot swallow my saliva",
+        "drooling and cannot swallow"
+      ],
+      "bn_variants": [
+        "গিলতে পারি না",
+        "থুতুও গিলতে পারছি না",
+        "লালা পড়ছে, গিলতে পারছে না"
+      ],
+      "banglish_variants": [
+        "gilte pari na",
+        "gilte parchi na",
+        "thutu o gilte pari na",
+        "lala portese gilte pare na",
+        "dhok gilte partesi na"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "sore-throat"
+      ]
+    },
+    {
+      "code": "SYM_HOARSE_VOICE",
+      "label_en": "Hoarse voice",
+      "label_bn": "গলা ভাঙা",
+      "en_variants": [
+        "lost my voice",
+        "voice changed",
+        "husky voice"
+      ],
+      "bn_variants": [
+        "গলা বসে গেছে",
+        "গলা ভেঙে গেছে",
+        "আওয়াজ বের হয় না"
+      ],
+      "banglish_variants": [
+        "gola bosha",
+        "gola bhenge geche",
+        "gola boshe geche",
+        "gola vanga",
+        "awaj ber hoy na"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "sore-throat"
+      ]
+    },
+    {
+      "code": "SYM_RUNNY_NOSE",
+      "label_en": "Runny nose",
+      "label_bn": "নাক দিয়ে পানি পড়া",
+      "en_variants": [
+        "nose is running",
+        "catarrh",
+        "have a cold"
+      ],
+      "bn_variants": [
+        "সর্দি",
+        "নাক দিয়ে সর্দি ঝরে",
+        "ঠান্ডা লেগেছে",
+        "সর্দি লাগছে"
+      ],
+      "banglish_variants": [
+        "sordi",
+        "shordi",
+        "nak diye pani pore",
+        "thanda legeche",
+        "tanda lagse",
+        "nak diye sordi",
+        "sordi lagse"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "cold-flu"
+      ]
+    },
+    {
+      "code": "SYM_BLOCKED_NOSE",
+      "label_en": "Blocked nose",
+      "label_bn": "নাক বন্ধ",
+      "en_variants": [
+        "stuffy nose",
+        "nose is blocked",
+        "cannot breathe through the nose"
+      ],
+      "bn_variants": [
+        "নাক বন্ধ হয়ে আছে",
+        "নাক জ্যাম",
+        "নাক দিয়ে শ্বাস নিতে পারি না"
+      ],
+      "banglish_variants": [
+        "nak bondho",
+        "nak jam",
+        "nak bondho hoye ache",
+        "nak bondo",
+        "nak diye shash nite pari na"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "cold-flu"
+      ]
+    },
+    {
+      "code": "SYM_SNEEZING",
+      "label_en": "Sneezing",
+      "label_bn": "হাঁচি",
+      "en_variants": [
+        "sneeze a lot",
+        "constant sneezing",
+        "sneezing fits"
+      ],
+      "bn_variants": [
+        "বারবার হাঁচি",
+        "হাঁচি আসে",
+        "অনেক হাঁচি"
+      ],
+      "banglish_variants": [
+        "hachi",
+        "hanchi",
+        "bar bar hachi",
+        "hachi ashe",
+        "onek hachi"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "cold-flu",
+        "allergy-itching"
+      ]
+    },
+    {
+      "code": "SYM_FACIAL_SINUS_PAIN",
+      "label_en": "Pain in forehead or cheeks (sinus)",
+      "label_bn": "কপাল বা গালে সাইনাসের ব্যথা",
+      "en_variants": [
+        "sinus pain",
+        "pressure in the face",
+        "forehead pain"
+      ],
+      "bn_variants": [
+        "সাইনাসের সমস্যা",
+        "কপালে ব্যথা",
+        "নাকের পাশে ব্যথা"
+      ],
+      "banglish_variants": [
+        "sinus er betha",
+        "kopal betha",
+        "kopale betha",
+        "sainas",
+        "naker pashe betha",
+        "sinus somossa"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "cold-flu",
+        "headache-migraine"
+      ]
+    },
+    {
+      "code": "SYM_LOSS_OF_SMELL",
+      "label_en": "Loss of smell or taste",
+      "label_bn": "গন্ধ বা স্বাদ না পাওয়া",
+      "en_variants": [
+        "cannot smell",
+        "cannot taste",
+        "food has no taste"
+      ],
+      "bn_variants": [
+        "গন্ধ পাই না",
+        "স্বাদ পাই না",
+        "মুখে স্বাদ নাই"
+      ],
+      "banglish_variants": [
+        "gondho pai na",
+        "shad pai na",
+        "mukhe shad nai",
+        "nake gondho pai na",
+        "khabarer shad pai na"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "cold-flu"
+      ]
+    },
+    {
+      "code": "SYM_NOSEBLEED",
+      "label_en": "Nosebleed",
+      "label_bn": "নাক দিয়ে রক্ত পড়া",
+      "en_variants": [
+        "nose is bleeding",
+        "blood from the nose",
+        "bleeding nose"
+      ],
+      "bn_variants": [
+        "নাক থেকে রক্ত",
+        "নাক দিয়ে রক্ত আসে",
+        "নাকে রক্ত"
+      ],
+      "banglish_variants": [
+        "nak diye rokto pore",
+        "nak theke rokto",
+        "nake rokto",
+        "nak diye rokto ashe",
+        "nak dia rokto"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "hypertension"
+      ]
+    },
+    {
+      "code": "SYM_EAR_PAIN",
+      "label_en": "Ear pain",
+      "label_bn": "কানে ব্যথা",
+      "en_variants": [
+        "earache",
+        "ear hurts",
+        "pain in the ear"
+      ],
+      "bn_variants": [
+        "কান ব্যথা করে",
+        "কান টনটন করে",
+        "কানের ভেতরে ব্যথা"
+      ],
+      "banglish_variants": [
+        "kane betha",
+        "kan betha",
+        "kane batha",
+        "kan ton ton kore",
+        "kaner vitor betha"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_EAR_DISCHARGE",
+      "label_en": "Fluid or pus from the ear",
+      "label_bn": "কান দিয়ে পুঁজ বা পানি পড়া",
+      "en_variants": [
+        "ear is leaking",
+        "runny ear",
+        "pus from the ear"
+      ],
+      "bn_variants": [
+        "কান পাকা",
+        "কান দিয়ে পানি পড়ে",
+        "কান থেকে পুঁজ"
+      ],
+      "banglish_variants": [
+        "kan paka",
+        "kan diye puj pore",
+        "kan diye pani pore",
+        "kan theke puj",
+        "kan pakse"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_SWELLING_BEHIND_EAR",
+      "label_en": "Swelling behind the ear",
+      "label_bn": "কানের পেছনে ফোলা",
+      "en_variants": [
+        "swollen behind the ear",
+        "ear sticking out",
+        "red behind the ear"
+      ],
+      "bn_variants": [
+        "কানের পেছনে ফুলে গেছে",
+        "কানের পেছনে লাল হয়ে ফোলা"
+      ],
+      "banglish_variants": [
+        "kaner pichone fule geche",
+        "kaner pechone fola",
+        "kaner pisone fulse"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_HEARING_LOSS",
+      "label_en": "Hearing loss",
+      "label_bn": "কানে কম শোনা",
+      "en_variants": [
+        "cannot hear well",
+        "going deaf",
+        "ear feels blocked"
+      ],
+      "bn_variants": [
+        "কানে কম শুনি",
+        "কানে শুনি না",
+        "কান বন্ধ লাগে"
+      ],
+      "banglish_variants": [
+        "kane kom shuni",
+        "kane shuni na",
+        "kan bondho lage",
+        "kane kom suni",
+        "kane tala legeche"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_SUDDEN_HEARING_LOSS",
+      "label_en": "Sudden hearing loss",
+      "label_bn": "হঠাৎ কানে না শোনা",
+      "en_variants": [
+        "suddenly cannot hear",
+        "sudden deafness",
+        "hearing went suddenly"
+      ],
+      "bn_variants": [
+        "হঠাৎ কানে শুনি না",
+        "হঠাৎ কান বন্ধ হয়ে গেছে"
+      ],
+      "banglish_variants": [
+        "hothat kane shuni na",
+        "hothat kan bondho hoye geche",
+        "hotat kane shunte parchi na",
+        "ghum theke uthe kane shuni na"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
+      "code": "SYM_MOUTH_ULCER",
+      "label_en": "Mouth ulcer",
+      "label_bn": "মুখে ঘা",
+      "en_variants": [
+        "sore in the mouth",
+        "ulcer on the tongue",
+        "mouth sores"
+      ],
+      "bn_variants": [
+        "জিহ্বায় ঘা",
+        "মুখের ভেতরে ঘা",
+        "ঠোঁটের ভেতরে ঘা"
+      ],
+      "banglish_variants": [
+        "mukhe gha",
+        "jihbay gha",
+        "mukher vitor gha",
+        "muke ghaa",
+        "thoter vitore gha"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "dental-problems"
+      ]
+    },
+    {
+      "code": "SYM_TOOTHACHE",
+      "label_en": "Toothache",
+      "label_bn": "দাঁতে ব্যথা",
+      "en_variants": [
+        "tooth pain",
+        "teeth hurt",
+        "aching tooth"
+      ],
+      "bn_variants": [
+        "দাঁত ব্যথা",
+        "দাঁত শিরশির করে",
+        "দাঁতে পোকা",
+        "দাঁতের যন্ত্রণায় ঘুমাইতে পারি না"
+      ],
+      "banglish_variants": [
+        "dat betha",
+        "date betha",
+        "daat betha",
+        "dat shirshir kore",
+        "date poka",
+        "dater jontronay ghumaite pari na"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "dental-problems"
+      ]
+    },
+    {
+      "code": "SYM_BLEEDING_GUMS",
+      "label_en": "Bleeding gums",
+      "label_bn": "মাড়ি দিয়ে রক্ত পড়া",
+      "en_variants": [
+        "gums bleed",
+        "blood when brushing",
+        "blood from the gums"
+      ],
+      "bn_variants": [
+        "দাঁতের গোড়া দিয়ে রক্ত",
+        "ব্রাশ করলে রক্ত পড়ে",
+        "মাড়ি থেকে রক্ত"
+      ],
+      "banglish_variants": [
+        "mari diye rokto",
+        "dater gora diye rokto",
+        "brush korle rokto pore",
+        "mari theke rokto",
+        "dat diye rokto pore"
+      ],
+      "body_system": "blood",
+      "uci_feature": null,
+      "topics": [
+        "dengue",
+        "dental-problems"
+      ]
+    },
+    {
+      "code": "SYM_JOINT_PAIN",
+      "label_en": "Joint pain",
+      "label_bn": "জোড়ায় জোড়ায় ব্যথা",
+      "en_variants": [
+        "joints hurt",
+        "arthritis pain",
+        "pain in the joints"
+      ],
+      "bn_variants": [
+        "গিরায় ব্যথা",
+        "গাঁটে ব্যথা",
+        "বাতের ব্যথা",
+        "জয়েন্টে ব্যথা",
+        "গিরায় গিরায় ব্যথা"
+      ],
+      "banglish_variants": [
+        "joray betha",
+        "joray joray betha",
+        "giray betha",
+        "gate betha",
+        "bater betha",
+        "joint pain",
+        "gira betha",
+        "giray giray betha"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "joint-pain",
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_JOINT_SWELLING",
+      "label_en": "Swollen joint",
+      "label_bn": "জোড়া ফুলে যাওয়া",
+      "en_variants": [
+        "swollen joints",
+        "joint is hot and swollen",
+        "puffy joint"
+      ],
+      "bn_variants": [
+        "গিরা ফুলে গেছে",
+        "গাঁট ফোলা",
+        "জয়েন্ট ফুলে গেছে"
+      ],
+      "banglish_variants": [
+        "gira fule geche",
+        "jora fula",
+        "joint fule geche",
+        "gat fola",
+        "gira fula"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "joint-pain"
+      ]
+    },
+    {
+      "code": "SYM_KNEE_PAIN",
+      "label_en": "Knee pain",
+      "label_bn": "হাঁটুতে ব্যথা",
+      "en_variants": [
+        "knee hurts",
+        "sore knee",
+        "pain when climbing stairs"
+      ],
+      "bn_variants": [
+        "হাঁটু ব্যথা",
+        "সিঁড়ি উঠতে হাঁটুতে লাগে",
+        "হাঁটু ভাঁজ করতে পারি না"
+      ],
+      "banglish_variants": [
+        "hatu betha",
+        "hatute betha",
+        "hatu batha",
+        "siri uthte hatute lage",
+        "hatu vaj korte pari na"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "joint-pain"
+      ]
+    },
+    {
+      "code": "SYM_BACK_PAIN",
+      "label_en": "Back pain",
+      "label_bn": "কোমর ব্যথা",
+      "en_variants": [
+        "lower back pain",
+        "backache",
+        "back hurts"
+      ],
+      "bn_variants": [
+        "কোমরে ব্যথা",
+        "পিঠ ব্যথা",
+        "মাজায় ব্যথা",
+        "কোমর ধরে গেছে"
+      ],
+      "banglish_variants": [
+        "komor betha",
+        "komore betha",
+        "pith betha",
+        "pithe betha",
+        "majay betha",
+        "komor batha",
+        "komor dhore gese"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
+      "code": "SYM_NECK_PAIN",
+      "label_en": "Neck pain",
+      "label_bn": "ঘাড়ব্যথা",
+      "en_variants": [
+        "neck hurts",
+        "sore neck",
+        "stiff sore neck after sleep"
+      ],
+      "bn_variants": [
+        "ঘাড়ে ব্যথা",
+        "ঘাড় ব্যথা করে",
+        "ঘাড়ের রগে টান"
+      ],
+      "banglish_variants": [
+        "ghar betha",
+        "ghare betha",
+        "ghar batha",
+        "gharer roge tan",
+        "ghad betha"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "back-pain"
+      ]
+    },
+    {
+      "code": "SYM_LEG_PAIN",
+      "label_en": "Leg pain",
+      "label_bn": "পায়ে ব্যথা",
+      "en_variants": [
+        "legs ache",
+        "leg hurts",
+        "pain in the calf"
+      ],
+      "bn_variants": [
+        "পা ব্যথা",
+        "পা কামড়ায়",
+        "পায়ের গোছায় ব্যথা"
+      ],
+      "banglish_variants": [
+        "pa betha",
+        "paye betha",
+        "pa kamray",
+        "payer gochay betha",
+        "pa batha"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "joint-pain"
+      ]
+    },
+    {
+      "code": "SYM_MUSCLE_STIFFNESS",
+      "label_en": "Muscle stiffness",
+      "label_bn": "মাংসপেশি শক্ত হয়ে যাওয়া",
+      "en_variants": [
+        "stiff muscles",
+        "body feels stiff",
+        "muscles feel tight"
+      ],
+      "bn_variants": [
+        "শরীর শক্ত হয়ে থাকে",
+        "মাংসপেশি টান টান লাগে",
+        "সকালে শরীর জমে থাকে"
+      ],
+      "banglish_variants": [
+        "mangshopeshi shokto",
+        "sorir shokto hoye thake",
+        "sorir jome thake",
+        "mangsho peshi tan tan lage",
+        "muscle shokto lage"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": "muscle_stiffness",
+      "topics": [
+        "diabetes",
+        "joint-pain"
+      ]
+    },
+    {
+      "code": "SYM_JAW_STIFFNESS",
+      "label_en": "Stiff jaw, mouth will not open",
+      "label_bn": "চোয়াল শক্ত হওয়া, মুখ খুলতে না পারা",
+      "en_variants": [
+        "jaw is stiff",
+        "cannot open my mouth",
+        "lockjaw"
+      ],
+      "bn_variants": [
+        "চোয়াল শক্ত হয়ে গেছে",
+        "মুখ খুলতে পারছি না",
+        "চোয়াল আটকে গেছে"
+      ],
+      "banglish_variants": [
+        "choyal shokto hoye geche",
+        "mukh khulte parchi na",
+        "choyal atke geche",
+        "mukh khulte partesi na",
+        "chowal lege gese"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_MUSCLE_CRAMP",
+      "label_en": "Muscle cramp",
+      "label_bn": "মাংসপেশিতে টান বা খিল ধরা",
+      "en_variants": [
+        "leg cramps",
+        "muscle spasm",
+        "cramp at night"
+      ],
+      "bn_variants": [
+        "রগে টান লাগে",
+        "পায়ে খিল ধরে",
+        "রাতে পায়ের রগ টানে"
+      ],
+      "banglish_variants": [
+        "roge tan lage",
+        "paye khil dhore",
+        "rog tane",
+        "rate payer rog tane",
+        "mangshe tan"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "joint-pain",
+        "diarrhoea-dehydration"
+      ]
+    },
+    {
+      "code": "SYM_BONE_JOINT_INJURY",
+      "label_en": "Possible broken bone or sprain",
+      "label_bn": "হাড় ভাঙা বা মচকানো",
+      "en_variants": [
+        "broken bone",
+        "fracture",
+        "twisted ankle",
+        "sprain"
+      ],
+      "bn_variants": [
+        "হাড় ভেঙে গেছে",
+        "পা মচকে গেছে",
+        "হাত ভেঙেছে"
+      ],
+      "banglish_variants": [
+        "har venge geche",
+        "har bhanga",
+        "pa mochke geche",
+        "hat venge geche",
+        "pa moschkaise"
+      ],
+      "body_system": "musculoskeletal",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_EASY_BRUISING",
+      "label_en": "Bruises easily",
+      "label_bn": "সহজে কালশিটে পড়া",
+      "en_variants": [
+        "bruising",
+        "black and blue marks",
+        "bruises without injury"
+      ],
+      "bn_variants": [
+        "শরীরে কালশিটে",
+        "এমনি এমনি কালো দাগ",
+        "আঘাত ছাড়াই রক্ত জমে"
+      ],
+      "banglish_variants": [
+        "kalshite pore",
+        "kalshite",
+        "emni emni kalo dag",
+        "aghat charai rokto jome",
+        "kalosite dag"
+      ],
+      "body_system": "blood",
+      "uci_feature": null,
+      "topics": [
+        "dengue"
+      ]
+    },
+    {
+      "code": "SYM_HEAVY_BLEEDING",
+      "label_en": "Bleeding that will not stop",
+      "label_bn": "রক্তপাত বন্ধ না হওয়া",
+      "en_variants": [
+        "heavy bleeding",
+        "losing a lot of blood",
+        "blood will not stop"
+      ],
+      "bn_variants": [
+        "রক্ত বন্ধ হচ্ছে না",
+        "অনেক রক্ত যাচ্ছে",
+        "রক্ত থামছে না"
+      ],
+      "banglish_variants": [
+        "rokto bondho hocche na",
+        "onek rokto jacche",
+        "rokto thamche na",
+        "bleeding bondho hocche na",
+        "prochur rokto jacche"
+      ],
+      "body_system": "blood",
+      "uci_feature": null,
+      "topics": [
+        "wounds-bleeding"
+      ]
+    },
+    {
+      "code": "SYM_POISON_SWALLOWED",
+      "label_en": "Swallowed poison or harmful substance",
+      "label_bn": "বিষ বা ক্ষতিকর কিছু খাওয়া",
+      "en_variants": [
+        "drank poison",
+        "ate pesticide",
+        "took too many pills",
+        "child drank kerosene"
+      ],
+      "bn_variants": [
+        "বিষ খেয়েছে",
+        "কীটনাশক খেয়েছে",
+        "অনেকগুলো ওষুধ খেয়ে ফেলেছে",
+        "হারপিক খেয়েছে"
+      ],
+      "banglish_variants": [
+        "bish kheyeche",
+        "bis khaise",
+        "kitnashok kheyeche",
+        "onek oshudh kheye feleche",
+        "harpic kheyeche",
+        "kerosin kheyeche"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_PESTICIDE_EXPOSURE",
+      "label_en": "Pesticide on the skin or breathed in",
+      "label_bn": "কীটনাশক গায়ে লাগা বা শ্বাসে ঢোকা",
+      "en_variants": [
+        "pesticide on my skin",
+        "breathed in pesticide",
+        "sick after spraying pesticide"
+      ],
+      "bn_variants": [
+        "গায়ে কীটনাশক লেগেছে",
+        "কীটনাশক ছিটানোর পর খারাপ লাগছে",
+        "বিষ ছিটানোর পর অসুস্থ"
+      ],
+      "banglish_variants": [
+        "gaye kitnashok legeche",
+        "kitnashok spray korar por kharap lagche",
+        "khete bish deyar por oshustho",
+        "gaye bish porse"
+      ],
+      "body_system": "general",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_CHOKING",
+      "label_en": "Choking, something stuck in the throat",
+      "label_bn": "গলায় কিছু আটকে দম বন্ধ",
+      "en_variants": [
+        "choking",
+        "food stuck and cannot breathe",
+        "child swallowed a coin"
+      ],
+      "bn_variants": [
+        "গলায় খাবার আটকে গেছে দম নিতে পারছে না",
+        "বাচ্চার গলায় কিছু আটকেছে",
+        "গলায় আটকে শ্বাস নিতে পারছে না"
+      ],
+      "banglish_variants": [
+        "golay kichu atke geche",
+        "bacchar golay atkeche",
+        "golay atke dom bondho",
+        "golay khabar atke shash nite parche na",
+        "khabar golay atke shash bondho"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_NEAR_DROWNING",
+      "label_en": "Pulled out of water after nearly drowning",
+      "label_bn": "পানিতে ডুবে যাওয়ার পর উদ্ধার",
+      "en_variants": [
+        "nearly drowned",
+        "fell in the pond and went under",
+        "drowning"
+      ],
+      "bn_variants": [
+        "পানিতে ডুবে গেছে",
+        "পুকুরে ডুবে গিয়েছিল",
+        "পানিতে পড়ে ডুবেছে"
+      ],
+      "banglish_variants": [
+        "panite dube geche",
+        "pukure dube gechilo",
+        "baccha panite pore dube gese",
+        "pani theke tule ana hoyeche"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": []
+    }
+  ]
+}

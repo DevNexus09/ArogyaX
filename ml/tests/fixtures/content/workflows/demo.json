@@ -1,0 +1,27 @@
+{
+  "id": "demo_screening",
+  "version": 1,
+  "title": "Demo screening",
+  "entry": {"any_n": {"n": 1, "symptoms": ["SYM_POLYURIA"]}},
+  "slots": [
+    {
+      "id": "age",
+      "type": "int",
+      "sources": ["profile:age_years", "answer"],
+      "question_template_id": "q_demo",
+      "required": true,
+      "range": {"min": 16, "max": 90}
+    },
+    {
+      "id": "polyuria",
+      "type": "bool",
+      "sources": ["symptom:SYM_POLYURIA", "answer"],
+      "question_template_id": "q_demo",
+      "required": true
+    }
+  ],
+  "completion": {"action": "run_model", "model_name": "demo"},
+  "missing_required_template_id": "q_demo",
+  "out_of_range_template_id": "q_demo",
+  "cooldown_hours": 24
+}

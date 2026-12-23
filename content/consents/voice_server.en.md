@@ -2,7 +2,7 @@
 kind: voice_server
 version: 1
 locale: en
-authoring_status: draft
+authoring_status: ready
 ---
 **Turn your voice into text online**
 

@@ -17,7 +17,7 @@ patient share/consent · — denied (403)
 | **Identity (Phase 1)** | | | | | | |
 | Register, verify email, login, refresh, logout | ✅ | ✅ | ✅ | ✅ | ✅ | public / refresh token (Task 1.1) |
 | Read own account (`GET /auth/me`) | ✅ | ✅ | ✅ | ✅ | ✅ | `get_current_active_user` (Task 1.1) |
-| List users, change role/status (`/admin/users`) | — | — | — | — | ✅ | `require_roles(ADMIN)` (Task 1.2) |
+| List users, change role/status, set reviewer name and BMDC no. (`/admin/users`) | — | — | — | — | ✅ | `require_roles(ADMIN)` (Task 1.2) |
 | Change own role/status via API | — | — | — | — | — (use CLI) | 409 in `PATCH /admin/users/{id}` (Task 1.2) |
 | Patient profile, consents | 👤 | — | — | — | — | Task 1.3 |
 | Sync push / pull / status (`/sync/*`) | 👤 | 👤 | 👤 | 👤 | 👤 | Every query filters on the caller's `owner_id`; another owner's row id is rejected (Task 3.1) |
@@ -29,9 +29,11 @@ patient share/consent · — denied (403)
 | NLP feedback queue | — | — | — | ✅ | ✅ | Phase 7 / admin |
 | **Content / KB** (design §6.6) | | | | | | |
 | Read approved content | ✅ | ✅ | ✅ | ✅ | ✅ | `status = approved` filter |
-| Draft content | — | — | — | ✅ | ✅ | Phase 4 |
-| Approve / retire content | — | — | — | ✅ | — | Phase 4 (reviewer only, per MEDICAL SAFETY RULE) |
-| Model registry / content-pack publish | — | — | — | — | ✅ | Phase 4/6 |
+| Read review queue and items (`/review/*`) | — | — | — | ✅ | ✅ | `require_roles(REVIEWER, ADMIN)` (Task 4.6) |
+| Import content, retire items, build / publish packs | — | — | — | — | — (use CLI) | `arogyax content …` (Task 4.6) |
+| Approve / request changes | — | — | — | ✅ | — | `require_roles(REVIEWER)`, with name and BMDC number set (Task 4.6, per MEDICAL SAFETY RULE) |
+| Read `/manifest` | ✅ | ✅ | ✅ | ✅ | ✅ | public; published packs only (Task 4.6) |
+| Model registry / content-pack publish from the app | — | — | — | — | ✅ | Phase 5/14 |
 | LLM provider switch | — | — | — | — | ✅ | Phase 8 |
 | **Nutrition** | | | | | | |
 | Own meal plans | 👤 | — | — | — | — | Phase 10 |

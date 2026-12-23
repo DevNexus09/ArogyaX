@@ -293,5 +293,142 @@
     "weight": "Enter a weight between 1 and 400 kg",
     "phone": "Enter a Bangladesh mobile number, like 01712345678",
     "list": "Too many items, or one is too long"
+  },
+  "review": {
+    "title": "Content review",
+    "types": "Content types",
+    "type": {
+      "symptom": "Symptoms",
+      "safety_rule": "Safety rules",
+      "workflow": "Screening questions",
+      "template": "Templates",
+      "guidance": "Guidance",
+      "consent_text": "Consent texts"
+    },
+    "status": "Status",
+    "statuses": {
+      "in_review": "In review",
+      "changes_requested": "Changes requested",
+      "approved": "Approved"
+    },
+    "empty": "Nothing here.",
+    "notFound": "This item does not exist, or is no longer used.",
+    "toQueue": "Back to the list",
+    "next": "Next to review",
+    "progress": "Review progress",
+    "approvedByType": "Approved so far",
+    "approvedOf": "{{done}} of {{total}} ({{percent}}%)",
+    "blocking": "Not ready for the content pack",
+    "blockingHint": "These are left out of the pack. If an approved rule or screening uses one of them, the pack cannot be built at all.",
+    "packReady": "Everything is approved. The pack can be built.",
+    "changes": "Changes since the last approved version",
+    "lastDecision": "Last decision on this version",
+    "sources": "Sources",
+    "patientSees": "What the patient sees",
+    "incomplete": "Some items this one uses could not be loaded, so it cannot be decided on yet:",
+    "none": "None",
+    "lang": {
+      "bn": "Bangla",
+      "en": "English",
+      "banglish": "Banglish"
+    },
+    "decision": "Your decision",
+    "comment": "Comment",
+    "commentHint": "Required when you request changes.",
+    "commentRequired": "Write what should change.",
+    "recordedAs": "Recorded as {{name}}, BMDC {{bmdc}}.",
+    "approve": "Approve",
+    "requestChanges": "Request changes",
+    "saved": {
+      "approved": "Approved.",
+      "changes_requested": "Changes requested.",
+      "in_review": "Saved."
+    },
+    "conflict": "Not saved. Reload the page and check the item again.",
+    "readOnly": "You can read this, but only a reviewer (doctor) can decide.",
+    "noIdentity": "Your name and BMDC number are not set. Ask an admin to add them, then log in again.",
+    "rule": {
+      "sentence": "IF {{condition}} THEN {{severity}} → {{action}}",
+      "and": "AND",
+      "or": "OR",
+      "not": "NOT",
+      "present": "{{symptom}} is present",
+      "absent": "{{symptom}} is not present",
+      "severity": {
+        "mild": "mild or worse",
+        "moderate": "moderate or worse",
+        "severe": "severe"
+      },
+      "daysGte": "for {{n}} days or more",
+      "daysLte": "for {{n}} days or less",
+      "ageGte": "age {{from}} or older",
+      "ageLt": "age under {{below}}",
+      "ageRange": "age {{from}} or older and under {{below}}",
+      "sex": "sex is {{sex}}",
+      "sexes": {
+        "female": "female",
+        "male": "male",
+        "other": "other"
+      },
+      "severities": {
+        "emergency": "emergency",
+        "urgent": "urgent",
+        "see_doctor_soon": "see a doctor soon"
+      },
+      "actions": {
+        "call_999": "call 999",
+        "go_to_hospital_now": "go to hospital now",
+        "see_doctor_24h": "see a doctor within 24 hours",
+        "see_doctor_soon": "see a doctor soon"
+      }
+    },
+    "workflow": {
+      "entry": "Offered when the patient has at least {{n}} of: {{symptoms}}",
+      "bool": "yes / no",
+      "int": "number",
+      "enum": "choice",
+      "required": "required",
+      "optional": "optional",
+      "range": "{{min}} to {{max}}",
+      "trueIfGte": "yes if {{value}} or more",
+      "sources": "answer taken from: {{sources}}",
+      "missing": "When a required answer is missing",
+      "outOfRange": "When an answer is out of range"
+    },
+    "field": {
+      "first_aid_order": "Shown first among emergencies (1 = first)",
+      "code": "Code",
+      "id": "ID",
+      "version": "Version",
+      "title": "Title",
+      "purpose": "Purpose",
+      "label_en": "English name",
+      "label_bn": "Bangla name",
+      "en_variants": "Also said in English",
+      "bn_variants": "Also said in Bangla",
+      "banglish_variants": "Also said in Banglish",
+      "body_system": "Body system",
+      "uci_feature": "Diabetes screening input",
+      "topics": "Guidance topics",
+      "notes": "Notes",
+      "description_en": "Description and source",
+      "template_id": "Message template",
+      "slots": "Filled-in values",
+      "max_chars": "Longest allowed",
+      "allow_medical_terms": "Medical terms allowed",
+      "completion": "At the end",
+      "cooldown_hours": "Hours before it is offered again",
+      "missing_required_template_id": "Template for a missing answer",
+      "out_of_range_template_id": "Template for an out-of-range answer",
+      "slug": "Topic",
+      "title_bn": "Bangla title",
+      "title_en": "English title",
+      "topic_group": "Topic group",
+      "symptom_codes": "Linked symptoms",
+      "red_flag_rule_ids": "Linked safety rules",
+      "authoring_status": "Author's status",
+      "kind": "Consent",
+      "locale": "Language"
+    }
   }
 }

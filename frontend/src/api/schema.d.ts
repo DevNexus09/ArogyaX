@@ -302,6 +302,77 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/review/queue": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** List Review Queue */
+        get: operations["list_review_queue"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/review/items/{item_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get Review Item */
+        get: operations["get_review_item"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/review/versions/{version_id}/decision": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Decide Version */
+        post: operations["decide_version"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/manifest": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get Manifest
+         * @description What a device should download. Public: it lists published, doctor-approved content only.
+         */
+        get: operations["get_manifest"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/sync/push": {
         parameters: {
             query?: never;
@@ -440,6 +511,40 @@ export interface components {
             /** Body */
             body: string;
         };
+        /**
+         * ContentItemType
+         * @enum {string}
+         */
+        ContentItemType: "symptom" | "safety_rule" | "workflow" | "template" | "guidance" | "consent_text";
+        /**
+         * Decision
+         * @enum {string}
+         */
+        Decision: "approved" | "changes_requested";
+        /** DecisionIn */
+        DecisionIn: {
+            decision: components["schemas"]["Decision"];
+            /**
+             * Comment
+             * @default
+             */
+            comment: string;
+        };
+        /** DecisionOut */
+        DecisionOut: {
+            decision: components["schemas"]["Decision"];
+            /** Comment */
+            comment: string;
+            /** Reviewer Name */
+            reviewer_name: string;
+            /** Reviewer Bmdc No */
+            reviewer_bmdc_no: string;
+            /**
+             * Decided At
+             * Format: date-time
+             */
+            decided_at: string;
+        };
         /** ErrorDetail */
         ErrorDetail: {
             /** Code */
@@ -501,6 +606,16 @@ export interface components {
             /** Refresh Token */
             refresh_token: string;
         };
+        /** ManifestOut */
+        ManifestOut: {
+            content_pack: components["schemas"]["PackRef"] | null;
+            /** Models */
+            models: {
+                [key: string]: unknown;
+            }[];
+            /** Min App Version */
+            min_app_version: string;
+        };
         /** OpResult */
         OpResult: {
             /**
@@ -521,6 +636,17 @@ export interface components {
             } | null;
             /** Reason */
             reason?: string | null;
+        };
+        /** PackRef */
+        PackRef: {
+            /** Version */
+            version: string;
+            /** Url */
+            url: string;
+            /** Sha256 */
+            sha256: string;
+            /** Size */
+            size: number;
         };
         /**
          * ProfileIn
@@ -630,6 +756,23 @@ export interface components {
             /** Results */
             results: components["schemas"]["OpResult"][];
         };
+        /** QueueItemOut */
+        QueueItemOut: {
+            /**
+             * Id
+             * Format: uuid
+             */
+            id: string;
+            item_type: components["schemas"]["ContentItemType"];
+            /** Item Key */
+            item_key: string;
+            /**
+             * Version Id
+             * Format: uuid
+             */
+            version_id: string;
+            status: components["schemas"]["ReviewStatus"];
+        };
         /** RefreshIn */
         RefreshIn: {
             /** Refresh Token */
@@ -661,6 +804,28 @@ export interface components {
             /** New Password */
             new_password: string;
         };
+        /** ReviewItemOut */
+        ReviewItemOut: {
+            /**
+             * Id
+             * Format: uuid
+             */
+            id: string;
+            item_type: components["schemas"]["ContentItemType"];
+            /** Item Key */
+            item_key: string;
+            status: components["schemas"]["ReviewStatus"];
+            current: components["schemas"]["VersionOut"];
+            latest_decision: components["schemas"]["DecisionOut"] | null;
+            previous_approved: components["schemas"]["VersionOut"] | null;
+            /** Sources */
+            sources: components["schemas"]["SourceOut"][];
+        };
+        /**
+         * ReviewStatus
+         * @enum {string}
+         */
+        ReviewStatus: "in_review" | "approved" | "changes_requested";
         /** SessionOut */
         SessionOut: {
             /**
@@ -686,6 +851,15 @@ export interface components {
          * @enum {string}
          */
         Sex: "female" | "male" | "other" | "undisclosed";
+        /** SourceOut */
+        SourceOut: {
+            /** Name */
+            name: string;
+            /** Url */
+            url: string;
+            /** Accessed */
+            accessed: string;
+        };
         /** SyncOp */
         SyncOp: {
             /**
@@ -749,6 +923,10 @@ export interface components {
             role: components["schemas"]["UserRole"];
             status: components["schemas"]["UserStatus"];
             locale: components["schemas"]["Locale"];
+            /** Full Name */
+            full_name: string | null;
+            /** Bmdc Reg No */
+            bmdc_reg_no: string | null;
             /** Email Verified At */
             email_verified_at: string | null;
             /**
@@ -773,6 +951,10 @@ export interface components {
             role?: components["schemas"]["UserRole"] | null;
             /** Status */
             status?: ("active" | "suspended") | null;
+            /** Full Name */
+            full_name?: string | null;
+            /** Bmdc Reg No */
+            bmdc_reg_no?: string | null;
         };
         /**
          * UserRole
@@ -788,6 +970,27 @@ export interface components {
         VerifyEmailIn: {
             /** Token */
             token: string;
+        };
+        /** VersionOut */
+        VersionOut: {
+            /**
+             * Id
+             * Format: uuid
+             */
+            id: string;
+            /** Hash */
+            hash: string;
+            /** Body */
+            body: {
+                [key: string]: unknown;
+            };
+            /**
+             * Created At
+             * Format: date-time
+             */
+            created_at: string;
+            /** Source Commit */
+            source_commit: string | null;
         };
     };
     responses: never;
@@ -1846,6 +2049,250 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Rate limited (see Retry-After) */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+        };
+    };
+    list_review_queue: {
+        parameters: {
+            query?: {
+                type?: components["schemas"]["ContentItemType"] | null;
+                status?: components["schemas"]["ReviewStatus"] | null;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QueueItemOut"][];
+                };
+            };
+            /** @description Missing, invalid or expired access token */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Authenticated but not allowed */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Rate limited (see Retry-After) */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+        };
+    };
+    get_review_item: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                item_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReviewItemOut"];
+                };
+            };
+            /** @description Missing, invalid or expired access token */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Authenticated but not allowed */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Rate limited (see Retry-After) */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+        };
+    };
+    decide_version: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                version_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DecisionIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReviewItemOut"];
+                };
+            };
+            /** @description Missing, invalid or expired access token */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Authenticated but not allowed */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict (details may carry the server copy) */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Rate limited (see Retry-After) */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+        };
+    };
+    get_manifest: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ManifestOut"];
                 };
             };
             /** @description Validation failed */

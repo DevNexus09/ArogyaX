@@ -15,6 +15,7 @@ from app.modules.audit.router import router as audit_router
 from app.modules.auth.router import router as auth_router
 from app.modules.auth.sessions import router as sessions_router
 from app.modules.consents.router import router as consents_router
+from app.modules.content.router import manifest_router, review_router
 from app.modules.health.router import router as health_router
 from app.modules.profiles.router import router as profiles_router
 from app.modules.sync.router import router as sync_router
@@ -64,6 +65,8 @@ def create_app() -> FastAPI:
     app.include_router(profiles_router, prefix=API_PREFIX)
     app.include_router(consents_router, prefix=API_PREFIX)
     app.include_router(audit_router, prefix=API_PREFIX)
+    app.include_router(review_router, prefix=API_PREFIX)
+    app.include_router(manifest_router, prefix=API_PREFIX)
     app.include_router(sync_router, prefix=API_PREFIX)
     if get_settings().app_env != "production":
         app.include_router(ws_router, prefix=API_PREFIX)

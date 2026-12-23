@@ -114,6 +114,49 @@ describe("refresh", () => {
     expect(await db.outbox.count()).toBe(1);
   });
 
+  // A refresh can finish after the user has logged in again. It must not touch the newer login.
+  describe("that finishes after a newer login", () => {
+    it("does not end it when the old token is refused", async () => {
+      server.use(
+        http.post(url("/auth/refresh"), async () => {
+          await reauthenticate(PASSWORD);
+          return HttpResponse.json({}, { status: 401 });
+        }),
+      );
+      const token = await refresh();
+      expect(authStore.get().status).toBe("signedIn");
+      expect((await db.session.get("current"))?.refreshToken).not.toBeNull();
+      expect(token).toBe(getAccessToken());
+      expect((await pull()).response.status).toBe(200);
+    });
+
+    it("does not end it when there was no session before", async () => {
+      vi.spyOn(db.session, "get").mockResolvedValueOnce(undefined); // read just before the login
+      await refresh();
+      expect(authStore.get().status).toBe("signedIn");
+      expect((await db.session.get("current"))?.refreshToken).not.toBeNull();
+    });
+
+    it("does not replace its tokens", async () => {
+      let newer: unknown;
+      server.use(
+        http.post(url("/auth/refresh"), async () => {
+          await reauthenticate(PASSWORD);
+          newer = (await db.session.get("current"))?.refreshToken;
+          return HttpResponse.json({
+            access_token: "late-access",
+            refresh_token: "late-refresh",
+            token_type: "bearer",
+            user: makeUser(),
+          });
+        }),
+      );
+      expect(await refresh()).toBe(getAccessToken());
+      expect(getAccessToken()).not.toBe("late-access");
+      expect((await db.session.get("current"))?.refreshToken).toEqual(newer);
+    });
+  });
+
   it("keeps the session when the server is down or unreachable", async () => {
     server.use(http.post(url("/auth/refresh"), () => HttpResponse.json({}, { status: 503 })));
     await expect(refresh()).rejects.toThrow(ApiFailure);

@@ -4,11 +4,13 @@ from typing import Annotated
 import typer
 from rich.console import Console
 
+from arogya_ml.content.cli import app as content_app
 from arogya_ml.datasets.checksums import ManifestError, verify_manifest
 
 app = typer.Typer(help="ArogyaX ML tooling: datasets, training, evaluation.", no_args_is_help=True)
 data_app = typer.Typer(help="Dataset utilities.", no_args_is_help=True)
 app.add_typer(data_app, name="data")
+app.add_typer(content_app, name="content")
 
 console = Console()
 
@@ -36,8 +38,3 @@ def data_verify(
     )
     if not result.passed:
         raise typer.Exit(1)
-
-
-@app.callback()
-def _root() -> None:
-    """Keeps `data` as a sub-command group even while it is the only one."""

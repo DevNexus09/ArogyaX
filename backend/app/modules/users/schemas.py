@@ -14,5 +14,7 @@ class UserOut(BaseModel):
     role: UserRole
     status: UserStatus
     locale: Locale
+    full_name: str | None
+    bmdc_reg_no: str | None
     email_verified_at: datetime | None
     created_at: datetime
