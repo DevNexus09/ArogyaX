@@ -56,15 +56,14 @@ authoring_status: ready
 ## When to see a doctor
 এমন হলে সেদিনই ডাক্তার দেখান:
 - জ্বর ৩ দিন বা তার বেশি থাকলে <!-- src: safety rule RF_FEVER_3_DAYS -->
-- শ্বাসকষ্ট বা বুকে কোনো ব্যথা হলে <!-- src: NHS: Common cold + NHS: Flu -->
 - গর্ভবতী নারী, ৬৫ বা তার বেশি বয়সী কেউ, ৫ বছরের কম বয়সী শিশু, কিংবা ডায়াবেটিস, হাঁপানি, হার্ট, কিডনি বা লিভারের রোগীর ফ্লুর লক্ষণ দেখা দিলে <!-- src: NHS: Flu + WHO: Influenza (seasonal) -->
 
 ফ্লু ৭ দিনে বা সর্দি ১০ দিনে না কমলে শিগগির ডাক্তার দেখান। কাশি ২ সপ্তাহ বা তার বেশি থাকলেও যান। <!-- src: NHS: Flu + NHS: Common cold; rule RF_LONG_COUGH -->
 
 ## Danger signs
 এগুলোর কোনোটি হলে এখনই ৯৯৯-এ ফোন করুন বা কাছের হাসপাতালে যান:
-- খুব বেশি শ্বাসকষ্ট, বা ঠোঁট নীল বা ধূসর হওয়া
-- হঠাৎ বা তীব্র বুকে ব্যথা
+- বুকে ব্যথা বা কোনো শ্বাসকষ্ট <!-- src: safety rule RF_BREATHLESSNESS; rule RF_CHEST_PAIN -->
+- ঠোঁট নীল বা ধূসর হওয়া
 - কাশির সঙ্গে রক্ত আসা <!-- src: NHS: Flu; rule RF_SEVERE_BREATHING -->
 - এলোমেলো কথা, খুব ঘুম ঘুম ভাব, বা জাগানো কঠিন <!-- src: safety rule RF_CONFUSION -->
 - গর্ভবতী নারীর বা ৩ মাসের কম বয়সী শিশুর জ্বর <!-- src: safety rule RF_PREGNANCY_DANGER; rule RF_INFANT_FEVER -->

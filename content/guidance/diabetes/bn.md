@@ -4,7 +4,7 @@ title_bn: ডায়াবেটিস
 title_en: Diabetes
 topic_group: chronic_disease
 symptom_codes: [SYM_POLYDIPSIA, SYM_POLYURIA, SYM_FATIGUE, SYM_WEAKNESS, SYM_SUDDEN_WEIGHT_LOSS, SYM_VISUAL_BLURRING, SYM_DELAYED_HEALING, SYM_FOOT_ULCER, SYM_NUMBNESS, SYM_GENITAL_THRUSH, SYM_BOILS]
-red_flag_rule_ids: [RF_DIABETES_DANGER, RF_HEART_ATTACK, RF_STROKE, RF_UNCONSCIOUS]
+red_flag_rule_ids: [RF_DIABETES_DANGER, RF_HEART_ATTACK, RF_STROKE, RF_UNCONSCIOUS, RF_CHILD_DIABETES, RF_FOOT_ULCER]
 sources:
   - name: "WHO: Diabetes"
     url: "https://www.who.int/news-room/fact-sheets/detail/diabetes"
@@ -49,11 +49,11 @@ authoring_status: ready
 ডায়াবেটিসের ওষুধ খান বা ইনসুলিন নেন, আর হঠাৎ হাত-পা কাঁপে, ঘাম হয়, খুব ক্ষুধা লাগে বা মাথা ঘোরে? তাহলে সুগার কমে গিয়ে থাকতে পারে। পুরো জ্ঞান থাকলে মিষ্টি পানীয় বা মিষ্টি কিছু খান, তারপর হালকা নাশতা করুন। ১০ থেকে ১৫ মিনিটে ভালো না লাগলে আবার মিষ্টি পানীয় খান। তাতেও কাজ না হলে চিকিৎসা নিন। নিজে নিজে ওষুধ বদলাবেন না বা বন্ধ করবেন না। <!-- src: DGHS: NCD case management desk guide for doctors (2015) + NHS: Low blood sugar (hypoglycaemia) + NHS: Metformin -->
 
 ## When to see a doctor
-ওপরের কোনো লক্ষণ থাকলে শিগগির ডাক্তার দেখান। শিশুর এমন হলে সেদিনই নিয়ে যান। <!-- src: NHS: Diabetes -->
+ওপরের কোনো লক্ষণ থাকলে শিগগির ডাক্তার দেখান। শিশুর এমন হলে সেদিনই নিয়ে যান। <!-- src: NHS: Diabetes; rule RF_CHILD_DIABETES -->
 
 পরিবারে কারও ডায়াবেটিস থাকলে, ওজন বেশি হলে, বা গর্ভাবস্থায় সুগার বেশি থেকে থাকলে ভালো বোধ করলেও রক্তের সুগার পরীক্ষা করান। <!-- src: WHO: Diabetes + NHS: Diabetes -->
 
-আগে থেকেই ডায়াবেটিস থাকলে নিয়মিত চোখ, কিডনি ও পা পরীক্ষা করান। পায়ে নতুন কোনো কাটা বা ঘা হলে, ব্যথা না থাকলেও, স্বাস্থ্যকেন্দ্রে যান। <!-- src: WHO: Diabetes + DGHS: NCD case management desk guide for doctors (2015) -->
+আগে থেকেই ডায়াবেটিস থাকলে নিয়মিত চোখ, কিডনি ও পা পরীক্ষা করান। পায়ে নতুন কোনো কাটা বা ঘা হলে, ব্যথা না থাকলেও, সেদিনই স্বাস্থ্যকেন্দ্রে যান। <!-- src: WHO: Diabetes + DGHS: NCD case management desk guide for doctors (2015); rule RF_FOOT_ULCER -->
 
 ## Danger signs
 এগুলোর কোনোটি হলে এখনই ৯৯৯-এ ফোন করুন বা কাছের হাসপাতালে যান:

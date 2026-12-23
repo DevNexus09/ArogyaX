@@ -40,7 +40,6 @@ Cough syrup does not stop a cough, and some kinds are not safe for children unde
 ## When to see a doctor
 See a doctor the same day if:
 - you cough up blood
-- there is chest pain, or it is hard to breathe
 - the cough is very bad or quickly gets worse
 - you feel very unwell <!-- src: NHS: Cough -->
 
@@ -51,9 +50,10 @@ See a doctor soon if:
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if:
-- it is very hard to breathe, or lips turn blue or grey <!-- src: safety rule RF_SEVERE_BREATHING -->
+- there is chest pain, or any trouble breathing <!-- src: safety rule RF_BREATHLESSNESS; rule RF_CHEST_PAIN -->
+- lips turn blue or grey <!-- src: safety rule RF_SEVERE_BREATHING -->
 - the cough started suddenly because something is stuck in the throat <!-- src: safety rule RF_CHOKING -->
 - the person is confused, very sleepy or hard to wake <!-- src: safety rule RF_CONFUSION -->
 - a lot of blood comes up <!-- src: MedlinePlus: Coughing up blood -->
 
-Take a child to a doctor straight away if the chest pulls in with each breath, or if a child under 5 breathes very fast. With fever as well, go to hospital now. <!-- src: safety rule RF_CHILD_BREATHING; rule RF_SEPSIS -->
+Take a child to hospital now if the chest pulls in with each breath, or if a child under 5 breathes very fast. <!-- src: safety rule RF_CHILD_BREATHING; rule RF_SEPSIS -->

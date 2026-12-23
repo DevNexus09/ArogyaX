@@ -46,7 +46,7 @@ A heart attack cannot be treated at home. First call 999 or get someone to take 
 To lower the risk in future, stop smoking, eat less salt and fat, eat more fruit and vegetables, be active, and keep blood pressure and diabetes under control. <!-- src: WHO: Cardiovascular diseases (CVDs) + NHS: Heart attack -->
 
 ## When to see a doctor
-Any new chest pain should be checked by a doctor the same day, even if it goes away. <!-- src: safety rule RF_CHEST_PAIN -->
+Go to the nearest hospital now for any new chest pain. If it has already gone away, still see a doctor the same day. <!-- src: safety rule RF_CHEST_PAIN -->
 
 See a doctor for a check-up if you smoke, have high blood pressure or diabetes, or if a close relative has had a heart attack. Treating these early helps prevent heart attacks. <!-- src: WHO: Cardiovascular diseases (CVDs) + NHS: Heart attack -->
 

@@ -58,7 +58,7 @@ authoring_status: ready
 
 সেদিনই ডাক্তার দেখান, যদি:
 - হঠাৎ শুনতে না পান, বা কয়েক দিনে শোনা কমতে থাকে <!-- src: NHS: Hearing loss; rule RF_EAR_DANGER -->
-- কান বা কানের পেছনে লাল হয়, ফুলে যায় বা ব্যথা হয়, বা কান বাইরের দিকে ঠেলে আসে <!-- src: NHS: Ear infections + NHS: Mastoiditis -->
+- কান বা কানের পেছনে লাল হয়, ফুলে যায় বা ব্যথা হয়, বা কান বাইরের দিকে ঠেলে আসে <!-- src: NHS: Ear infections + NHS: Mastoiditis; rule RF_EAR_DANGER -->
 - কান দিয়ে পানি বা পুঁজ পড়ে <!-- src: NHS: Ear infections + NHS: Earache; rule RF_EAR_DANGER -->
 - বেশি জ্বর, কাঁপুনি, বমি বা মাথা ঘোরা থাকে
 - ব্যথা ৩ দিনের বেশি থাকে

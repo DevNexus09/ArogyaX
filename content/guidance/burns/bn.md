@@ -4,7 +4,7 @@ title_bn: "প্রাথমিক চিকিৎসা: পোড়া"
 title_en: "First aid: burns"
 topic_group: first_aid
 symptom_codes: [SYM_BURN, SYM_SERIOUS_BURN, SYM_BLISTERS, SYM_SKIN_INFECTION, SYM_BREATHLESSNESS, SYM_EYE_INJURY]
-red_flag_rule_ids: [RF_BURN, RF_SERIOUS_BURN, RF_SEVERE_BREATHING, RF_EYE_EMERGENCY]
+red_flag_rule_ids: [RF_BURN, RF_SERIOUS_BURN, RF_SEVERE_BREATHING, RF_EYE_EMERGENCY, RF_ELECTRIC_SHOCK]
 sources:
   - name: "WHO: Burns"
     url: "https://www.who.int/news-room/fact-sheets/detail/burns"
@@ -55,5 +55,6 @@ authoring_status: ready
 - পোড়া জায়গা বড় বা গভীর হয়
 - মুখ, যৌনাঙ্গ বা পাছা পোড়ে
 - বিদ্যুৎ, অ্যাসিড বা অন্য রাসায়নিকে পোড়ে <!-- src: NHS: Burns and scalds + WHO: Burns; rule RF_SERIOUS_BURN -->
+- বিদ্যুতের শক লাগে, চামড়া না পুড়লেও <!-- src: safety rule RF_ELECTRIC_SHOCK -->
 - ধোঁয়া শ্বাসে ঢোকে বা শ্বাসকষ্ট হয় <!-- src: WHO: Burns; rule RF_SEVERE_BREATHING -->
 - চোখে রাসায়নিক বা গরম কিছু ঢোকে। চোখ অনেকক্ষণ পরিষ্কার পানিতে ধুয়ে নিন। <!-- src: safety rule RF_EYE_EMERGENCY -->

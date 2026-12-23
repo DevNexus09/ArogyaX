@@ -4,7 +4,7 @@ title_bn: মাসিকের সমস্যা
 title_en: Period problems
 topic_group: womens_health
 symptom_codes: [SYM_PERIOD_PAIN, SYM_HEAVY_PERIOD, SYM_IRREGULAR_PERIOD, SYM_MISSED_PERIOD, SYM_LOWER_ABDOMINAL_PAIN, SYM_HEAVY_BLEEDING, SYM_FAINTING, SYM_PREGNANCY, SYM_SOAKING_PADS]
-red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_PREGNANCY_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_DENGUE_WARNING, RF_BREATHLESSNESS, RF_HEAVY_PERIOD_DANGER]
+red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_PREGNANCY_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_DENGUE_WARNING, RF_BREATHLESSNESS, RF_HEAVY_PERIOD_DANGER, RF_EARLY_PREGNANCY_PAIN, RF_FEVER_BELLY_PAIN]
 sources:
   - name: "NHS: Heavy periods"
     url: "https://www.nhs.uk/conditions/heavy-periods/"
@@ -68,8 +68,8 @@ authoring_status: ready
 
 সেদিনই ডাক্তার দেখান, যদি:
 - মাসিকের ব্যথা খুব বেশি বা আগের চেয়ে বেশি হয়, আর ব্যথার ওষুধে না কমে <!-- src: NHS: Period pain -->
-- তলপেটে ব্যথার সঙ্গে জ্বর থাকে <!-- src: MedlinePlus: Vaginal or uterine bleeding -->
-- গর্ভবতী হওয়ার সম্ভাবনা থাকে আর তলপেটে, প্রায়ই এক পাশে, ব্যথা হয় <!-- src: NHS: Symptoms of an ectopic pregnancy -->
+- তলপেটে ব্যথার সঙ্গে জ্বর থাকে <!-- src: MedlinePlus: Vaginal or uterine bleeding; rule RF_FEVER_BELLY_PAIN -->
+- গর্ভবতী হওয়ার সম্ভাবনা থাকে আর তলপেটে, প্রায়ই এক পাশে, ব্যথা হয় <!-- src: NHS: Symptoms of an ectopic pregnancy; rule RF_EARLY_PREGNANCY_PAIN -->
 
 ## Danger signs
 এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান, যদি:

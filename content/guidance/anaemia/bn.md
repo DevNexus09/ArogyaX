@@ -45,11 +45,11 @@ authoring_status: ready
 - শিশু ফ্যাকাশে বা দুর্বল থাকে
 - আপনি গর্ভবতী হন। রক্তশূন্যতায় মা ও শিশু দুজনেরই ক্ষতি হতে পারে। <!-- src: WHO: Anaemia + NHS: Iron deficiency anaemia -->
 
-অজ্ঞান হলে বা নতুন করে শ্বাসকষ্ট হলে সেদিনই ডাক্তার দেখান। গর্ভাবস্থায় শ্বাসকষ্ট হলে এখনই হাসপাতালে যান। <!-- src: safety rule RF_FAINTING; rule RF_BREATHLESSNESS; rule RF_PREGNANCY_DANGER -->
+অজ্ঞান হলে সেদিনই ডাক্তার দেখান। <!-- src: safety rule RF_FAINTING -->
 
 ## Danger signs
 এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান, যদি:
-- খুব শ্বাসকষ্ট হয়, বা বিশ্রামেও হাঁপান <!-- src: safety rule RF_SEVERE_BREATHING -->
+- নতুন করে শ্বাসকষ্ট হয়, বিশেষ করে গর্ভাবস্থায় <!-- src: safety rule RF_BREATHLESSNESS; rule RF_SEVERE_BREATHING; rule RF_PREGNANCY_DANGER -->
 - বুকে ব্যথা হয় <!-- src: safety rule RF_HEART_ATTACK; rule RF_CHEST_PAIN -->
 - বমিতে রক্ত থাকে, বা পায়খানা আলকাতরার মতো কালো ও আঠালো হয় <!-- src: safety rule RF_GI_BLEEDING -->
 - গর্ভাবস্থায় রক্ত যায় <!-- src: safety rule RF_PREGNANCY_BLEEDING -->

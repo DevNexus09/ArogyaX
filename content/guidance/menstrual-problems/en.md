@@ -4,7 +4,7 @@ title_bn: মাসিকের সমস্যা
 title_en: Period problems
 topic_group: womens_health
 symptom_codes: [SYM_PERIOD_PAIN, SYM_HEAVY_PERIOD, SYM_IRREGULAR_PERIOD, SYM_MISSED_PERIOD, SYM_LOWER_ABDOMINAL_PAIN, SYM_HEAVY_BLEEDING, SYM_FAINTING, SYM_PREGNANCY, SYM_SOAKING_PADS]
-red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_PREGNANCY_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_DENGUE_WARNING, RF_BREATHLESSNESS, RF_HEAVY_PERIOD_DANGER]
+red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_PREGNANCY_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_DENGUE_WARNING, RF_BREATHLESSNESS, RF_HEAVY_PERIOD_DANGER, RF_EARLY_PREGNANCY_PAIN, RF_FEVER_BELLY_PAIN]
 sources:
   - name: "NHS: Heavy periods"
     url: "https://www.nhs.uk/conditions/heavy-periods/"
@@ -68,8 +68,8 @@ Any bleeding after menopause must be checked, even a little and even once. It ca
 
 See a doctor the same day if:
 - period pain is very bad or worse than usual, and pain medicine does not help <!-- src: NHS: Period pain -->
-- there is lower belly pain with fever <!-- src: MedlinePlus: Vaginal or uterine bleeding -->
-- you could be pregnant and have lower belly pain, often on one side <!-- src: NHS: Symptoms of an ectopic pregnancy -->
+- there is lower belly pain with fever <!-- src: MedlinePlus: Vaginal or uterine bleeding; rule RF_FEVER_BELLY_PAIN -->
+- you could be pregnant and have lower belly pain, often on one side <!-- src: NHS: Symptoms of an ectopic pregnancy; rule RF_EARLY_PREGNANCY_PAIN -->
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if:

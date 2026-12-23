@@ -411,6 +411,15 @@
                   },
                   {
                     "symptom": "SYM_NO_TEARS"
+                  },
+                  {
+                    "symptom": "SYM_COLD_HANDS_FEET"
+                  },
+                  {
+                    "symptom": "SYM_FAINTING"
+                  },
+                  {
+                    "symptom": "SYM_FAST_BREATHING"
                   }
                 ]
               }
@@ -800,6 +809,9 @@
                   },
                   {
                     "symptom": "SYM_SEIZURE"
+                  },
+                  {
+                    "symptom": "SYM_JAUNDICE"
                   }
                 ]
               }
@@ -1018,6 +1030,9 @@
               },
               {
                 "symptom": "SYM_VISUAL_BLURRING"
+              },
+              {
+                "symptom": "SYM_NOSEBLEED"
               }
             ]
           }
@@ -1052,6 +1067,9 @@
               },
               {
                 "symptom": "SYM_SEIZURE"
+              },
+              {
+                "symptom": "SYM_FAST_BREATHING"
               }
             ]
           }
@@ -1260,6 +1278,9 @@
               },
               {
                 "symptom": "SYM_LETHARGY"
+              },
+              {
+                "symptom": "SYM_BREATHLESSNESS"
               }
             ]
           }
@@ -1342,6 +1363,23 @@
                 "symptom": "SYM_FLANK_PAIN"
               }
             ]
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_PAINFUL_URINATION"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_FEVER"
+                  },
+                  {
+                    "symptom": "SYM_PREGNANCY"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -1391,6 +1429,26 @@
                   },
                   {
                     "symptom": "SYM_PARTIAL_PARESIS"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "symptom": "SYM_BACK_PAIN"
+              },
+              {
+                "symptom": "SYM_URINARY_URGENCY"
+              },
+              {
+                "any": [
+                  {
+                    "symptom": "SYM_NUMBNESS"
+                  },
+                  {
+                    "symptom": "SYM_LEG_PAIN"
                   }
                 ]
               }
@@ -1487,7 +1545,7 @@
       "id": "RF_EAR_DANGER",
       "version": 1,
       "severity": "urgent",
-      "description_en": "Fluid or pus from the ear, or sudden hearing loss (NHS)",
+      "description_en": "Fluid or pus from the ear, sudden hearing loss, or swelling behind the ear (NHS)",
       "when": {
         "any": [
           {
@@ -1495,6 +1553,283 @@
           },
           {
             "symptom": "SYM_SUDDEN_HEARING_LOSS"
+          },
+          {
+            "symptom": "SYM_SWELLING_BEHIND_EAR"
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_POSTPARTUM_DANGER",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Danger sign in the 6 weeks after giving birth: heavy bleeding, infection or high blood pressure (WHO)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_RECENT_BIRTH"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_HEAVY_BLEEDING"
+              },
+              {
+                "symptom": "SYM_SOAKING_PADS"
+              },
+              {
+                "symptom": "SYM_FEVER"
+              },
+              {
+                "symptom": "SYM_CHILLS"
+              },
+              {
+                "symptom": "SYM_SUDDEN_SEVERE_HEADACHE"
+              },
+              {
+                "symptom": "SYM_HEADACHE",
+                "severity_gte": "severe"
+              },
+              {
+                "symptom": "SYM_VISUAL_BLURRING"
+              },
+              {
+                "symptom": "SYM_HIGH_BLOOD_PRESSURE"
+              },
+              {
+                "symptom": "SYM_SEIZURE"
+              },
+              {
+                "symptom": "SYM_BREATHLESSNESS"
+              },
+              {
+                "symptom": "SYM_FAINTING"
+              },
+              {
+                "symptom": "SYM_SEVERE_ABDOMINAL_PAIN"
+              },
+              {
+                "symptom": "SYM_ABDOMINAL_PAIN",
+                "severity_gte": "severe"
+              },
+              {
+                "symptom": "SYM_LOWER_ABDOMINAL_PAIN",
+                "severity_gte": "severe"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_ELECTRIC_SHOCK",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Any electric shock, even without a burn (MedlinePlus)",
+      "when": {
+        "symptom": "SYM_ELECTRIC_SHOCK"
+      },
+      "template_id": "emergency_electric_shock",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_DROWNING",
+      "version": 1,
+      "severity": "emergency",
+      "description_en": "Rescued from drowning, even if they seem well (MedlinePlus)",
+      "when": {
+        "symptom": "SYM_NEAR_DROWNING"
+      },
+      "template_id": "emergency_drowning",
+      "action": "call_999"
+    },
+    {
+      "id": "RF_JAUNDICE_DANGER",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Jaundice with shivering or high fever: possible bile duct infection (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_JAUNDICE"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_CHILLS"
+              },
+              {
+                "symptom": "SYM_FEVER",
+                "severity_gte": "severe"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_hospital_now",
+      "action": "go_to_hospital_now"
+    },
+    {
+      "id": "RF_LEG_CLOT",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Painful swollen leg: possible blood clot (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_LEG_PAIN"
+          },
+          {
+            "symptom": "SYM_LEG_SWELLING"
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_FOOT_ULCER",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Sore on the foot: may be a diabetic foot ulcer",
+      "when": {
+        "symptom": "SYM_FOOT_ULCER"
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_CHILD_DIABETES",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Child with 2 signs of high blood sugar: possible type 1 diabetes (NHS)",
+      "when": {
+        "all": [
+          {
+            "age_lt": 18
+          },
+          {
+            "any": [
+              {
+                "all": [
+                  {
+                    "symptom": "SYM_POLYURIA"
+                  },
+                  {
+                    "symptom": "SYM_POLYDIPSIA"
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "symptom": "SYM_POLYURIA"
+                  },
+                  {
+                    "symptom": "SYM_SUDDEN_WEIGHT_LOSS"
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "symptom": "SYM_POLYDIPSIA"
+                  },
+                  {
+                    "symptom": "SYM_SUDDEN_WEIGHT_LOSS"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_INFECTED_WOUND",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fever with a wound, burn or skin infection (NHS)",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_SKIN_INFECTION"
+              },
+              {
+                "symptom": "SYM_WOUND"
+              },
+              {
+                "symptom": "SYM_DEEP_WOUND"
+              },
+              {
+                "symptom": "SYM_BURN"
+              },
+              {
+                "symptom": "SYM_FOOT_ULCER"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_FEVER_BELLY_PAIN",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Fever with belly pain: possible typhoid, dengue or appendicitis",
+      "when": {
+        "all": [
+          {
+            "symptom": "SYM_FEVER"
+          },
+          {
+            "any": [
+              {
+                "symptom": "SYM_ABDOMINAL_PAIN"
+              },
+              {
+                "symptom": "SYM_LOWER_ABDOMINAL_PAIN"
+              }
+            ]
+          }
+        ]
+      },
+      "template_id": "emergency_see_doctor_today",
+      "action": "see_doctor_24h"
+    },
+    {
+      "id": "RF_EARLY_PREGNANCY_PAIN",
+      "version": 1,
+      "severity": "urgent",
+      "description_en": "Lower belly pain in pregnancy or with a missed period: possible ectopic pregnancy (NHS)",
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "symptom": "SYM_PREGNANCY"
+              },
+              {
+                "symptom": "SYM_MISSED_PERIOD"
+              }
+            ]
+          },
+          {
+            "symptom": "SYM_LOWER_ABDOMINAL_PAIN"
           }
         ]
       },

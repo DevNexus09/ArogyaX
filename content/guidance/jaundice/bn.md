@@ -4,7 +4,7 @@ title_bn: জন্ডিস ও হেপাটাইটিস
 title_en: Jaundice and hepatitis
 topic_group: digestive
 symptom_codes: [SYM_JAUNDICE, SYM_DARK_URINE, SYM_ITCHING, SYM_FEVER, SYM_LOSS_OF_APPETITE, SYM_NAUSEA, SYM_VOMITING, SYM_ABDOMINAL_PAIN, SYM_FATIGUE, SYM_JOINT_PAIN, SYM_CONFUSION]
-red_flag_rule_ids: [RF_NEWBORN_JAUNDICE, RF_JAUNDICE, RF_CONFUSION, RF_GI_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_CHILD_DANGER_SIGN]
+red_flag_rule_ids: [RF_NEWBORN_JAUNDICE, RF_JAUNDICE, RF_CONFUSION, RF_GI_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_CHILD_DANGER_SIGN, RF_JAUNDICE_DANGER]
 sources:
   - name: "WHO: Hepatitis A"
     url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
@@ -70,4 +70,4 @@ authoring_status: ready
 - এলোমেলো কথা, খুব ঘুম ঘুম ভাব, বা জাগানো কঠিন। লিভার কাজ করা বন্ধ করে দিতে পারে। <!-- src: NHS: Cirrhosis; rule RF_CONFUSION -->
 - বমিতে রক্ত বা কালো পায়খানা <!-- src: safety rule RF_GI_BLEEDING -->
 - শিশুর বয়স ২৪ ঘণ্টার কম, দুধ খায় না, খুব বেশি ঘুমায়, নেতিয়ে বা শক্ত হয়ে যায়, বা জ্বর থাকে <!-- src: NHS: Jaundice in babies; rule RF_CHILD_DANGER_SIGN; rule RF_NEWBORN_JAUNDICE -->
-- পেটে তীব্র ব্যথা, বা বেশি জ্বর বা কাঁপুনি <!-- src: NHS: Gallstones -->
+- পেটে তীব্র ব্যথা, বা বেশি জ্বর বা কাঁপুনি <!-- src: NHS: Gallstones; rule RF_JAUNDICE_DANGER -->

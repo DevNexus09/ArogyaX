@@ -4,7 +4,7 @@ title_bn: "প্রাথমিক চিকিৎসা: পোড়া"
 title_en: "First aid: burns"
 topic_group: first_aid
 symptom_codes: [SYM_BURN, SYM_SERIOUS_BURN, SYM_BLISTERS, SYM_SKIN_INFECTION, SYM_BREATHLESSNESS, SYM_EYE_INJURY]
-red_flag_rule_ids: [RF_BURN, RF_SERIOUS_BURN, RF_SEVERE_BREATHING, RF_EYE_EMERGENCY]
+red_flag_rule_ids: [RF_BURN, RF_SERIOUS_BURN, RF_SEVERE_BREATHING, RF_EYE_EMERGENCY, RF_ELECTRIC_SHOCK]
 sources:
   - name: "WHO: Burns"
     url: "https://www.who.int/news-room/fact-sheets/detail/burns"
@@ -55,5 +55,6 @@ Call 999 or go to the nearest hospital now if:
 - the burn is large or deep
 - it is on the face, genitals or bottom
 - it was caused by electricity, acid or another chemical <!-- src: NHS: Burns and scalds + WHO: Burns; rule RF_SERIOUS_BURN -->
+- someone got an electric shock, even with no burn <!-- src: safety rule RF_ELECTRIC_SHOCK -->
 - the person breathed in smoke, or has trouble breathing <!-- src: WHO: Burns; rule RF_SEVERE_BREATHING -->
 - a chemical or something hot got into the eye. Rinse the eye with clean water for a long time. <!-- src: safety rule RF_EYE_EMERGENCY -->

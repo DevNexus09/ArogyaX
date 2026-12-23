@@ -4,7 +4,7 @@ title_bn: "প্রাথমিক চিকিৎসা: কাটা ও র�
 title_en: "First aid: wounds and bleeding"
 topic_group: first_aid
 symptom_codes: [SYM_WOUND, SYM_DEEP_WOUND, SYM_JAW_STIFFNESS, SYM_HEAVY_BLEEDING, SYM_NOSEBLEED, SYM_HEAD_INJURY, SYM_SKIN_INFECTION]
-red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_DEEP_WOUND, RF_TETANUS, RF_JAW_STIFFNESS, RF_HEAD_INJURY, RF_PREGNANCY_BLEEDING, RF_DENGUE_WARNING]
+red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_DEEP_WOUND, RF_TETANUS, RF_JAW_STIFFNESS, RF_HEAD_INJURY, RF_PREGNANCY_BLEEDING, RF_DENGUE_WARNING, RF_INFECTED_WOUND]
 sources:
   - name: "WHO: Tetanus"
     url: "https://www.who.int/news-room/fact-sheets/detail/tetanus"
@@ -48,11 +48,11 @@ See a doctor the same day if:
 - the wound has soil in it or is still dirty after cleaning. You may need a tetanus injection.
 - the cut is longer than about 5 cm (2 inches)
 - it becomes red, swollen and more painful, or leaks pus
-- there is a cut and also fever, or feeling ill <!-- src: NHS: Cuts and grazes -->
+- there is a cut and also fever, or feeling ill <!-- src: NHS: Cuts and grazes; rule RF_INFECTED_WOUND -->
 
 See a doctor if nosebleeds keep coming back, or if you take blood-thinning medicine. <!-- src: NHS: Nosebleed -->
 
-A nosebleed with fever can be a dengue danger sign. Go to hospital the same day. <!-- src: safety rule RF_DENGUE_WARNING -->
+A nosebleed with fever can be a dengue danger sign. Go to hospital now. <!-- src: safety rule RF_DENGUE_WARNING -->
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if:

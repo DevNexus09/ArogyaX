@@ -4,7 +4,7 @@ title_bn: ডায়াবেটিস
 title_en: Diabetes
 topic_group: chronic_disease
 symptom_codes: [SYM_POLYDIPSIA, SYM_POLYURIA, SYM_FATIGUE, SYM_WEAKNESS, SYM_SUDDEN_WEIGHT_LOSS, SYM_VISUAL_BLURRING, SYM_DELAYED_HEALING, SYM_FOOT_ULCER, SYM_NUMBNESS, SYM_GENITAL_THRUSH, SYM_BOILS]
-red_flag_rule_ids: [RF_DIABETES_DANGER, RF_HEART_ATTACK, RF_STROKE, RF_UNCONSCIOUS]
+red_flag_rule_ids: [RF_DIABETES_DANGER, RF_HEART_ATTACK, RF_STROKE, RF_UNCONSCIOUS, RF_CHILD_DIABETES, RF_FOOT_ULCER]
 sources:
   - name: "WHO: Diabetes"
     url: "https://www.who.int/news-room/fact-sheets/detail/diabetes"
@@ -49,11 +49,11 @@ Look after your feet. Wash and dry them, and check them often for cuts. Do not w
 If you take diabetes medicine or insulin and suddenly feel shaky, sweaty, hungry or dizzy, your sugar may be too low. If you are fully awake, take a sugary drink or something sweet, then a snack. If you are no better after 10 to 15 minutes, have another sugary drink. If that does not help, get medical help. Do not change or stop your medicine on your own. <!-- src: DGHS: NCD case management desk guide for doctors (2015) + NHS: Low blood sugar (hypoglycaemia) + NHS: Metformin -->
 
 ## When to see a doctor
-See a doctor soon if you have any of the symptoms above. For a child, go the same day. <!-- src: NHS: Diabetes -->
+See a doctor soon if you have any of the symptoms above. For a child, go the same day. <!-- src: NHS: Diabetes; rule RF_CHILD_DIABETES -->
 
 Ask for a blood sugar test if diabetes runs in your family, you are overweight or you had high sugar in pregnancy, even if you feel well. <!-- src: WHO: Diabetes + NHS: Diabetes -->
 
-If diabetes has already been found, go for regular checks of your eyes, kidneys and feet. Go to a health centre for any new cut or sore on the foot, even if it does not hurt. <!-- src: WHO: Diabetes + DGHS: NCD case management desk guide for doctors (2015) -->
+If diabetes has already been found, go for regular checks of your eyes, kidneys and feet. Go to a health centre the same day for any new cut or sore on the foot, even if it does not hurt. <!-- src: WHO: Diabetes + DGHS: NCD case management desk guide for doctors (2015); rule RF_FOOT_ULCER -->
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if there is:

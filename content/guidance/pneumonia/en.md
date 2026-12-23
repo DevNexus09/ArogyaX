@@ -44,8 +44,6 @@ To protect children: give all their vaccines on time, only breast milk for the f
 
 ## When to see a doctor
 See a doctor the same day if there is a cough with:
-- any shortness of breath
-- chest pain
 - yellow or green phlegm
 - fever, in a baby, an older person, or someone with heart or lung disease <!-- src: NHS: Pneumonia -->
 
@@ -55,7 +53,7 @@ If you are already taking antibiotics, go back if you are not better after 2 to 
 Call 999 or go to the nearest hospital now if:
 - a child breathes very fast, or the chest pulls in with each breath <!-- src: WHO: Pneumonia in children; rule RF_CHILD_BREATHING -->
 - a child cannot drink or feed, is floppy or is hard to wake, or has a fit
-- it is very hard to breathe or speak
+- there is chest pain, or any trouble breathing <!-- src: safety rule RF_BREATHLESSNESS; rule RF_CHEST_PAIN -->
 - lips, tongue or skin turn blue, grey or very pale
 - the person is suddenly confused
 - blood comes up with the cough <!-- src: WHO: Pneumonia in children + NHS: Pneumonia -->

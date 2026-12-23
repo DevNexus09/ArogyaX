@@ -40,7 +40,6 @@ authoring_status: ready
 ## When to see a doctor
 এমন হলে সেদিনই ডাক্তার দেখান:
 - কাশির সঙ্গে রক্ত এলে
-- বুকে ব্যথা বা শ্বাস নিতে কষ্ট হলে
 - কাশি খুব বেশি হলে বা দ্রুত বাড়লে
 - খুব অসুস্থ লাগলে <!-- src: NHS: Cough -->
 
@@ -51,9 +50,10 @@ authoring_status: ready
 
 ## Danger signs
 এমন হলে এখনই ৯৯৯-এ ফোন করুন বা কাছের হাসপাতালে যান:
-- শ্বাস নিতে খুব কষ্ট হয়, বা ঠোঁট নীল বা ধূসর হয়ে যায় <!-- src: safety rule RF_SEVERE_BREATHING -->
+- বুকে ব্যথা বা কোনো শ্বাসকষ্ট হয় <!-- src: safety rule RF_BREATHLESSNESS; rule RF_CHEST_PAIN -->
+- ঠোঁট নীল বা ধূসর হয়ে যায় <!-- src: safety rule RF_SEVERE_BREATHING -->
 - গলায় কিছু আটকে হঠাৎ কাশি শুরু হয় <!-- src: safety rule RF_CHOKING -->
 - রোগী এলোমেলো কথা বলেন, খুব ঘুম ঘুম ভাব হয়, বা জাগানো কঠিন হয় <!-- src: safety rule RF_CONFUSION -->
 - কাশির সঙ্গে অনেক রক্ত আসে <!-- src: MedlinePlus: Coughing up blood -->
 
-শ্বাসের সঙ্গে শিশুর বুক ভেতরে ঢুকে গেলে, বা ৫ বছরের কম বয়সী শিশু খুব দ্রুত শ্বাস নিলে দেরি না করে ডাক্তারের কাছে নিন। সঙ্গে জ্বর থাকলে এখনই হাসপাতালে যান। <!-- src: safety rule RF_CHILD_BREATHING; rule RF_SEPSIS -->
+শ্বাসের সঙ্গে শিশুর বুক ভেতরে ঢুকে গেলে, বা ৫ বছরের কম বয়সী শিশু খুব দ্রুত শ্বাস নিলে এখনই হাসপাতালে নিন। <!-- src: safety rule RF_CHILD_BREATHING; rule RF_SEPSIS -->

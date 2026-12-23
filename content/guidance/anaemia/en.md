@@ -45,11 +45,11 @@ See a doctor for a blood test if:
 - a child is pale or weak
 - you are pregnant. Anaemia can harm mother and baby. <!-- src: WHO: Anaemia + NHS: Iron deficiency anaemia -->
 
-See a doctor the same day if you faint or have new shortness of breath. In pregnancy, go to hospital now for shortness of breath. <!-- src: safety rule RF_FAINTING; rule RF_BREATHLESSNESS; rule RF_PREGNANCY_DANGER -->
+See a doctor the same day if you faint. <!-- src: safety rule RF_FAINTING -->
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if:
-- breathing is very hard, or you are breathless even at rest <!-- src: safety rule RF_SEVERE_BREATHING -->
+- there is new shortness of breath, above all in pregnancy <!-- src: safety rule RF_BREATHLESSNESS; rule RF_SEVERE_BREATHING; rule RF_PREGNANCY_DANGER -->
 - there is chest pain <!-- src: safety rule RF_HEART_ATTACK; rule RF_CHEST_PAIN -->
 - there is blood in vomit, or the stool is black and sticky like tar <!-- src: safety rule RF_GI_BLEEDING -->
 - there is bleeding in pregnancy <!-- src: safety rule RF_PREGNANCY_BLEEDING -->

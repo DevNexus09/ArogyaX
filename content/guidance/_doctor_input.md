@@ -104,3 +104,19 @@ Ear problems, tooth and gum problems, back and neck pain, joint and muscle pain,
 - **Added, periods:** lower belly pain when pregnancy is possible means same-day care.
 - **Added, joint pain:** no ibuprofen or aspirin with fever unless a doctor says so, because of dengue.
 - **Added, teeth:** jaw pain with chest pain may be a heart attack; bleeding gums with fever may be dengue.
+
+## Full AI review of all 37 topics, 2026-12-23 (NOT a doctor, NOT an approval)
+
+Every "When to see a doctor" and "Danger signs" section was compared with the safety rules and with the other topics.
+
+- **Fixed, chest pain and breathlessness:** cough, cold and flu, pneumonia, asthma, anaemia and heart attack said "same day", but the app's alert says "hospital now". The text now says "hospital now" too.
+- **Fixed, a child whose chest pulls in:** cough and asthma said "doctor straight away". They now say "hospital now".
+- **Fixed, food poisoning:** severe belly pain was "same day" in one section and an emergency in the next. It is now an emergency.
+- **Fixed, nosebleed with fever:** "hospital the same day" is now "hospital now".
+- **Added, burns:** any electric shock means hospital now, even without a burn.
+- **Added, diabetes:** a new cut or sore on the foot means same-day care.
+
+Extra questions for the doctor:
+
+33. **Is chest pain or any new breathlessness always "hospital now"?** NHS lets some milder cases see a doctor first. *Proposed: keep it. The app cannot examine the patient, and a missed heart attack is worse than an unneeded visit.*
+34. **Are the rules for the first 6 weeks after birth right?** There is no guidance topic on this yet. *Proposed: yes, and add a topic on pregnancy and after birth.*

@@ -4,7 +4,7 @@ title_bn: জন্ডিস ও হেপাটাইটিস
 title_en: Jaundice and hepatitis
 topic_group: digestive
 symptom_codes: [SYM_JAUNDICE, SYM_DARK_URINE, SYM_ITCHING, SYM_FEVER, SYM_LOSS_OF_APPETITE, SYM_NAUSEA, SYM_VOMITING, SYM_ABDOMINAL_PAIN, SYM_FATIGUE, SYM_JOINT_PAIN, SYM_CONFUSION]
-red_flag_rule_ids: [RF_NEWBORN_JAUNDICE, RF_JAUNDICE, RF_CONFUSION, RF_GI_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_CHILD_DANGER_SIGN]
+red_flag_rule_ids: [RF_NEWBORN_JAUNDICE, RF_JAUNDICE, RF_CONFUSION, RF_GI_BLEEDING, RF_PREGNANCY_DANGER, RF_SEVERE_ABDOMINAL_PAIN, RF_CHILD_DANGER_SIGN, RF_JAUNDICE_DANGER]
 sources:
   - name: "WHO: Hepatitis A"
     url: "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
@@ -70,4 +70,4 @@ Call 999 or go to the nearest hospital now if there is jaundice and:
 - the person is confused, very sleepy or hard to wake. The liver may be failing. <!-- src: NHS: Cirrhosis; rule RF_CONFUSION -->
 - there is blood in the vomit, or black stool <!-- src: safety rule RF_GI_BLEEDING -->
 - the baby is less than 24 hours old, will not feed, is very sleepy, floppy or stiff, or has a fever <!-- src: NHS: Jaundice in babies; rule RF_CHILD_DANGER_SIGN; rule RF_NEWBORN_JAUNDICE -->
-- there is very bad belly pain, or high fever or shivering <!-- src: NHS: Gallstones -->
+- there is very bad belly pain, or high fever or shivering <!-- src: NHS: Gallstones; rule RF_JAUNDICE_DANGER -->

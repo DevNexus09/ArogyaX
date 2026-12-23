@@ -43,3 +43,26 @@ Claude reviewed its own draft at the owner's request. Every item still needs a r
 **Left as they were, on purpose:** chest pain alone, any breathlessness, and fever with cold hands and feet still send the patient to hospital. They will cause some unnecessary visits. Loosening them is the doctor's decision.
 
 **Added with the last guidance topics, 2026-12-23:** `RF_SPINE_EMERGENCY`, `RF_DENTAL_DANGER`, `RF_HEAVY_PERIOD_DANGER`, `RF_JOINT_INFECTION` and `RF_EAR_DANGER`. `RF_PREGNANCY_BLEEDING` now also covers soaking a pad every hour. See questions 28 to 31 in `content/guidance/_doctor_input.md`.
+
+## Full AI review, 2026-12-23 (NOT a doctor, NOT an approval)
+
+Claude read all rules and emergency texts again at the owner's request. A real doctor still has to agree.
+
+**Proposed answers to the four questions above**
+
+1. *Signs that must always send a patient to emergency care:* the rules marked "emergency". The review found these missing, and they are now added: danger signs after birth, drowning, and electric shock without a burn.
+2. *Too strict or too loose?* Keep chest pain, breathlessness, and fever with cold hands and feet as "hospital now". They cause extra visits, but missing them can kill.
+3. *First aid:* chest compressions and 20 minutes of cooling are right. Back blows for a baby must be given with the baby lying face down, so that was added.
+4. *Earlier AI changes:* agree.
+
+**New rules**
+- Hospital now: `RF_POSTPARTUM_DANGER`, `RF_ELECTRIC_SHOCK`, `RF_DROWNING`, `RF_JAUNDICE_DANGER`.
+- Doctor within 24 hours: `RF_LEG_CLOT`, `RF_FOOT_ULCER`, `RF_CHILD_DIABETES`, `RF_INFECTED_WOUND`, `RF_FEVER_BELLY_PAIN`, `RF_EARLY_PREGNANCY_PAIN`.
+
+**Rules extended**
+- `RF_PREGNANCY_DANGER`: jaundice. `RF_HEAD_INJURY`: nosebleed. `RF_HEAT_STROKE`: fast breathing. `RF_DIABETES_DANGER`: breathlessness. `RF_EAR_DANGER`: swelling behind the ear.
+- `RF_SEVERE_DEHYDRATION`: cold hands and feet, fainting, fast breathing.
+- `RF_URINARY_DANGER`: burning urine with fever or in pregnancy.
+- `RF_SPINE_EMERGENCY`: back pain with trouble holding urine and numbness or leg pain.
+
+**New texts to check:** `emergency_electric_shock` and `emergency_drowning`.

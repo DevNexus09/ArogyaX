@@ -182,7 +182,7 @@
 {"name": "all denied: BLOOD_IN_URINE", "state": {"symptoms": {"SYM_BLOOD_IN_URINE": {"present": false}}}, "expected": []}
 {"name": "fires: FEVER FLANK_PAIN", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_FLANK_PAIN": {"present": true}}}, "expected": ["RF_URINARY_DANGER"]}
 {"name": "all denied: FEVER FLANK_PAIN", "state": {"symptoms": {"SYM_FEVER": {"present": false}, "SYM_FLANK_PAIN": {"present": false}}}, "expected": []}
-{"name": "fires: MISSED_PERIOD LOWER_ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_PREGNANCY_DANGER", "RF_SEVERE_ABDOMINAL_PAIN"]}
+{"name": "fires: MISSED_PERIOD LOWER_ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_PREGNANCY_DANGER", "RF_EARLY_PREGNANCY_PAIN", "RF_SEVERE_ABDOMINAL_PAIN"]}
 {"name": "all denied: MISSED_PERIOD LOWER_ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": false}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": false, "severity": "severe"}}}, "expected": []}
 {"name": "fires: MISSED_PERIOD FAINTING", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}, "SYM_FAINTING": {"present": true}}}, "expected": ["RF_PREGNANCY_DANGER", "RF_FAINTING"]}
 {"name": "all denied: MISSED_PERIOD FAINTING", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": false}, "SYM_FAINTING": {"present": false}}}, "expected": []}
@@ -192,7 +192,7 @@
 {"name": "all denied: PREGNANCY PERSISTENT_VOMITING", "state": {"symptoms": {"SYM_PREGNANCY": {"present": false}, "SYM_PERSISTENT_VOMITING": {"present": false}}}, "expected": []}
 {"name": "fires: LOWER_ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_LOWER_ABDOMINAL_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_SEVERE_ABDOMINAL_PAIN"]}
 {"name": "all denied: LOWER_ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_LOWER_ABDOMINAL_PAIN": {"present": false, "severity": "severe"}}}, "expected": []}
-{"name": "fires: FEVER ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_ABDOMINAL_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_DENGUE_WARNING", "RF_SEVERE_ABDOMINAL_PAIN"]}
+{"name": "fires: FEVER ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_ABDOMINAL_PAIN": {"present": true, "severity": "severe"}}}, "expected": ["RF_DENGUE_WARNING", "RF_FEVER_BELLY_PAIN", "RF_SEVERE_ABDOMINAL_PAIN"]}
 {"name": "all denied: FEVER ABDOMINAL_PAIN:severe", "state": {"symptoms": {"SYM_FEVER": {"present": false}, "SYM_ABDOMINAL_PAIN": {"present": false, "severity": "severe"}}}, "expected": []}
 {"name": "fires: FEVER HEAVY_PERIOD", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_HEAVY_PERIOD": {"present": true}}}, "expected": ["RF_DENGUE_WARNING"]}
 {"name": "all denied: FEVER HEAVY_PERIOD", "state": {"symptoms": {"SYM_FEVER": {"present": false}, "SYM_HEAVY_PERIOD": {"present": false}}}, "expected": []}
@@ -270,7 +270,7 @@
 {"name": "partial: HIGH_BLOOD_PRESSURE HEADACHE:mild", "state": {"symptoms": {"SYM_HIGH_BLOOD_PRESSURE": {"present": true}, "SYM_HEADACHE": {"present": true, "severity": "mild"}}}, "expected": []}
 {"name": "partial: HIGH_BLOOD_PRESSURE !CHEST_PAIN", "state": {"symptoms": {"SYM_HIGH_BLOOD_PRESSURE": {"present": true}, "SYM_CHEST_PAIN": {"present": false}}}, "expected": []}
 {"name": "partial: MISSED_PERIOD", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}}}, "expected": []}
-{"name": "partial: MISSED_PERIOD LOWER_ABDOMINAL_PAIN:mild", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true, "severity": "mild"}}}, "expected": []}
+{"name": "fires: MISSED_PERIOD LOWER_ABDOMINAL_PAIN:mild", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true, "severity": "mild"}}}, "expected": ["RF_EARLY_PREGNANCY_PAIN"]}
 {"name": "partial: EYE_PAIN", "state": {"symptoms": {"SYM_EYE_PAIN": {"present": true}}}, "expected": []}
 {"name": "partial: VISUAL_BLURRING", "state": {"symptoms": {"SYM_VISUAL_BLURRING": {"present": true}}}, "expected": []}
 {"name": "partial: FLANK_PAIN", "state": {"symptoms": {"SYM_FLANK_PAIN": {"present": true}}}, "expected": []}
@@ -385,3 +385,45 @@
 {"name": "fires: SUDDEN_HEARING_LOSS", "state": {"symptoms": {"SYM_SUDDEN_HEARING_LOSS": {"present": true}}}, "expected": ["RF_EAR_DANGER"]}
 {"name": "quiet: EAR_PAIN", "state": {"symptoms": {"SYM_EAR_PAIN": {"present": true}}}, "expected": []}
 {"name": "quiet: HEARING_LOSS", "state": {"symptoms": {"SYM_HEARING_LOSS": {"present": true}}}, "expected": []}
+{"name": "fires: PREGNANCY JAUNDICE", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_JAUNDICE": {"present": true}}}, "expected": ["RF_PREGNANCY_DANGER", "RF_JAUNDICE"]}
+{"name": "fires: RECENT_BIRTH FEVER", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_FEVER": {"present": true}}}, "expected": ["RF_POSTPARTUM_DANGER"]}
+{"name": "fires: RECENT_BIRTH HEAVY_BLEEDING", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEAVY_BLEEDING": {"present": true}}}, "expected": ["RF_HEAVY_BLEEDING", "RF_POSTPARTUM_DANGER"]}
+{"name": "fires: RECENT_BIRTH SOAKING_PADS", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_SOAKING_PADS": {"present": true}}}, "expected": ["RF_POSTPARTUM_DANGER", "RF_HEAVY_PERIOD_DANGER"]}
+{"name": "fires: RECENT_BIRTH HEADACHE:severe", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEADACHE": {"present": true, "severity": "severe"}}}, "expected": ["RF_POSTPARTUM_DANGER"]}
+{"name": "fires: RECENT_BIRTH SEIZURE", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_SEIZURE": {"present": true}}}, "expected": ["RF_POSTPARTUM_DANGER", "RF_SEIZURE"]}
+{"name": "quiet: RECENT_BIRTH HEADACHE", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}, "SYM_HEADACHE": {"present": true}}}, "expected": []}
+{"name": "quiet: RECENT_BIRTH", "state": {"symptoms": {"SYM_RECENT_BIRTH": {"present": true}}}, "expected": []}
+{"name": "fires: ELECTRIC_SHOCK", "state": {"symptoms": {"SYM_ELECTRIC_SHOCK": {"present": true}}}, "expected": ["RF_ELECTRIC_SHOCK"]}
+{"name": "fires: NEAR_DROWNING", "state": {"symptoms": {"SYM_NEAR_DROWNING": {"present": true}}}, "expected": ["RF_DROWNING"]}
+{"name": "fires: SWELLING_BEHIND_EAR", "state": {"symptoms": {"SYM_SWELLING_BEHIND_EAR": {"present": true}}}, "expected": ["RF_EAR_DANGER"]}
+{"name": "fires: LEG_PAIN LEG_SWELLING", "state": {"symptoms": {"SYM_LEG_PAIN": {"present": true}, "SYM_LEG_SWELLING": {"present": true}}}, "expected": ["RF_LEG_CLOT"]}
+{"name": "quiet: LEG_PAIN", "state": {"symptoms": {"SYM_LEG_PAIN": {"present": true}}}, "expected": []}
+{"name": "quiet: LEG_SWELLING", "state": {"symptoms": {"SYM_LEG_SWELLING": {"present": true}}}, "expected": []}
+{"name": "fires: FOOT_ULCER", "state": {"symptoms": {"SYM_FOOT_ULCER": {"present": true}}}, "expected": ["RF_FOOT_ULCER"]}
+{"name": "fires: JAUNDICE CHILLS", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}, "SYM_CHILLS": {"present": true}}}, "expected": ["RF_JAUNDICE", "RF_JAUNDICE_DANGER"]}
+{"name": "fires: JAUNDICE FEVER:severe", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}, "SYM_FEVER": {"present": true, "severity": "severe"}}}, "expected": ["RF_JAUNDICE", "RF_JAUNDICE_DANGER"]}
+{"name": "fires: JAUNDICE FEVER", "state": {"symptoms": {"SYM_JAUNDICE": {"present": true}, "SYM_FEVER": {"present": true}}}, "expected": ["RF_JAUNDICE"]}
+{"name": "fires: FEVER SKIN_INFECTION", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_SKIN_INFECTION": {"present": true}}}, "expected": ["RF_INFECTED_WOUND"]}
+{"name": "fires: FEVER WOUND", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_WOUND": {"present": true}}}, "expected": ["RF_INFECTED_WOUND"]}
+{"name": "quiet: SKIN_INFECTION", "state": {"symptoms": {"SYM_SKIN_INFECTION": {"present": true}}}, "expected": []}
+{"name": "fires: FEVER ABDOMINAL_PAIN", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_ABDOMINAL_PAIN": {"present": true}}}, "expected": ["RF_FEVER_BELLY_PAIN"]}
+{"name": "fires: FEVER LOWER_ABDOMINAL_PAIN", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true}}}, "expected": ["RF_FEVER_BELLY_PAIN"]}
+{"name": "quiet: ABDOMINAL_PAIN", "state": {"symptoms": {"SYM_ABDOMINAL_PAIN": {"present": true}}}, "expected": []}
+{"name": "fires: MISSED_PERIOD LOWER_ABDOMINAL_PAIN", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true}}}, "expected": ["RF_EARLY_PREGNANCY_PAIN"]}
+{"name": "fires: PREGNANCY LOWER_ABDOMINAL_PAIN", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_LOWER_ABDOMINAL_PAIN": {"present": true}}}, "expected": ["RF_EARLY_PREGNANCY_PAIN"]}
+{"name": "quiet: MISSED_PERIOD", "state": {"symptoms": {"SYM_MISSED_PERIOD": {"present": true}}}, "expected": []}
+{"name": "fires: PREGNANCY PAINFUL_URINATION", "state": {"symptoms": {"SYM_PREGNANCY": {"present": true}, "SYM_PAINFUL_URINATION": {"present": true}}}, "expected": ["RF_URINARY_DANGER"]}
+{"name": "fires: FEVER PAINFUL_URINATION", "state": {"symptoms": {"SYM_FEVER": {"present": true}, "SYM_PAINFUL_URINATION": {"present": true}}}, "expected": ["RF_URINARY_DANGER"]}
+{"name": "quiet: PAINFUL_URINATION", "state": {"symptoms": {"SYM_PAINFUL_URINATION": {"present": true}}}, "expected": []}
+{"name": "fires: DIARRHOEA FAINTING", "state": {"symptoms": {"SYM_DIARRHOEA": {"present": true}, "SYM_FAINTING": {"present": true}}}, "expected": ["RF_SEVERE_DEHYDRATION", "RF_FAINTING"]}
+{"name": "fires: DIARRHOEA COLD_HANDS_FEET", "state": {"symptoms": {"SYM_DIARRHOEA": {"present": true}, "SYM_COLD_HANDS_FEET": {"present": true}}}, "expected": ["RF_SEVERE_DEHYDRATION"]}
+{"name": "fires: DIARRHOEA FAST_BREATHING", "state": {"symptoms": {"SYM_DIARRHOEA": {"present": true}, "SYM_FAST_BREATHING": {"present": true}}}, "expected": ["RF_SEVERE_DEHYDRATION"]}
+{"name": "fires: HEAD_INJURY NOSEBLEED", "state": {"symptoms": {"SYM_HEAD_INJURY": {"present": true}, "SYM_NOSEBLEED": {"present": true}}}, "expected": ["RF_HEAD_INJURY", "RF_HEAD_INJURY_ANY"]}
+{"name": "fires: OVERHEATED FAST_BREATHING", "state": {"symptoms": {"SYM_OVERHEATED": {"present": true}, "SYM_FAST_BREATHING": {"present": true}}}, "expected": ["RF_HEAT_STROKE"]}
+{"name": "fires: POLYURIA BREATHLESSNESS", "state": {"symptoms": {"SYM_POLYURIA": {"present": true}, "SYM_BREATHLESSNESS": {"present": true}}}, "expected": ["RF_DIABETES_DANGER", "RF_BREATHLESSNESS"]}
+{"name": "fires: BACK_PAIN URINARY_URGENCY NUMBNESS", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}, "SYM_URINARY_URGENCY": {"present": true}, "SYM_NUMBNESS": {"present": true}}}, "expected": ["RF_SPINE_EMERGENCY"]}
+{"name": "quiet: BACK_PAIN URINARY_URGENCY", "state": {"symptoms": {"SYM_BACK_PAIN": {"present": true}, "SYM_URINARY_URGENCY": {"present": true}}}, "expected": []}
+{"name": "fires: POLYURIA POLYDIPSIA at age 10", "state": {"symptoms": {"SYM_POLYURIA": {"present": true}, "SYM_POLYDIPSIA": {"present": true}}, "age_years": 10}, "expected": ["RF_CHILD_DIABETES"]}
+{"name": "fires: POLYDIPSIA SUDDEN_WEIGHT_LOSS at age 10", "state": {"symptoms": {"SYM_POLYDIPSIA": {"present": true}, "SYM_SUDDEN_WEIGHT_LOSS": {"present": true}}, "age_years": 10}, "expected": ["RF_CHILD_DIABETES"]}
+{"name": "quiet: POLYURIA POLYDIPSIA at age 40", "state": {"symptoms": {"SYM_POLYURIA": {"present": true}, "SYM_POLYDIPSIA": {"present": true}}, "age_years": 40}, "expected": []}
+{"name": "quiet: POLYDIPSIA at age 10", "state": {"symptoms": {"SYM_POLYDIPSIA": {"present": true}}, "age_years": 10}, "expected": []}

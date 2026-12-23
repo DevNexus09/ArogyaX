@@ -42,7 +42,6 @@ See a doctor the same day if:
 - there is blood in the stool
 - you keep vomiting and cannot keep fluids down
 - a baby under 1 year is ill, or an ill child stops feeding <!-- src: NHS: Food poisoning; rule RF_BLOOD_IN_STOOL -->
-- belly pain is severe <!-- src: safety rule RF_SEVERE_ABDOMINAL_PAIN -->
 - vomiting lasts more than 2 days, or diarrhoea more than 7 days <!-- src: NHS: Food poisoning -->
 
 Older people, and anyone with a long-term illness, should get advice early. <!-- src: NHS: Food poisoning -->
@@ -52,7 +51,7 @@ Call 999 or go to the nearest hospital now if:
 - there is much less urine than usual, sunken eyes, or the person cannot drink <!-- src: safety rule RF_SEVERE_DEHYDRATION -->
 - a child under 5 keeps vomiting, or a small baby will not feed <!-- src: safety rule RF_CHILD_DANGER_SIGN -->
 - there is blood in the vomit, or it looks like coffee grounds, or it is green
-- belly pain is sudden and severe
+- belly pain is severe <!-- src: NHS: Food poisoning; rule RF_SEVERE_ABDOMINAL_PAIN -->
 - the neck is stiff and light hurts the eyes
 - it is hard to breathe, or skin or lips turn blue or grey
 - the person is confused or hard to wake

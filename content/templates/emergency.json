@@ -105,9 +105,9 @@
       "purpose": "Choking",
       "slots": [],
       "text": {
-        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। কাশতে পারলে জোরে কাশতে বলুন। না পারলে সামনে ঝুঁকিয়ে পিঠের মাঝখানে ৫ বার জোরে চাপড় দিন।",
-        "en": "Call 999 now or go to the nearest hospital. If they can cough, tell them to keep coughing. If not, bend them forward and give 5 firm blows between the shoulder blades.",
-        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Kashte parle jore kashte bolun. Na parle shamne jhukiye pither majhkhane 5 bar jore chapor din."
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন। কাশতে পারলে জোরে কাশতে বলুন। না পারলে সামনে ঝুঁকিয়ে পিঠের মাঝখানে ৫ বার জোরে চাপড় দিন। শিশু ১ বছরের কম হলে হাতের ওপর উপুড় করে চাপড় দিন।",
+        "en": "Call 999 now or go to the nearest hospital. If they can cough, tell them to keep coughing. If not, bend them forward and give 5 firm blows between the shoulder blades. Lay a baby face down along your arm for the blows.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin. Kashte parle jore kashte bolun. Na parle shamne jhukiye pither majhkhane 5 bar jore chapor din. 1 bochorer kom shishu hole hater upor upur kore chapor din."
       },
       "max_chars": 260
     },
@@ -394,6 +394,28 @@
         "bn": "কয়েক দিনের মধ্যে ডাক্তার দেখান। অবস্থা খারাপ হলে কাছের হাসপাতালে যান বা ৯৯৯-এ কল করুন।",
         "en": "See a doctor in the next few days. If it gets worse, go to the nearest hospital or call 999.",
         "banglish": "Koyek diner moddhe doctor dekhan. Obostha kharap hole kacher hospital e jan ba 999 e call korun."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_electric_shock",
+      "purpose": "Electric shock",
+      "slots": [],
+      "text": {
+        "bn": "আগে লাইন বন্ধ করুন, তার আগে ছোঁবেন না। এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন, ভালো লাগলেও। শ্বাস না চললে বুকের মাঝখানে জোরে জোরে চাপ দিন।",
+        "en": "Turn off the power first; do not touch them before that. Call 999 now or go to the nearest hospital, even if they feel well. If they are not breathing, push hard and fast on the centre of the chest.",
+        "banglish": "Age line bondho korun, tar age chuben na. Ekhoni 999 e call korun ba kacher hospital e nin, valo lagleo. Shash na chole buker majhkhane jore jore chap din."
+      },
+      "max_chars": 260
+    },
+    {
+      "id": "emergency_drowning",
+      "purpose": "Rescued from drowning",
+      "slots": [],
+      "text": {
+        "bn": "এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে নিন, ভালো মনে হলেও। শ্বাস না চললে মুখে মুখ দিয়ে শ্বাস দিন ও বুকে চাপ দিন। ভেজা কাপড় খুলে গরম রাখুন। মাথায় তুলে ঘোরাবেন না, পেটে চাপ দেবেন না।",
+        "en": "Call 999 now or go to the nearest hospital, even if they seem well. If they are not breathing, give rescue breaths and chest compressions. Take off wet clothes and keep them warm. Do not spin them or press the belly.",
+        "banglish": "Ekhoni 999 e call korun ba kacher hospital e nin, valo mone holeo. Shash na chole mukhe mukh diye shash din ar buke chap din. Veja kapor khule gorom rakhun. Mathay tule ghuraben na, pete chap diben na."
       },
       "max_chars": 260
     }

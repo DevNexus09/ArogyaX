@@ -3141,6 +3141,32 @@
       "topics": []
     },
     {
+      "code": "SYM_RECENT_BIRTH",
+      "label_en": "Gave birth in the last 6 weeks",
+      "label_bn": "গত ৬ সপ্তাহে সন্তান জন্ম দেওয়া",
+      "en_variants": [
+        "just had a baby",
+        "after delivery",
+        "after giving birth"
+      ],
+      "bn_variants": [
+        "বাচ্চা হওয়ার পর",
+        "কয়েকদিন আগে বাচ্চা হয়েছে",
+        "সিজারের পর",
+        "ডেলিভারির পর"
+      ],
+      "banglish_variants": [
+        "baccha howar por",
+        "koydin age baccha hoise",
+        "cesarer por",
+        "delivery er por",
+        "notun ma"
+      ],
+      "body_system": "reproductive",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
       "code": "SYM_BLEEDING_IN_PREGNANCY",
       "label_en": "Bleeding during pregnancy",
       "label_bn": "গর্ভাবস্থায় রক্তপাত",
@@ -3635,6 +3661,33 @@
         "chemical e pure geche"
       ],
       "body_system": "skin",
+      "uci_feature": null,
+      "topics": [
+        "burns"
+      ]
+    },
+    {
+      "code": "SYM_ELECTRIC_SHOCK",
+      "label_en": "Electric shock",
+      "label_bn": "বিদ্যুতের শক লাগা",
+      "en_variants": [
+        "got an electric shock",
+        "electrocuted",
+        "struck by lightning"
+      ],
+      "bn_variants": [
+        "কারেন্টে শক খেয়েছে",
+        "বিদ্যুৎস্পৃষ্ট হয়েছে",
+        "বজ্রপাতে আহত"
+      ],
+      "banglish_variants": [
+        "current e shock kheyechi",
+        "current shock khaise",
+        "karent e dhorse",
+        "biddut spristo hoyeche",
+        "bojropate ahoto"
+      ],
+      "body_system": "general",
       "uci_feature": null,
       "topics": [
         "burns"
@@ -4307,6 +4360,30 @@
       ]
     },
     {
+      "code": "SYM_SWELLING_BEHIND_EAR",
+      "label_en": "Swelling behind the ear",
+      "label_bn": "কানের পেছনে ফোলা",
+      "en_variants": [
+        "swollen behind the ear",
+        "ear sticking out",
+        "red behind the ear"
+      ],
+      "bn_variants": [
+        "কানের পেছনে ফুলে গেছে",
+        "কানের পেছনে লাল হয়ে ফোলা"
+      ],
+      "banglish_variants": [
+        "kaner pichone fule geche",
+        "kaner pechone fola",
+        "kaner pisone fulse"
+      ],
+      "body_system": "ent",
+      "uci_feature": null,
+      "topics": [
+        "ear-problems"
+      ]
+    },
+    {
       "code": "SYM_HEARING_LOSS",
       "label_en": "Hearing loss",
       "label_bn": "কানে কম শোনা",
@@ -4826,6 +4903,30 @@
         "golay atke dom bondho",
         "golay khabar atke shash nite parche na",
         "khabar golay atke shash bondho"
+      ],
+      "body_system": "respiratory",
+      "uci_feature": null,
+      "topics": []
+    },
+    {
+      "code": "SYM_NEAR_DROWNING",
+      "label_en": "Pulled out of water after nearly drowning",
+      "label_bn": "পানিতে ডুবে যাওয়ার পর উদ্ধার",
+      "en_variants": [
+        "nearly drowned",
+        "fell in the pond and went under",
+        "drowning"
+      ],
+      "bn_variants": [
+        "পানিতে ডুবে গেছে",
+        "পুকুরে ডুবে গিয়েছিল",
+        "পানিতে পড়ে ডুবেছে"
+      ],
+      "banglish_variants": [
+        "panite dube geche",
+        "pukure dube gechilo",
+        "baccha panite pore dube gese",
+        "pani theke tule ana hoyeche"
       ],
       "body_system": "respiratory",
       "uci_feature": null,

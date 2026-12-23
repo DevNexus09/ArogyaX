@@ -58,7 +58,7 @@ See a doctor if ear trouble keeps coming back, hearing slowly gets worse, or a b
 
 See a doctor the same day if:
 - hearing is lost suddenly, or gets worse over a few days <!-- src: NHS: Hearing loss; rule RF_EAR_DANGER -->
-- the ear or the area behind it is red, swollen or sore, or the ear sticks out <!-- src: NHS: Ear infections + NHS: Mastoiditis -->
+- the ear or the area behind it is red, swollen or sore, or the ear sticks out <!-- src: NHS: Ear infections + NHS: Mastoiditis; rule RF_EAR_DANGER -->
 - fluid or pus comes out <!-- src: NHS: Ear infections + NHS: Earache; rule RF_EAR_DANGER -->
 - there is high fever, shivering, vomiting or dizziness
 - pain lasts more than 3 days

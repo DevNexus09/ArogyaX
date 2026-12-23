@@ -4,7 +4,7 @@ title_bn: "প্রাথমিক চিকিৎসা: কাটা ও র�
 title_en: "First aid: wounds and bleeding"
 topic_group: first_aid
 symptom_codes: [SYM_WOUND, SYM_DEEP_WOUND, SYM_JAW_STIFFNESS, SYM_HEAVY_BLEEDING, SYM_NOSEBLEED, SYM_HEAD_INJURY, SYM_SKIN_INFECTION]
-red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_DEEP_WOUND, RF_TETANUS, RF_JAW_STIFFNESS, RF_HEAD_INJURY, RF_PREGNANCY_BLEEDING, RF_DENGUE_WARNING]
+red_flag_rule_ids: [RF_HEAVY_BLEEDING, RF_DEEP_WOUND, RF_TETANUS, RF_JAW_STIFFNESS, RF_HEAD_INJURY, RF_PREGNANCY_BLEEDING, RF_DENGUE_WARNING, RF_INFECTED_WOUND]
 sources:
   - name: "WHO: Tetanus"
     url: "https://www.who.int/news-room/fact-sheets/detail/tetanus"
@@ -48,11 +48,11 @@ authoring_status: ready
 - ক্ষতে মাটি থাকে, বা ধোয়ার পরেও নোংরা থাকে। ধনুষ্টংকারের ইনজেকশন লাগতে পারে।
 - কাটা প্রায় ৫ সেন্টিমিটারের (২ ইঞ্চি) বেশি লম্বা হয়
 - ক্ষত লাল হয়, ফুলে ব্যথা বাড়ে, বা পুঁজ পড়ে
-- কাটার সঙ্গে জ্বর আসে বা শরীর খারাপ লাগে <!-- src: NHS: Cuts and grazes -->
+- কাটার সঙ্গে জ্বর আসে বা শরীর খারাপ লাগে <!-- src: NHS: Cuts and grazes; rule RF_INFECTED_WOUND -->
 
 নাক দিয়ে বারবার রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে ডাক্তার দেখান। <!-- src: NHS: Nosebleed -->
 
-জ্বরের সঙ্গে নাক দিয়ে রক্ত পড়া ডেঙ্গুর বিপদের লক্ষণ হতে পারে। সেদিনই হাসপাতালে যান। <!-- src: safety rule RF_DENGUE_WARNING -->
+জ্বরের সঙ্গে নাক দিয়ে রক্ত পড়া ডেঙ্গুর বিপদের লক্ষণ হতে পারে। এখনই হাসপাতালে যান। <!-- src: safety rule RF_DENGUE_WARNING -->
 
 ## Danger signs
 এখনই ৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান, যদি:

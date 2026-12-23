@@ -41,7 +41,7 @@ See a doctor if you or your child:
 - needs the inhaler more often than before
 - wakes at night or cannot do normal activities because of breathing <!-- src: NHS: Asthma -->
 
-New shortness of breath should be checked the same day. <!-- src: safety rule RF_BREATHLESSNESS -->
+For new shortness of breath, go to the nearest hospital now. <!-- src: safety rule RF_BREATHLESSNESS -->
 
 After an asthma attack, see a doctor within 2 days, even if you feel better. <!-- src: NHS: Asthma -->
 
@@ -52,4 +52,4 @@ Call 999 or go to the nearest hospital now if:
 - the person is confused or very sleepy <!-- src: safety rule RF_CONFUSION -->
 - an attack is getting worse, the inhaler is not helping, or there is no inhaler <!-- src: NHS: Asthma -->
 
-Take a child to a doctor straight away if the skin under the ribs pulls in with each breath, or if a child under 5 is breathing very fast. <!-- src: safety rule RF_CHILD_BREATHING -->
+Take a child to hospital now if the skin under the ribs pulls in with each breath, or if a child under 5 is breathing very fast. <!-- src: safety rule RF_CHILD_BREATHING -->

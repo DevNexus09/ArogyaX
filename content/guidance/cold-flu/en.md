@@ -56,15 +56,14 @@ Cover your coughs and wash your hands often. A flu vaccine each year helps prote
 ## When to see a doctor
 See a doctor the same day if:
 - the fever has lasted 3 days or more <!-- src: safety rule RF_FEVER_3_DAYS -->
-- you are short of breath or have any chest pain <!-- src: NHS: Common cold + NHS: Flu -->
 - flu symptoms start in a pregnant woman, someone aged 65 or over, a child under 5, or a person with diabetes, asthma, or heart, kidney or liver disease <!-- src: NHS: Flu + WHO: Influenza (seasonal) -->
 
 See a doctor soon if flu is no better after 7 days, or a cold after 10 days. Also go if a cough has lasted 2 weeks or more. <!-- src: NHS: Flu + NHS: Common cold; rule RF_LONG_COUGH -->
 
 ## Danger signs
 Call 999 or go to the nearest hospital now if there is:
-- severe trouble breathing, or blue or grey lips
-- sudden or severe chest pain
+- chest pain, or any trouble breathing <!-- src: safety rule RF_BREATHLESSNESS; rule RF_CHEST_PAIN -->
+- blue or grey lips
 - blood coming up with the cough <!-- src: NHS: Flu; rule RF_SEVERE_BREATHING -->
 - confusion, or the person is very sleepy or hard to wake <!-- src: safety rule RF_CONFUSION -->
 - fever in a pregnant woman or a baby under 3 months <!-- src: safety rule RF_PREGNANCY_DANGER; rule RF_INFANT_FEVER -->
