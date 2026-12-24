@@ -1,0 +1,34 @@
+<!-- Label Studio project settings > Labeling Interface > Code. The converter needs these names. -->
+<View>
+  <Labels name="label" toName="text">
+    <Label value="SYMPTOM"/>
+    <Label value="DURATION"/>
+    <Label value="SEVERITY"/>
+    <Label value="FREQUENCY"/>
+    <Label value="BODY_PART"/>
+    <Label value="AGE"/>
+    <Label value="SEX"/>
+  </Labels>
+  <Text name="text" value="$text"/>
+  <TextArea name="code" toName="text" perRegion="true" whenTagName="label" whenLabelValue="SYMPTOM" placeholder="SYM_FEVER, or a wording from the ontology" maxSubmissions="1"/>
+  <Choices name="negated" toName="text" perRegion="true" whenTagName="label" whenLabelValue="SYMPTOM">
+    <Choice value="negated"/>
+  </Choices>
+  <Choices name="lang" toName="text" choice="single" required="true">
+    <Choice value="bn"/><Choice value="en"/><Choice value="banglish"/><Choice value="mixed"/>
+  </Choices>
+  <Choices name="intent" toName="text" choice="single" required="true">
+    <Choice value="report_symptom"/><Choice value="answer_yes"/><Choice value="answer_no"/>
+    <Choice value="answer_value"/><Choice value="ask_health_info"/><Choice value="emergency"/>
+    <Choice value="greeting"/><Choice value="thanks"/><Choice value="goodbye"/>
+    <Choice value="book_doctor"/><Choice value="nutrition_help"/><Choice value="cost_help"/>
+    <Choice value="out_of_scope"/><Choice value="smalltalk"/>
+  </Choices>
+  <Number name="duration_days" toName="text" min="0"/>
+  <Choices name="severity" toName="text" choice="single">
+    <Choice value="mild"/><Choice value="moderate"/><Choice value="severe"/>
+  </Choices>
+  <Choices name="frequency" toName="text" choice="single">
+    <Choice value="rare"/><Choice value="sometimes"/><Choice value="often"/><Choice value="constant"/>
+  </Choices>
+</View>

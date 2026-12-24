@@ -7,12 +7,16 @@ from rich.console import Console
 from arogya_ml.content.cli import app as content_app
 from arogya_ml.datasets.checksums import ManifestError, verify_manifest
 from arogya_ml.synth.cli import app as synth_app
+from arogya_ml.testset import app as testset_app
+from arogya_ml.testset import label
 
 app = typer.Typer(help="ArogyaX ML tooling: datasets, training, evaluation.", no_args_is_help=True)
 data_app = typer.Typer(help="Dataset utilities.", no_args_is_help=True)
 app.add_typer(data_app, name="data")
 app.add_typer(content_app, name="content")
 app.add_typer(synth_app, name="synth")
+app.add_typer(testset_app, name="testset")
+app.command()(label)
 
 console = Console()
 

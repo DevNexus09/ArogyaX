@@ -130,6 +130,7 @@ jobs:
       - run: uv run ruff check . && uv run ruff format --check .
       - run: uv run mypy
       - run: uv run pytest -m "not gpu"
+      - run: uv run arogya-ml testset check-leakage
 
   content:
     needs: changes
