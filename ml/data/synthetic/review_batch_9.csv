@@ -1,0 +1,74 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-09-0630,banglish,answer_no,na jounange shada chop nai,jounange shada chop = SYMPTOM SYM_GENITAL_THRUSH NOT,,,,q_genital_thrush,y,y,Claude: ok
+syn-09-0666,banglish,answer_value,amar boyos 67 bochor,67 bochor = AGE,,,,q_age,y,y,Claude: ok
+syn-09-0594,banglish,answer_yes,"hnya, pipasa to legitake",,,,,q_polydipsia,n,y,Claude: symptom not labelled
+syn-09-0543,banglish,ask_health_info,tension ba anksiti kivabe bujbo,,,,,,n,y,Claude: symptom not labelled
+syn-09-0744,banglish,book_doctor,"Child specialist ke dekhate chai, serial ki pawa jabeekhon?",,,,,,y,y,Claude: ok
+syn-09-0824,banglish,cost_help,"amar ekta x-ray korate hobe, ektukhani janaben total khoroch koto ashbe please",,,,,,y,y,Claude: ok
+syn-09-0457,banglish,emergency,dada er hat e rod dhuke gese shamanno.,hat = BODY_PART | rod dhuke gese = SYMPTOM SYM_DEEP_WOUND | shamanno = SEVERITY,,mild,,,y,y,Claude: ok
+syn-09-0478,banglish,emergency,"amr 68 bosor er dadu gorome matha ghure pore geche r matha ghuira pore gesi, vishon olpotei klanto, ambulance ba haspatal koi pabo?",68 bosor = AGE | gorome matha ghure pore geche = SYMPTOM SYM_OVERHEATED | matha ghuira pore gesi = SYMPTOM SYM_FAINTING | vishon = SEVERITY | olpotei klanto = SYMPTOM SYM_FATIGUE,,severe,,,y,y,Claude: ok
+syn-09-0968,banglish,goodbye,khoda hafez ami ekhon office er jnno ber hocchi,,,,,,y,y,Claude: ok
+syn-09-0899,banglish,greeting,"shokal namse, shobar ki khabar bhalo ashe naki?",,,,,,y,y,Claude: ok
+syn-09-0781,banglish,nutrition_help,kisser kiser khabar e thakte hoy ektu bujhiya bolen to,,,,,,y,y,Claude: ok
+syn-09-0856,banglish,out_of_scope,ONLINE A KAAJ KORE TAKA KEMON ASHE EKTU JNABEN PLEASE,,,,,,y,y,Claude: ok
+syn-09-0261,banglish,report_symptom,"lunch break e ashtesi, amr 2 din dhore khub paykhana bayu kichui hoy na kitnu amar to kono kosthokathinno nei bujhlam na ki bhalo hobe",2 din = DURATION | khub = SEVERITY | paykhana bayu kichui hoy na = SYMPTOM SYM_NO_STOOL_OR_GAS | kosthokathinno = SYMPTOM SYM_CONSTIPATION NOT,2,severe,,,y,y,Claude: ok
+syn-09-0033,banglish,report_symptom,sokal bela cha kheyetin 19 bosor boyosh tin bochhor dhore onidra ar tension hoy kintu pet shokto hoye fuleche,19 bosor = AGE | tin bochhor = DURATION | onidra = SYMPTOM SYM_INSOMNIA | tension hoy = SYMPTOM SYM_ANXIETY | pet shokto hoye fuleche = SYMPTOM SYM_ABDOMINAL_SWELLING,1095,,,,y,y,Claude: ok
+syn-09-0371,banglish,report_symptom,sokal theke gaye bish porse ar kono puj vora fora nei amar,gaye bish porse = SYMPTOM SYM_PESTICIDE_EXPOSURE | puj vora fora = SYMPTOM SYM_BOILS NOT,,,,,n,y,Claude: start time not labelled
+syn-09-0135,banglish,report_symptom,"amr boner dupurer dike kotha joray ar shokale peter bacca lore na, apnara ki ektu dekhte parben?",kotha joray = SYMPTOM SYM_SLURRED_SPEECH | peter bacca lore na = SYMPTOM SYM_REDUCED_FETAL_MOVEMENT,,,,,y,y,Claude: ok
+syn-09-0326,banglish,report_symptom,Mamay porshutheke chokhe betha ar chkoh utheche,porshutheke = DURATION | chokhe betha = SYMPTOM SYM_EYE_PAIN | chkoh utheche = SYMPTOM SYM_RED_EYE,2,,,,y,y,Claude: ok
+syn-09-0146,banglish,report_symptom,assalamu alaikum amar 33 bosor boyosh chacha shorir kapche ar onek din dhore gola shukiye jay sharadin,33 bosor = AGE | shorir kapche = SYMPTOM SYM_SHAKINESS | onek din dhore = DURATION | gola shukiye jay = SYMPTOM SYM_POLYDIPSIA | sharadin = FREQUENCY,,,constant,,y,y,Claude: ok
+syn-09-0873,banglish,smalltalk,apni ki asholei kono manus naki computer? amr vishon voy lagtese kota bolte,,,,,,y,y,Claude: ok
+syn-09-0959,banglish,thanks,"dhonnobad, ekhon onek shanti lagtese",,,,,,y,y,Claude: ok
+syn-09-0647,bn,answer_no,"না ভাই, আমার শরীর এমন লাগে না।",,,,,q_weakness,y,y,Claude: ok
+syn-09-0673,bn,answer_value,মনে হয় বয়শ 2বছর ঠিক জানি না,2বছর = AGE,,,,ask_patient_age,y,y,Claude: ok
+syn-09-0588,bn,answer_yes,"হ্যাঁ, ওজন বেশিই মনে হয়।",,,,,q_obesity,y,y,Claude: ok
+syn-09-0534,bn,ask_health_info,রক্তশূন্যতা বা অ্যানিমিয়া হইলে শরীরে কি কি লক্ষণ দেখা যায় বা এটা কীভাবে বুঝব একটু জানাবেন কি?,,,,,,y,y,Claude: ok
+syn-09-0714,bn,book_doctor,"দাঁতের ডাক্তারের কাছে যাব, কোন দিন বসেন একটু জানাবেন কি স্যার",,,,,,y,y,Claude: ok
+syn-09-0794,bn,cost_help,"ডাক্তার দেখানোর ফি কত গো ভাই, সরকারি হাসপাতালে কি একটু কম রাখা যায় নাকি?",,,,,,y,y,Claude: ok
+syn-09-0453,bn,emergency,হঠাৎ প্রচণ্ড মাথাব্যথা বাশায় কেউ নাই,হঠাৎ প্রচণ্ড মাথাব্যথা = SYMPTOM SYM_SUDDEN_SEVERE_HEADACHE,,,,,y,y,Claude: ok
+syn-09-0990,bn,goodbye,"আল্লাহ হাফেজ, কাজে যাচ্ছি",,,,,,y,y,Claude: ok
+syn-09-0924,bn,greeting,শালাম ডাক্তার ভাইইই,,,,,,y,y,Claude: ok
+syn-09-0761,bn,nutrition_help,"রোজা রাইখা কি খাইমূ ভাবতাছি, একটা ডায়েট চার্ট দরকার",,,,,,y,y,Claude: ok
+syn-09-0836,bn,out_of_scope,আরে দোস্ত একটা ভালোোোো পার্টির রান্নার রেশিপি দে তো,,,,,,y,y,Claude: ok
+syn-09-0100,bn,report_symptom,"দাঁড়ালে মাথা চক্কর দেয় মোটামুটি, কলেরার মতো পায়খানা নাই, এখন কী করব",দাঁড়ালে মাথা চক্কর দেয় = SYMPTOM SYM_DIZZY_ON_STANDING | মোটামুটি = SEVERITY | কলেরার মতো পায়খানা = SYMPTOM SYM_RICE_WATER_STOOL NOT,,moderate,,,y,y,Claude: ok
+syn-09-0325,bn,report_symptom,"হোস্টেলে থাকি তো, তাই ঠিকমতো খাওয়া দাওয়া হয় না। হাত পা ঠান্ডা হয়ে থাকে সবসময়। অনেক ওষুধ খাইলাম, কিন্তু র‍্যাশ উঠেছে এমন কোনো লক্ষণ নাই।",হাত পা ঠান্ডা = SYMPTOM SYM_COLD_HANDS_FEET | র‍্যাশ উঠেছে = SYMPTOM SYM_RASH NOT,,,,,n,y,Claude: constant (frequency) not labelled
+syn-09-0110,bn,report_symptom,"বাচ্চাটা ১০ দিন ধইরা অসুস্থ, জ্বর সেরে গেছে কিন্তু কাঁপুনি আছে, জয়েন্টে ব্যথা নাই",১০ দিন = DURATION | জ্বর সেরে গেছে = SYMPTOM SYM_RECENT_FEVER | কাঁপুনি = SYMPTOM SYM_CHILLS | জয়েন্টে ব্যথা = SYMPTOM SYM_JOINT_PAIN NOT,10,,,,y,y,Claude: ok
+syn-09-0299,bn,report_symptom,"ভাইরে, গত 3 সপ্তাহ ধরে বউটার পেটে বাচ্চা নড়ে না পেটে। সাথে বুক ধড়ফড় করে তো কি করমু এখন? ডাক্তার কাছে কি নিয়া যামু নাকি ঘরে রাখমূ?",3 সপ্তাহ = DURATION | বাচ্চা নড়ে না পেটে = SYMPTOM SYM_REDUCED_FETAL_MOVEMENT | বুক ধড়ফড় করে = SYMPTOM SYM_PALPITATIONS,21,,,,y,y,Claude: ok
+syn-09-0053,bn,report_symptom,শালাম ভাই আমার ৪৫বছর বয়সি বউটার গত সপ্তাহ থেকে খুব গর্ভাবস্থায় রক্তপাত হচ্ছে তার সাথে তো গা গুলায় না,৪৫বছর = AGE | গত সপ্তাহ থেকে = DURATION | খুব = SEVERITY | গর্ভাবস্থায় রক্তপাত = SYMPTOM SYM_BLEEDING_IN_PREGNANCY | গা গুলায় = SYMPTOM SYM_NAUSEA NOT,7,severe,,,y,y,Claude: ok
+syn-09-0879,bn,smalltalk,"একটা মজার কথা বলি সোনেন। মুড়ি খাইলে কি আর ক্ষুধা লাগে না, নাকি এমনে পেটের ভেতর আওয়াজ করে",,,,,,y,y,Claude: ok
+syn-09-0963,bn,thanks,"অসংখ্য ধন্যবাদ, আপনার কথাগুলো বুঝতে পেরেছি ভালো থাকবেন",,,,,,y,y,Claude: ok
+syn-09-0615,en,answer_no,Nah my weught is not high bro,,,,,q_obesity,y,y,Claude: ok
+syn-09-0698,en,answer_value,"male, son",male = SEX | son = SEX,,,,q_gender,y,y,Claude: ok
+syn-09-0592,en,answer_yes,yes alwaystihrsty i feel,alwaystihrsty = SYMPTOM SYM_POLYDIPSIA,,,,q_polydipsia,y,y,Claude: ok
+syn-09-0562,en,ask_health_info,pevent diarrhoea dehydration,diarrhoea = SYMPTOM SYM_DIARRHOEA,,,,,y,y,Claude: ok
+syn-09-0726,en,book_doctor,Need to show my baby to a child specialist. Which day does the doctor sit at the clinic? Please let me know.,,,,,,y,y,Claude: ok
+syn-09-0817,en,cost_help,ecg test pruce near mirpur,,,,,,y,y,Claude: ok
+syn-09-0413,en,emergency,"SON HAS MILD BLUISHFINGWRTIPS AND RIBS SUCKING IN, WHAT TO DO RIGHT NOW",SON = SEX | MILD = SEVERITY | BLUISHFINGWRTIPS = SYMPTOM SYM_BLUE_LIPS | RIBS SUCKING IN = SYMPTOM SYM_CHEST_INDRAWING,,mild,,,y,y,Claude: ok
+syn-09-0971,en,goodbye,"leavibg now, talk later bye",,,,,,y,y,Claude: ok
+syn-09-0910,en,greeting,"hello Arogya app, how are you today",,,,,,y,y,Claude: ok
+syn-09-0745,en,nutrition_help,foods to avoid for weak blood,,,,,,y,y,Claude: ok
+syn-09-0854,en,out_of_scope,how to buy internet data pack,,,,,,y,y,Claude: ok
+syn-09-0078,en,report_symptom,my son got very baddd genital itching for 7days without weak msucles,son = SEX | very baddd = SEVERITY | genital itching = SYMPTOM SYM_GENITAL_ITCHING | 7days = DURATION | weak msucles = SYMPTOM SYM_PARTIAL_PARESIS NOT,7,severe,,,y,y,Claude: ok
+syn-09-0026,en,report_symptom,uncle has 11 days want to vomit worst at night,11 days = DURATION | want to vomit = SYMPTOM SYM_NAUSEA,11,,,,y,y,Claude: ok
+syn-09-0314,en,report_symptom,putting on weight for 8 days work is disturbing,putting on weight = SYMPTOM SYM_WEIGHT_GAIN | 8 days = DURATION,8,,,,y,y,Claude: ok
+syn-09-0204,en,report_symptom,cannot stop vomiting now,cannot stop vomiting = SYMPTOM SYM_PERSISTENT_VOMITING,,,,,y,y,Claude: ok
+syn-09-0889,en,smalltalk,"i like this app, rwally?",,,,,,y,y,Claude: ok
+syn-09-0957,en,thanks,"thank you so much for helping me today, I am feeling very calmer now after talking with you, really appreciate your kind support",,,,,,y,y,Claude: ok
+syn-09-0640,mixed,answer_no,"na, ওজন ঠিক আছে",,,,,q_obesity,y,y,Claude: ok
+syn-09-0676,mixed,answer_value,amar boyos 21বছর,21বছর = AGE,,,,q_age,y,y,Claude: ok
+syn-09-0596,mixed,answer_yes,হ্যাঁ yeast infection আছে,yeast infection = SYMPTOM SYM_GENITAL_THRUSH,,,,q_genital_thrush,y,y,Claude: ok
+syn-09-0511,mixed,ask_health_info,Pneumonia নিয়ে একটা kotha chilo garam pani ki khub effective?,,,,,,y,y,Claude: ok
+syn-09-0730,mixed,book_doctor,"আসসালামু আলাইকুম, আমি একজন gynaecologist এর সাথে Friday তে appointment বুক করতে চাই।",,,,,,y,y,Claude: ok
+syn-09-0792,mixed,cost_help,"ultrasound করতে কত taka লাগবে বুঝতে পারছি না, এক hospital এ এক রকম rate বলে, তাই confused হয়ে আছি",confused = SYMPTOM SYM_CONFUSION,,,,,n,y,Claude: confused about price is not a symptom
+syn-09-0493,mixed,emergency,amarbacha-r pain in the chest হচ্ছে,pain in the chest = SYMPTOM SYM_CHEST_PAIN,,,,,y,y,Claude: ok
+syn-09-0993,mixed,goodbye,"ami ঘূমাতে যাচ্ছি now, tarataridekha hobe abar",,,,,,y,y,Claude: ok
+syn-09-0922,mixed,greeting,"Good evening. সারাদিনের ধকল শেষে একটু ক্লান্ত লাগছে, তাই অ্যাপটায় আসলাম কিছুক্ষণ কথা বলতে",,,,,,n,y,Claude: tiredness or weakness not labelled
+syn-09-0780,mixed,nutrition_help,"সকালে বাবা কি breakfast খাবে? শরীরটা খুব weak lagtese, তাই জানতেই চাচ্ছি। কি খাওয়ালে ভালো হয়?",,,,,,n,y,Claude: tiredness or weakness not labelled
+syn-09-0847,mixed,out_of_scope,"party er recipe dao nai কেন, আমি একতা বাজে app দেখিনি",,,,,,y,y,Claude: ok
+syn-09-0124,mixed,report_symptom,"I was bitten by an animal around 11 hrs ago, এখন কীকোনo surgeon বা doctor এর কাছে jabo?",bitten by an animal = SYMPTOM SYM_ANIMAL_BITE | 11 hrs = DURATION,0.46,,,,y,y,Claude: ok
+syn-09-0344,mixed,report_symptom,dada ote intense collapsed in the heat কালকে থেকে,intense = SEVERITY | collapsed in the heat = SYMPTOM SYM_OVERHEATED | কালকে থেকে = DURATION,1,severe,,,y,y,Claude: ok
+syn-09-0082,mixed,report_symptom,১৯ year old amar পায়খানা শক্ত r বায়ু বের হচ্ছে না,১৯ year old = AGE | পায়খানা শক্ত = SYMPTOM SYM_CONSTIPATION | বায়ু বের হচ্ছে না = SYMPTOM SYM_NO_STOOL_OR_GAS,,,,,y,y,Claude: ok
+syn-09-0098,mixed,report_symptom,nak jam আর গলাব্যথা with hoarse voice মোটামুটি for a long time ধরে চলছে,nak jam = SYMPTOM SYM_BLOCKED_NOSE | গলাব্যথা = SYMPTOM SYM_SORE_THROAT | hoarse voice = SYMPTOM SYM_HOARSE_VOICE | মোটামুটি = SEVERITY | for a long time = DURATION,,moderate,,,y,y,Claude: ok
+syn-09-0048,mixed,report_symptom,"amar মাঝে মাঝে পায়ে জোর পাই না, যোনিতে চুলকানি nai r sukay jaitesi o na, kintu aita niye ami thikmoto ghumate partesi na",মাঝে মাঝে = FREQUENCY | পায়ে জোর পাই না = SYMPTOM SYM_PARTIAL_PARESIS | যোনিতে চুলকানি = SYMPTOM SYM_GENITAL_ITCHING NOT | sukay jaitesi = SYMPTOM SYM_SUDDEN_WEIGHT_LOSS NOT,,,sometimes,,n,y,Claude: sleep complaint not labelled
+syn-09-0885,mixed,smalltalk,apnake কে create করেছে,,,,,,y,y,Claude: ok
+syn-09-0948,mixed,thanks,"thanks so much, আপনার advice পেলে আমার khub bhalo lagse",,,,,,y,y,Claude: ok

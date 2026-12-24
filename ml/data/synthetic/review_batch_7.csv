@@ -1,0 +1,74 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-07-0626,banglish,answer_no,naaa amr chulpore na,chulpore = SYMPTOM SYM_ALOPECIA NOT,,,,q_alopecia,y,y,Claude: ok
+syn-07-0696,banglish,answer_value,Amar boyosh 76 bochor.,76 bochor = AGE,,,,q_age,y,y,Claude: ok
+syn-07-0586,banglish,answer_yes,ha onek bsehi.,,,,,q_obesity,y,y,Claude: ok
+syn-07-0566,banglish,ask_health_info,pneumonia hole ki ki kora jabena ektu bolben ki,,,,,,y,y,Claude: ok
+syn-07-0706,banglish,book_doctor,shukro bare diabetes doctor er ekta serial chai vai,,,,,,y,y,Claude: ok
+syn-07-0821,banglish,cost_help,amar pashe ekhon taka poisah khub kom ase. hospital e delivery korate koto taka kharoch hote pare aktu janaben ki please,,,,,,y,y,Claude: ok
+syn-07-0441,banglish,emergency,jihba fule geche ebong chaka chaka hoye fule geche ekhoni,jihba fule geche = SYMPTOM SYM_FACE_LIP_TONGUE_SWELLING | chaka chaka hoye fule geche = SYMPTOM SYM_HIVES,,,,,y,y,Claude: ok
+syn-07-0986,banglish,goodbye,"Ajker moto r kothay bolte parbo na vai, ghum ashese amar. kalke sokale abar kotja hobe.",,,,,,y,y,Claude: ok
+syn-07-0902,banglish,greeting,"assalamu alaikum bhai, kemon asen",,,,,,y,y,Claude: ok
+syn-07-0769,banglish,nutrition_help,calorie koto diabetes er,,,,,,y,y,Claude: ok
+syn-07-0839,banglish,out_of_scope,"vai ami ekti emergency mobile recharge korte chai karon amr sim e net pak sesh hoye geche, please amar account e ki ekti internet data pack send kora jabe kora ki hobe ektu bolben ki",,,,,,y,y,Claude: ok
+syn-07-0373,banglish,report_symptom,kodachit pani muke nite pare na amr. onek hachi to r nai akhon. ekhon ki korle valo hobe apnaderi bolen.,kodachit = FREQUENCY | pani muke nite pare na = SYMPTOM SYM_UNABLE_TO_DRINK | onek hachi = SYMPTOM SYM_SNEEZING NOT,,,rare,,y,y,Claude: ok
+syn-07-0004,banglish,report_symptom,"amr 5 bochor er bachha tar uru te majhari jinjin kore r mukh sukay jay, nak bondo nai",5 bochor = AGE | uru = BODY_PART | majhari = SEVERITY | jinjin kore = SYMPTOM SYM_NUMBNESS | mukh sukay jay = SYMPTOM SYM_DRY_MOUTH | nak bondo = SYMPTOM SYM_BLOCKED_NOSE NOT,,moderate,,,y,y,Claude: ok
+syn-07-0297,banglish,report_symptom,"amar chotobela meye r gotokal theke nake rokto ashese. ashar somoy mathay ektuu pani dise tobu bondho hoy nai, ebong tar kalo paykhana hoy nai",meye = SEX | gotokal theke = DURATION | nake rokto = SYMPTOM SYM_NOSEBLEED | kalo paykhana = SYMPTOM SYM_BLACK_STOOL NOT,1,,,,y,y,Claude: ok
+syn-07-0025,banglish,report_symptom,"porshu theke bacchar paykhanar sathe am jay, daraile matha ghuray na r talu debe gese na. eta ki boro kono somossa?",porshu theke = DURATION | paykhanar sathe am jay = SYMPTOM SYM_MUCUS_IN_STOOL | daraile matha ghuray = SYMPTOM SYM_DIZZY_ON_STANDING NOT | talu debe gese = SYMPTOM SYM_SUNKEN_FONTANELLE NOT,2,,,,y,y,Claude: ok
+syn-07-0271,banglish,report_symptom,"majhemoddhe kashle rokto ashe, ki je kori kichutei thame na",majhemoddhe = FREQUENCY | kashle rokto ashe = SYMPTOM SYM_COUGHING_BLOOD,,,sometimes,,y,y,Claude: ok
+syn-07-0310,banglish,report_symptom,amr 6 mas dhore prayi gola shukiye jay kintu mukh shukiye jay na kono din,6 mas = DURATION | prayi = FREQUENCY | gola shukiye jay = SYMPTOM SYM_POLYDIPSIA | mukh shukiye jay = SYMPTOM SYM_DRY_MOUTH NOT,180,,often,,y,y,Claude: ok
+syn-07-0869,banglish,smalltalk,apnsra ki kkhno ghumaben na,,,,,,y,y,Claude: ok
+syn-07-0933,banglish,thanks,apnar kotha moto chole amr onek upokar hoise. allah apnake valo rakuk ebong apnar jonno onek doa roilo sir.,,,,,,y,y,Claude: ok
+syn-07-0617,bn,answer_no,"না, আমার বেশি পিপাসা লাগে না",বেশি পিপাসা লাগে = SYMPTOM SYM_POLYDIPSIA NOT,,,,q_polydipsia,y,y,Claude: ok
+syn-07-0663,bn,answer_value,বয়শ তো মাত্র 10 বছর,10 বছর = AGE,,,,ask_patient_age,y,y,Claude: ok
+syn-07-0585,bn,answer_yes,"হাঁ, চোখে কম দেখি",চোখে কম দেখি = SYMPTOM SYM_VISUAL_BLURRING,,,,q_visual_blurring,y,y,Claude: ok
+syn-07-0536,bn,ask_health_info,ডেঙ্গু কি পূরোপুরি ভালোোোো হয়?,,,,,,y,y,Claude: ok
+syn-07-0736,bn,book_doctor,চোখের ডাক্তারের সিরিয়ালটাক্যানসেল করতে চাই গো,,,,,,y,y,Claude: ok
+syn-07-0796,bn,cost_help,"শিটির খরচ কত ভাইইইই, টাকা বেশি নাই হাতে",হাতে = BODY_PART,,,,,n,y,Claude: BODY_PART is an idiom (money in hand)
+syn-07-0416,bn,emergency,"খোকার পা মচকে গেছে মাঝারী গোছের, পুঁজ বের হচ্ছে নাাা তো, এখন কী করব ডাক্তার দেখানোর আগে",পা মচকে গেছে = SYMPTOM SYM_BONE_JOINT_INJURY | মাঝারী = SEVERITY | পুঁজ বের হচ্ছে = SYMPTOM SYM_SKIN_INFECTION NOT,,moderate,,,y,y,Claude: ok
+syn-07-0995,bn,goodbye,"মোবাইলে চার্জ শেষ, পরে কথা হবে",,,,,,y,y,Claude: ok
+syn-07-0906,bn,greeting,"শুভ সন্ধ্যা, আমি আবার আসলাম একটা শমস্যা নিয়া",,,,,,y,y,Claude: ok
+syn-07-0778,bn,nutrition_help,ভাত খাবো নাকি রুটি,,,,,,y,y,Claude: ok
+syn-07-0838,bn,out_of_scope,"কারেন্ট বিল এত বেশি কেন আইল, কোনো ঠিকঠাক হিসাব পাইতাছি না তো",,,,,,y,y,Claude: ok
+syn-07-0136,bn,report_symptom,দূপুরে ভাত খাওয়ার পর থেকে দেখি চামড়া টানলে ধীরে ফেরা মাঝারি ধরনের,চামড়া টানলে ধীরে ফেরা = SYMPTOM SYM_SKIN_PINCH_SLOW | মাঝারি = SEVERITY,,moderate,,,y,y,Claude: ok
+syn-07-0238,bn,report_symptom,সালাম এক সপ্তাহ ধরে মাসিক হয়নি এবং মাসিকে পেট ব্যথা আছে তবে হাত পা ঠান্ডা নাই,এক সপ্তাহ = DURATION | মাসিক হয়নি = SYMPTOM SYM_MISSED_PERIOD | মাসিকে পেট ব্যথা = SYMPTOM SYM_PERIOD_PAIN | হাত পা ঠান্ডা = SYMPTOM SYM_COLD_HANDS_FEET NOT,7,,,,y,y,Claude: ok
+syn-07-0052,bn,report_symptom,"মাঠে কাজ করার শময় থেকে অনেক দিন ধরে পায়খানার রাস্তায় গোটা দেখা দিচ্ছে। সাথে গা পুইড়া যাইতেছে, কি করমু বুঝতেছি নাাাা",অনেক দিন ধরে = DURATION | পায়খানার রাস্তায় গোটা = SYMPTOM SYM_PILES_LUMP | গা পুইড়া যাইতেছে = SYMPTOM SYM_FEVER,,,,,y,y,Claude: ok
+syn-07-0107,bn,report_symptom,রান্নাবান্না শেষ করে দেখি বোনের কাশির সাথে রক্ত। গর্ভাবস্থা নাই তো তাই ভয় পাইছি,কাশির সাথে রক্ত = SYMPTOM SYM_COUGHING_BLOOD | গর্ভাবস্থা = SYMPTOM SYM_PREGNANCY NOT,,,,,y,y,Claude: ok
+syn-07-0228,bn,report_symptom,"ঘন ঘন ভুল বকছে অসহ্য দুই দিন ধইরা, বিষফোঁড়া আর মেজাজ খিটখিটে নাই",ঘন ঘন = FREQUENCY | ভুল বকছে = SYMPTOM SYM_CONFUSION | অসহ্য = SEVERITY | দুই দিন = DURATION | বিষফোঁড়া = SYMPTOM SYM_BOILS NOT | মেজাজ খিটখিটে = SYMPTOM SYM_IRRITABILITY NOT,2,severe,often,,y,y,Claude: ok
+syn-07-0873,bn,smalltalk,তোমার বয়শ কতডা হইছে বাপু,,,,,,y,y,Claude: ok
+syn-07-0952,bn,thanks,"অনেক ধন্যবাদ, আমি এখুনি সবাইকে জানাব",,,,,,y,y,Claude: ok
+syn-07-0640,en,answer_no,no weakness at all,weakness = SYMPTOM SYM_WEAKNESS NOT,,,,q_weakness,y,y,Claude: ok
+syn-07-0660,en,answer_value,atcually thinking it is for the last few days,for the last few days = DURATION,,,,ask_more,y,y,Claude: ok
+syn-07-0587,en,answer_yes,YES WWIGHTDROPPED,,,,,q_sudden_weight_loss,n,y,Claude: weight loss not labelled
+syn-07-0567,en,ask_health_info,how to prevent sore throat in winter season,sore throat = SYMPTOM SYM_SORE_THROAT,,,,,y,y,Claude: ok
+syn-07-0733,en,book_doctor,"want to show bone docctor, need video call fast",,,,,,y,y,Claude: ok
+syn-07-0811,en,cost_help,"Need to do ct scan, where cost is low plase tell me cheap hospital",,,,,,y,y,Claude: ok
+syn-07-0507,en,emergency,EPLIEPSY ATTACK 6 HOURS SEND AMBULANCE NEAR ME,EPLIEPSY ATTACK = SYMPTOM SYM_SEIZURE | 6 HOURS = DURATION,0.25,,,,y,y,Claude: ok
+syn-07-0989,en,goodbye,"worried sick about test reports, hope to see you later if alive",,,,,,y,n,Claude: ok
+syn-07-0908,en,greeting,hi bro how are you doing today,,,,,,y,y,Claude: ok
+syn-07-0770,en,nutrition_help,need high bolod pressure weekly meal plan please help me out,,,,,,n,y,Claude: high blood pressure not labelled
+syn-07-0845,en,out_of_scope,Needhelp with land court case,,,,,,y,y,Claude: ok
+syn-07-0227,en,report_symptom,"righthand jellly in stool constantly, leg cramps",righthand = BODY_PART | jellly in stool = SYMPTOM SYM_MUCUS_IN_STOOL | constantly = FREQUENCY | leg cramps = SYMPTOM SYM_MUSCLE_CRAMP,,,constant,,y,n,Claude: ok
+syn-07-0240,en,report_symptom,baby has no short of breath chest imdrawing not going,short of breath = SYMPTOM SYM_BREATHLESSNESS NOT | chest imdrawing = SYMPTOM SYM_CHEST_INDRAWING NOT,,,,,y,y,Claude: ok
+syn-07-0130,en,report_symptom,"reading is hard, 75 year old bllurry eyes for 10 days a little",75 year old = AGE | bllurry eyes = SYMPTOM SYM_VISUAL_BLURRING | 10 days = DURATION | a little = SEVERITY,10,mild,,,y,y,Claude: ok
+syn-07-0345,en,report_symptom,31 years old male do not feel like eatig and tea coloured urine is it serious,31 years old = AGE | male = SEX | do not feel like eatig = SYMPTOM SYM_LOSS_OF_APPETITE | tea coloured urine = SYMPTOM SYM_DARK_URINE,,,,,y,y,Claude: ok
+syn-07-0264,en,report_symptom,"dizzy on standing up for four days during work beak, worried i faint",dizzy on standing up = SYMPTOM SYM_DIZZY_ON_STANDING | four days = DURATION,4,,,,y,y,Claude: ok
+syn-07-0891,en,smalltalk,this health app is very nice,,,,,,y,y,Claude: ok
+syn-07-0941,en,thanks,thanks a lot for the quick reply it helps me feel better,,,,,,y,y,Claude: ok
+syn-07-0646,mixed,answer_no,"No, খালি চূলকায় না",খালি চূলকায় = SYMPTOM SYM_ITCHING NOT,,,,q_itching,y,y,Claude: ok
+syn-07-0690,mixed,answer_value,two months ধরে হচ্ছে,two months = DURATION,60,,,ask_more,y,y,Claude: ok
+syn-07-0604,mixed,answer_yes,"hæ, amar body feels stiff r মাংসপেশি শক্ত লাগে",body feels stiff = SYMPTOM SYM_MUSCLE_STIFFNESS,,,,q_muscle_stiffness,n,y,Claude: symptom not labelled
+syn-07-0534,mixed,ask_health_info,period problems এর কি কোন test আছে,,,,,,y,y,Claude: ok
+syn-07-0742,mixed,book_doctor,"diabetes doctor কোন কোন দিন sit করেন, appointment nite চাচ্ছি urgent",,,,,,y,y,Claude: ok
+syn-07-0786,mixed,cost_help,Dhanmondi area te thyroid test এর fee কত?,,,,,,y,y,Claude: ok
+syn-07-0498,mixed,emergency,onek hit my head আর ঘা পেকে গেছে নাই,onek = SEVERITY | hit my head = SYMPTOM SYM_HEAD_INJURY | ঘা পেকে গেছে = SYMPTOM SYM_SKIN_INFECTION NOT,,severe,,,y,n,Claude: ok
+syn-07-0985,mixed,goodbye,"allah hafez, পরে আবার কথা হবে",,,,,,y,y,Claude: ok
+syn-07-0917,mixed,greeting,"adabbhai, কেমন আছেন আপনারা",,,,,,y,y,Claude: ok
+syn-07-0784,mixed,nutrition_help,High bloodpressure এর জন্য একটা good food chart দিন,,,,,,n,y,Claude: high blood pressure not labelled
+syn-07-0841,mixed,out_of_scope,election এর result কবে দিবে,,,,,,y,y,Claude: ok
+syn-07-0333,mixed,report_symptom,"Hi, shobsomoy halka টক ঢেকুর ও weak muscles for 3 weeks.",shobsomoy = FREQUENCY | halka = SEVERITY | টক ঢেকুর = SYMPTOM SYM_HEARTBURN | weak muscles = SYMPTOM SYM_PARTIAL_PARESIS | 3 weeks = DURATION,21,mild,constant,,y,y,Claude: ok
+syn-07-0079,mixed,report_symptom,"amar জ্বর ছেড়ে গেছে, এখন ki করব",জ্বর ছেড়ে গেছে = SYMPTOM SYM_RECENT_FEVER,,,,,y,y,Claude: ok
+syn-07-0383,mixed,report_symptom,"আমার বয়স 19 বছর, কান এ কি যেন সমস্যা, kan bondho lage study করার সময় খুব সমস্যা হয়",19 বছর = AGE | kan bondho lage = SYMPTOM SYM_HEARING_LOSS,,,,,y,y,Claude: ok
+syn-07-0404,mixed,report_symptom,"ajke হঠাৎ করেই halka শ্বাসকষ্ট feel হচ্ছে. ভাই এটা কি কোনো serious ব্যাপার নাকি এমনিতেই ঠিক হয়ে যাবে, একটু বলবি কি?",halka = SEVERITY | শ্বাসকষ্ট = SYMPTOM SYM_BREATHLESSNESS,,mild,,,y,y,Claude: ok
+syn-07-0409,mixed,report_symptom,ami ekjon male amar তলপেটের ডান পাশে ব্যথা হচ্ছে kintu breathingquickly nai,male = SEX | তলপেটের ডান পাশে ব্যথা = SYMPTOM SYM_RIGHT_LOWER_ABDOMINAL_PAIN | breathingquickly = SYMPTOM SYM_FAST_BREATHING NOT,,,,,y,y,Claude: ok
+syn-07-0892,mixed,smalltalk,কে বানাইছে তোমাকে? who made you?,,,,,,y,y,Claude: ok
+syn-07-0940,mixed,thanks,"thanks doctor, ami এখন একটু better feel করতেছি",,,,,,y,y,Claude: ok

@@ -1,0 +1,74 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-01-0631,banglish,answer_no,na emon kichhu dekhi naaaa,,,,,q_visual_blurring,y,y,Claude: ok
+syn-01-0698,banglish,answer_value,amr bosh 39 bosor,39 bosor = AGE,,,,q_age,y,y,Claude: ok
+syn-01-0612,banglish,answer_yes,ha mangshopeshi shokto,mangshopeshi shokto = SYMPTOM SYM_MUSCLE_STIFFNESS,,,,q_muscle_stiffness,y,y,Claude: ok
+syn-01-0553,banglish,ask_health_info,pneumonia hole ki shonghote gorom tel malish korle bhalo hoy naki,,,,,,y,y,Claude: ok
+syn-01-0738,banglish,book_doctor,Skin doctor appointmant chai,,,,,,y,y,Claude: ok
+syn-01-0788,banglish,cost_help,ct scan korate koto taka kharcha hobe,,,,,,y,y,Claude: ok
+syn-01-0504,banglish,emergency,"amr mukh pure geche ebong pith e foska poreche, ekhon ki korbo?",mukh pure geche = SYMPTOM SYM_SERIOUS_BURN | pith = BODY_PART | foska = SYMPTOM SYM_BLISTERS,,,,,y,y,Claude: ok
+syn-01-0431,banglish,emergency,mathay aghat paici ar kata shukay na taratari kisu aushudh den vai,mathay aghat = SYMPTOM SYM_HEAD_INJURY | kata shukay na = SYMPTOM SYM_DELAYED_HEALING,,,,,y,y,Claude: ok
+syn-01-0974,banglish,goodbye,"good nght, dorkar poleabar asbo pore",,,,,,y,y,Claude: ok
+syn-01-0917,banglish,greeting,"shuvo sokal doctor sahab. asha kori apni valo achen. ajke ektu kotha chilo amr shomporke, time pele janaben",,,,,,y,y,Claude: ok
+syn-01-0783,banglish,nutrition_help,"ami ekhon garvoboti, kon khabar gulo ammake khawa theke biroto thakte hobe",garvoboti = SYMPTOM SYM_PREGNANCY,,,,,y,y,Claude: ok
+syn-01-0850,banglish,out_of_scope,train er ticket pawa jacche na keno,,,,,,y,y,Claude: ok
+syn-01-0081,banglish,report_symptom,"amar shaghorer appendix er betha khub barse, hatu betha nai",appendix er betha = SYMPTOM SYM_RIGHT_LOWER_ABDOMINAL_PAIN | khub = SEVERITY | hatu betha = SYMPTOM SYM_KNEE_PAIN NOT,,severe,,,y,y,Claude: ok
+syn-01-0194,banglish,report_symptom,khete kaj korar shomoy amar chokhe chot legeche ekhon chokhtheke pani porse r dekhte osomvob koshto hocche ki korbo ehon,chokhe chot legeche = SYMPTOM SYM_EYE_INJURY,,,,,n,y,Claude: symptom not labelled
+syn-01-0272,banglish,report_symptom,"80 bosor boyos amr, 12 din dhore khub tension e achi",80 bosor = AGE | 12 din = DURATION | khub tension e achi = SYMPTOM SYM_ANXIETY,12,,,,y,y,Claude: ok
+syn-01-0181,banglish,report_symptom,khete iccha kore na 1 din dhore. khabar dekhe bojhi ki jani ki hocche amr.,khete iccha kore na = SYMPTOM SYM_LOSS_OF_APPETITE | 1 din = DURATION,1,,,,y,y,Claude: ok
+syn-01-0314,banglish,report_symptom,ojon barche mejaj khitkhite ghum ashe na,ojon barche = SYMPTOM SYM_WEIGHT_GAIN | mejaj khitkhite = SYMPTOM SYM_IRRITABILITY | ghum ashe na = SYMPTOM SYM_INSOMNIA,,,,,y,y,Claude: ok
+syn-01-0301,banglish,report_symptom,33 bosor boyos ektu shobsomoy hojome somossa naki boro rokom kichu,33 bosor = AGE | ektu = SEVERITY | shobsomoy = FREQUENCY | hojome somossa = SYMPTOM SYM_INDIGESTION,,mild,constant,,y,y,Claude: ok
+syn-01-0862,banglish,smalltalk,"ekta moja boli shonen, murgi ken dim pare na",,,,,,y,y,Claude: ok
+syn-01-0946,banglish,thanks,"apnar poramorsho niye khub upkorito hoyechi, onek dhonnobd",,,,,,y,y,Claude: ok
+syn-01-0648,bn,answer_no,"নাাা, চুল পড়া নাই",চুল পড়া = SYMPTOM SYM_ALOPECIA NOT,,,,q_alopecia,y,y,Claude: ok
+syn-01-0692,bn,answer_value,1 দিন,1 দিন = DURATION,1,,,ask_more,y,y,Claude: ok
+syn-01-0574,bn,answer_yes,হ্যাঁ লাগে তো,,,,,q_weakness,y,y,Claude: ok
+syn-01-0512,bn,ask_health_info,পাতলা পায়খানা কেন হয় গো ভাইয়া আর শরীরে পানি কেন শুকাইয়া যায়?,পাতলা পায়খানা = SYMPTOM SYM_DIARRHOEA,,,,,y,y,Claude: ok
+syn-01-0705,bn,book_doctor,হাড়ের ডাক্তারের সিরিয়াল নেওয়া যাবে,,,,,,y,y,Claude: ok
+syn-01-0821,bn,cost_help,সিটি স্ক্যান করতে মোট কত টাকা খরচ হবে,,,,,,y,y,Claude: ok
+syn-01-0430,bn,emergency,"ঠোঁট নীল হয়ে যাইতেছে, বুকে চাপ লাগে না।",ঠোঁট নীল = SYMPTOM SYM_BLUE_LIPS | বুকে চাপ লাগে = SYMPTOM SYM_CHEST_TIGHTNESS NOT,,,,,y,y,Claude: ok
+syn-01-0996,bn,goodbye,"শুভ রাত্রি, কাজে যাচ্ছি",,,,,,y,y,Claude: ok
+syn-01-0900,bn,greeting,আছো কেউ ভাইইইই,,,,,,y,y,Claude: ok
+syn-01-0779,bn,nutrition_help,"আমার সূগার আছে, এই সপ্তাহের জন্য একটা চার্ট বানায় দেন কি কি খাইতে পারব",,,,,,y,y,Claude: ok
+syn-01-0838,bn,out_of_scope,"ভাই, একটা হিন্দি গান শুনতে চাইছিলাম কিন্তু এই অ্যাপে তো শুধু ডাক্তার পাওয়া যায়, গান চালাইতে পারবেন নি একটু?",,,,,,y,y,Claude: ok
+syn-01-0334,bn,report_symptom,হাতে হাড় ভেঙে গেছে আমার। চোয়াল শক্ত হয়ে গেছে একদম। এটা কি কোনো মারাত্মক ব্যাপার নাকি ডক্টর?,হাতে = BODY_PART | হাড় ভেঙে গেছে = SYMPTOM SYM_BONE_JOINT_INJURY | চোয়াল শক্ত হয়ে গেছে = SYMPTOM SYM_JAW_STIFFNESS,,,,,y,y,Claude: ok
+syn-01-0033,bn,report_symptom,৬ মাস ঘুম না হওয়া ও বুক ধড়ফড় করা,৬ মাস = DURATION | ঘুম না হওয়া = SYMPTOM SYM_INSOMNIA | বুক ধড়ফড় করা = SYMPTOM SYM_PALPITATIONS,180,,,,y,y,Claude: ok
+syn-01-0211,bn,report_symptom,"৫৯বছর বয়শ, দুই দিন ধরে গাঢ় হলুদ প্রস্রাব, প্রস্রাব কম হয় নাাা, এটা কি কোনো বড় রোগ",৫৯বছর = AGE | দুই দিন = DURATION | গাঢ় হলুদ প্রস্রাব = SYMPTOM SYM_DARK_URINE | প্রস্রাব কম হয় = SYMPTOM SYM_REDUCED_URINE NOT,2,,,,y,y,Claude: ok
+syn-01-0394,bn,report_symptom,"13 দিন ধরে সবসময় লাল প্রস্রাব হইতেছে, কিডনিতে ব্যথা নাই",13 দিন = DURATION | সবসময় = FREQUENCY | লাল প্রস্রাব = SYMPTOM SYM_BLOOD_IN_URINE | কিডনিতে ব্যথা = SYMPTOM SYM_FLANK_PAIN NOT,13,,constant,,y,y,Claude: ok
+syn-01-0038,bn,report_symptom,"আমার বয়স ৫৪ বছর, চোখ লাল হওয়া শমস্যা দেখা দিছে কিন্তু চোখে পিচুটি নাই",৫৪ বছর = AGE | চোখ লাল হওয়া = SYMPTOM SYM_RED_EYE | চোখে পিচুটি = SYMPTOM SYM_EYE_DISCHARGE NOT,,,,,y,y,Claude: ok
+syn-01-0892,bn,smalltalk,আপনার বয়স কত ভাইয়া একটূ বলবেন,,,,,,y,y,Claude: ok
+syn-01-0947,bn,thanks,খুব দ্রুত উত্তর দেওয়ার জন্য অনেক ধন্যবাদ আপনার জন্য দোয়া রইল যেন ভালো থাকেন,,,,,,y,y,Claude: ok
+syn-01-0650,en,answer_no,no yeast infection,yeast infection = SYMPTOM SYM_GENITAL_THRUSH NOT,,,,q_genital_thrush,y,y,Claude: ok
+syn-01-0691,en,answer_value,hmm around 22 year old,22 year old = AGE,,,,q_age,y,y,Claude: ok
+syn-01-0613,en,answer_yes,YES HUNGRY SOON AFTRR EATING,HUNGRY SOON AFTRR EATING = SYMPTOM SYM_POLYPHAGIA,,,,q_polyphagia,y,y,Claude: ok
+syn-01-0569,en,ask_health_info,"sir, how long doesallergy and itching last generalyl",itching = SYMPTOM SYM_ITCHING,,,,,y,y,Claude: ok
+syn-01-0741,en,book_doctor,skin doctor when sit,,,,,,y,y,Claude: ok
+syn-01-0807,en,cost_help,how muchtital cost for dengue test,,,,,,y,y,Claude: ok
+syn-01-0471,en,emergency,"unbearable child swallowed a coin, 61 years old feeling this now",unbearable = SEVERITY | child swallowed a coin = SYMPTOM SYM_CHOKING | 61 years old = AGE,,severe,,,y,n,Claude: ok
+syn-01-0985,en,goodbye,ok going now bye need to leave phone talk later,,,,,,y,y,Claude: ok
+syn-01-0926,en,greeting,hello sir i am back again today to talk about this,,,,,,y,y,Claude: ok
+syn-01-0781,en,nutrition_help,"i have sugar problem, what to eat in morning",,,,,,y,y,Claude: ok
+syn-01-0853,en,out_of_scope,"my girlfriend is not talking with me properly, please tell what to do now",,,,,,y,y,Claude: ok
+syn-01-0124,en,report_symptom,"11 year old bitten by an animal, left leg nightsweats worst at evwning",11 year old = AGE | bitten by an animal = SYMPTOM SYM_ANIMAL_BITE | left leg = BODY_PART | nightsweats = SYMPTOM SYM_NIGHT_SWEATS,,,,,y,y,Claude: ok
+syn-01-0239,en,report_symptom,"baby is crying and has a little weakness, he cannot sleeep at nightproperly now",a little = SEVERITY | weakness = SYMPTOM SYM_WEAKNESS | cannot sleeep = SYMPTOM SYM_INSOMNIA,,mild,,,y,y,Claude: ok
+syn-01-0095,en,report_symptom,"FEMALE HAVING MOUTHFEELS DRY, SUDDEN URGE TO URINNATE, REPEATED VOMITING TERRIBLE PROBLEM, WHY THIS HAPPENING",FEMALE = SEX | MOUTHFEELS DRY = SYMPTOM SYM_DRY_MOUTH | SUDDEN URGE TO URINNATE = SYMPTOM SYM_URINARY_URGENCY | REPEATED VOMITING = SYMPTOM SYM_PERSISTENT_VOMITING | TERRIBLE = SEVERITY,,severe,,,y,y,Claude: ok
+syn-01-0357,en,report_symptom,"my 10 year old has no loss of balance at all, is it something serious",10 year old = AGE | loss of balance = SYMPTOM SYM_LOSS_OF_BALANCE NOT,,,,,y,y,Claude: ok
+syn-01-0865,en,smalltalk,why the chicken cross the road,,,,,,y,y,Claude: ok
+syn-01-0962,en,thanks,"thanks so much for the quick reply, god bless you",,,,,,y,y,Claude: ok
+syn-01-0625,mixed,answer_no,"না, আমার chulkani নাই স্যার।",chulkani = SYMPTOM SYM_ITCHING NOT,,,,q_itching,y,y,Claude: ok
+syn-01-0690,mixed,answer_value,"আমি তো আসলে meye, ঠিক বুঝতে পারছী না",meye = SEX,,,,q_gender,y,y,Claude: ok
+syn-01-0596,mixed,answer_yes,"হ্যাঁ, yes ঠিক বলেছেন",,,,,q_obesity,y,y,Claude: ok
+syn-01-0534,mixed,ask_health_info,Jaundice হলে patient er care কিভাবে নিতে হয়,Jaundice = SYMPTOM SYM_JAUNDICE,,,,,y,y,Claude: ok
+syn-01-0706,mixed,book_doctor,"skinspecialist doctor এর appt টা change করতে চাই। Friday তে শম্ভব না, অন্য কোনো day তে slot দেন প্লিজ।",,,,,,y,y,Claude: ok
+syn-01-0795,mixed,cost_help,"blood sugar test korate koto taka nibe, কোন hospital e কম খরচে hobe janaben",,,,,,y,y,Claude: ok
+syn-01-0425,mixed,emergency,৪২ বছর বয়সী মহিলা patient এর face is uneven সমস্যাটা দিন দিন বাড়ছে,৪২ বছর = AGE | মহিলা = SEX | face is uneven = SYMPTOM SYM_FACE_DROOP,,,,,y,y,Claude: ok
+syn-01-0976,mixed,goodbye,"khoda hafez, দরকার পড়ে again text করব",,,,,,y,y,Claude: ok
+syn-01-0914,mixed,greeting,"Salamdoctor ভাই, কোনো doctor কি আছেন এখানে please",,,,,,y,y,Claude: ok
+syn-01-0769,mixed,nutrition_help,high blood pressure er রোগী হিসেবে morning এ কি khabo,,,,,,n,y,Claude: high blood pressure not labelled
+syn-01-0839,mixed,out_of_scope,"mobile recharge হচ্ছে না কেন, data pack ki ase ni",,,,,,y,y,Claude: ok
+syn-01-0154,mixed,report_symptom,baby r প্রস্রাব বন্ধ nai,প্রস্রাব বন্ধ = SYMPTOM SYM_URINARY_RETENTION NOT,,,,,y,y,Claude: ok
+syn-01-0130,mixed,report_symptom,"JAPSA DEKHI, চুল উঠে যায় MODERATE এবং অতিরিক্ত পিপাসা",JAPSA DEKHI = SYMPTOM SYM_VISUAL_BLURRING | চুল উঠে যায় = SYMPTOM SYM_ALOPECIA | MODERATE = SEVERITY | অতিরিক্ত পিপাসা = SYMPTOM SYM_POLYDIPSIA,,moderate,,,y,y,Claude: ok
+syn-01-0015,mixed,report_symptom,"Stomach ache কাল রাত থেকে, serious কিছু কি?",Stomach ache = SYMPTOM SYM_ABDOMINAL_PAIN | কাল রাত থেকে = DURATION,1,,,,y,y,Claude: ok
+syn-01-0133,mixed,report_symptom,"salam, amar ছেলে er ৩ soptah dhore শামান্য নাক দিয়ে রক্ত পড়া ar headache hocche, sathe tiny red dots ase",ছেলে = SEX | ৩ soptah = DURATION | শামান্য = SEVERITY | নাক দিয়ে রক্ত পড়া = SYMPTOM SYM_NOSEBLEED | headache = SYMPTOM SYM_HEADACHE | tiny red dots = SYMPTOM SYM_RED_SPOTS_UNDER_SKIN,21,mild,,,y,y,Claude: ok
+syn-01-0120,mixed,report_symptom,"chele tar ghar shokto কিন্তু শরীর গরম নাই, কোনো serious কিছু না তো",chele = SEX | ghar shokto = SYMPTOM SYM_STIFF_NECK | শরীর গরম = SYMPTOM SYM_FEVER NOT,,,,,y,y,Claude: ok
+syn-01-0890,mixed,smalltalk,একটা funny joke বলি শুনবেন?,,,,,,y,y,Claude: ok
+syn-01-0937,mixed,thanks,"আলহামদুলিল্লাহ, feeling calmer now, আল্লাহ ভালো রাখুন",,,,,,y,y,Claude: ok

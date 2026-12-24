@@ -1,0 +1,73 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-06-0615,banglish,answer_no,"naa, amr olpotei rag hoy na ekhon ar",olpotei rag hoy = SYMPTOM SYM_IRRITABILITY NOT,,,,q_irritability,y,y,Claude: ok
+syn-06-0668,banglish,answer_value,matro 1 din dhore hocche,1 din = DURATION,1,,,ask_more,y,y,Claude: ok
+syn-06-0582,banglish,answer_yes,"hnya, chul uthe jay",chul uthe jay = SYMPTOM SYM_ALOPECIA,,,,q_alopecia,y,y,Claude: ok
+syn-06-0537,banglish,ask_health_info,dadur dadar daad kibhabe dur koorbo,daad = SYMPTOM SYM_RING_RASH,,,,,y,y,Claude: ok
+syn-06-0728,banglish,book_doctor,"heart er doctor dekhabo, serial ki hobe",,,,,,y,y,Claude: ok
+syn-06-0800,banglish,cost_help,dhanmondi thyroid test price koto,,,,,,y,y,Claude: ok
+syn-06-0491,banglish,emergency,"bhai amar sharadin ki je hocche bujhte partesi naaa, hothath kore khichuni suhru hoise. ki korbo ekhon hospital e newar age bolen to keu?",khichuni = SYMPTOM SYM_SEIZURE,,,,,y,y,Claude: ok
+syn-06-0965,banglish,goodbye,"ami ekhon line theke jacchi, dorkar hole pore abar asbo bhabchi",,,,,,y,y,Claude: ok
+syn-06-0913,banglish,greeting,"adab, kemon achen apnara, amr kothata ektu shunben ki",,,,,,y,y,Claude: ok
+syn-06-0774,banglish,nutrition_help,ojan koate am ki am khabo?,,,,,,y,y,Claude: ok
+syn-06-0857,banglish,out_of_scope,love problem solve er khoroch koto?,,,,,,y,y,Claude: ok
+syn-06-0242,banglish,report_symptom,"khabar khaite giye dekhi amar shad pai na, kintu golay betha nai ekhono.",shad pai na = SYMPTOM SYM_LOSS_OF_SMELL | golay betha = SYMPTOM SYM_SORE_THROAT NOT,,,,,y,y,Claude: ok
+syn-06-0074,banglish,report_symptom,amr bou er toh kono tolpet betga nai ar masike pet betha nai,tolpet betga = SYMPTOM SYM_LOWER_ABDOMINAL_PAIN NOT | masike pet betha = SYMPTOM SYM_PERIOD_PAIN NOT,,,,,y,y,Claude: ok
+syn-06-0213,banglish,report_symptom,Tar majhari buk varilage kintu betha pithe choray na konta dekhabbo,majhari = SEVERITY | buk varilage = SYMPTOM SYM_CHEST_TIGHTNESS | betha pithe choray = SYMPTOM SYM_PAIN_SPREADING_ARM_JAW NOT,,moderate,,,y,y,Claude: ok
+syn-06-0307,banglish,report_symptom,amar chele raite osojjo ek chokhe dekhina ar abol tablbolche.,chele = SEX | osojjo = SEVERITY | ek chokhe dekhina = SYMPTOM SYM_SUDDEN_VISION_LOSS | abol tablbolche = SYMPTOM SYM_CONFUSION,,severe,,,y,y,Claude: ok
+syn-06-0111,banglish,report_symptom,amr bacha ta vishon balance rakhte pari na ar tar gola shhukay kathhoye jay ebong jhinjhin kore,vishon = SEVERITY | balance rakhte pari na = SYMPTOM SYM_LOSS_OF_BALANCE | gola shhukay kathhoye jay = SYMPTOM SYM_POLYDIPSIA | jhinjhin kore = SYMPTOM SYM_NUMBNESS,,severe,,,y,y,Claude: ok
+syn-06-0352,banglish,report_symptom,"amr boyosh 68 bochor, goto shoptah theke amr daat betha hocche motamuti, kintu amar mone hoy ami bishonno lage na kicu tei",68 bochor = AGE | goto shoptah theke = DURATION | daat betha = SYMPTOM SYM_TOOTHACHE | motamuti = SEVERITY | bishonno lage = SYMPTOM SYM_LOW_MOOD NOT,7,moderate,,,y,y,Claude: ok
+syn-06-0875,banglish,smalltalk,tomaake ke banse bhai?,,,,,,y,y,Claude: ok
+syn-06-0937,banglish,thanks,acha thik ase tahole apnar kotha moto bujhe ektubar doctor er kase giye dekhe asbo. onek dhonnobad amake shohayota korar jonno vaiya,,,,,,y,y,Claude: ok
+syn-06-0616,bn,answer_no,"না, ওরকম তো হয় না",,,,,q_obesity,y,y,Claude: ok
+syn-06-0693,bn,answer_value,আমার বয়স এখন 61 বছর,61 বছর = AGE,,,,q_age,y,y,Claude: ok
+syn-06-0604,bn,answer_yes,হ্যাঁ তো অতিরীক্ত ক্ষুধা তো লাগতেইছে কী যে করি,অতিরীক্ত ক্ষুধা = SYMPTOM SYM_POLYPHAGIA,,,,q_polyphagia,y,y,Claude: ok
+syn-06-0530,bn,ask_health_info,চোখে শমস্যা হলে কি গোল্লাপাতা দেওয়া ঠিক?,,,,,,y,y,Claude: ok
+syn-06-0708,bn,book_doctor,"মেডিসিন স্পেশালিস্ট ডাক্তার দেখাব, সিরিয়াল পাব কি?",,,,,,y,y,Claude: ok
+syn-06-0801,bn,cost_help,ডাক্তার ফি কত গো,,,,,,y,y,Claude: ok
+syn-06-0487,bn,emergency,"সামান্য ছিলে গেছে কিন্তু হাত ভেঙেছে, তাড়াতাড়ি সাহায্য করেন।",সামান্য = SEVERITY | ছিলে গেছে = SYMPTOM SYM_WOUND | হাত ভেঙেছে = SYMPTOM SYM_BONE_JOINT_INJURY,,mild,,,y,y,Claude: ok
+syn-06-0995,bn,goodbye,"আচ্ছা ঠিক আছে, খোদা হাফেজ সবাইকে।",,,,,,y,y,Claude: ok
+syn-06-0909,bn,greeting,আদাব আরোগ্য,,,,,,y,y,Claude: ok
+syn-06-0770,bn,nutrition_help,"আমার সূগার আছে, কম দামে কি কি খাবার খেলে আমি ভালো প্রোটিন পাবো একটু জানাবেন কি",,,,,,y,y,Claude: ok
+syn-06-0842,bn,out_of_scope,আজকের নামাজের সময়সূচিটা একটু দেওয়া যাবে কি,,,,,,y,y,Claude: ok
+syn-06-0023,bn,report_symptom,"বাচ্চাটার কি হলো বুঝতেছি নাাাা, পেসাবে জ্বালা নাই, লাল প্রস্রাব নাই, জ্বর ছিল নাই",পেসাবে জ্বালা = SYMPTOM SYM_PAINFUL_URINATION NOT | লাল প্রস্রাব = SYMPTOM SYM_BLOOD_IN_URINE NOT | জ্বর ছিল = SYMPTOM SYM_RECENT_FEVER NOT,,,,,y,y,Claude: ok
+syn-06-0015,bn,report_symptom,"পায়খানার রাস্তায় গোটা নেই কিন্তু পেটের গ্যাস বের হয় না, কোন ডাক্তারের কাছে যাব একটু বলবেন কি",পায়খানার রাস্তায় গোটা = SYMPTOM SYM_PILES_LUMP NOT | পেটের গ্যাস বের হয় না = SYMPTOM SYM_NO_STOOL_OR_GAS,,,,,y,y,Claude: ok
+syn-06-0133,bn,report_symptom,"মামা ঘুম থেকে উঠে বলে ঘাড় ব্যথা করে, কোনো সিরিয়াস কিছু কি",ঘাড় ব্যথা করে = SYMPTOM SYM_NECK_PAIN,,,,,y,y,Claude: ok
+syn-06-0204,bn,report_symptom,"পরশু থেকে বাচ্চার পেটের পাশ থেকে কোমরে ব্যথা শুরু হইছীল, প্রস্রাব আটকে যাওয়া নাই",পরশু থেকে = DURATION | পেটের পাশ থেকে কোমরে ব্যথা = SYMPTOM SYM_FLANK_PAIN | প্রস্রাব আটকে যাওয়া = SYMPTOM SYM_URINARY_RETENTION NOT,2,,,,y,y,Claude: ok
+syn-06-0358,bn,report_symptom,মনে হয় মরে যাব,মনে হয় মরে যাব = SYMPTOM SYM_PANIC_ATTACK,,,,,y,y,Claude: ok
+syn-06-0876,bn,smalltalk,আপনারা কি কি করতে পারেন আসলে,,,,,,y,y,Claude: ok
+syn-06-0959,bn,thanks,"ধন্যবাদ ভাইয়া, আমি কালকেই ডাক্তার দেখাবো ভাবছি, দেখি কী বলে",,,,,,y,y,Claude: ok
+syn-06-0655,en,answer_no,no my wieght did not drop,,,,,q_sudden_weight_loss,n,y,Claude: weight loss not labelled
+syn-06-0703,en,answer_value,I AM 23 YEARS OLD RIGT NOW,23 YEARS OLD = AGE,,,,q_age,y,y,Claude: ok
+syn-06-0596,en,answer_yes,wound not healing,wound not healing = SYMPTOM SYM_DELAYED_HEALING,,,,q_delayed_healing,y,y,Claude: ok
+syn-06-0511,en,ask_health_info,can you tell me how to recognise diabetes? what are the main warning signs people usuallynotice firat in daily life?,,,,,,y,y,Claude: ok
+syn-06-0731,en,book_doctor,I want to consult an eye doctor for my vision problem. Please arrange a video call with the doctor as soon as possible.,,,,,,y,y,Claude: ok
+syn-06-0798,en,cost_help,ct scan total cost kitna h,,,,,,y,n,Claude: ok
+syn-06-0437,en,emergency,"head injury and lockjaw, blood will not stop. help",head injury = SYMPTOM SYM_HEAD_INJURY | lockjaw = SYMPTOM SYM_JAW_STIFFNESS | blood will not stop = SYMPTOM SYM_HEAVY_BLEEDING,,,,,y,y,Claude: ok
+syn-06-0968,en,goodbye,bye net slow keepinggoign off,,,,,,y,y,Claude: ok
+syn-06-0921,en,greeting,hi doctor. i came back again to talk about health issue because last time medicine was finished quickly. hope you remember my case details,,,,,,y,y,Claude: ok
+syn-06-0748,en,nutrition_help,"want to gain weight fast, how many calories need daily",,,,,,y,y,Claude: ok
+syn-06-0834,en,out_of_scope,can you help with passport visa please,,,,,,y,y,Claude: ok
+syn-06-0313,en,report_symptom,"noisy breathing, breathless when lingdown for 12 hrs",noisy breathing = SYMPTOM SYM_WHEEZING | breathless when lingdown = SYMPTOM SYM_BREATHLESS_LYING_DOWN | 12 hrs = DURATION,0.5,,,,y,y,Claude: ok
+syn-06-0224,en,report_symptom,"Cannot swallow for 4 weeks, is this serious doctor",Cannot swallow = SYMPTOM SYM_CANNOT_SWALLOW | 4 weeks = DURATION,28,,,,y,y,Claude: ok
+syn-06-0059,en,report_symptom,whole body pain and no bleeding gums tried tablet,whole body pain = SYMPTOM SYM_BODY_ACHE | bleeding gums = SYMPTOM SYM_BLEEDING_GUMS NOT,,,,,y,y,Claude: ok
+syn-06-0216,en,report_symptom,room seems to spin during work,room seems to spin = SYMPTOM SYM_SPINNING_SENSATION,,,,,y,y,Claude: ok
+syn-06-0886,en,smalltalk,Nothing much to do today feelinng bored sitting at home,,,,,,y,y,Claude: ok
+syn-06-0956,en,thanks,"tjank you for yourhelp, the advice really helped me",,,,,,y,y,Claude: ok
+syn-06-0617,mixed,answer_no,"na, কাটা বা ঘা শুকাতে এমনে বেশি time লাগে না",,,,,q_delayed_healing,n,y,Claude: slow healing not labelled
+syn-06-0691,mixed,answer_value,"স্যার আমি একজন man, আপনাদের help চাচ্ছি",man = SEX,,,,q_gender,y,y,Claude: ok
+syn-06-0602,mixed,answer_yes,"Ha, ami চোখে ঝাপশা দেখতেছি",,,,,q_visual_blurring,n,y,Claude: symptom not labelled
+syn-06-0557,mixed,ask_health_info,cold and flu এর জন্য what food is good,,,,,,y,y,Claude: ok
+syn-06-0722,mixed,book_doctor,appointment cancel korte হবে gynaecologist এর,,,,,,y,y,Claude: ok
+syn-06-0807,mixed,cost_help,"ultrasound er total cost কত হবে, একটু বলবেন কি",,,,,,y,y,Claude: ok
+syn-06-0493,mixed,emergency,এই পুরুষ er গলায় আটকে শ্বাস নিতে পারছে না প্রচণ্ড খারাপ অবস্হা getting worse,পুরুষ = SEX | গলায় আটকে শ্বাস নিতে পারছে না = SYMPTOM SYM_CHOKING | প্রচণ্ড = SEVERITY,,severe,,,y,y,Claude: ok
+syn-06-0980,mixed,goodbye,"good night, ঘুমাবো now",,,,,,y,y,Claude: ok
+syn-06-0907,mixed,greeting,আদাব arogya kemon achen apni ajke?,,,,,,y,y,Claude: ok
+syn-06-0773,mixed,nutrition_help,কোন খাবারগূলো খাওয়া যাবে না? please জানাবেন,,,,,,y,y,Claude: ok
+syn-06-0827,mixed,out_of_scope,"visa renewal এর জন্য কি appointment নিতে হবে, passport expire হচ্ছে",,,,,,y,y,Claude: ok
+syn-06-0275,mixed,report_symptom,one arm is weak আর loss of balance হচ্ছে,one arm is weak = SYMPTOM SYM_ONE_SIDED_WEAKNESS | loss of balance = SYMPTOM SYM_LOSS_OF_BALANCE,,,,,y,y,Claude: ok
+syn-06-0068,mixed,report_symptom,"weightlifting korar somoy chachamoni er ওজন বেড়ে যাওয়া start hoise, আবোল তাবোল বলছে na",ওজন বেড়ে যাওয়া = SYMPTOM SYM_WEIGHT_GAIN | আবোল তাবোল বলছে = SYMPTOM SYM_CONFUSION NOT,,,,,y,y,Claude: ok
+syn-06-0003,mixed,report_symptom,"৬০ বছর বয়সীর chokh kotore 6 days ধরে, কোন doctor দেখাব",৬০ বছর = AGE | chokh kotore = SYMPTOM SYM_SUNKEN_EYES | 6 days = DURATION,6,,,,y,y,Claude: ok
+syn-06-0325,mixed,report_symptom,porshutheke আমার fever has gone কিন্তু কষ্ট কমতেছে না,porshutheke = DURATION | fever has gone = SYMPTOM SYM_RECENT_FEVER,2,,,,y,y,Claude: ok
+syn-06-0139,mixed,report_symptom,"গর্ভাবস্থা নিয়ে WORRIED, প্রস্রাবের সাথে রক্ত নেই",গর্ভাবস্থা = SYMPTOM SYM_PREGNANCY | প্রস্রাবের সাথে রক্ত = SYMPTOM SYM_BLOOD_IN_URINE NOT,,,,,y,y,Claude: ok
+syn-06-0882,mixed,smalltalk,কেমন আছিস bro,,,,,,y,y,Claude: ok
+syn-06-0957,mixed,thanks,"thank you, এখন মনে হয় relax feel হচ্ছে",,,,,,y,y,Claude: ok

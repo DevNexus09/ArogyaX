@@ -1,0 +1,74 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-02-0621,banglish,answer_no,na amr ojon besi na,,,,,q_obesity,y,y,Claude: ok
+syn-02-0704,banglish,answer_value,amr byosh holo 30bsoor,30bsoor = AGE,,,,q_age,y,y,Claude: ok
+syn-02-0611,banglish,answer_yes,hnn gopn ongo chulkay ar shaddachop pore,chulkay = SYMPTOM SYM_ITCHING,,,,q_genital_thrush,n,y,Claude: wrong symptom code: genital itching
+syn-02-0525,banglish,ask_health_info,diabetes thakle ki ki khabar khawa valo ar konta khawa jabe na? ektu bujhiye bolben ki ki khele sugar control thake?,,,,,,y,y,Claude: ok
+syn-02-0715,banglish,book_doctor,amar chele er jonno diabetes doctor dekhaite chai,chele = SEX,,,,,y,y,Claude: ok
+syn-02-0817,banglish,cost_help,"mirpur er kase kon pharrmacy te amr monthly medicine kom dam e pabo, ektu price ta janaben?",,,,,,y,y,Claude: ok
+syn-02-0416,banglish,emergency,"hostel e ashi, shamanno gland fula ar kashle rokto ashe, ki krbo vai",shamanno = SEVERITY | gland fula = SYMPTOM SYM_SWOLLEN_GLANDS | kashle rokto ashe = SYMPTOM SYM_COUGHING_BLOOD,,mild,,,y,y,Claude: ok
+syn-02-0996,banglish,goodbye,phone ar charge nai ekhon ki korbo allah hafez,,,,,,y,y,Claude: ok
+syn-02-0908,banglish,greeting,"shubho shondha atgya, apnara ki amake ektu shohayota korte parben",,,,,,y,y,Claude: ok
+syn-02-0756,banglish,nutrition_help,"takar khub abhab, ekhon sokale ki khabo bujte partesi na vai",,,,,,y,y,Claude: ok
+syn-02-0855,banglish,out_of_scope,"ajke ki akash meghla thakbe naki bristi nambe kothao, ektu janaben amake. r ekhon ki baire baher howa ki thanda naki gorom lagtese bujte partesi na",,,,,,y,y,Claude: ok
+syn-02-0360,banglish,report_symptom,koyek din dhore amr ghono ghono shash hocche kintu hap dhote naaaa,koyek din dhore = DURATION | ghono ghono shash = SYMPTOM SYM_FAST_BREATHING | hap dhote = SYMPTOM SYM_BREATHLESSNESS NOT,,,,,y,y,Claude: ok
+syn-02-0038,banglish,report_symptom,"tar boyos 26 bosor, dosh ghonta dhore rat dupure majhe majhe majhari rokom ghad sokto kintu jor kome geche nai",26 bosor = AGE | dosh ghonta = DURATION | majhe majhe = FREQUENCY | majhari = SEVERITY | ghad sokto = SYMPTOM SYM_STIFF_NECK | jor kome geche = SYMPTOM SYM_RECENT_FEVER NOT,0.42,moderate,sometimes,,y,y,Claude: ok
+syn-02-0056,banglish,report_symptom,"char ghonta dhore ghum theke uthe kane shumi naaaa, olpo kaner pechone fola",char ghonta = DURATION | ghum theke uthe kane shumi naaaa = SYMPTOM SYM_SUDDEN_HEARING_LOSS | olpo = SEVERITY | kaner pechone fola = SYMPTOM SYM_SWELLING_BEHIND_EAR,0.17,mild,,,y,y,Claude: ok
+syn-02-0040,banglish,report_symptom,kal rat theke amr meye tar kidney te beha bolsilo ebong nabhir niche betha o hocche tar pasha pashi prosab dhore rakhte pari na ki korbo,kal rat theke = DURATION | meye = SEX | kidney te beha = SYMPTOM SYM_FLANK_PAIN | nabhir niche betha = SYMPTOM SYM_LOWER_ABDOMINAL_PAIN | prosab dhore rakhte pari na = SYMPTOM SYM_URINARY_URGENCY,1,,,,y,y,Claude: ok
+syn-02-0218,banglish,report_symptom,dada 36 bochor boyosh aamshoy nai kintu 3 shoptah dhore ektu camra tanledhire fere,36 bochor = AGE | aamshoy = SYMPTOM SYM_MUCUS_IN_STOOL NOT | 3 shoptah = DURATION | ektu = SEVERITY | camra tanledhire fere = SYMPTOM SYM_SKIN_PINCH_SLOW,21,mild,,,y,y,Claude: ok
+syn-02-0174,banglish,report_symptom,Sokal bela ghum theke uthei amr rokto bomi hoy kintu amar kono tok dhekur nai ami khub voye asi,rokto bomi = SYMPTOM SYM_BLOOD_IN_VOMIT | tok dhekur = SYMPTOM SYM_HEARTBURN NOT,,,,,y,y,Claude: ok
+syn-02-0890,banglish,smalltalk,ashale ami janite chaslam je apnar boys koto hocche ekhon,,,,,,y,y,Claude: ok
+syn-02-0944,banglish,thanks,"sob bujhhsi bhai, onek dhonnobad amake help korar jonno",,,,,,y,y,Claude: ok
+syn-02-0622,bn,answer_no,বারবার প্রস্রাব নাই,বারবার প্রস্রাব = SYMPTOM SYM_POLYURIA NOT,,,,q_polyuria,y,y,Claude: ok
+syn-02-0684,bn,answer_value,রোগীর বয়শ প্রায় 2 বছর হতেছে গো,2 বছর = AGE,,,,ask_patient_age,y,y,Claude: ok
+syn-02-0599,bn,answer_yes,হ্যাঁ চুল পড়া হচ্ছে তো,চুল পড়া = SYMPTOM SYM_ALOPECIA,,,,q_alopecia,y,y,Claude: ok
+syn-02-0532,bn,ask_health_info,কাশি হলে রোগীর যত্ন কীভাবে নেব,কাশি = SYMPTOM SYM_COUGH,,,,,y,y,Claude: ok
+syn-02-0708,bn,book_doctor,কালকে কিশের ফ্রি স্লট আছে নাক কান গলা ডাক্তার দেখামু,,,,,,y,y,Claude: ok
+syn-02-0795,bn,cost_help,ইশিজি করতে কত টাকা লাগবো,,,,,,y,y,Claude: ok
+syn-02-0485,bn,emergency,"স্বামী খামারে পইড়া গেছে, মুখে ফেনা আর খিঁচূনি শুরু হইছে তাড়াতাড়ি আসেন",খিঁচূনি = SYMPTOM SYM_SEIZURE,,,,,y,y,Claude: ok
+syn-02-0976,bn,goodbye,"আচ্ছা তাহলে এখন রাখি ভাইইই, পরে আবার কথা হবে নি, দেখি কি করা যায় আর কি",,,,,,y,y,Claude: ok
+syn-02-0909,bn,greeting,"আদাব, আমি আবার আসলামআপনাদের এখানে",,,,,,y,y,Claude: ok
+syn-02-0784,bn,nutrition_help,"ভাইরে শংসার তো টাইট বাজেট, এখন পোলাপানরে ভাত দিমু না রুটি দিমু কিচ্ছু বুঝতেছি না রে দোস্ত",,,,,,y,y,Claude: ok
+syn-02-0846,bn,out_of_scope,অনলাইন থেকে টাকা ইনকাম করার কি কোনো উপায় আছে ভাই? রেট কেমন?,,,,,,y,y,Claude: ok
+syn-02-0254,bn,report_symptom,"বাচ্চাটা একদম নিস্তেজ হয়ে গেছে আর কিছুই গিলতে পারছে না, কলেরার মতো পায়খানা নাই",নিস্তেজ = SYMPTOM SYM_LETHARGY | কিছুই গিলতে পারছে না = SYMPTOM SYM_UNABLE_TO_DRINK | কলেরার মতো পায়খানা = SYMPTOM SYM_RICE_WATER_STOOL NOT,,,,,y,y,Claude: ok
+syn-02-0191,bn,report_symptom,মাঝে মাঝে মাইগ্রেন ওঠে আট দিন ধইরা নাকের পাশে ব্যথা নাই,মাঝে মাঝে = FREQUENCY | মাইগ্রেন = SYMPTOM SYM_ONE_SIDED_HEADACHE | আট দিন = DURATION | নাকের পাশে ব্যথা = SYMPTOM SYM_FACIAL_SINUS_PAIN NOT,8,,sometimes,,y,y,Claude: ok
+syn-02-0201,bn,report_symptom,"সালাম, ঘন ঘন মলের সাথে রক্ত যাইতেছে, পায়ে খিল ধরে না",ঘন ঘন = FREQUENCY | মলের সাথে রক্ত = SYMPTOM SYM_BLOOD_IN_STOOL | পায়ে খিল ধরে = SYMPTOM SYM_MUSCLE_CRAMP NOT,,,often,,y,y,Claude: ok
+syn-02-0065,bn,report_symptom,"আসসালামু আলাইকুম, 7 বছর বয়শ বাচ্চার, 9 দিন ধরে হঠাৎ শুকিয়ে গেছি কিন্তু হঠাৎ তীব্র মাথাব্যথা নাই, কোন ডাক্তার দেখাবো?",7 বছর = AGE | 9 দিন = DURATION | হঠাৎ শুকিয়ে গেছি = SYMPTOM SYM_SUDDEN_WEIGHT_LOSS | হঠাৎ তীব্র মাথাব্যথা = SYMPTOM SYM_SUDDEN_SEVERE_HEADACHE NOT,9,,,,y,n,Claude: ok
+syn-02-0157,bn,report_symptom,শরীর চলে না আর বিষফোঁড়া আছে কিন্তু যৌনাঙ্গে চুলকানি নাই,শরীর চলে না = SYMPTOM SYM_WEAKNESS | বিষফোঁড়া = SYMPTOM SYM_BOILS | যৌনাঙ্গে চুলকানি = SYMPTOM SYM_GENITAL_ITCHING NOT,,,,,y,y,Claude: ok
+syn-02-0217,bn,report_symptom,বুইনার একটু গর্ভের শিশু কম নড়া কি ডাক্তার দেখাবো,একটু = SEVERITY | গর্ভের শিশু কম নড়া = SYMPTOM SYM_REDUCED_FETAL_MOVEMENT,,mild,,,y,n,Claude: ok
+syn-02-0868,bn,smalltalk,ভাই আপনি কি বাংলায় কথা কন,,,,,,y,y,Claude: ok
+syn-02-0932,bn,thanks,"কথাগুলো শুনে অনেক ভালো লাগতেছে, এখন মাথা ঠান্ডা হইছে",,,,,,y,y,Claude: ok
+syn-02-0650,en,answer_no,no sir,,,,,q_obesity,y,y,Claude: ok
+syn-02-0673,en,answer_value,patient is 10years old,10years old = AGE,,,,ask_patient_age,y,y,Claude: ok
+syn-02-0614,en,answer_yes,yes slow heaaling,slow heaaling = SYMPTOM SYM_DELAYED_HEALING,,,,q_delayed_healing,y,y,Claude: ok
+syn-02-0544,en,ask_health_info,Ear pain problem can it spread to others or not,Ear pain = SYMPTOM SYM_EAR_PAIN,,,,,y,y,Claude: ok
+syn-02-0731,en,book_doctor,need to book eye doctor for my mother,,,,,,y,y,Claude: ok
+syn-02-0823,en,cost_help,can you pelase tell me total cost for mri test,,,,,,y,y,Claude: ok
+syn-02-0461,en,emergency,uncle stabbed with a knife and cut my hand in the thigh cannot open my mouth. nobody else is at home now.,stabbed with a knife = SYMPTOM SYM_DEEP_WOUND | cut my hand = SYMPTOM SYM_WOUND | thigh = BODY_PART | cannot open my mouth = SYMPTOM SYM_JAW_STIFFNESS,,,,,y,n,Claude: ok
+syn-02-0978,en,goodbye,bye for now will comeback later if neeeded,,,,,,y,y,Claude: ok
+syn-02-0924,en,greeting,adab i am new here tosay,,,,,,y,y,Claude: ok
+syn-02-0749,en,nutrition_help,want to gain weight. need a proper food chart. feeling too weak to eat much these days. please help me out.,,,,,,n,y,Claude: tiredness or weakness not labelled
+syn-02-0827,en,out_of_scope,sir when school exam result will published can you tell me because I am waiting for long time to check,,,,,,y,y,Claude: ok
+syn-02-0080,en,report_symptom,"Hi there, I have red eye and eye hurts for a month. It started slowly but now bothering me a lot during work. What medicine to take?",red eye = SYMPTOM SYM_RED_EYE | eye hurts = SYMPTOM SYM_EYE_PAIN | for a month = DURATION,30,,,,y,y,Claude: ok
+syn-02-0397,en,report_symptom,"weakness in both legs, what should i do",weakness in both legs = SYMPTOM SYM_BOTH_LEGS_WEAK,,,,,y,y,Claude: ok
+syn-02-0261,en,report_symptom,my cousin has belly pain for 12 days now which kind of docror to see for this issue?,belly pain = SYMPTOM SYM_ABDOMINAL_PAIN | 12 days = DURATION,12,,,,y,y,Claude: ok
+syn-02-0405,en,report_symptom,"paplitations for 11 days now, what to do bro",paplitations = SYMPTOM SYM_PALPITATIONS | 11 days = DURATION,11,,,,y,y,Claude: ok
+syn-02-0891,en,smalltalk,why did the chicken cross the road sir,,,,,,y,y,Claude: ok
+syn-02-0960,en,thanks,"Thanks so much, may God bless you, I will tell my faimly all your advice now.",,,,,,y,y,Claude: ok
+syn-02-0646,mixed,answer_no,"amar গলা শুকিয়ে যায় নাই, just curious",গলা শুকিয়ে যায় = SYMPTOM SYM_POLYDIPSIA NOT,,,,q_polydipsia,y,y,Claude: ok
+syn-02-0693,mixed,answer_value,"বয়স হলো আর কি, আসলে বাচ্চাটার বয়স 4 bochor",4 bochor = AGE,,,,ask_patient_age,y,y,Claude: ok
+syn-02-0610,mixed,answer_yes,হ্যাঁ khaoar poreokhide লাগে,khaoar poreokhide = SYMPTOM SYM_POLYPHAGIA,,,,q_polyphagia,y,y,Claude: ok
+syn-02-0543,mixed,ask_health_info,Heat exhaustion আর heat stroke চেনার উপায় কি,heat stroke = SYMPTOM SYM_OVERHEATED,,,,,n,y,Claude: heat exhaustion not labelled
+syn-02-0709,mixed,book_doctor,আসসালামু আলাইকুম। একজন gynaecologist এর সাথে একটি video call বুক করতে চাই। এটা কি আজকেই পসিবল,,,,,,y,y,Claude: ok
+syn-02-0803,mixed,cost_help,"blood test করাব, খরচ koto taka লাগবে বলুন তো?",,,,,,y,y,Claude: ok
+syn-02-0499,mixed,emergency,one side of the facefell আর bp high এখন কি করব?,one side of the facefell = SYMPTOM SYM_FACE_DROOP | bp high = SYMPTOM SYM_HIGH_BLOOD_PRESSURE,,,,,y,y,Claude: ok
+syn-02-0977,mixed,goodbye,"office এর দিকে যাচ্ছি, khoda hafez",,,,,,y,y,Claude: ok
+syn-02-0912,mixed,greeting,"good evening, ami aikhaneএকদম new user",,,,,,y,y,Claude: ok
+syn-02-0771,mixed,nutrition_help,রক্ত শূন্যতার জন্য এই fruit টা খাওয়া কি ঠিক হবে,,,,,,y,y,Claude: ok
+syn-02-0844,mixed,out_of_scope,ভালো একটি phone পাওয়া যাবে কি,,,,,,y,y,Claude: ok
+syn-02-0338,mixed,report_symptom,"আমার রক্ত বমি FREQUENTLY হচ্ছে, এখন KI করব",রক্ত বমি = SYMPTOM SYM_BLOOD_IN_VOMIT | FREQUENTLY = FREQUENCY,,,often,,y,y,Claude: ok
+syn-02-0207,mixed,report_symptom,amar চোখ হলূদ nai r swollen belly o nai,চোখ হলূদ = SYMPTOM SYM_JAUNDICE NOT | swollen belly = SYMPTOM SYM_ABDOMINAL_SWELLING NOT,,,,,y,y,Claude: ok
+syn-02-0084,mixed,report_symptom,14 years old baccha tar 13 days ধরে thoter vitore gha সাথে দাঁত শিরশির করে,14 years old = AGE | 13 days = DURATION | thoter vitore gha = SYMPTOM SYM_MOUTH_ULCER | দাঁত শিরশির করে = SYMPTOM SYM_TOOTHACHE,13,,,,y,y,Claude: ok
+syn-02-0160,mixed,report_symptom,"আসসালামু আলাইকুম, 1 din ধরে gola shukay kath hoye jay আর সাথে যোনিতে চুলকানি ফিল হচ্ছে",1 din = DURATION | gola shukay kath hoye jay = SYMPTOM SYM_POLYDIPSIA | যোনিতে চুলকানি = SYMPTOM SYM_GENITAL_ITCHING,1,,,,y,y,Claude: ok
+syn-02-0011,mixed,report_symptom,"8 দিন ধরে leg pain আছে, গীরায় ব্যথা নাই কিন্তু",8 দিন = DURATION | leg pain = SYMPTOM SYM_LEG_PAIN | গীরায় ব্যথা = SYMPTOM SYM_JOINT_PAIN NOT,8,,,,y,y,Claude: ok
+syn-02-0861,mixed,smalltalk,"আচ্ছা ভাই, apni ki kokhonoghumaben na? সারারাত জেগে থাকেন কি করে, একটু বলূন তো আমায়",,,,,,y,y,Claude: ok
+syn-02-0943,mixed,thanks,অশংখ্য ধন্যবাদ আপনাকে i am very grateful ধন্যবাদ,,,,,,y,y,Claude: ok

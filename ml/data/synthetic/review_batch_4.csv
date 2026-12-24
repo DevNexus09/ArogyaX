@@ -1,0 +1,73 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-04-0618,banglish,answer_no,na amr erokom kisu hoy na kokhono.,,,,,q_irritability,y,y,Claude: ok
+syn-04-0699,banglish,answer_value,"ki bolbo ar, 5 bosor dhore evabei choltese amar",5 bosor = DURATION,1825,,,ask_more,y,y,Claude: ok
+syn-04-0602,banglish,answer_yes,hae komegche,,,,,q_partial_paresis,y,y,Claude: ok
+syn-04-0555,banglish,ask_health_info,"high blood pressure er rogi ra ki ki khabar khele valoo hoy, ektu details bolebn ki?",,,,,,n,y,Claude: high blood pressure not labelled
+syn-04-0731,banglish,book_doctor,ekta ENT doctoor er serialchai,,,,,,y,y,Claude: ok
+syn-04-0790,banglish,cost_help,doctor er fee koto,,,,,,y,y,Claude: ok
+syn-04-0430,banglish,emergency,amader purush attiyo tar hat pa khiche jacche arkhktu bere gelo,purush = SEX | hat pa khiche jacche = SYMPTOM SYM_SEIZURE,,,,,y,y,Claude: ok
+syn-04-0974,banglish,goodbye,net slow pore kotha hobe,,,,,,y,y,Claude: ok
+syn-04-0918,banglish,greeting,assalamu alaikum vaiya shokal shokal apnar sathe ektu kotha bolte aslam,,,,,,y,y,Claude: ok
+syn-04-0777,banglish,nutrition_help,amar budha baba er jonno ekta saptahik khabarer talika deben ki ki khabe?,,,,,,y,y,Claude: ok
+syn-04-0841,banglish,out_of_scope,aajke match ke jitse?,,,,,,y,y,Claude: ok
+syn-04-0196,banglish,report_symptom,"khele oghum dhorle o shathe shathe tar ghono ghono shash shuru hoy, shat din dhore emon dekhtesi",ghono ghono shash = SYMPTOM SYM_FAST_BREATHING | shat din = DURATION,7,,,,y,y,Claude: ok
+syn-04-0126,banglish,report_symptom,"babar ektu ek pash porse 1 din, eita ki boro kono somossa naki jhijhi dhore nai?",ektu = SEVERITY | ek pash porse = SYMPTOM SYM_ONE_SIDED_WEAKNESS | 1 din = DURATION | jhijhi dhore = SYMPTOM SYM_NUMBNESS NOT,1,mild,,,y,y,Claude: ok
+syn-04-0136,banglish,report_symptom,"9 ghanta dhore gaye lal lal dana r tibro pet betha, jor chere geche, ghum hoitese na",9 ghanta = DURATION | gaye lal lal dana = SYMPTOM SYM_RASH | tibro pet betha = SYMPTOM SYM_SEVERE_ABDOMINAL_PAIN | jor chere geche = SYMPTOM SYM_RECENT_FEVER,0.38,,,,n,y,Claude: sleep complaint not labelled
+syn-04-0060,banglish,report_symptom,amr chele 12 din dhore vishon gilte pari na kintu tar mukhe kono foska porse nai tai chinta hocche,chele = SEX | 12 din = DURATION | vishon = SEVERITY | gilte pari na = SYMPTOM SYM_CANNOT_SWALLOW | foska porse = SYMPTOM SYM_BLISTERS NOT,12,severe,,,y,y,Claude: ok
+syn-04-0249,banglish,report_symptom,dada naki porsu theke khubkhudha lage boltese kintu shorir kapche na amar voy lagtese,porsu theke = DURATION | khubkhudha lage = SYMPTOM SYM_POLYPHAGIA | shorir kapche = SYMPTOM SYM_SHAKINESS NOT,2,,,,y,y,Claude: ok
+syn-04-0351,banglish,report_symptom,tar prosabe jole gotokal teke motamuti,prosabe jole = SYMPTOM SYM_PAINFUL_URINATION | gotokal teke = DURATION | motamuti = SEVERITY,1,moderate,,,y,y,Claude: ok
+syn-04-0884,banglish,smalltalk,Apni ki kokhono ghumay naaa naki sharakhon online thaken?,,,,,,y,y,Claude: ok
+syn-04-0933,banglish,thanks,"thanks bhai, ekjon shanti lagse",,,,,,y,y,Claude: ok
+syn-04-0633,bn,answer_no,"না, চুলকানি নেই",চুলকানি = SYMPTOM SYM_ITCHING NOT,,,,q_itching,y,y,Claude: ok
+syn-04-0682,bn,answer_value,কালকে থেকে হচ্ছে,কালকে থেকে = DURATION,1,,,ask_more,y,y,Claude: ok
+syn-04-0611,bn,answer_yes,"হ্যাঁ, ঘোলা ঘোলা দেখি।",ঘোলা ঘোলা দেখি = SYMPTOM SYM_VISUAL_BLURRING,,,,q_visual_blurring,y,y,Claude: ok
+syn-04-0561,bn,ask_health_info,যক্ষ্মা হলে রোগির কখন ডাক্তার দেখাতে হয় একটু জানাবেন কি,,,,,,y,y,Claude: ok
+syn-04-0714,bn,book_doctor,কালকে হার্টের ডাক্তারের একটা ফ্রি সিরিয়াল দিবি ভাই,,,,,,y,y,Claude: ok
+syn-04-0786,bn,cost_help,মিরপুর এলাকায় ডেলিভারির জন্য ভালো কোনো হাসপাতাল খুঁজছি। ওখানে ভর্তি হতে খরচ কেমন লাগবে এবং কেবিন বা সিটের প্রাইস কত হতে পারে একটু জানাবেন কি?,,,,,,y,y,Claude: ok
+syn-04-0426,bn,emergency,"আমার কনূই এর হাড় ভেঙে গেছে, এখন হাসপাতালেযাওয়ার আগে কি করব?",কনূই = BODY_PART | হাড় ভেঙে গেছে = SYMPTOM SYM_BONE_JOINT_INJURY,,,,,y,y,Claude: ok
+syn-04-0983,bn,goodbye,"মোবাইলে চার্জ শেষ হয়ে আসছে, তাই এখন আর কথা বারাচ্ছি না। খোদা হাফেজ, আপনারা সবাই অনেক ভালো থাকবেন এবং আমার জন্য একটু দোয়া করবেন",,,,,,y,y,Claude: ok
+syn-04-0914,bn,greeting,"আসসালামু আলাইকুম। আমি আপনাদের সাথে কিছু গুরুত্বপূর্ণ ব্যাপারে কথা বলতে চাই, একটু সময় পাওয়া যাবে কি?",,,,,,y,y,Claude: ok
+syn-04-0770,bn,nutrition_help,"টাকা কম, কোন খাবার খাওয়া যাবে না",,,,,,y,y,Claude: ok
+syn-04-0855,bn,out_of_scope,আজকে নামাজের শময় কয়টায় একটু বলবেন ভাইইইই,,,,,,y,y,Claude: ok
+syn-04-0271,bn,report_symptom,একটু পর পর পায়খানার সাথে আম যাচ্ছে,একটু পর পর = FREQUENCY | পায়খানার সাথে আম = SYMPTOM SYM_MUCUS_IN_STOOL,,,often,,y,y,Claude: ok
+syn-04-0088,bn,report_symptom,"সাত ঘন্টা ধরে কাঁধ কেটে জাওয়া এবং হাড় ভেঙে গেছে, তবে ছুরি ঢুকে গেছে নাই",সাত ঘন্টা = DURATION | কাঁধ = BODY_PART | কেটে জাওয়া = SYMPTOM SYM_WOUND | হাড় ভেঙে গেছে = SYMPTOM SYM_BONE_JOINT_INJURY | ছুরি ঢুকে গেছে = SYMPTOM SYM_DEEP_WOUND NOT,0.29,,,,y,y,Claude: ok
+syn-04-0177,bn,report_symptom,"আমার বয়স ৬০ বছর। কাজ করার সময় মুখ শুকিয়ে যাওয়া সমস্যা হইতেছে, বুকটা কেমন জানি করে। আমাশয় এর কোনো সমস্যা নাই। কী যে করি বুঝতেছি না",৬০ বছর = AGE | মুখ শুকিয়ে যাওয়া = SYMPTOM SYM_DRY_MOUTH | আমাশয় = SYMPTOM SYM_MUCUS_IN_STOOL NOT,,,,,y,y,Claude: ok
+syn-04-0195,bn,report_symptom,"মাঝারি বাচ্চা দুধ খায় না, গাঢ় হলুদ প্রস্রাব ও রাতে পায়ের রগ টানে।",মাঝারি = SEVERITY | বাচ্চা দুধ খায় না = SYMPTOM SYM_POOR_FEEDING | গাঢ় হলুদ প্রস্রাব = SYMPTOM SYM_DARK_URINE | রাতে পায়ের রগ টানে = SYMPTOM SYM_MUSCLE_CRAMP,,moderate,,,y,n,Claude: ok
+syn-04-0323,bn,report_symptom,"কাকার সরীরটা ভালো যাচ্ছে না, বিছানায় শুয়ে থাকা অবস্থায় হঠাৎ কথা জড়ায় হয়ে গেছে। গত ১১ দিন ধরে এমন চলতাছে, এক সাইড পইড়া গেছে মনে হয়",কথা জড়ায় = SYMPTOM SYM_SLURRED_SPEECH | ১১ দিন = DURATION | এক সাইড পইড়া গেছে = SYMPTOM SYM_ONE_SIDED_WEAKNESS,11,,,,y,y,Claude: ok
+syn-04-0891,bn,smalltalk,"আছি ভালোই, কাজের মধ্যে দিয়ে দিন কাটতেছে। আপনার কি খবর, আপনার নামটা কি ভাইয়া, আপনার সাথে একটু কথা বলতে মন চাইলো তাই মেসেজ দিলাম।",,,,,,y,y,Claude: ok
+syn-04-0937,bn,thanks,অনেক ধন্যবাদ ভাই,,,,,,y,y,Claude: ok
+syn-04-0627,en,answer_no,no weak msucles,weak msucles = SYMPTOM SYM_PARTIAL_PARESIS NOT,,,,q_partial_paresis,y,y,Claude: ok
+syn-04-0663,en,answer_value,8months,8months = DURATION,240,,,ask_more,y,y,Claude: ok
+syn-04-0597,en,answer_yes,"yes, cannot grip well",cannot grip well = SYMPTOM SYM_PARTIAL_PARESIS,,,,q_partial_paresis,y,y,Claude: ok
+syn-04-0532,en,ask_health_info,thinking when fever is bad enough to see doctor,fever = SYMPTOM SYM_FEVER,,,,,y,y,Claude: ok
+syn-04-0716,en,book_doctor,i want to book female doctor appointment for my uncle please tell time,female = SEX,,,,,n,y,"Claude: SEX is the doctor's, not the patient's"
+syn-04-0814,en,cost_help,i need to do a blood test tomorrowmorning. can you please tell me where the price is cheapest in town? i want to save some mnoey.,,,,,,y,y,Claude: ok
+syn-04-0488,en,emergency,"body jerking now, no one home",body jerking = SYMPTOM SYM_SEIZURE,,,,,y,y,Claude: ok
+syn-04-0990,en,goodbye,bye now see you laetr if need,,,,,,y,y,Claude: ok
+syn-04-0924,en,greeting,GOOD MORNING I CAME BACK AGIN,,,,,,y,y,Claude: ok
+syn-04-0767,en,nutrition_help,"fasting in ramadan tosay, what is better to eat rice or roti",,,,,,y,y,Claude: ok
+syn-04-0836,en,out_of_scope,weater help please,,,,,,y,y,Claude: ok
+syn-04-0294,en,report_symptom,14 years old weak muscles,14 years old = AGE | weak muscles = SYMPTOM SYM_PARTIAL_PARESIS,,,,,y,y,Claude: ok
+syn-04-0192,en,report_symptom,my wife has shivering and late period and neck will not bend for 1 week,shivering = SYMPTOM SYM_CHILLS | late period = SYMPTOM SYM_MISSED_PERIOD | neck will not bend = SYMPTOM SYM_STIFF_NECK | 1 week = DURATION,7,,,,y,y,Claude: ok
+syn-04-0189,en,report_symptom,having mild spitting blood for two wewks can not sleep properly,mild = SEVERITY | spitting blood = SYMPTOM SYM_COUGHING_BLOOD | two wewks = DURATION,14,mild,,,n,y,Claude: sleep complaint not labelled
+syn-04-0396,en,report_symptom,"experiencing mild weight gain, no frequetn urination, worst in evening",mild = SEVERITY | weight gain = SYMPTOM SYM_WEIGHT_GAIN | frequetn urination = SYMPTOM SYM_POLYURIA NOT,,mild,,,y,y,Claude: ok
+syn-04-0278,en,report_symptom,"child has sore eye, upset stomach, full of gas",sore eye = SYMPTOM SYM_EYE_PAIN | upset stomach = SYMPTOM SYM_INDIGESTION | full of gas = SYMPTOM SYM_BLOATING,,,,,y,y,Claude: ok
+syn-04-0864,en,smalltalk,WHY DID THE CHICKKENCROSS THE ROAD,,,,,,y,y,Claude: ok
+syn-04-0957,en,thanks,"thanks so much for the help, i will tell this to my family now",,,,,,y,y,Claude: ok
+syn-04-0649,mixed,answer_no,"na ভাই, শুকিয়ে যাচ্ছি nai",শুকিয়ে যাচ্ছি = SYMPTOM SYM_SUDDEN_WEIGHT_LOSS NOT,,,,q_sudden_weight_loss,y,y,Claude: ok
+syn-04-0685,mixed,answer_value,"আমি একটা female মানুশ, খুব ক্লান্ত লাগছে",female = SEX,,,,q_gender,n,y,Claude: tiredness or weakness not labelled
+syn-04-0580,mixed,answer_yes,"হ্যাঁ, ক্ষত সারে না problem আছে",ক্ষত সারে না = SYMPTOM SYM_DELAYED_HEALING,,,,q_delayed_healing,y,y,Claude: ok
+syn-04-0554,mixed,ask_health_info,"Heart attack এর warning signs কি কি হতে পারে? আর একটা common home remedy যেটা বলে যে ginger tea খেলেই নাকি কাজ হয়, এটা কি সত্যি?",,,,,,y,y,Claude: ok
+syn-04-0707,mixed,book_doctor,কাল eye doctor এর slot হবে কি?,,,,,,y,y,Claude: ok
+syn-04-0789,mixed,cost_help,CT scan করতে কত টাকা খরচ হবে totalplease একটূ বলবেন,,,,,,y,y,Claude: ok
+syn-04-0495,mixed,emergency,uncle got an electric shock and now পানি ভরা ফোশকা is coming out fast,got an electric shock = SYMPTOM SYM_ELECTRIC_SHOCK | পানি ভরা ফোশকা = SYMPTOM SYM_BLISTERS,,,,,y,y,Claude: ok
+syn-04-0968,mixed,goodbye,"পরে কথা হবে, amake keu ডাকতেছে now, আসছি",,,,,,y,y,Claude: ok
+syn-04-0899,mixed,greeting,"goodevening, আমি new user",,,,,,y,y,Claude: ok
+syn-04-0784,mixed,nutrition_help,sasta protein diet এর জন্য কি,,,,,,y,y,Claude: ok
+syn-04-0835,mixed,out_of_scope,passport renewal cost কত হবে,,,,,,y,y,Claude: ok
+syn-04-0248,mixed,report_symptom,"Salam. amar age 33 বছর, কালকে থেকে mouth sores হচ্ছে, toothache nai.",33 বছর = AGE | কালকে থেকে = DURATION | mouth sores = SYMPTOM SYM_MOUTH_ULCER | toothache = SYMPTOM SYM_TOOTHACHE NOT,1,,,,y,y,Claude: ok
+syn-04-0172,mixed,report_symptom,"age ৩৭ বছর, stool like water r আম যায় r বমি করেছি osojjho, eta ki serious kichu?",৩৭ বছর = AGE | stool like water = SYMPTOM SYM_RICE_WATER_STOOL | আম যায় = SYMPTOM SYM_MUCUS_IN_STOOL | বমি করেছি = SYMPTOM SYM_VOMITING | osojjho = SEVERITY,,severe,,,y,y,Claude: ok
+syn-04-0376,mixed,report_symptom,"HOSTEL E THAKI, AMAR চোখে ঝাপসা দেখা AND PINK EYE ASE, BOIL NAI, KAJ HOCCHE NA",চোখে ঝাপসা দেখা = SYMPTOM SYM_VISUAL_BLURRING | PINK EYE = SYMPTOM SYM_RED_EYE | BOIL = SYMPTOM SYM_BOILS NOT,,,,,y,y,Claude: ok
+syn-04-0007,mixed,report_symptom,"rojkar routine shuru korar age janai, ami regular ইনশুলিন নিই. tarpor o amar হঠাৎ ওজন কমে যাওয়া ar বারবার ক্ষুধা লাগে. please help me",ইনশুলিন নিই = SYMPTOM SYM_ON_DIABETES_MEDICINE | হঠাৎ ওজন কমে যাওয়া = SYMPTOM SYM_SUDDEN_WEIGHT_LOSS | বারবার ক্ষুধা লাগে = SYMPTOM SYM_POLYPHAGIA,,,,,y,y,Claude: ok
+syn-04-0868,mixed,smalltalk,ডাক্তার babu একটা funny joke sunaben ki now,,,,,,y,y,Claude: ok
+syn-04-0948,mixed,thanks,"thank you so much, আলহামদুলীল্লাহ",,,,,,y,y,Claude: ok

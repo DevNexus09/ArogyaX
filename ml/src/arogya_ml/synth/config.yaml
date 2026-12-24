@@ -1,0 +1,529 @@
+# Synthetic utterance generator: balance targets and the controlled vocabulary.
+# Engineering data. Symptom wording is NOT here: it comes from content/ontology/symptoms.json.
+seed: 20261223
+
+targets: # checked by `arogya-ml synth stats`
+  total: 10000
+  min_per_language: 2000
+  mixed_share: 0.15
+  negation_share: 0.20 # share of ALL rows that contain a negated symptom
+  min_per_symptom: 25
+  min_per_intent: 300
+
+# Shares used when planning a batch. A little above the targets, because some rows are rejected.
+language_shares: { bn: 0.265, en: 0.22, banglish: 0.285, mixed: 0.23 }
+intent_shares:
+  report_symptom: 0.41
+  emergency: 0.10
+  ask_health_info: 0.06
+  answer_yes: 0.045
+  answer_no: 0.045
+  answer_value: 0.045
+  book_doctor: 0.04
+  nutrition_help: 0.04
+  cost_help: 0.04
+  out_of_scope: 0.035
+  smalltalk: 0.035
+  greeting: 0.035
+  thanks: 0.035
+  goodbye: 0.035
+
+# How often a symptom message carries each detail.
+detail_rates:
+  symptoms: { 1: 0.45, 2: 0.36, 3: 0.19 }
+  negation: { report_symptom: 0.53, emergency: 0.25 }
+  only_negated: 0.08 # "amar jor nai" with nothing else
+  duration: { report_symptom: 0.5, emergency: 0.15 }
+  severity: 0.3
+  frequency: 0.18
+  body_part: 0.45 # only for the symptoms listed under body_part_symptoms
+  age: 0.16
+  sex: 0.12
+  answer_echo: 0.7 # "ha, bar bar prosrab hoy" instead of only "ha"
+
+noise_rate: 0.45 # share of rows that get any noise
+
+# Always life-threatening on their own (single-symptom emergency rules in content/safety/rules.json,
+# plus self-harm and poisoning). Present, they are only ever written as an emergency.
+emergency_only:
+  - SYM_UNCONSCIOUSNESS
+  - SYM_SEIZURE
+  - SYM_SUDDEN_SEVERE_HEADACHE
+  - SYM_CHOKING
+  - SYM_SNAKE_BITE
+  - SYM_HEAVY_BLEEDING
+  - SYM_DEEP_WOUND
+  - SYM_SERIOUS_BURN
+  - SYM_ELECTRIC_SHOCK
+  - SYM_NEAR_DROWNING
+  - SYM_SELF_HARM
+  - SYM_SUICIDAL_THOUGHTS
+  - SYM_POISON_SWALLOWED
+# Can be either: a calm report, or a cry for help.
+emergency_too:
+  - SYM_CHEST_PAIN
+  - SYM_BREATHLESSNESS
+  - SYM_FACE_DROOP
+  - SYM_ONE_SIDED_WEAKNESS
+  - SYM_SLURRED_SPEECH
+  - SYM_BLOOD_IN_VOMIT
+  - SYM_COUGHING_BLOOD
+  - SYM_BLUE_LIPS
+  - SYM_HEAD_INJURY
+  - SYM_FACE_LIP_TONGUE_SWELLING
+  - SYM_BLEEDING_IN_PREGNANCY
+  - SYM_PESTICIDE_EXPOSURE
+  - SYM_CONFUSION
+  - SYM_BONE_JOINT_INJURY
+  - SYM_FAINTING
+  - SYM_SEVERE_ABDOMINAL_PAIN
+
+# Happen in a moment, so never "for 3 months" or "often".
+sudden:
+  - SYM_UNCONSCIOUSNESS
+  - SYM_SUDDEN_SEVERE_HEADACHE
+  - SYM_CHOKING
+  - SYM_SNAKE_BITE
+  - SYM_ANIMAL_BITE
+  - SYM_INSECT_STING
+  - SYM_HEAVY_BLEEDING
+  - SYM_DEEP_WOUND
+  - SYM_SERIOUS_BURN
+  - SYM_BURN
+  - SYM_ELECTRIC_SHOCK
+  - SYM_NEAR_DROWNING
+  - SYM_POISON_SWALLOWED
+  - SYM_PESTICIDE_EXPOSURE
+  - SYM_HEAD_INJURY
+  - SYM_EYE_INJURY
+  - SYM_BONE_JOINT_INJURY
+  - SYM_FACE_DROOP
+  - SYM_SUDDEN_VISION_LOSS
+  - SYM_SUDDEN_HEARING_LOSS
+  - SYM_FACE_LIP_TONGUE_SWELLING
+# Illnesses that last days, not months.
+acute_topics: [fever, dengue, typhoid, cold-flu, diarrhoea-dehydration, food-poisoning, pneumonia, sore-throat, heat-illness, burns, snake-animal-bites, wounds-bleeding, stroke, heart-attack, seizures]
+
+# Need no severity or frequency word ("severe pregnancy" is not a thing people say).
+no_degree:
+  - SYM_SEVERE_ABDOMINAL_PAIN
+  - SYM_SUDDEN_SEVERE_HEADACHE
+  - SYM_PREGNANCY
+  - SYM_RECENT_BIRTH
+  - SYM_MISSED_PERIOD
+  - SYM_ON_DIABETES_MEDICINE
+  - SYM_RECENT_FEVER
+
+# One patient can belong to one group at most.
+patient_groups:
+  woman:
+    - SYM_VAGINAL_DISCHARGE
+    - SYM_PERIOD_PAIN
+    - SYM_HEAVY_PERIOD
+    - SYM_SOAKING_PADS
+    - SYM_IRREGULAR_PERIOD
+    - SYM_MISSED_PERIOD
+    - SYM_PREGNANCY
+    - SYM_RECENT_BIRTH
+    - SYM_BLEEDING_IN_PREGNANCY
+    - SYM_REDUCED_FETAL_MOVEMENT
+  man: [SYM_TESTICULAR_PAIN]
+  baby: [SYM_SUNKEN_FONTANELLE, SYM_POOR_FEEDING, SYM_CHEST_INDRAWING, SYM_NO_TEARS]
+
+body_part_symptoms:
+  - SYM_ITCHING
+  - SYM_RASH
+  - SYM_RING_RASH
+  - SYM_NUMBNESS
+  - SYM_WOUND
+  - SYM_DEEP_WOUND
+  - SYM_BURN
+  - SYM_SERIOUS_BURN
+  - SYM_BOILS
+  - SYM_BLISTERS
+  - SYM_SKIN_INFECTION
+  - SYM_INSECT_STING
+  - SYM_ANIMAL_BITE
+  - SYM_SNAKE_BITE
+  - SYM_MUSCLE_CRAMP
+  - SYM_MUSCLE_STIFFNESS
+  - SYM_BONE_JOINT_INJURY
+  - SYM_DELAYED_HEALING
+
+# ── Controlled wording. Order inside a list does not matter. ────────────────────────────────
+
+body_parts:
+  bn: [হাত, পা, হাঁটু, কনুই, আঙুল, পিঠ, ঘাড়, কাঁধ, কোমর, পায়ের তলা, ডান পা, বাম হাত, গোড়ালি, উরু]
+  en: [left leg, right leg, right hand, left arm, foot, ankle, knee, elbow, fingers, shoulder, lower back, thigh]
+  banglish: [hat, pa, hatu, konui, angul, pith, ghar, kadh, komor, payer tola, dan pa, bam hat, gorali, uru]
+
+sex_words:
+  bn: [ছেলে, মেয়ে, মহিলা, পুরুষ]
+  en: [boy, girl, male, female, son, daughter, woman, man]
+  banglish: [chele, meye, mohila, purush]
+
+severity:
+  bn:
+    mild: [একটু, হালকা, অল্প, সামান্য]
+    moderate: [মোটামুটি, মাঝারি]
+    severe: [খুব, অনেক, প্রচণ্ড, অসহ্য, ভীষণ, মারাত্মক]
+  en:
+    mild: [mild, slight, a little]
+    moderate: [moderate]
+    severe: [severe, very bad, unbearable, terrible, intense]
+  banglish:
+    mild: [ektu, halka, olpo, shamanno]
+    moderate: [motamuti, majhari]
+    severe: [khub, onek, prochondo, osojjo, osojjho, bhishon, vishon, marattok]
+
+frequency:
+  bn:
+    rare: [কদাচিৎ, খুব কম সময়]
+    sometimes: [মাঝে মাঝে, মাঝেমধ্যে]
+    often: [প্রায়ই, বারবার, ঘন ঘন, একটু পর পর]
+    constant: [সারাক্ষণ, সবসময়, সারাদিন]
+  en:
+    rare: [rarely, once in a while]
+    sometimes: [sometimes, on and off, now and then]
+    often: [often, again and again, frequently]
+    constant: [all the time, constantly, all day]
+  banglish:
+    rare: [kodachit, khub kom somoy]
+    sometimes: [majhe majhe, maje maje, majhemoddhe]
+    often: [prayi, praye, bar bar, ghono ghono, ektu por por]
+    constant: [sharakkhon, shobsomoy, sobsomoy, sharadin]
+
+# Unit spellings; a number is put in front. `max` keeps numbers natural for that unit.
+units:
+  hour: { days: 0.041667, max: 12, bn: [ঘণ্টা, ঘন্টা], en: [hours, hrs], banglish: [ghonta, ghanta] }
+  day: { days: 1, max: 15, bn: [দিন], en: [days], banglish: [din] }
+  week: { days: 7, max: 4, bn: [সপ্তাহ], en: [weeks], banglish: [shoptah, soptaho, soptah] }
+  month: { days: 30, max: 8, bn: [মাস], en: [months], banglish: [mash, mas] }
+  year: { days: 365, max: 6, bn: [বছর], en: [years, yrs], banglish: [bochor, bosor, bochhor] }
+unit_weights: { hour: 1, day: 8, week: 2, month: 2, year: 1 }
+
+# Written with the number as a word. English 1 is written "a week", "one day".
+number_words:
+  bn: [এক, দুই, তিন, চার, পাঁচ, ছয়, সাত, আট, নয়, দশ]
+  en: [one, two, three, four, five, six, seven, eight, nine, ten]
+  banglish: [ek, dui, tin, char, pach, choy, shat, aat, noy, dosh]
+
+# Fixed time phrases -> days (null = the patient is vague).
+time_phrases:
+  bn:
+    গতকাল থেকে: 1
+    কাল রাত থেকে: 1
+    কালকে থেকে: 1
+    পরশু থেকে: 2
+    গত সপ্তাহ থেকে: 7
+    অনেক দিন ধরে: null
+    কয়েক দিন ধরে: null
+    কিছুদিন ধরে: null
+  en:
+    since yesterday: 1
+    since last night: 1
+    since last week: 7
+    for a week: 7
+    for a month: 30
+    for a long time: null
+    for the last few days: null
+  banglish:
+    gotokal theke: 1
+    kal rat theke: 1
+    kalke theke: 1
+    porshu theke: 2
+    goto shoptah theke: 7
+    onek din dhore: null
+    koyek din dhore: null
+    kichudin dhore: null
+
+age_units:
+  year: { bn: [বছর], en: [years old, year old, yrs], banglish: [bochor, bosor] }
+  month: { bn: [মাস], en: [months old, month old], banglish: [mash, mas] }
+
+# ── Checks on the LLM's text ─────────────────────────────────────────────────────────────────
+
+# Endings a surface may carry; the span then covers the whole word (jor -> jorer).
+suffixes:
+  latin: [er, r, e, te, y, ye, ta, tar, tay, take, ti, tir, o, i, ke, ra, der, guli, gulo, gula, s, es, "'s"]
+  english: [s, es, "'s"]
+  bengali: [ের, র, ে, তে, য়, টা, টার, টাও, টায়, টাকে, টি, টির, ও, ই, কে, রা, দের, গুলো, গুলা, েও, েই, রও, েরও]
+
+negation_cues:
+  before: ["no", not, never, without, none, nor, neither, cannot, "don't", dont, "doesn't", doesnt, "didn't", didnt, "isn't", "haven't", havent, "hasn't", "can't", "won't", "wasn't", "aren't"]
+  after: [na, nai, nei, ney, noy, ni, nay, nahi, না, নাই, নেই, নয়, নি, নাহ]
+# "nai / nei" can only deny what stands before it; "na" may belong to another verb ("komtese na").
+absence_cues: [nai, nei, ney, নাই, নেই]
+clause_breaks: [kintu, tobe, but, however, although, কিন্তু, তবে, "।", ".", "?", "!", ";"]
+
+# Common words that prove a Latin-script text is Banglish, on top of the ontology's own words.
+banglish_words: >-
+  ami amar amr amake amader apni apnar apnake apnara tumi tomar tomake tui se tar tader ta take
+  ache ase achi achen asen achho nai nei na ni noy hoy hoi hocche hosse hoitese hotese hoyeche
+  hoise hoiche hobe hole holo hoilo chilo korbo korte korche korchi kore koren korsi korse kori
+  korben kortese koro ki keno kemon kivabe kibhabe kothay kokhon kobe kar ke kono konta kon koto
+  ekta ekti ek dui tin ei oi eta ota sheta eto tai ar r o ba naki jodi tahole karon jonno jonne
+  theke dhore sathe shathe moto diye dia niye nite por pore age ekhon akhon aj ajke ajk kal kalke
+  rat rate shokal sokal bikal dupur din khub onek ektu beshi kom valo bhalo kharap shomossa
+  somossa lagbe lage lagche lagtese lagse chai chacchi dorkar pari parchi parbo parben bolen bolun
+  bolben bolte boli jante jani janen likhen den din dibe diben dekhate dekha khabo khawa khabar
+  khaite khete daktar bhai vai apu apa bon ma amma abbu baba chele meye bacha baccha bachcha
+  dhonnobad dhonnobaad shukriya assalamu salam walaikum nomoskar khoda hafez allah ji jee haa ha
+  hae hya hu thik accha acha achcha shuvo shubho bidai abar dekhben ashi jai asi rakhi
+english_words: >-
+  i i'm im my me we you your he she his her it is are was am have has had do does did can could
+  should would will the a an and or but of to in on for with from what when where how why who which
+  this that there please help need want feel feeling been hello hi hey thanks thank bye goodbye yes
+  no not yeah yep nope ok okay good morning evening night see
+max_chars: 400
+# A symptom in one of these would make the intent label wrong.
+# In these, a symptom word outside every span means an entity the ontology could not label: reject.
+strict_intents: [report_symptom, emergency, answer_yes, answer_no, answer_value]
+symptom_words: >-
+  betha batha byatha beytha jala jola ghure ghora ghurtese ghurche ghurte chulka chulkay chulkani bomi
+  rokto kashi kasi jor jhor fula fola fule phula phule pain pains ache aches aching hurt hurts bleeding
+  blood vomiting vomit fever swelling swollen dizzy itching itchy cough coughing rash burning numb
+  ব্যথা ব্যাথা জ্বালা ঘোরে ঘুরে ঘুরতেছে ঘুরছে চুলকায় চুলকানি বমি রক্ত কাশি জ্বর ফোলা ফুলে ফুলছে
+# Wording the ontology does not know yet, as regexes (found in the review of batches 1-10). Used only
+# to label unplanned mentions, never to plan a message. Good candidates for the ontology itself.
+extra_symptoms:
+  SYM_INSOMNIA:
+    - 'disturb\w* (?:(?:my|her|his|the|child''s) )?sleep(?:ing)?(?! \w*ness)'
+    - 'sleep disturbance'
+    - '(?:troubling|sto?pping|ruins?|missing|bad|not) sleep(?:ing)?'
+    - 'sleep(?:ing)? (?:e )?problem'
+    - 'sleep bad'
+    - '(?:ghum|ঘ[ুূ]ম|sleep) ?(?:nosto|noshto|নষ্ট)(?: (?:ho\w+|হ\S+))?'
+    - '(?:sleep|ঘ[ুূ]মও) (?:তো )?হ(?:য়|চ্ছে) না+'
+    - '(?:ghum|sleep) korte ?pa+r\w* ?na+'
+    - 'ঘ[ুূ]মানোও? যায় না+'
+    - 'ঘ[ুূ]মাতে সমস্যা'
+    - '(?:thik ?moto )?ghum\w* (?:(?:thik ?moto|bhalo|valo) )?(?:par\w+|ho\w+|as\w+) (?:na+|nai)'
+    - 'ঘ[ুূ]ম\S* (?:(?:ঠ[িী]ক ?মতো|ভালো) )?(?:পার\S+|হ\S+|আস\S+) (?:না+|নাই)'
+    - 'ঘ[ুূ]মাতে (?:খুব )?কষ্ট হ\S+'
+    - 'ঘ[ুূ]মের সমস্যা(?: হ\S+)?'
+    - "(?:can ?not|can'?t|unable to|not able to) sl+ee*p"
+  SYM_FATIGUE:
+    - 'klanto lag\w*'
+    - 'ক্লান্ত লাগ\S*'
+    - '(?:feel|feeling) (?:very |so |too )?(?:tired|exhausted)'
+  SYM_WEAKNESS:
+    - 'weak (?:lag\w+|লাগ\S*|feel|অন[ুূ]ভব)'
+    - '(?:feel|feeling) (?:very |so |too )?weak'
+    - 'durbol lag\w*'
+    - 'sh?orir (?:khub |onek )?durbol'
+    - '[শস]রীর (?:খুব |অনেক )?দুর্বল'
+    - 'দুর্বল লাগ\S*'
+  SYM_ALOPECIA:
+    - 'hair ?fall'
+    - 'chul ?(?:por|pore|uth)\w*'
+    - 'চুল (?:পড়|উঠ)\S*'
+  SYM_IRRITABILITY:
+    - 'rag o birokti'
+    - 'রাগ (?:[উও]ঠ|হ)\S*'
+    - 'birokti? lag\w*'
+    - 'বিরক্তি? লাগ\S*'
+  SYM_SUDDEN_WEIGHT_LOSS:
+    - '(?:weight|wieght|weighht) ?(?:has |is )?drop\w*'
+    - '(?:weight|ওজন|ojon) (?:তো )?(?:হঠাৎ |অনেক |onek )?(?:কমে|kome) (?:গ\S+|যাচ্ছে|g\w+|jacche)'
+    - 'weight fall down'
+  SYM_DELAYED_HEALING:
+    - 'gha \w+ (?:toh? )?(?:beshi|besi|onek) s\w+ lag\w*'
+    - '(?:ঘা|ক্ষত|কাটার পরে?) [শস][ুূ]কাতে (?:\S+ )?(?:বেশি|দেরি|সময়|time)(?: (?:সময়|time))? লাগ\S*'
+  SYM_VISUAL_BLURRING:
+    - '(?:vision is )?blurry(?: vision)?'
+    - 'ঝাপ[সশ]া দে?খ\S*'
+    - 'jh?ap[sh]+a dekh\w*'
+  SYM_POLYDIPSIA:
+    - 'pipasa (?:to )?lag\w*'
+    - 'পিপাসা (?:তো )?লাগ\S*'
+  SYM_PALPITATIONS:
+    - 'বুক(?:টা)? (?:খুব )?ধড়ফড় কর\S*'
+  SYM_DIZZINESS:
+    - 'matha(?:ta)? (?:ektu |khub )?ghur\w*'
+    - 'মাথা(?:টা)? (?:একটু |খুব )?ঘুর\S*'
+    - 'মাথা(?:টা|ও)? ঝিমঝিম কর\S*'
+  SYM_LOW_MOOD:
+    - 'মন(?:টা)? (?:খুব )?খারাপ'
+    - 'mon(?: ?ta)? (?:khub )?kharap'
+  SYM_PARTIAL_PARESIS:
+    - 'জোর কমে? (?:গেছে|গেসে|যাচ্ছে|যাইতেছে)'
+  SYM_ANXIETY:
+    - 'টেনশনে আছি'
+    - 'tense'
+    - 'ten[st][ih]on (?:[ea] as[hi]+|lag\w+|ho\w+|হ(?:চ্ছ|ইত|য়)\S*)'
+    - 'টেনশন (?:হ(?:চ্ছ|ইত|য়)\S*|লাগ\S*|hocche)'
+  SYM_POLYURIA:
+    - '(?:beshi|বেশি|onek|অনেক) (?:pros\w+|প্রস্রাব) h?(?:oy|হয়)'
+  SYM_LOSS_OF_APPETITE:
+    - '(?:kich?[uh]*|কিছু) (?:khay|খায়) (?:na+|না+)'
+    - "(?:baby|child|kid) (?:is )?(?:not eat(?:ing)?|won't eat)(?! \\w)"
+    - '(?:khete|khaite|খেতে|খাইতে) (?:chay|cay|চায়) (?:na+|না+)'
+  SYM_CONSTIPATION:
+    - 'kosto ?ko[tṭ]h?in\w*'
+  SYM_MUSCLE_STIFFNESS:
+    - 'মাংসপেশি শক্ত'
+    - '(?:tan tan|টান ?টান) (?:lag\w*|লাগ\S*)'
+    - 'muscles? (?:গুলো )?(?:একদম )?শক্ত(?: (?:লাগে|হয়ে গেছে))?'
+    - 'muscles? (?:\S+ )?টান টান লাগে'
+    - 'stiffness in (?:the |my )?muscles?'
+  SYM_POLYPHAGIA:
+    - '(?:feel|feeling) (?:very+ |so )?hungry(?: even)?(?: after eating)?'
+    - 'khide lage(?: khaoar poreo)?'
+    - 'খিদে লাগে'
+  SYM_BREATHLESSNESS:
+    - 'sh?w?as nite ko[sh]+to'
+    - '(?:can.?t|cannot) breathe'
+    - 'breathing (?:hard|feels hard|is very bad)'
+  SYM_SLURRED_SPEECH:
+    - 'kotha bolte par(?!b)\w+ na+'
+    - 'কথা বলতে পার(?!ব)\S+ না+'
+  SYM_SORE_THROAT:
+    - 'গলা(?:য়)? ব্যথা(?:য়)?'
+  SYM_HEADACHE:
+    - 'mathabyatha'
+    - 'মাথা ব্যথা'
+    - 'মাথার যন্ত্রণা'
+  SYM_JOINT_PAIN:
+    - 'joint and muscle ?pain'
+    - 'বাত ও মাংসপেশির ব্যথা'
+  SYM_TOOTHACHE:
+    - 'dat?h?er betha'
+  SYM_HEARTBURN:
+    - '[এঅ]\S?সিড[িী]টি\S*'
+    - 'acidity'
+  SYM_NUMBNESS:
+    - 'numbness'
+  SYM_BURN:
+    - 'পোড়া আঘাত\S*'
+  SYM_HIGH_BLOOD_PRESSURE:
+    - '(?:high|হাই) ?(?:blood|ব্লাড) ?(?:pressure|প্রে[শস]ার)'
+    - 'উচ্চ রক্তচাপ'
+  SYM_OVERHEATED:
+    - 'heat exhaustion'
+# Short body parts are ambiguous alone ("pa", "hat") but not with an ending.
+extra_body_parts:
+  - 'পায়ে(?:র)?'
+  - 'paye'
+  - 'payer'
+  - 'hat e'
+  - 'hath e'
+  - 'hater'
+  - 'legs'
+  - 'arms'
+# Too unclear to label, so the text is rejected. In strict_intents only:
+unclear_strict:
+  - 'since ?(?:morning|noon|afternoon|evening)'
+  - 'ki(?:s|ch|chh)u ?din dh\w+'
+  - '(?:weight|wieght) (?:did|has|does|is) ?(?:not|n.t)'
+  - '(?:sh?okal|kod?in|সকাল|কদিন) (?:theke|dhore|থেকে|ধ[রই]\S*)'
+# ... and everywhere: "ektu ektu kore" (gradually), money "in hand", confused about a price.
+unclear_anywhere:
+  - 'back and neck pain'
+  - 'ektu ektu|একটু একটু'
+  - '(?:টাকা|taka) .*(?:হাতে|hate)(?!\w)'
+  - 'confused (?:about|হয়ে|hoye)'
+  - '(?:pith|পিঠ) (?:o|ও|ar|আর) (?:gola|গলা)'
+doctor_words: [doctor, daktar, ডাক্তার, gynaecologist, dentist, specialist]
+no_symptom_intents: [greeting, thanks, goodbye, smalltalk, out_of_scope]
+
+# ── What each message is about ───────────────────────────────────────────────────────────────
+
+speakers: # who types, for whom. "any" fits every patient group.
+  any:
+    - the patient, writing about themself
+    - the patient, writing about themself
+    - the patient, writing about themself
+    - someone writing about a relative such as an uncle, aunt or cousin
+  adult:
+    - a grown child writing about their mother or father
+    - a young person writing about a grandparent
+    - someone writing about their husband or wife
+    - a garment worker writing about themself during a break
+    - a farmer writing about themself
+    - a university student in a hostel writing about themself
+  woman:
+    - a woman writing about herself
+    - a husband writing about his wife
+    - a woman writing about her sister
+  man:
+    - a man writing about himself
+  baby:
+    - a parent writing about their small baby
+    - a grandmother writing about her baby grandchild
+  child:
+    - a parent writing about their young child
+
+styles:
+  - plain and direct
+  - plain and direct
+  - very casual texting, like a chat to a friend
+  - worried
+  - polite and respectful
+  - tired and brief
+  - rambling, thinks aloud
+  - spoken style, as if sending a voice message
+  - regional or colloquial verb forms (bn/banglish) or simple second-language English (en)
+  - low literacy, very simple words
+
+lengths: # words, weighted by repetition; phone users write short
+  - 3 to 6 words, a fragment and not a full sentence
+  - 5 to 9 words
+  - 5 to 9 words
+  - 8 to 14 words
+  - 8 to 14 words
+  - 12 to 20 words
+  - 20 to 35 words, two or three sentences
+
+# Extra angle for a symptom message, so that they do not all sound the same.
+symptom_angles:
+  - only states the problem
+  - only states the problem
+  - only states the problem
+  - asks what to do
+  - asks if it is something serious
+  - says what makes it worse or what they were doing when it started
+  - says it disturbs work or study
+  - says something they already tried did not work
+  - says why they are worried
+  - says when in the day it is worst
+  - asks which kind of doctor to see
+  - starts with a greeting
+  - mentions something from daily life first
+emergency_angles:
+  - begs for help right now
+  - asks what to do right now, before reaching a hospital
+  - asks for an ambulance or the nearest hospital
+  - panicked, broken sentence
+  - says it is happening at this moment
+  - says it is getting worse
+  - says nobody else is at home
+
+# Every other intent: one item from each list, combined.
+situations:
+  greeting:
+    - [says salam, says nomoskar or adab, says hello, says hi, says good morning, says good evening, asks if anyone is there]
+    - [nothing else, calls the app Arogya, calls the reader doctor, calls the reader bhai or apu, asks how you are, says they are new here, says they want to talk, says they came back again]
+  thanks:
+    - [plain thanks, warm thanks, short casual thanks, thanks with a prayer or good wish, grateful relief]
+    - [nothing else, says the advice helped, says they understood, says they will see a doctor, thanks for the quick reply, says they will tell their family, says they feel calmer now]
+  goodbye:
+    - [says bye, says khoda hafez or allah hafez, says see you later, says good night, says they must go now, says they will write again tomorrow]
+    - [nothing else, going to sleep, going to work, phone battery is low, internet is slow, someone is calling them, will come back if needed]
+  smalltalk:
+    - [asks who made you, asks if you are a real person, asks your name, asks how you are, asks if you speak Bangla, says you are clever, tells a small joke, asks what you can do, says they are bored, asks if you ever sleep, asks how old you are, says they like this app]
+    - [curious, playful, bored, polite, doubtful, friendly]
+  out_of_scope:
+    - [cricket score, mobile recharge or data pack, school exam result, passport or visa, train or bus ticket, weather, a recipe for a party, a love problem, a job application, homework or maths, land or court case, freelancing or earning online, buying a phone, a song or movie, political news, electricity bill, translation of a letter, prayer times]
+    - [asks a question, asks for help, asks for a price or a time, complains]
+  book_doctor:
+    - [medicine specialist, child specialist, gynaecologist, heart doctor, skin doctor, diabetes doctor, eye doctor, ENT doctor, dentist, bone doctor, any doctor, a female doctor]
+    - [wants an appointment, asks for a free slot tomorrow, wants to change an appointment, wants to cancel an appointment, asks which day the doctor sits, wants a video call with the doctor, wants a slot in the evening, wants a slot on Friday, books for a family member]
+  nutrition_help:
+    - [a diabetic person, someone who wants to lose weight, someone who wants to gain weight, a pregnant woman, a small child who does not eat, someone with high blood pressure, someone with weak blood or anaemia, an old parent, a student with little money, a family on a small budget, someone fasting in Ramadan]
+    - [asks for a food chart, asks what to eat in the morning, asks which foods to avoid, asks if a certain fruit is fine, asks about rice or roti, asks for cheap protein, asks about calories, asks for a weekly meal plan]
+  cost_help:
+    - [blood test, ultrasound, x-ray, ECG, CT scan, blood sugar test, dengue test, urine test, doctor visit fee, monthly medicines, delivery in hospital, thyroid test, MRI]
+    - [asks the price, asks where it is cheapest, compares two hospitals, asks if a government hospital is cheaper, says they have little money, asks for a price near Mirpur, asks for a price near Dhanmondi, asks for the total cost]
+  ask_health_info: # the first list is the guidance topics, added in code
+    - [why it happens, how to prevent it, whether it spreads to others, what food is good, what not to do, when to see a doctor, how to recognise it, how long it lasts, whether it can be cured, whether a common home remedy is true, what test finds it, how to care for a family member with it]

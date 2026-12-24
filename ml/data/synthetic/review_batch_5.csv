@@ -1,0 +1,73 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-05-0617,banglish,answer_no,na amar evabe birokti lage na bhalo na,,,,,q_irritability,n,y,Claude: irritability not labelled
+syn-05-0666,banglish,answer_value,amar boysh 62 bochor,62 bochor = AGE,,,,q_age,y,y,Claude: ok
+syn-05-0614,banglish,answer_yes,"hry, ha kome geche",,,,,q_sudden_weight_loss,y,y,Claude: ok
+syn-05-0524,banglish,ask_health_info,"PITH O GOLAR BETHA NIYE PORIBARER LOKjE KIBABE JOTNO NITE PARI, EKTU PORAMORSHO DIN",PITH = BODY_PART,,,,,n,y,Claude: symptom not labelled
+syn-05-0737,banglish,book_doctor,skin doctor er appointment cancelkrte chai,,,,,,y,y,Claude: ok
+syn-05-0785,banglish,cost_help,blood sugar test korate koto taka kharoch hote pare ektu janaben,,,,,,y,y,Claude: ok
+syn-05-0501,banglish,emergency,"ekhon amar matha ghure pore gechi, ami ekta chele amar kubbbb bhoy lagtese",matha ghure pore gechi = SYMPTOM SYM_FAINTING | chele = SEX,,,,,y,y,Claude: ok
+syn-05-0976,banglish,goodbye,"accha ekhon rakhtesi, pore amar abr kotha hobe apnar sathe",,,,,,y,y,Claude: ok
+syn-05-0922,banglish,greeting,"adab Arogya, kmn asen apnara",,,,,,y,y,Claude: ok
+syn-05-0752,banglish,nutrition_help,"Amar sugar er problem ase, ektu janaben ki je protidin koto calorie khawa uchit diabetes patient er jonno? amar ranna kora khabar e tel beshi hoye jay kina bujte pari na, ektu help koren please",,,,,,y,y,Claude: ok
+syn-05-0852,banglish,out_of_scope,"amr girlfriend er sathe onek jhamela hocche, tar kase theke koto taka ba koto somoy lagbe eta ki keu bolte parben?",,,,,,y,y,Claude: ok
+syn-05-0249,banglish,report_symptom,porshu thke sobsomoy chokh kotore thake,porshu thke = DURATION | sobsomoy = FREQUENCY | chokh kotore = SYMPTOM SYM_SUNKEN_EYES,2,,constant,,y,y,Claude: ok
+syn-05-0380,banglish,report_symptom,amr chacha porshu theke moldar diye mangsho ber hoy kintu paykhana bayu kichui hoy na,porshu theke = DURATION | moldar diye mangsho ber hoy = SYMPTOM SYM_PILES_LUMP | paykhana bayu kichui hoy na = SYMPTOM SYM_NO_STOOL_OR_GAS,2,,,,y,y,Claude: ok
+syn-05-0168,banglish,report_symptom,Amar 38 bosor er chachato bhaiiii aat din dhore majhemoddhe jinjin kore hat pa. kaj koorar somoy beshi bhabe bujhte pare,38 bosor = AGE | aat din = DURATION | majhemoddhe = FREQUENCY | jinjin kore = SYMPTOM SYM_NUMBNESS,8,,sometimes,,y,y,Claude: ok
+syn-05-0139,banglish,report_symptom,salam amr ekjon purush manush er brush korle rokto pore ektu por por ebong lal beguni dag o ase,purush = SEX | brush korle rokto pore = SYMPTOM SYM_BLEEDING_GUMS | ektu por por = FREQUENCY | lal beguni dag = SYMPTOM SYM_RED_SPOTS_UNDER_SKIN,,,often,,y,y,Claude: ok
+syn-05-0008,banglish,report_symptom,tar mukh sukay jay ebong netay porse kintu paykhanar sathe rokto nai ki korbo ekhon,mukh sukay jay = SYMPTOM SYM_DRY_MOUTH | netay porse = SYMPTOM SYM_LETHARGY | paykhanar sathe rokto = SYMPTOM SYM_BLOOD_IN_STOOL NOT,,,,,y,y,Claude: ok
+syn-05-0338,banglish,report_symptom,"ek soptaho dhore bichite betha, bomite rokto nai",ek soptaho = DURATION | bichite betha = SYMPTOM SYM_TESTICULAR_PAIN | bomite rokto = SYMPTOM SYM_BLOOD_IN_VOMIT NOT,7,,,,y,y,Claude: ok
+syn-05-0876,banglish,smalltalk,"apnar matha toh onek fast kaj kore dekhi, shob kichui toh ekdom thik thik bole den",,,,,,y,y,Claude: ok
+syn-05-0943,banglish,thanks,onek dhonnobad taratari reply debar jonno.,,,,,,y,y,Claude: ok
+syn-05-0637,bn,answer_no,"না, এমুন লাগে না",,,,,q_delayed_healing,y,y,Claude: ok
+syn-05-0678,bn,answer_value,বয়শ 68 বছর,68 বছর = AGE,,,,q_age,y,y,Claude: ok
+syn-05-0589,bn,answer_yes,"হ্যাঁ, দুর্বল লাগে",দুর্বল লাগে = SYMPTOM SYM_WEAKNESS,,,,q_weakness,y,y,Claude: ok
+syn-05-0552,bn,ask_health_info,খাদ্য বীষক্রিয়া হলে কী ধরনের খাবার ভালোো?,,,,,,y,y,Claude: ok
+syn-05-0710,bn,book_doctor,কান ডাক্তারের অ্যাপয়েন্টমেন্টটা ক্যানসেল করতে চাই ভাই।,,,,,,y,y,Claude: ok
+syn-05-0789,bn,cost_help,ব্লাড টেস্ট কোন হাশপাতালে কত,,,,,,y,y,Claude: ok
+syn-05-0492,bn,emergency,এখনই বমিতে রক্ত আসতাছে মোটামুটি অনেক পরিমাণে,বমিতে রক্ত = SYMPTOM SYM_BLOOD_IN_VOMIT | মোটামুটি = SEVERITY,,moderate,,,y,y,Claude: ok
+syn-05-0980,bn,goodbye,"যাই রে ভাই, ডাকতেছে কেউ একজন",,,,,,y,y,Claude: ok
+syn-05-0929,bn,greeting,"শুভ সকাল জানাই, আপনাদের সাথে একটু কথা বলতে চাই।",,,,,,y,y,Claude: ok
+syn-05-0764,bn,nutrition_help,"প্রেসার বেশি, কি কি খাবো",প্রেসার বেশি = SYMPTOM SYM_HIGH_BLOOD_PRESSURE,,,,,y,y,Claude: ok
+syn-05-0832,bn,out_of_scope,পাশের রুমের পরীক্ষার রেজাল্ট কি দিছে,,,,,,y,y,Claude: ok
+syn-05-0201,bn,report_symptom,31 বছর বয়সী স্ত্রীর সাদা ভাঙে অনেক। তলপেটে ব্যথা বা পেশাবে জ্বালা নাই। এখন কি করনিয় একটু পরামর্শ দিন,31 বছর = AGE | সাদা ভাঙে = SYMPTOM SYM_VAGINAL_DISCHARGE | অনেক = SEVERITY | তলপেটে ব্যথা = SYMPTOM SYM_LOWER_ABDOMINAL_PAIN NOT | পেশাবে জ্বালা = SYMPTOM SYM_PAINFUL_URINATION NOT,,severe,,,y,y,Claude: ok
+syn-05-0057,bn,report_symptom,"আট মাস ধইরা আমার এই মহিলা প্রেগন্যান্ট, এখন তার কানে কম শোনা সমস্যাটা দুপুরের দিকে বেশি বাড়ে। কি করা উচিত বুঝতেছি না।",আট মাস = DURATION | মহিলা = SEX | প্রেগন্যান্ট = SYMPTOM SYM_PREGNANCY | কানে কম শোনা = SYMPTOM SYM_HEARING_LOSS,240,,,,y,y,Claude: ok
+syn-05-0282,bn,report_symptom,2 দিন ধরে মাশিক বন্ধ হাত কাঁপে এবং প্রতি ঘণ্টায় ঘণ্টায় প্যাড বদলাতে হয়,2 দিন = DURATION | মাশিক বন্ধ = SYMPTOM SYM_MISSED_PERIOD | হাত কাঁপে = SYMPTOM SYM_SHAKINESS | ঘণ্টায় ঘণ্টায় প্যাড বদলাতে হয় = SYMPTOM SYM_SOAKING_PADS,2,,,,y,n,Claude: ok
+syn-05-0371,bn,report_symptom,১ ঘণ্টা গায়ে কীটনাশক লেগেছে,১ ঘণ্টা = DURATION | গায়ে কীটনাশক লেগেছে = SYMPTOM SYM_PESTICIDE_EXPOSURE,0.04,,,,y,y,Claude: ok
+syn-05-0143,bn,report_symptom,"আমার গিরা ফুলে গেছে আর গাঁটে ব্যথা করতেছে, ঘুমাইতেও পারি না ঠীকমতো, খুব কষ্টে আছি",গিরা ফুলে গেছে = SYMPTOM SYM_JOINT_SWELLING | গাঁটে ব্যথা = SYMPTOM SYM_JOINT_PAIN,,,,,n,y,Claude: sleep complaint not labelled
+syn-05-0883,bn,smalltalk,আপনাকে কে বানাইছে একটূ বলবেন নি,,,,,,y,y,Claude: ok
+syn-05-0947,bn,thanks,আপনাদের এই চমৎকার সহজোগিতার জন্য অনেক ধন্যবাদ জানাই আপনাদের এই মূল্যবানপরামর্শ আমার ভীষণ উপকারে আসিয়াছে আপনারা সবাই ভালো থাকবেন,,,,,,y,y,Claude: ok
+syn-05-0636,en,answer_no,"no, always hungry is not happening",always hungry = SYMPTOM SYM_POLYPHAGIA NOT,,,,q_polyphagia,y,y,Claude: ok
+syn-05-0685,en,answer_value,i am 44yeas old,44yeas old = AGE,,,,q_age,y,y,Claude: ok
+syn-05-0607,en,answer_yes,"Yes weakness is there, i feel weaakness",weakness = SYMPTOM SYM_WEAKNESS | weaakness = SYMPTOM SYM_WEAKNESS,,,,q_weakness,y,y,Claude: ok
+syn-05-0541,en,ask_health_info,ear pain duration,ear pain = SYMPTOM SYM_EAR_PAIN,,,,,y,y,Claude: ok
+syn-05-0717,en,book_doctor,PLEASEE GIVE ME A DOCTOR APPOINTMENT,,,,,,y,y,Claude: ok
+syn-05-0788,en,cost_help,how much is doctor visit fee. i have very little money in my pocket now. please tell me price.,,,,,,y,y,Claude: ok
+syn-05-0434,en,emergency,blood in vomit plss send hospital ambulance fast,blood in vomit = SYMPTOM SYM_BLOOD_IN_VOMIT,,,,,y,y,Claude: ok
+syn-05-0979,en,goodbye,Goodybe for now because I am feeling sleepy and going to bed to sleep properly,,,,,,y,y,Claude: ok
+syn-05-0928,en,greeting,goodmorning doctor can you help me please,,,,,,y,y,Claude: ok
+syn-05-0784,en,nutrition_help,how to lose weight eating rice or roti,,,,,,y,y,Claude: ok
+syn-05-0855,en,out_of_scope,"she left me, my heart broken",,,,,,y,y,Claude: ok
+syn-05-0381,en,report_symptom,female wife having vaginal bleeding while pregnant for eight days cant sleep at all,female = SEX | vaginal bleeding while pregnant = SYMPTOM SYM_BLEEDING_IN_PREGNANCY | eight days = DURATION,8,,,,n,n,Claude: sleep complaint not labelled
+syn-05-0158,en,report_symptom,afterfinishing dinner my husnand got lips turning blue and pain moving to the jaw without heavy chest,lips turning blue = SYMPTOM SYM_BLUE_LIPS | pain moving to the jaw = SYMPTOM SYM_PAIN_SPREADING_ARM_JAW | heavy chest = SYMPTOM SYM_CHEST_TIGHTNESS NOT,,,,,y,y,Claude: ok
+syn-05-0072,en,report_symptom,having backpain for three moonths disturbing my sleep sir,backpain = SYMPTOM SYM_BACK_PAIN | three moonths = DURATION,90,,,,y,y,Claude: ok
+syn-05-0394,en,report_symptom,"hello, blood in urine and painful urination",blood in urine = SYMPTOM SYM_BLOOD_IN_URINE | painful urination = SYMPTOM SYM_PAINFUL_URINATION,,,,,y,y,Claude: ok
+syn-05-0864,en,smalltalk,do you evensleep at night or are you awake aways,,,,,,y,y,Claude: ok
+syn-05-0962,en,thanks,thank you soooo much sir for fast reply really helped a lot god bless you stay safe and good health to your famliy,,,,,,y,y,Claude: ok
+syn-05-0648,mixed,answer_no,"na, amar মেজাজ খীটখিটে nai",মেজাজ খীটখিটে = SYMPTOM SYM_IRRITABILITY NOT,,,,q_irritability,y,y,Claude: ok
+syn-05-0689,mixed,answer_value,since yesterday থেকে শুরু since yesterday,since yesterday = DURATION | since yesterday = DURATION,1,,,ask_more,y,n,Claude: ok
+syn-05-0613,mixed,answer_yes,"Ha, amar ekhono khub রাগ ba বিরক্তি লাগে কিন্তু।",,,,,q_irritability,n,y,Claude: irritability not labelled
+syn-05-0513,mixed,ask_health_info,Food poisoning কি পুরোপুরি cure kora sombhob naki abar repeat kore,,,,,,y,y,Claude: ok
+syn-05-0718,mixed,book_doctor,dentistdoctor কোন দিন বসে appointment নিতে চাই,,,,,,y,y,Claude: ok
+syn-05-0797,mixed,cost_help,Dhanmondi te bloodsugar test cost কত হবে একটূ বলবেন,,,,,,y,y,Claude: ok
+syn-05-0464,mixed,emergency,"terrible kofer sathe rokto jay, waking up soaked in sweat, ৭ ঘন্টা ধরে একা আছি ঘরে।",terrible = SEVERITY | kofer sathe rokto jay = SYMPTOM SYM_COUGHING_BLOOD | waking up soaked in sweat = SYMPTOM SYM_NIGHT_SWEATS | ৭ ঘন্টা = DURATION,0.29,severe,,,y,n,Claude: ok
+syn-05-0965,mixed,goodbye,"আজকের মত আসসালামু আলাইকুম, internet slow",,,,,,y,y,Claude: ok
+syn-05-0906,mixed,greeting,"Hello doctor, কেমন আছেন আপনী?",,,,,,y,y,Claude: ok
+syn-05-0767,mixed,nutrition_help,Pregnant অবস্থায় কম দামে কি প্রোটিন খাব?,Pregnant = SYMPTOM SYM_PREGNANCY,,,,,y,y,Claude: ok
+syn-05-0846,mixed,out_of_scope,"Ami job application করব, amar cv ta fix করে দিন",,,,,,y,y,Claude: ok
+syn-05-0280,mixed,report_symptom,"amar 30 bochor cousin এর মারাত্মক feeling down হচ্ছে, জন্ডিস নাই, তাই খুব টেনশন হচ্ছে।",30 bochor = AGE | মারাত্মক = SEVERITY | feeling down = SYMPTOM SYM_LOW_MOOD | জন্ডিস = SYMPTOM SYM_JAUNDICE NOT,,severe,,,y,y,Claude: ok
+syn-05-0259,mixed,report_symptom,three weeks যাবত mamer মুখ শুকিয়ে যাওয়া অতিরিক্ত পিপাসা এবং খীটখিটে মেজাজ দেখা যাচ্ছে,three weeks = DURATION | মুখ শুকিয়ে যাওয়া = SYMPTOM SYM_DRY_MOUTH | অতিরিক্ত পিপাসা = SYMPTOM SYM_POLYDIPSIA | খীটখিটে মেজাজ = SYMPTOM SYM_IRRITABILITY,21,,,,y,y,Claude: ok
+syn-05-0343,mixed,report_symptom,"14দিন ধরে motamuti পেটে ব্যথা, acidity hoy na",14দিন = DURATION | motamuti = SEVERITY | পেটে ব্যথা = SYMPTOM SYM_ABDOMINAL_PAIN | acidity hoy = SYMPTOM SYM_HEARTBURN NOT,14,moderate,,,y,y,Claude: ok
+syn-05-0272,mixed,report_symptom,"আমার বয়স 20 bochor, কিছুদিন ধরে feeling tense ফিল করতেছি এবং হতাশ লাগে সাথে mone hoy more jabo, কি করা উচিত জানাবেন",20 bochor = AGE | কিছুদিন ধরে = DURATION | feeling tense = SYMPTOM SYM_ANXIETY | হতাশ লাগে = SYMPTOM SYM_LOW_MOOD | mone hoy more jabo = SYMPTOM SYM_PANIC_ATTACK,,,,,y,y,Claude: ok
+syn-05-0013,mixed,report_symptom,"amr father er হঠাৎ কানে না শোনা problem, but currently কানে কম শুনি na",হঠাৎ কানে না শোনা = SYMPTOM SYM_SUDDEN_HEARING_LOSS | কানে কম শুনি = SYMPTOM SYM_HEARING_LOSS NOT,,,,,y,n,Claude: ok
+syn-05-0873,mixed,smalltalk,আপনার apps টা তো খুব ভালো কাজ করে দেখছি। You are so smart. অনেক ধন্যবাদ আপনাকে হেল্প করার জন্য।,,,,,,y,y,Claude: ok
+syn-05-0958,mixed,thanks,অনেক thanks আপনাকে। আপনার কথাগূলো সব বুঝতে পেরেছি। আমি কালকেই একটা good doctor এর কাছে যাব,,,,,,y,y,Claude: ok

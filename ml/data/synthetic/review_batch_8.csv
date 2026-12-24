@@ -1,0 +1,73 @@
+﻿id,lang,intent,text,entities,duration_days,severity,frequency,reply_to,label_ok (y/n),natural (y/n),comment
+syn-08-0659,banglish,answer_no,na vai gha suhkate beshi shmoy lage na amr,,,,,q_delayed_healing,n,y,Claude: slow healing not labelled
+syn-08-0683,banglish,answer_value,pursh ami,pursh = SEX,,,,q_gender,y,y,Claude: ok
+syn-08-0575,banglish,answer_yes,"haan thik, rag o birokti beshi ashe",,,,,q_irritability,n,y,Claude: irritability not labelled
+syn-08-0528,banglish,ask_health_info,heart attck er ki ki sign ache ar lmon pani ki kaaje dey,,,,,,y,y,Claude: ok
+syn-08-0722,banglish,book_doctor,child specialist er ekta serial chai,,,,,,y,y,Claude: ok
+syn-08-0788,banglish,cost_help,doctor er kache gele visit koto taka rakhe ektu janaben,,,,,,y,y,Claude: ok
+syn-08-0424,banglish,emergency,"amar uncle er ekhon khub kalo bomi hocche. tar sorire rash ba kono dhoroner kalshite pore nei, apnara taratarikichu korun",khub = SEVERITY | kalo bomi = SYMPTOM SYM_BLOOD_IN_VOMIT | sorire rash = SYMPTOM SYM_RASH NOT | kalshite pore = SYMPTOM SYM_EASY_BRUISING NOT,,severe,,,y,y,Claude: ok
+syn-08-0994,banglish,goodbye,"accha ekhon rakhtesi, office jabo porekotha hobe, bye",,,,,,y,y,Claude: ok
+syn-08-0897,banglish,greeting,"hi vai ki obostha kemon achen, abar chole aslam apnar kase kotha bolte, ki je kori amar ei shomoshya niye",,,,,,y,y,Claude: ok
+syn-08-0762,banglish,nutrition_help,"assalamu alaikum sir, amr rokte khub kharapi ashe. amar ki vat khaoar shomoy kono niyom manta hobe naki roti khabo?",,,,,,y,y,Claude: ok
+syn-08-0826,banglish,out_of_scope,ajker weather kemon thakbe r ekhon ki bristihobar kono chance ase naki,,,,,,y,y,Claude: ok
+syn-08-0271,banglish,report_symptom,amr maje maje halka paykhanar sathe am jay pet namse emon na ehon kon doctor er kase jabo bolben ki?,maje maje = FREQUENCY | halka = SEVERITY | paykhanar sathe am jay = SYMPTOM SYM_MUCUS_IN_STOOL | pet namse = SYMPTOM SYM_DIARRHOEA NOT,,mild,sometimes,,y,y,Claude: ok
+syn-08-0051,banglish,report_symptom,ami khub bhoy pacchi goto shoptah thke amr nak diye rokto ashe. kntu shokaler dike mone hoy ami ekhono nistej na,goto shoptah thke = DURATION | nak diye rokto ashe = SYMPTOM SYM_NOSEBLEED | nistej = SYMPTOM SYM_LETHARGY NOT,7,,,,y,y,Claude: ok
+syn-08-0391,banglish,report_symptom,dosh ghanta age bam hat moumachi hul futaiche ar bomi korsi ektu pete betha nei,dosh ghanta = DURATION | bam hat = BODY_PART | moumachi hul futaiche = SYMPTOM SYM_INSECT_STING | bomi korsi = SYMPTOM SYM_VOMITING | ektu = SEVERITY | pete betha = SYMPTOM SYM_ABDOMINAL_PAIN NOT,0.42,mild,,,y,y,Claude: ok
+syn-08-0289,banglish,report_symptom,amar uncle ke niye chinta ase. uni 1 ghonta age khete bish deyar por ohsustho hoye porchen. tar kintu gola bhenge gche emon kichu hoi nai,1 ghonta = DURATION | khete bish deyar por ohsustho = SYMPTOM SYM_PESTICIDE_EXPOSURE | gola bhenge gche = SYMPTOM SYM_HOARSE_VOICE NOT,0.04,,,,y,y,Claude: ok
+syn-08-0276,banglish,report_symptom,dupur belay kaj korar somoy chokhe chemical geche ar sathe chul uthe jay,chokhe chemical geche = SYMPTOM SYM_EYE_INJURY | chul uthe jay = SYMPTOM SYM_ALOPECIA,,,,,y,y,Claude: ok
+syn-08-0381,banglish,report_symptom,"gotokla theke amar baby kom nore, mone hoy ki jani kharap kichu hocche, ki korbo ekhon?",gotokla theke = DURATION | baby kom nore = SYMPTOM SYM_REDUCED_FETAL_MOVEMENT,1,,,,y,y,Claude: ok
+syn-08-0884,banglish,smalltalk,"bhalo lagtese na, ki ki korte paro tumi?",,,,,,y,y,Claude: ok
+syn-08-0934,banglish,thanks,"ONEK DHONNOBAD APNAKE, ALLAH APNAR BHALO KORUK AR SHOBAIKE SHUKHE RAKHUK",,,,,,y,y,Claude: ok
+syn-08-0655,bn,answer_no,গোপনাঙ্গে ফাঙ্গাস নাই তো বুজি না,গোপনাঙ্গে ফাঙ্গাস = SYMPTOM SYM_GENITAL_THRUSH NOT,,,,q_genital_thrush,y,y,Claude: ok
+syn-08-0703,bn,answer_value,ছেলে,ছেলে = SEX,,,,q_gender,y,y,Claude: ok
+syn-08-0579,bn,answer_yes,"হ্যাঁ ভাই, হঠাৎ ওজন কমে যাওয়া হইতেছে",হঠাৎ ওজন কমে যাওয়া = SYMPTOM SYM_SUDDEN_WEIGHT_LOSS,,,,q_sudden_weight_loss,y,y,Claude: ok
+syn-08-0555,bn,ask_health_info,স্ট্রোক হওয়ার আগের লক্ষণগূলা কী কী আর কোন টেস্ট করলে এটা ধরা পড়ে?,,,,,,y,y,Claude: ok
+syn-08-0734,bn,book_doctor,দোস্ত শোন হার্ট ডাক্তারের একটা সিরিয়াল বুক করুম। ভিডিও কলে কথা বলা যাবে তো? একটু জলদি বলিস তো কি করা যায়।,,,,,,y,y,Claude: ok
+syn-08-0787,bn,cost_help,মিরপুরের দিকে সিটি স্ক্যান করতে কত টাকা লাগতে পারে?,,,,,,y,y,Claude: ok
+syn-08-0498,bn,emergency,"34 বছর বয়শ, মাঝারি রক্তপাত বন্ধ না হওয়া, মাথায় আঘাত বা পুঁজ বের হচ্ছে না",34 বছর = AGE | মাঝারি = SEVERITY | রক্তপাত বন্ধ না হওয়া = SYMPTOM SYM_HEAVY_BLEEDING | মাথায় আঘাত = SYMPTOM SYM_HEAD_INJURY NOT | পুঁজ বের হচ্ছে = SYMPTOM SYM_SKIN_INFECTION NOT,,moderate,,,y,y,Claude: ok
+syn-08-0977,bn,goodbye,"আচ্ছা এখন রাখি ভাই। কাজ আছে অনেক, অফিসে যাইতে হবে তো। পরে আবার কথা হবে আপনার সাথে। ভালো থাকেন।",,,,,,y,y,Claude: ok
+syn-08-0916,bn,greeting,"শালাম নিবেন, আমি আবার আইলাম আপনার কাছে।",,,,,,y,y,Claude: ok
+syn-08-0779,bn,nutrition_help,"গর্ভবতী শরীর, কী খেলে কম টাকায় আমি ভালো আমি কি খাবো",গর্ভবতী = SYMPTOM SYM_PREGNANCY,,,,,y,n,Claude: ok
+syn-08-0827,bn,out_of_scope,নতূন ফোন দাম কত?,,,,,,y,y,Claude: ok
+syn-08-0233,bn,report_symptom,"বয়স ২৫ বছর, দুই পায়েই দুর্বলতা আছে কিন্তু ঘাড় ব্যথা করে না, সিরিয়াস কিছু নাকি",২৫ বছর = AGE | দুই পায়েই দুর্বলতা = SYMPTOM SYM_BOTH_LEGS_WEAK | ঘাড় ব্যথা করে = SYMPTOM SYM_NECK_PAIN NOT,,,,,y,y,Claude: ok
+syn-08-0063,bn,report_symptom,"সালাম, আমার মাঝারি আমবাত আর মৌমাছি হুল ফুটিয়েছে",মাঝারি = SEVERITY | আমবাত = SYMPTOM SYM_HIVES | মৌমাছি হুল ফুটিয়েছে = SYMPTOM SYM_INSECT_STING,,moderate,,,y,y,Claude: ok
+syn-08-0068,bn,report_symptom,পরশু থেকে মোটা হয়ে যাচ্ছি,পরশু থেকে = DURATION | মোটা হয়ে যাচ্ছি = SYMPTOM SYM_WEIGHT_GAIN,2,,,,y,y,Claude: ok
+syn-08-0050,bn,report_symptom,হস্টেলে থাকি কদিন ধইরা খেয়াল করতেছি হাত-পা কাঁপা সমস্যাটা বেশি হইতেছে। এর সাথে যৌনাঙ্গে ছত্রাক সংক্রমণ ও দেখা দিছে। এখন কী করা উচিত একটু সাজেস্ট করবেন প্লিজ?,হাত-পা কাঁপা = SYMPTOM SYM_SHAKINESS | যৌনাঙ্গে ছত্রাক সংক্রমণ = SYMPTOM SYM_GENITAL_THRUSH,,,,,n,y,Claude: start time not labelled
+syn-08-0131,bn,report_symptom,"আজ সকাল থেকে মুখ খুলতে পারছি না, কিন্তু আমার হাড় ভেঙে গেছে এমন কিছু হয় নি। সারাদিন কাজ করতে গেলে এই সমস্যাটা বাড়ে।",মুখ খুলতে পারছি না = SYMPTOM SYM_JAW_STIFFNESS | হাড় ভেঙে গেছে = SYMPTOM SYM_BONE_JOINT_INJURY NOT,,,,,n,y,Claude: start time not labelled
+syn-08-0890,bn,smalltalk,আপনি কি আসল মানুষ নাকি বট,,,,,,y,y,Claude: ok
+syn-08-0933,bn,thanks,অনেক ধইন্যবাদ সব বুঝছি,,,,,,y,y,Claude: ok
+syn-08-0647,en,answer_no,no hair falling out at all,hair falling out = SYMPTOM SYM_ALOPECIA NOT,,,,q_alopecia,y,y,Claude: ok
+syn-08-0689,en,answer_value,i am 18 year old and very worried,18 year old = AGE,,,,q_age,y,y,Claude: ok
+syn-08-0602,en,answer_yes,Yes weighht drop,,,,,q_sudden_weight_loss,n,y,Claude: weight loss not labelled
+syn-08-0544,en,ask_health_info,"Does drinking warm milk before sleeping really help with stress, anxiety, low mood and sleep problems?",anxiety = SYMPTOM SYM_ANXIETY | low mood = SYMPTOM SYM_LOW_MOOD,,,,,y,y,Claude: ok
+syn-08-0710,en,book_doctor,want medicine specialist appointment booking,,,,,,y,y,Claude: ok
+syn-08-0797,en,cost_help,are monthly medicines cheapr at government hospital,,,,,,y,y,Claude: ok
+syn-08-0500,en,emergency,electric burn on left arm needambulance now,electric burn = SYMPTOM SYM_SERIOUS_BURN | left arm = BODY_PART,,,,,y,y,Claude: ok
+syn-08-0979,en,goodbye,"Phonebattery low, writinng tomorrow",,,,,,y,y,Claude: ok
+syn-08-0929,en,greeting,"gm, how are you diong",,,,,,y,y,Claude: ok
+syn-08-0784,en,nutrition_help,How many calories needed to gain weight,,,,,,y,y,Claude: ok
+syn-08-0850,en,out_of_scope,How much salary for office job and what time office open?,,,,,,y,y,Claude: ok
+syn-08-0209,en,report_symptom,feeling feverish since 3 days body is hot,feverish = SYMPTOM SYM_FEVER | 3 days = DURATION,3,,,,y,y,Claude: ok
+syn-08-0261,en,report_symptom,"sister stomach pain unbearable all the time, no indigestion, no pregnant and bleeding",stomach pain = SYMPTOM SYM_ABDOMINAL_PAIN | unbearable = SEVERITY | all the time = FREQUENCY | indigestion = SYMPTOM SYM_INDIGESTION NOT | pregnant and bleeding = SYMPTOM SYM_BLEEDING_IN_PREGNANCY NOT,,severe,constant,,y,n,Claude: ok
+syn-08-0308,en,report_symptom,my right leg has muscle stiffness. i can not walk properly now and i am feeling very scared about what will happen.,right leg = BODY_PART | muscle stiffness = SYMPTOM SYM_MUSCLE_STIFFNESS,,,,,y,y,Claude: ok
+syn-08-0201,en,report_symptom,"9 month old baby, no blood in stool, no dry crying",9 month old = AGE | blood in stool = SYMPTOM SYM_BLOOD_IN_STOOL NOT | dry crying = SYMPTOM SYM_NO_TEARS NOT,,,,,y,y,Claude: ok
+syn-08-0892,en,smalltalk,HOW OLD ARE YOU NOW DEAR,,,,,,y,y,Claude: ok
+syn-08-0940,en,thanks,"thanks so much, your advice really helped a lot",,,,,,y,y,Claude: ok
+syn-08-0653,mixed,answer_no,না আমার কোনো problem নেই no problem at all,,,,,q_polyuria,y,y,Claude: ok
+syn-08-0672,mixed,answer_value,"আমি meye, তাই সঠিক info চাচ্ছিলাম",meye = SEX,,,,q_gender,y,y,Claude: ok
+syn-08-0588,mixed,answer_yes,"ha, everything-e সবকিছুতে বিরক্ত লাগে.",সবকিছুতে বিরক্ত লাগে = SYMPTOM SYM_IRRITABILITY,,,,q_irritability,y,y,Claude: ok
+syn-08-0527,mixed,ask_health_info,Fever হলে কি ধরনেরfood খাওয়া যেতে পারে জানাবেন কি,Fever = SYMPTOM SYM_FEVER,,,,,y,y,Claude: ok
+syn-08-0719,mixed,book_doctor,শুক্রবার diabetes doctor এর ekta slot pawa jabe ki,,,,,,y,y,Claude: ok
+syn-08-0811,mixed,cost_help,delivery charge hospital e kothay শবচেয়ে কম? price জানতে চাই,,,,,,y,y,Claude: ok
+syn-08-0457,mixed,emergency,ঠোঁট ফুলে গেছে সাথে welts ও বাড়তেছে,ঠোঁট ফুলে গেছে = SYMPTOM SYM_FACE_LIP_TONGUE_SWELLING | welts = SYMPTOM SYM_HIVES,,,,,y,y,Claude: ok
+syn-08-0975,mixed,goodbye,"Net slow, ami কালকে আবার message korbo, goodbye",,,,,,y,y,Claude: ok
+syn-08-0909,mixed,greeting,"Goodevening, আমি এই app এ নতূন",,,,,,y,y,Claude: ok
+syn-08-0759,mixed,nutrition_help,low budget diet chart চাই,,,,,,y,y,Claude: ok
+syn-08-0857,mixed,out_of_scope,"Ajke ki rain hobe নাকি, weather খুব খারাপ",,,,,,y,y,Claude: ok
+syn-08-0058,mixed,report_symptom,"ছোট মেয়েটার matha betha হচ্ছে মোটামুটি আর sensitive to light, কোন doctor দেখাব",মেয়েটার = SEX | matha betha = SYMPTOM SYM_HEADACHE | মোটামুটি = SEVERITY | sensitive to light = SYMPTOM SYM_LIGHT_SENSITIVITY,,moderate,,,y,y,Claude: ok
+syn-08-0338,mixed,report_symptom,"আমার শরীরে কোনো bloodyvomit নাই, তবুও আমি খুব weak অনূভব করতেছি",bloodyvomit = SYMPTOM SYM_BLOOD_IN_VOMIT NOT,,,,,n,y,Claude: tiredness or weakness not labelled
+syn-08-0341,mixed,report_symptom,kicu tei mouth feels dry কমতেছে না,mouth feels dry = SYMPTOM SYM_DRY_MOUTH,,,,,y,y,Claude: ok
+syn-08-0171,mixed,report_symptom,"Ek din ধরে আমার চুল পড়া আর insulin nei, 73 year old মানূষটা কি করবে",Ek din = DURATION | চুল পড়া = SYMPTOM SYM_ALOPECIA | insulin nei = SYMPTOM SYM_ON_DIABETES_MEDICINE | 73 year old = AGE,1,,,,y,n,Claude: ok
+syn-08-0291,mixed,report_symptom,"since last night থেকে পানি খেতে পারছে না, bujhlam na ki je kori akhon. hardly any urine ekhono hocche na kintu amar chinta hocche.",since last night = DURATION | পানি খেতে পারছে না = SYMPTOM SYM_UNABLE_TO_DRINK | hardly any urine = SYMPTOM SYM_REDUCED_URINE NOT,1,,,,y,y,Claude: ok
+syn-08-0870,mixed,smalltalk,Ami জানতে চাই aapko কে তৈরি করেছে? who is the developer of thishealth app?,,,,,,y,n,Claude: ok
+syn-08-0931,mixed,thanks,"Thanks ভাই, advice টা কাজে দিয়েছে",,,,,,y,y,Claude: ok
