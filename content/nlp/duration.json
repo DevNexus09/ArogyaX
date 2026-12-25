@@ -1,0 +1,260 @@
+{
+  "why": "Words are matched after normalization. days: null in phrases means the patient is vague. One month = 30 days, one year = 365.",
+  "numbers": {
+    "0.5": ["half a", "half an", "half", "adha", "adh", "আধা", "আধ"],
+    "1": ["a", "an", "one", "ek", "এক"],
+    "1.5": ["der", "দেড়"],
+    "2": ["two", "dui", "du", "couple", "দুই", "দু"],
+    "2.5": ["arai", "আড়াই"],
+    "3": ["three", "tin", "তিন"],
+    "4": ["four", "char", "চার"],
+    "5": ["five", "pach", "panch", "pas", "পাঁচ"],
+    "6": ["six", "choy", "chhoy", "soy", "ছয়"],
+    "7": ["seven", "shat", "sat", "saat", "সাত"],
+    "8": ["eight", "aat", "att", "আট"],
+    "9": ["nine", "noy", "নয়"],
+    "10": ["ten", "dosh", "dos", "দশ"],
+    "11": ["eleven", "egaro", "এগারো"],
+    "12": ["twelve", "baro", "বারো"],
+    "13": ["thirteen", "tero", "তেরো"],
+    "14": ["fourteen", "choddo", "চৌদ্দ"],
+    "15": ["fifteen", "ponero", "পনেরো", "পনের"],
+    "20": ["twenty", "bish", "বিশ", "কুড়ি"],
+    "30": ["thirty", "trish", "ত্রিশ"]
+  },
+  "vague_numbers": [
+    "few",
+    "several",
+    "many",
+    "some",
+    "onek",
+    "koyek",
+    "koek",
+    "kichu",
+    "bohu",
+    "অনেক",
+    "কয়েক",
+    "কিছু",
+    "বহু"
+  ],
+  "units": [
+    {
+      "days": 0.000694444,
+      "words": ["minute", "minutes", "min", "mins", "minit", "মিনিট", "মিনিটের"]
+    },
+    {
+      "days": 0.0416667,
+      "words": [
+        "hour",
+        "hours",
+        "hr",
+        "hrs",
+        "ghonta",
+        "ghontar",
+        "ঘণ্টা",
+        "ঘন্টা",
+        "ঘণ্টার",
+        "ঘন্টার"
+      ]
+    },
+    {
+      "days": 1,
+      "words": ["day", "days", "din", "diner", "দিন", "দিনের"]
+    },
+    {
+      "days": 7,
+      "words": [
+        "week",
+        "weeks",
+        "shoptah",
+        "shoptaher",
+        "সপ্তাহ",
+        "সপ্তাহের",
+        "শপ্তাহ"
+      ]
+    },
+    {
+      "days": 30,
+      "words": ["month", "months", "mash", "masher", "maser", "মাস", "মাসের"]
+    },
+    {
+      "days": 365,
+      "words": [
+        "year",
+        "years",
+        "yr",
+        "yrs",
+        "bochor",
+        "bochorer",
+        "bosorer",
+        "বছর",
+        "বছরের"
+      ]
+    }
+  ],
+  "range_words": ["to", "or", "theke", "ba", "থেকে", "বা"],
+  "phrases": [
+    {
+      "days": 1,
+      "words": [
+        "yesterday",
+        "since yesterday",
+        "last night",
+        "since last night",
+        "gotokal theke",
+        "goto kal theke",
+        "gotokal rat theke",
+        "kal theke",
+        "kalke theke",
+        "kal rat theke",
+        "kal raat theke",
+        "kalke rat theke",
+        "গতকাল থেকে",
+        "গত কাল থেকে",
+        "গতকাল রাত থেকে",
+        "কাল থেকে",
+        "কালকে থেকে",
+        "কাল রাত থেকে",
+        "গত রাত থেকে",
+        "goto rat theke"
+      ]
+    },
+    {
+      "days": 2,
+      "words": [
+        "day before yesterday",
+        "porshu theke",
+        "porsu theke",
+        "পরশু থেকে"
+      ]
+    },
+    {
+      "days": 7,
+      "words": [
+        "last week",
+        "since last week",
+        "goto shoptah theke",
+        "গত সপ্তাহ থেকে"
+      ]
+    },
+    {
+      "days": 30,
+      "words": [
+        "last month",
+        "since last month",
+        "goto mash theke",
+        "গত মাস থেকে"
+      ]
+    },
+    {
+      "days": 365,
+      "words": [
+        "last year",
+        "since last year",
+        "goto bochor theke",
+        "গত বছর থেকে"
+      ]
+    },
+    {
+      "days": null,
+      "words": [
+        "long time",
+        "since morning",
+        "since this morning",
+        "since today",
+        "since childhood",
+        "since birth",
+        "shokal theke",
+        "aj shokal theke",
+        "ajke shokal theke",
+        "aj theke",
+        "ajke theke",
+        "dupur theke",
+        "bikal theke",
+        "chotobela theke",
+        "jonmo theke",
+        "onek age theke",
+        "সকাল থেকে",
+        "আজ সকাল থেকে",
+        "আজকে সকাল থেকে",
+        "আজ থেকে",
+        "আজকে থেকে",
+        "দুপুর থেকে",
+        "বিকাল থেকে",
+        "ছোটবেলা থেকে",
+        "জন্ম থেকে"
+      ]
+    }
+  ],
+  "not_after": [
+    "boyosh",
+    "age",
+    "aged",
+    "বয়স",
+    "times",
+    "time",
+    "once",
+    "twice",
+    "thrice",
+    "bar",
+    "বার",
+    "after"
+  ],
+  "not_before": ["old", "por", "pore", "later", "পর", "পরে", "boyosh", "বয়স"],
+  "why_not_before_owner": "\"5 bochorer baccha\" is a five-year-old, not five years of illness.",
+  "owner_units": [
+    "diner",
+    "masher",
+    "maser",
+    "bochorer",
+    "bosorer",
+    "দিনের",
+    "মাসের",
+    "বছরের"
+  ],
+  "owners": [
+    "baccha",
+    "bacchar",
+    "chele",
+    "cheler",
+    "meye",
+    "meyer",
+    "shishu",
+    "babu",
+    "mohila",
+    "purush",
+    "বাচ্চা",
+    "বাচ্চার",
+    "ছেলে",
+    "ছেলের",
+    "মেয়ে",
+    "মেয়ের",
+    "শিশু",
+    "শিশুর",
+    "বাবু",
+    "মহিলা",
+    "পুরুষ"
+  ],
+  "why_since_words": "\"amar meye 6 bochor\", \"I am 60 years and ...\": a number of years is an age, unless one of these words stands next to it.",
+  "since_words": [
+    "dhore",
+    "theke",
+    "jabot",
+    "jabat",
+    "ধরে",
+    "থেকে",
+    "যাবৎ",
+    "যাবত",
+    "ago",
+    "age",
+    "আগে",
+    "for",
+    "since",
+    "last",
+    "past",
+    "over",
+    "about",
+    "goto",
+    "গত"
+  ]
+}

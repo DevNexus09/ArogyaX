@@ -1,0 +1,52 @@
+{"text": "khub matha betha", "entity": "matha betha", "severity": "severe"}
+{"text": "matha betha khub", "entity": "matha betha", "severity": "severe"}
+{"text": "onek jor", "entity": "jor", "severity": "severe"}
+{"text": "onekk jor", "entity": "jor", "severity": "severe"}
+{"text": "osojjo betha", "entity": "betha", "severity": "severe"}
+{"text": "prochondo pet betha", "entity": "pet betha", "severity": "severe"}
+{"text": "ektu jor", "entity": "jor", "severity": "mild"}
+{"text": "halka jor", "entity": "jor", "severity": "mild"}
+{"text": "jor halka", "entity": "jor", "severity": "mild"}
+{"text": "motamuti betha", "entity": "betha", "severity": "moderate"}
+{"text": "majhari betha", "entity": "betha", "severity": "moderate"}
+{"text": "jor beshi", "entity": "jor", "severity": "moderate"}
+{"text": "jor khub beshi", "entity": "jor", "severity": "severe"}
+{"text": "jor beshi na", "entity": "jor", "severity": "mild"}
+{"text": "jor khub beshi na", "entity": "jor", "severity": "mild"}
+{"text": "jor khub kom", "entity": "jor", "severity": "mild"}
+{"text": "onek din dhore jor", "entity": "jor", "severity": null}
+{"text": "onek dhonnobad, jor", "entity": "jor", "severity": null}
+{"text": "ektu bolben jor keno hoy", "entity": "jor", "severity": null}
+{"text": "ektu por por bomi", "entity": "bomi", "severity": null}
+{"text": "খুব মাথা ব্যথা", "entity": "মাথা ব্যথা", "severity": "severe"}
+{"text": "অনেক জ্বর", "entity": "জ্বর", "severity": "severe"}
+{"text": "অসহ্য ব্যথা", "entity": "ব্যথা", "severity": "severe"}
+{"text": "প্রচণ্ড পেট ব্যথা", "entity": "পেট ব্যথা", "severity": "severe"}
+{"text": "হালকা জ্বর", "entity": "জ্বর", "severity": "mild"}
+{"text": "একটু কাশি", "entity": "কাশি", "severity": "mild"}
+{"text": "সামান্য ব্যথা", "entity": "ব্যথা", "severity": "mild"}
+{"text": "মোটামুটি ব্যথা", "entity": "ব্যথা", "severity": "moderate"}
+{"text": "মাঝারি ব্যথা", "entity": "ব্যথা", "severity": "moderate"}
+{"text": "জ্বর বেশি না", "entity": "জ্বর", "severity": "mild"}
+{"text": "অনেক দিন ধরে জ্বর", "entity": "জ্বর", "severity": null}
+{"text": "severe headache", "entity": "headache", "severity": "severe"}
+{"text": "very bad headache", "entity": "headache", "severity": "severe"}
+{"text": "pain is unbearable", "entity": "pain", "severity": "severe"}
+{"text": "terrible cough", "entity": "cough", "severity": "severe"}
+{"text": "mild fever", "entity": "fever", "severity": "mild"}
+{"text": "slight fever", "entity": "fever", "severity": "mild"}
+{"text": "a little pain", "entity": "pain", "severity": "mild"}
+{"text": "moderate pain", "entity": "pain", "severity": "moderate"}
+{"text": "not severe pain", "entity": "pain", "severity": "mild"}
+{"text": "pain is not too bad", "entity": "pain", "severity": "mild"}
+{"text": "fever", "entity": "fever", "severity": null}
+{"text": "jor, khub matha betha", "entity": "jor", "severity": null}
+{"text": "halka jor, khub matha betha", "entity": "jor", "severity": "mild"}
+{"text": "halka jor, khub matha betha", "entity": "matha betha", "severity": "severe"}
+{"text": "halka jor kintu matha betha khub", "entity": "jor", "severity": "mild"}
+{"text": "halka jor kintu matha betha khub", "entity": "matha betha", "severity": "severe"}
+{"text": "khub betha hatu te ar komor e ekhon notun kore jor", "entity": "jor", "severity": null}
+{"text": "halka jor khub matha betha", "entity": null, "severity": "severe"}
+{"text": "khub মাথা ব্যথা", "entity": "মাথা ব্যথা", "severity": "severe"}
+{"text": "fever", "entity": null, "severity": null}
+{"text": "", "entity": null, "severity": null}

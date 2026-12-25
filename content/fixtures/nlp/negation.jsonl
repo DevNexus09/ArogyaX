@@ -1,0 +1,210 @@
+{"bucket": "bn-post", "text": "রাতে ঘাম হওয়া নাই কোনো", "entities": [{"text": "রাতে ঘাম হওয়া", "negated": true}]}
+{"bucket": "bn-post", "text": "ক্ষুধা নাই কোন ডাক্তার দেখাব", "entities": [{"text": "ক্ষুধা", "negated": true}]}
+{"bucket": "bn-post", "text": "আমাশয় এর কোনো সমস্যা নাই", "entities": [{"text": "আমাশয়", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর এর কোনো লক্ষণই নাই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা আর কোনো সমস্যা নাই", "entities": [{"text": "মাথা ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নেই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর নাই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "কাশি নেই", "entities": [{"text": "কাশি", "negated": true}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা নেই", "entities": [{"text": "বুকে ব্যথা", "negated": true}]}
+{"bucket": "bn-post", "text": "শ্বাসকষ্ট নাই", "entities": [{"text": "শ্বাসকষ্ট", "negated": true}]}
+{"bucket": "bn-post", "text": "আমার মাথা ব্যথা নেই", "entities": [{"text": "মাথা ব্যথা", "negated": true}]}
+{"bucket": "bn-post", "text": "বাচ্চার বমি হয়নি", "entities": [{"text": "বমি", "negated": true}]}
+{"bucket": "bn-post", "text": "পাতলা পায়খানা হয় না", "entities": [{"text": "পাতলা পায়খানা", "negated": true}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা করছে না", "entities": [{"text": "বুকে ব্যথা", "negated": true}]}
+{"bucket": "bn-post", "text": "চুলকানি হচ্ছে না", "entities": [{"text": "চুলকানি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর আসে না", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর আসেনি", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "রক্ত পড়ে না", "entities": [{"text": "রক্ত", "negated": true}]}
+{"bucket": "bn-post", "text": "গলা ব্যথা লাগে না", "entities": [{"text": "গলা ব্যথা", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর তো নেই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর তেমন নেই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "পেট ব্যথা একদম নেই", "entities": [{"text": "পেট ব্যথা", "negated": true}]}
+{"bucket": "bn-post", "text": "পেট ব্যথা একদমই নাই", "entities": [{"text": "পেট ব্যথা", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ঘোরা এখন নেই", "entities": [{"text": "মাথা ঘোরা", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ঘোরা এমন কিছু না", "entities": [{"text": "মাথা ঘোরা", "negated": true}]}
+{"bucket": "bn-post", "text": "খিঁচুনি হয় নাই", "entities": [{"text": "খিঁচুনি", "negated": true}]}
+{"bucket": "bn-post", "text": "খিঁচুনি কখনো হয়নি", "entities": [{"text": "খিঁচুনি", "negated": true}]}
+{"bucket": "bn-post", "text": "শ্বাসকষ্ট মোটেও নেই", "entities": [{"text": "শ্বাসকষ্ট", "negated": true}]}
+{"bucket": "bn-post", "text": "ডায়রিয়া নয়", "entities": [{"text": "ডায়রিয়া", "negated": true}]}
+{"bucket": "bn-post", "text": "বমি বমি ভাব ও নেই", "entities": [{"text": "বমি বমি ভাব", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর বা কাশি নেই", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর কিংবা কাশি নেই", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর বা কাশি বা বমি নেই", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": true}, {"text": "বমি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর নেই, কাশি নেই", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর নেই কাশি নেই", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর নেই, শুধু কাশি", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নেই কিন্তু মাথা ব্যথা আছে", "entities": [{"text": "জ্বর", "negated": true}, {"text": "মাথা ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা আছে কিন্তু জ্বর নেই", "entities": [{"text": "মাথা ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা আছে তবে বমি হয়নি", "entities": [{"text": "মাথা ব্যথা", "negated": false}, {"text": "বমি", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা, জ্বর নেই", "entities": [{"text": "মাথা ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা। জ্বর নেই।", "entities": [{"text": "মাথা ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা জ্বর নেই", "entities": [{"text": "মাথা ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "মাথা ব্যথা হচ্ছে, জ্বর নাই", "entities": [{"text": "মাথা ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর নাই। মাথা ব্যথা করতেছে", "entities": [{"text": "জ্বর", "negated": true}, {"text": "মাথা ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নেই তবে শরীর দুর্বল", "entities": [{"text": "জ্বর", "negated": true}, {"text": "শরীর দুর্বল", "negated": false}]}
+{"bucket": "bn-post", "text": "তিন দিন ধরে কাশি, বুকে ব্যথা নেই, শ্বাসকষ্ট নেই", "entities": [{"text": "কাশি", "negated": false}, {"text": "বুকে ব্যথা", "negated": true}, {"text": "শ্বাসকষ্ট", "negated": true}]}
+{"bucket": "bn-post", "text": "না, জ্বর নেই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "না জ্বর নেই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "না, জ্বর আছে", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "না, বুকে ব্যথা", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর কমছে না", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর কমতেছে না", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "ব্যথা যাচ্ছে না", "entities": [{"text": "ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "রক্ত পড়া বন্ধ হচ্ছে না", "entities": [{"text": "রক্ত পড়া", "negated": false}]}
+{"bucket": "bn-post", "text": "কাশি ভালো হচ্ছে না", "entities": [{"text": "কাশি", "negated": false}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা সহ্য হচ্ছে না", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা আর নিশ্বাস নিতে পারছি না", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা কেন হচ্ছে জানি না", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর কিনা জানি না", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "বাসায় কেউ নেই বুকে ব্যথা", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা বাসায় কেউ নেই", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "bn-post", "text": "ওষুধ নেই, জ্বর আছে", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "শ্বাসকষ্ট হচ্ছে, হাসপাতাল কাছে নেই", "entities": [{"text": "শ্বাসকষ্ট", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নেই তা না", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নেই তা নয়, আছে", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নেই এমন না", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নাই তো?", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর নয় দিন ধরে", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "জ্বর বেশি নেই", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "bn-post", "text": "রাতে ঘুম আসে না", "entities": [{"text": "রাতে ঘুম আসে না", "negated": false}]}
+{"bucket": "bn-post", "text": "রাতে ঘুম আসে না, জ্বর নেই", "entities": [{"text": "রাতে ঘুম আসে না", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "নেই কোনো জ্বর", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "কোনো জ্বর নেই", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "কোনো জ্বর বা কাশি নেই", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": true}]}
+{"bucket": "bn-post", "text": "জ্বর নেই!!! বমি হচ্ছে 😷", "entities": [{"text": "জ্বর", "negated": true}, {"text": "বমি", "negated": false}]}
+{"bucket": "bn-post", "text": "বমি হচ্ছে; জ্বর হচ্ছে না", "entities": [{"text": "বমি", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা আছে, আর জ্বর নেই", "entities": [{"text": "বুকে ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা না হলে ভালো হতো", "entities": [{"text": "বুকে ব্যথা", "negated": false}]}
+{"bucket": "banglish", "text": "buke betha nai kono", "entities": [{"text": "buke betha", "negated": true}]}
+{"bucket": "banglish", "text": "buke betha to amar nai kono, jor ache", "entities": [{"text": "buke betha", "negated": true}, {"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor er kono lokkhon nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "matha betha ar kono shomossha nai", "entities": [{"text": "matha betha", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor nei", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor ney", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "betha korche na", "entities": [{"text": "betha", "negated": true}]}
+{"bucket": "banglish", "text": "betha kore na", "entities": [{"text": "betha", "negated": true}]}
+{"bucket": "banglish", "text": "buke betha nai", "entities": [{"text": "buke betha", "negated": true}]}
+{"bucket": "banglish", "text": "shash koshto hocche na", "entities": [{"text": "shash koshto", "negated": true}]}
+{"bucket": "banglish", "text": "bomi hoy na", "entities": [{"text": "bomi", "negated": true}]}
+{"bucket": "banglish", "text": "bomi hoyni", "entities": [{"text": "bomi", "negated": true}]}
+{"bucket": "banglish", "text": "bomi hoy nai", "entities": [{"text": "bomi", "negated": true}]}
+{"bucket": "banglish", "text": "jor ashe na", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor to nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor ekdom nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor ekhon nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "matha betha emon kichu na", "entities": [{"text": "matha betha", "negated": true}]}
+{"bucket": "banglish", "text": "chulkani o nai", "entities": [{"text": "chulkani", "negated": true}]}
+{"bucket": "banglish", "text": "amar kono jor nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor ba kashi nai", "entities": [{"text": "jor", "negated": true}, {"text": "kashi", "negated": true}]}
+{"bucket": "banglish", "text": "buke betha ba shash koshto nai", "entities": [{"text": "buke betha", "negated": true}, {"text": "shash koshto", "negated": true}]}
+{"bucket": "banglish", "text": "jor nai, kashi nai", "entities": [{"text": "jor", "negated": true}, {"text": "kashi", "negated": true}]}
+{"bucket": "banglish", "text": "jor nai kintu matha betha ache", "entities": [{"text": "jor", "negated": true}, {"text": "matha betha", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai kintu matha betha", "entities": [{"text": "jor", "negated": true}, {"text": "matha betha", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai tobe kashi ache", "entities": [{"text": "jor", "negated": true}, {"text": "kashi", "negated": false}]}
+{"bucket": "banglish", "text": "matha betha ache kintu jor nai", "entities": [{"text": "matha betha", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "matha betha ache jor nai", "entities": [{"text": "matha betha", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "matha betha hocche jor nai", "entities": [{"text": "matha betha", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "matha betha, jor nai", "entities": [{"text": "matha betha", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "matha betha korche ar jor nai", "entities": [{"text": "matha betha", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor 3 din dhore kashi nai", "entities": [{"text": "jor", "negated": false}, {"text": "kashi", "negated": true}]}
+{"bucket": "banglish", "text": "na jor nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "na, jor nai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "na, jor ache", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "nai kono jor", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor komche na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor komtese na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "betha jacche na", "entities": [{"text": "betha", "negated": false}]}
+{"bucket": "banglish", "text": "rokto pora bondho hocche na", "entities": [{"text": "rokto pora", "negated": false}]}
+{"bucket": "banglish", "text": "buke betha ar nishash nite parchi na", "entities": [{"text": "buke betha", "negated": false}]}
+{"bucket": "banglish", "text": "buke betha ki korbo bujhtesi na", "entities": [{"text": "buke betha", "negated": false}]}
+{"bucket": "banglish", "text": "jor kina jani na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor na kashi bujhtesi na", "entities": [{"text": "jor", "negated": false}, {"text": "kashi", "negated": false}]}
+{"bucket": "banglish", "text": "jor na hole ashtam na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "bashay keu nai buke betha", "entities": [{"text": "buke betha", "negated": false}]}
+{"bucket": "banglish", "text": "buke betha bashay keu nai", "entities": [{"text": "buke betha", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai ta na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai emon na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai to?", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor nai to", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "jor ache na?", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor noy din dhore", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "jor beshi na", "entities": [{"text": "jor", "negated": false}]}
+{"bucket": "banglish", "text": "rate ghum ashe na", "entities": [{"text": "rate ghum ashe na", "negated": false}]}
+{"bucket": "banglish", "text": "rate ghum ashe na kintu jor nai", "entities": [{"text": "rate ghum ashe na", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "banglish", "text": "JOR NAI kintu BOMI hocche", "entities": [{"text": "BOMI", "negated": false}]}
+{"bucket": "banglish", "text": "JOR NAI", "entities": [{"text": "JOR", "negated": true}]}
+{"bucket": "banglish", "text": "jor naaai", "entities": [{"text": "jor", "negated": true}]}
+{"bucket": "en", "text": "swollen feet not seen", "entities": [{"text": "swollen feet", "negated": true}]}
+{"bucket": "en", "text": "no fever", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "No fever.", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "not coughing", "entities": [{"text": "coughing", "negated": true}]}
+{"bucket": "en", "text": "without pain", "entities": [{"text": "pain", "negated": true}]}
+{"bucket": "en", "text": "I have no fever", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "I don't have fever", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "I dont have any fever", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "I do not have a fever", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "he doesn't have chest pain", "entities": [{"text": "chest pain", "negated": true}]}
+{"bucket": "en", "text": "she has no chest pain", "entities": [{"text": "chest pain", "negated": true}]}
+{"bucket": "en", "text": "no chest pain", "entities": [{"text": "chest pain", "negated": true}]}
+{"bucket": "en", "text": "never had seizures", "entities": [{"text": "seizures", "negated": true}]}
+{"bucket": "en", "text": "no history of seizures", "entities": [{"text": "seizures", "negated": true}]}
+{"bucket": "en", "text": "there is no swelling", "entities": [{"text": "swelling", "negated": true}]}
+{"bucket": "en", "text": "no sign of rash", "entities": [{"text": "rash", "negated": true}]}
+{"bucket": "en", "text": "did not have vomiting", "entities": [{"text": "vomiting", "negated": true}]}
+{"bucket": "en", "text": "haven't had any vomiting", "entities": [{"text": "vomiting", "negated": true}]}
+{"bucket": "en", "text": "no fever or cough", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": true}]}
+{"bucket": "en", "text": "no fever, cough or vomiting", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": true}, {"text": "vomiting", "negated": true}]}
+{"bucket": "en", "text": "no fever, cough, or vomiting", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": true}, {"text": "vomiting", "negated": true}]}
+{"bucket": "en", "text": "no fever, cough since yesterday", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": false}]}
+{"bucket": "en", "text": "no fever, no cough", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": true}]}
+{"bucket": "en", "text": "no fever no cough", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": true}]}
+{"bucket": "en", "text": "neither fever nor cough", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": true}]}
+{"bucket": "en", "text": "no fever but headache", "entities": [{"text": "fever", "negated": true}, {"text": "headache", "negated": false}]}
+{"bucket": "en", "text": "no fever but I have a headache", "entities": [{"text": "fever", "negated": true}, {"text": "headache", "negated": false}]}
+{"bucket": "en", "text": "headache but no fever", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "headache however no fever", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "headache without fever", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "headache no fever", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "headache and no fever", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "headache, no fever", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "chest pain. No fever.", "entities": [{"text": "chest pain", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "no fever. chest pain", "entities": [{"text": "fever", "negated": true}, {"text": "chest pain", "negated": false}]}
+{"bucket": "en", "text": "no, chest pain", "entities": [{"text": "chest pain", "negated": false}]}
+{"bucket": "en", "text": "chest pain no", "entities": [{"text": "chest pain", "negated": true}]}
+{"bucket": "en", "text": "fever not there", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "fever: none", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "chest pain not going away", "entities": [{"text": "chest pain", "negated": false}]}
+{"bucket": "en", "text": "fever is not going down", "entities": [{"text": "fever", "negated": false}]}
+{"bucket": "en", "text": "cough won't stop", "entities": [{"text": "cough", "negated": false}]}
+{"bucket": "en", "text": "chest pain and I don't know what to do", "entities": [{"text": "chest pain", "negated": false}]}
+{"bucket": "en", "text": "not sure if it is chest pain", "entities": [{"text": "chest pain", "negated": false}]}
+{"bucket": "en", "text": "not only fever but also cough", "entities": [{"text": "fever", "negated": false}, {"text": "cough", "negated": false}]}
+{"bucket": "en", "text": "not without pain", "entities": [{"text": "pain", "negated": false}]}
+{"bucket": "en", "text": "no relief from headache", "entities": [{"text": "headache", "negated": false}]}
+{"bucket": "en", "text": "no medicine for headache", "entities": [{"text": "headache", "negated": false}]}
+{"bucket": "en", "text": "I did not eat, stomach pain", "entities": [{"text": "stomach pain", "negated": false}]}
+{"bucket": "en", "text": "cannot sleep because of back pain", "entities": [{"text": "back pain", "negated": false}]}
+{"bucket": "en", "text": "cannot sleep", "entities": [{"text": "cannot sleep", "negated": false}]}
+{"bucket": "en", "text": "cannot sleep but no fever", "entities": [{"text": "cannot sleep", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "I don't think I have fever", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "en", "text": "no FEVER", "entities": [{"text": "FEVER", "negated": true}]}
+{"bucket": "en", "text": "the fever has not gone", "entities": [{"text": "fever", "negated": false}]}
+{"bucket": "mixed", "text": "amar জ্বর nai", "entities": [{"text": "জ্বর", "negated": true}]}
+{"bucket": "mixed", "text": "fever নাই", "entities": [{"text": "fever", "negated": true}]}
+{"bucket": "mixed", "text": "fever নেই but cough আছে", "entities": [{"text": "fever", "negated": true}, {"text": "cough", "negated": false}]}
+{"bucket": "mixed", "text": "headache আছে, fever নাই", "entities": [{"text": "headache", "negated": false}, {"text": "fever", "negated": true}]}
+{"bucket": "mixed", "text": "no জ্বর but কাশি ache", "entities": [{"text": "জ্বর", "negated": true}, {"text": "কাশি", "negated": false}]}
+{"bucket": "mixed", "text": "chest pain হচ্ছে না", "entities": [{"text": "chest pain", "negated": true}]}
+{"bucket": "mixed", "text": "বুকে ব্যথা nai kintu shash koshto hocche", "entities": [{"text": "বুকে ব্যথা", "negated": true}, {"text": "shash koshto", "negated": false}]}
+{"bucket": "mixed", "text": "last 4 days কাশি হচ্ছে but জ্বর আসে নাই", "entities": [{"text": "কাশি", "negated": false}, {"text": "জ্বর", "negated": true}]}
+{"bucket": "mixed", "text": "pressure nai, sugar beshi", "entities": [{"text": "pressure", "negated": true}, {"text": "sugar", "negated": false}]}
+{"bucket": "mixed", "text": "chest pain হচ্ছে, help করার কেউ নাই", "entities": [{"text": "chest pain", "negated": false}]}
+{"bucket": "none", "text": "", "entities": []}
+{"bucket": "none", "text": "jor nai", "entities": []}
+{"bucket": "none", "text": "fever", "entities": [{"text": "fever", "negated": false}]}
+{"bucket": "none", "text": "জ্বর আছে", "entities": [{"text": "জ্বর", "negated": false}]}
+{"bucket": "none", "text": "jor kashi", "entities": [{"text": "jor", "negated": false}, {"text": "kashi", "negated": false}]}
+{"bucket": "banglish", "text": "buke betha ar jor nai", "entities": [{"text": "buke betha", "negated": false}, {"text": "jor", "negated": true}]}
+{"bucket": "bn-post", "text": "বুকে ব্যথা আর জ্বর নেই", "entities": [{"text": "বুকে ব্যথা", "negated": false}, {"text": "জ্বর", "negated": true}]}
