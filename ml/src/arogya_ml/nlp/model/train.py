@@ -23,6 +23,14 @@ def device() -> torch.device:
     return torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
+def load_encoder(model: str, revision: str = "main") -> Any:
+    # float32: some checkpoints are stored in half precision, which GradScaler cannot train.
+    # No kernels: on CUDA they swap in GPU-only operators, which breaks the export on the CPU.
+    return AutoModel.from_pretrained(
+        model, revision=revision, dtype=torch.float32, use_kernels=False
+    )
+
+
 def _encode(tokenizer: Any, examples: Sequence[Example], max_len: int) -> Any:
     return tokenizer(
         [e.text for e in examples], truncation=True, max_length=max_len, padding=True,
@@ -68,9 +76,7 @@ def train(
     fp16 = settings["fp16"] and where.type == "cuda"
     max_len, batch_size = settings["max_len"], settings["batch"]
     tokenizer = AutoTokenizer.from_pretrained(tokenizer_id[0], revision=tokenizer_id[1])
-    # float32: some checkpoints are stored in half precision, which GradScaler cannot train.
-    encoder = AutoModel.from_pretrained(model_id[0], revision=model_id[1], dtype=torch.float32)
-    model = JointModel(encoder, len(INTENTS)).to(where)
+    model = JointModel(load_encoder(*model_id), len(INTENTS)).to(where)
     optimizer = torch.optim.AdamW(model.parameters(), lr=settings["lr"], weight_decay=0.01)
     steps = -(-len(training) // batch_size) * settings["epochs"]
     schedule = get_linear_schedule_with_warmup(optimizer, int(steps * settings["warmup"]), steps)

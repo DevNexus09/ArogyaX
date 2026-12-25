@@ -1,7 +1,7 @@
 # Task 5.7: base models to compare. Revisions are pinned, so a rerun trains the same weights.
 settings:
   lr: 5.0e-5
-  epochs: 10
+  epochs: 20 # at most; with 10, minilm was still improving in the last epoch
   patience: 2 # stop after this many epochs without a better validation score
   batch: 32
   max_len: 128

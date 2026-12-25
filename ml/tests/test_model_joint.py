@@ -10,6 +10,7 @@ from transformers import BertConfig, BertModel
 from arogya_ml.nlp.model.data import IGNORE, TAGS
 from arogya_ml.nlp.model.export import export_int8, latency_ms
 from arogya_ml.nlp.model.joint import JointModel, joint_loss
+from arogya_ml.nlp.model.train import load_encoder
 
 
 def tiny() -> JointModel:
@@ -54,3 +55,9 @@ def test_int8_export_runs_with_other_lengths(tmp_path: Path) -> None:
     assert fp32 > 0 and int8 > 0
     p50, p95 = latency_ms(tmp_path / "int8.onnx", tokens=33, runs=5)
     assert 0 < p50 <= p95
+
+
+def test_encoder_does_not_use_gpu_only_kernels(tmp_path: Path) -> None:
+    # On CUDA they replace GELU by an operator that the ONNX export on the CPU cannot run.
+    tiny().encoder.save_pretrained(tmp_path)
+    assert load_encoder(str(tmp_path)).use_kernels is False
