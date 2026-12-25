@@ -56,5 +56,5 @@ strict = true
 files = ["src"]
 
 [[tool.mypy.overrides]]
-module = ["frontmatter.*", "jsonschema.*", "openpyxl.*", "regex.*", "yaml.*"]
+module = ["frontmatter.*", "jsonschema.*", "openpyxl.*", "regex.*", "sklearn.*", "yaml.*"]
 ignore_missing_imports = true  # no type information shipped
