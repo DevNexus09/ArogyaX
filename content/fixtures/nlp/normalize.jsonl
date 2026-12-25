@@ -1,0 +1,105 @@
+{"name": "empty string", "input": "", "text": "", "offsets": []}
+{"name": "white space only", "input": " \t\n  \u00a0\u3000", "text": "", "offsets": []}
+{"name": "only punctuation", "input": "...!!!,,,", "text": "", "offsets": []}
+{"name": "only emoji", "input": "😷🤒👍🏽", "text": "", "offsets": []}
+{"name": "mixed script from the plan", "input": "amar জ্বর 3 din dhore", "text": "amar জ্বর 3 din dhore", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]}
+{"name": "all caps", "input": "AMAR MATHA BETHA", "text": "amar matha betha", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}
+{"name": "random caps", "input": "AmAr JoR", "text": "amar jor", "offsets": [0, 1, 2, 3, 4, 5, 6, 7]}
+{"name": "english all caps", "input": "MY CHEST HURTS!!", "text": "my chest hurts", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]}
+{"name": "bangla digits", "input": "৩ দিন ধরে জ্বর", "text": "3 দিন ধরে জ্বর", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]}
+{"name": "bangla decimal", "input": "জ্বর ১০২.৫", "text": "জ্বর 102.5", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"name": "digits are not collapsed", "input": "1000 taka 5555", "text": "1000 taka 5555", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]}
+{"name": "bangla digits are not collapsed", "input": "১১১", "text": "111", "offsets": [0, 1, 2]}
+{"name": "decimal point kept", "input": "temp 99.5.", "text": "temp 99.5", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"name": "point before a digit only", "input": "v .5 mg", "text": "v 5 mg", "offsets": [0, 1, 3, 4, 5, 6]}
+{"name": "point after a digit only", "input": "3. din", "text": "3 din", "offsets": [0, 1, 3, 4, 5]}
+{"name": "digit and letters stay joined", "input": "3din dhore", "text": "3din dhore", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"name": "blood pressure", "input": "pressure 160/100", "text": "pressure 160 100", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}
+{"name": "thousands comma", "input": "1,500 taka", "text": "1 500 taka", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"name": "percent", "input": "98% oxygen", "text": "98 oxygen", "offsets": [0, 1, 2, 4, 5, 6, 7, 8, 9]}
+{"name": "latin elongation", "input": "khubbbb betha", "text": "khub betha", "offsets": [0, 1, 2, 3, 7, 8, 9, 10, 11, 12]}
+{"name": "latin vowels", "input": "naaaa vai", "text": "na bhai", "offsets": [0, 1, 5, 6, 7, 8, 8]}
+{"name": "two letters stay", "input": "good feeling", "text": "good feeling", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}
+{"name": "elongation in the middle", "input": "jorrrrer", "text": "jorer", "offsets": [0, 1, 2, 6, 7]}
+{"name": "elongation in caps", "input": "PLEEEASE", "text": "please", "offsets": [0, 1, 2, 5, 6, 7]}
+{"name": "elongated bangla letter", "input": "খুবববব ব্যথা", "text": "খুব ব্যথা", "offsets": [0, 1, 2, 6, 7, 8, 9, 10, 11]}
+{"name": "elongated bangla vowel", "input": "ভাইইইই", "text": "ভাই", "offsets": [0, 1, 2]}
+{"name": "elongated bangla vowel sign keeps two", "input": "আমাাাার", "text": "আমাার", "offsets": [0, 1, 2, 3, 6]}
+{"name": "elongated bangla no", "input": "নাাাা", "text": "না", "offsets": [0, 1]}
+{"name": "letter with nukta", "input": "হয়য়য়য়", "text": "হয়", "offsets": [0, 1, 2]}
+{"name": "elongation of nukta letter after same base", "input": "যয়য়য়", "text": "যয়", "offsets": [0, 1, 2]}
+{"name": "question mark is a token", "input": "jor keno?", "text": "jor keno ?", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 8]}
+{"name": "repeated question marks", "input": "ki korbo???", "text": "ki korbo ?", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 8]}
+{"name": "question marks among other marks", "input": "ki?!?! bolen", "text": "ki ? bolen", "offsets": [0, 1, 2, 2, 2, 7, 8, 9, 10, 11]}
+{"name": "spaced question marks", "input": "ki ? ? ?", "text": "ki ?", "offsets": [0, 1, 2, 3]}
+{"name": "only a question mark", "input": "?", "text": "?", "offsets": [0]}
+{"name": "question mark between words", "input": "jor?kashi", "text": "jor ? kashi", "offsets": [0, 1, 2, 3, 3, 3, 4, 5, 6, 7, 8]}
+{"name": "bangla question", "input": "জ্বর হলে কী করব?", "text": "জ্বর হলে কী করব ?", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 15]}
+{"name": "question mark first", "input": "? jor", "text": "? jor", "offsets": [0, 0, 2, 3, 4]}
+{"name": "repeated punctuation", "input": "jor!!!!!!,,,, kashi....", "text": "jor kashi", "offsets": [0, 1, 2, 3, 14, 15, 16, 17, 18]}
+{"name": "danda", "input": "জ্বর নাই। কাশি আছে।", "text": "জ্বর নাই কাশি আছে", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17]}
+{"name": "comma", "input": "jor, kashi, matha betha", "text": "jor kashi matha betha", "offsets": [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]}
+{"name": "hyphen", "input": "runny-nose", "text": "runny nose", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"name": "brackets and quotes", "input": "(jor) \"kashi\" [bomi]", "text": "jor kashi bomi", "offsets": [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18]}
+{"name": "underscore and hash", "input": "#jor_kashi", "text": "jor kashi", "offsets": [1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"name": "emoji between words", "input": "jor😷kashi", "text": "jor kashi", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"name": "emoji at the end", "input": "matha betha 😭😭😭", "text": "matha betha", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+{"name": "emoji with joiner", "input": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 jor", "text": "jor", "offsets": [6, 7, 8]}
+{"name": "heart with variation selector", "input": "❤️ thanks", "text": "thanks", "offsets": [3, 4, 5, 6, 7, 8]}
+{"name": "emoji before bangla", "input": "🤒 জ্বর", "text": "জ্বর", "offsets": [2, 3, 4, 5]}
+{"name": "text smiley", "input": "valo achi :)", "text": "bhalo achi", "offsets": [0, 1, 2, 3, 3, 4, 5, 6, 7, 8]}
+{"name": "many spaces", "input": "amar    jor", "text": "amar jor", "offsets": [0, 1, 2, 3, 4, 8, 9, 10]}
+{"name": "line breaks", "input": "amar jor\nkashi o ache\r\n", "text": "amar jor kashi o ache", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]}
+{"name": "no-break space", "input": "amar\u00a0jor", "text": "amar jor", "offsets": [0, 1, 2, 3, 4, 5, 6, 7]}
+{"name": "zero width space", "input": "amar\u200b jor", "text": "amar jor", "offsets": [0, 1, 2, 3, 5, 6, 7, 8]}
+{"name": "byte order mark", "input": "\ufeffamar jor", "text": "amar jor", "offsets": [1, 2, 3, 4, 5, 6, 7, 8]}
+{"name": "soft hyphen", "input": "ja\u00adundice", "text": "jaundice", "offsets": [0, 1, 3, 4, 5, 6, 7, 8]}
+{"name": "apostrophe kept inside a word", "input": "I can't sleep", "text": "i can't sleep", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+{"name": "curly apostrophe", "input": "I can\u2019t sleep", "text": "i can't sleep", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+{"name": "apostrophe forgotten", "input": "i cant sleep", "text": "i can't sleep", "offsets": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 10, 11]}
+{"name": "quotes around a word", "input": "'jor'", "text": "jor", "offsets": [1, 2, 3]}
+{"name": "trailing apostrophe", "input": "parents' house", "text": "parents house", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13]}
+{"name": "double apostrophe", "input": "can''t", "text": "can t", "offsets": [0, 1, 2, 3, 5]}
+{"name": "accents", "input": "café naïve", "text": "cafe naive", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+{"name": "composed and decomposed accents", "input": "é é", "text": "e e", "offsets": [0, 2, 3]}
+{"name": "dotted capital i", "input": "İ", "text": "i", "offsets": [0]}
+{"name": "letters without a plain form", "input": "straße", "text": "stra e", "offsets": [0, 1, 2, 3, 4, 5]}
+{"name": "precomposed nukta letter", "input": "বড়ো পায়খানা", "text": "বড়ো পায়খানা", "offsets": [0, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}
+{"name": "precomposed ya", "input": "জ্বর হয়েছে", "text": "জ্বর হয়েছে", "offsets": [0, 1, 2, 3, 4, 5, 6, 6, 7, 8, 9]}
+{"name": "split o-kar", "input": "কোন", "text": "কোন", "offsets": [0, 1, 3]}
+{"name": "split ou-kar", "input": "বৌ", "text": "বৌ", "offsets": [0, 1]}
+{"name": "nukta typed after hasanta", "input": "ড়্য", "text": "ড়্য", "offsets": [0, 1, 2, 3]}
+{"name": "rash with zwj", "input": "\u09b0\u200d\u09cd\u09af\u09be\u09b6", "text": "\u09b0\u200d\u09cd\u09af\u09be\u09b6", "offsets": [0, 1, 2, 3, 4, 5]}
+{"name": "rash with zwnj", "input": "\u09b0\u200c\u09cd\u09af\u09be\u09b6", "text": "\u09b0\u200d\u09cd\u09af\u09be\u09b6", "offsets": [0, 1, 2, 3, 4, 5]}
+{"name": "rash without joiner", "input": "র্যাশ উঠেছে", "text": "র‍্যাশ উঠেছে", "offsets": [0, 1, 2, 3, 4, 4, 5, 6, 7, 8, 9, 10]}
+{"name": "reph is left alone", "input": "কার্য", "text": "কার্য", "offsets": [0, 1, 2, 3, 4]}
+{"name": "zwnj after hasanta", "input": "\u09b6\u0995\u09cd\u200c\u09a4", "text": "\u09b6\u0995\u09cd\u09a4", "offsets": [0, 1, 2, 4]}
+{"name": "zwj at the end", "input": "\u0995\u09cd\u200d", "text": "\u0995\u09cd", "offsets": [0, 1]}
+{"name": "joiner between latin letters", "input": "jo\u200dr", "text": "jor", "offsets": [0, 1, 3]}
+{"name": "joiners alone", "input": "\u200d\u200c", "text": "", "offsets": []}
+{"name": "chandrabindu kept", "input": "হ্যাঁ পেট ফাঁপা", "text": "হ্যাঁ পেট ফাঁপা", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]}
+{"name": "yes without chandrabindu", "input": "হ্যা", "text": "হ্যাঁ", "offsets": [0, 1, 2, 3, 3]}
+{"name": "function words", "input": "amr kheyal nai, vai", "text": "amar kheal nai bhai", "offsets": [0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17, 18, 18]}
+{"name": "hoy", "input": "jor hoi", "text": "jor hoy", "offsets": [0, 1, 2, 3, 4, 5, 6]}
+{"name": "ache", "input": "kashi ase asey", "text": "kashi ache ache", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 8, 9, 10, 11, 12, 13]}
+{"name": "urine spellings", "input": "prosab proshab prosrab", "text": "prosrab prosrab prosrab", "offsets": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]}
+{"name": "cough and pain spellings", "input": "kasi r batha", "text": "kashi r betha", "offsets": [0, 1, 2, 3, 3, 4, 5, 6, 7, 8, 9, 10, 11]}
+{"name": "one word becomes two", "input": "barbar bomi", "text": "bar bar bomi", "offsets": [0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 10]}
+{"name": "reduplication kept", "input": "bar bar ghono ghono", "text": "bar bar ghono ghono", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]}
+{"name": "variant after elongation", "input": "proshabbbb", "text": "prosrab", "offsets": [0, 1, 2, 3, 4, 5, 6]}
+{"name": "variant in caps next to punctuation", "input": "(SORIR)", "text": "shorir", "offsets": [1, 2, 3, 4, 5, 5]}
+{"name": "part of a word is not a variant", "input": "vaire", "text": "vaire", "offsets": [0, 1, 2, 3, 4]}
+{"name": "mixed script glued", "input": "appএ জ্বর", "text": "appএ জ্বর", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"name": "years and weeks", "input": "2 bosor 3 soptah", "text": "2 bochor 3 shoptah", "offsets": [0, 1, 2, 3, 4, 5, 6, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 15]}
+{"name": "arabic", "input": "السلام عليكم", "text": "", "offsets": []}
+{"name": "arabic with latin", "input": "jor ألم kashi", "text": "jor kashi", "offsets": [0, 1, 2, 3, 8, 9, 10, 11, 12]}
+{"name": "right to left controls", "input": "\u202ejor\u202c kashi", "text": "jor kashi", "offsets": [1, 2, 3, 5, 6, 7, 8, 9, 10]}
+{"name": "hindi", "input": "बुखार jor", "text": "jor", "offsets": [6, 7, 8]}
+{"name": "chinese", "input": "发烧 fever", "text": "fever", "offsets": [3, 4, 5, 6, 7]}
+{"name": "control characters", "input": "jor\u0000\u0007kashi", "text": "jor kashi", "offsets": [0, 1, 2, 3, 5, 6, 7, 8, 9]}
+{"name": "zalgo", "input": "j̵̡o̶r̷", "text": "jor", "offsets": [0, 3, 5]}
+{"name": "math letters", "input": "𝓳𝓸𝓻 fever", "text": "fever", "offsets": [4, 5, 6, 7, 8]}
+{"name": "replacement character", "input": "jor\ufffdkashi", "text": "jor kashi", "offsets": [0, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"name": "taka sign", "input": "৳৫০০", "text": "500", "offsets": [1, 2, 3]}
+{"name": "private use", "input": "\ue000jor", "text": "jor", "offsets": [1, 2, 3]}
+{"name": "link", "input": "https://x.com/a?b=1", "text": "https x com a ? b 1", "offsets": [0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 15, 15, 16, 17, 18]}

@@ -38,8 +38,9 @@ jobs:
             frontend:
               - *github
               - 'frontend/**'
-              # read by the safety evaluator tests
+              # read by the safety evaluator and NLP tests
               - 'content/fixtures/**'
+              - 'content/nlp/**'
               - 'content/safety/**'
             ml:
               - *github
