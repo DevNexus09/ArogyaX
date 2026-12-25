@@ -33,6 +33,13 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+train = [
+    "onnx>=1.24.0",
+    "onnxruntime>=1.32.0",
+    "seqeval>=1.2.2",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -56,5 +63,11 @@ strict = true
 files = ["src"]
 
 [[tool.mypy.overrides]]
-module = ["frontmatter.*", "jsonschema.*", "openpyxl.*", "regex.*", "sklearn.*", "yaml.*"]
+module = ["frontmatter.*", "jsonschema.*", "onnxruntime.*", "openpyxl.*", "regex.*", "seqeval.*", "sklearn.*", "torch.*", "transformers.*", "yaml.*"]
 ignore_missing_imports = true  # no type information shipped
+
+[[tool.mypy.overrides]]
+module = ["arogya_ml.nlp.model.*"]
+disallow_subclassing_any = false  # torch is not installed without the train group (CI)
+disallow_untyped_calls = false  # torch and transformers are partly untyped
+disallow_untyped_decorators = false

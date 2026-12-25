@@ -1,0 +1,31 @@
+# Task 5.7: base models to compare. Revisions are pinned, so a rerun trains the same weights.
+settings:
+  lr: 5.0e-5
+  epochs: 10
+  patience: 2 # stop after this many epochs without a better validation score
+  batch: 32
+  max_len: 128
+  warmup: 0.1 # share of all steps
+  tag_weight: 1.0 # λ in: intent loss + λ · tag loss
+  fp16: true # only used on CUDA
+
+candidates:
+  - name: minilm
+    model: microsoft/Multilingual-MiniLM-L12-H384
+    # Hugging Face's safetensors copy: torch refuses the old pickle file on main. All 199 tensors
+    # are byte-identical to that file.
+    revision: d71b3dab802f265324697876f4be37dd61ec3160
+    # Its model card says to use the XLM-R tokenizer; it ships no tokenizer.json.
+    tokenizer: FacebookAI/xlm-roberta-base
+    tokenizer_revision: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
+  - name: distilmbert
+    model: distilbert/distilbert-base-multilingual-cased
+    revision: 45c032ab32cc946ad88a166f7cb282f58c753c2e
+  - name: xlmr-base
+    model: FacebookAI/xlm-roberta-base
+    revision: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
+  # The newer small encoder that the task allows: MIT, 2025, Bengali in its language list.
+  # Marone et al., "mmBERT: A Modern Multilingual Encoder", https://arxiv.org/abs/2509.06888
+  - name: mmbert-small
+    model: jhu-clsp/mmBERT-small
+    revision: abc32620dd4f6ab06f5fbe905dc25f310618e09f

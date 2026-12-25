@@ -6,6 +6,7 @@ from rich.console import Console
 
 from arogya_ml.content.cli import app as content_app
 from arogya_ml.datasets.checksums import ManifestError, verify_manifest
+from arogya_ml.nlp.model.benchmark import benchmark
 from arogya_ml.nlp.train_langid import app as nlp_app
 from arogya_ml.synth.cli import app as synth_app
 from arogya_ml.testset import app as testset_app
@@ -19,6 +20,7 @@ app.add_typer(nlp_app, name="nlp")
 app.add_typer(synth_app, name="synth")
 app.add_typer(testset_app, name="testset")
 app.command()(label)
+nlp_app.command()(benchmark)
 
 console = Console()
 
