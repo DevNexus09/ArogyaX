@@ -1,0 +1,158 @@
+{"kind": "match", "text": "jor", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}]}
+{"kind": "match", "text": "Fever", "found": [{"text": "fever", "code": "SYM_FEVER", "score": 1.0, "variant": "fever"}]}
+{"kind": "match", "text": "জ্বর", "found": [{"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}]}
+{"kind": "match", "text": "কাশি", "found": [{"text": "কাশি", "code": "SYM_COUGH", "score": 1.0, "variant": "কাশি"}]}
+{"kind": "match", "text": "kasi", "found": [{"text": "kashi", "code": "SYM_COUGH", "score": 1.0, "variant": "kashi"}]}
+{"kind": "match", "text": "বমি", "found": [{"text": "বমি", "code": "SYM_VOMITING", "score": 1.0, "variant": "বমি"}]}
+{"kind": "match", "text": "amar jor", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}]}
+{"kind": "match", "text": "AMAR JOR 102", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}]}
+{"kind": "match", "text": "khub jorrrr", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}]}
+{"kind": "match", "text": "jhor", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}]}
+{"kind": "match", "text": "gaye jor", "found": [{"text": "gaye jor", "code": "SYM_FEVER", "score": 1.0, "variant": "gaye jor"}]}
+{"kind": "match", "text": "ga gorom", "found": [{"text": "ga gorom", "code": "SYM_FEVER", "score": 1.0, "variant": "ga gorom"}]}
+{"kind": "match", "text": "গা গরম", "found": [{"text": "গা গরম", "code": "SYM_FEVER", "score": 1.0, "variant": "গা গরম"}]}
+{"kind": "match", "text": "শরীর গরম লাগছে", "found": [{"text": "শরীর গরম", "code": "SYM_FEVER", "score": 1.0, "variant": "শরীর গরম"}]}
+{"kind": "match", "text": "running a temperature", "found": [{"text": "running a temperature", "code": "SYM_FEVER", "score": 1.0, "variant": "running a temperature"}]}
+{"kind": "match", "text": "jor ar kashi", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}, {"text": "kashi", "code": "SYM_COUGH", "score": 1.0, "variant": "kashi"}]}
+{"kind": "match", "text": "jor, kashi, bomi", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}, {"text": "kashi", "code": "SYM_COUGH", "score": 1.0, "variant": "kashi"}, {"text": "bomi", "code": "SYM_VOMITING", "score": 1.0, "variant": "bomi"}]}
+{"kind": "match", "text": "জ্বর আর কাশি", "found": [{"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}, {"text": "কাশি", "code": "SYM_COUGH", "score": 1.0, "variant": "কাশি"}]}
+{"kind": "match", "text": "জ্বর কাশি বমি", "found": [{"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}, {"text": "কাশি", "code": "SYM_COUGH", "score": 1.0, "variant": "কাশি"}, {"text": "বমি", "code": "SYM_VOMITING", "score": 1.0, "variant": "বমি"}]}
+{"kind": "match", "text": "fever and cough", "found": [{"text": "fever", "code": "SYM_FEVER", "score": 1.0, "variant": "fever"}, {"text": "cough", "code": "SYM_COUGH", "score": 1.0, "variant": "cough"}]}
+{"kind": "match", "text": "matha betha", "found": [{"text": "matha betha", "code": "SYM_HEADACHE", "score": 1.0, "variant": "matha betha"}]}
+{"kind": "match", "text": "matha batha", "found": [{"text": "matha betha", "code": "SYM_HEADACHE", "score": 1.0, "variant": "matha betha"}]}
+{"kind": "match", "text": "মাথাব্যথা", "found": [{"text": "মাথাব্যথা", "code": "SYM_HEADACHE", "score": 1.0, "variant": "মাথাব্যথা"}]}
+{"kind": "match", "text": "মাথা ব্যথা করে", "found": [{"text": "মাথা ব্যথা করে", "code": "SYM_HEADACHE", "score": 1.0, "variant": "মাথা ব্যথা করে"}]}
+{"kind": "match", "text": "headache", "found": [{"text": "headache", "code": "SYM_HEADACHE", "score": 1.0, "variant": "headache"}]}
+{"kind": "match", "text": "buke betha", "found": [{"text": "buke betha", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "buke betha"}]}
+{"kind": "match", "text": "buke betha nai", "found": [{"text": "buke betha", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "buke betha"}]}
+{"kind": "match", "text": "বুকে ব্যথা", "found": [{"text": "বুকে ব্যথা", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "বুকে ব্যথা"}]}
+{"kind": "match", "text": "বুক ব্যথা", "found": [{"text": "বুক ব্যথা", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "বুক ব্যথা"}]}
+{"kind": "match", "text": "chest pain", "found": [{"text": "chest pain", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "chest pain"}]}
+{"kind": "match", "text": "no chest pain", "found": [{"text": "chest pain", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "chest pain"}]}
+{"kind": "match", "text": "CHEST PAIN!!!", "found": [{"text": "chest pain", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "chest pain"}]}
+{"kind": "match", "text": "buke chap", "found": [{"text": "buke chap", "code": "SYM_CHEST_TIGHTNESS", "score": 1.0, "variant": "buke chap"}]}
+{"kind": "match", "text": "tight chest", "found": [{"text": "tight chest", "code": "SYM_CHEST_TIGHTNESS", "score": 1.0, "variant": "tight chest"}]}
+{"kind": "match", "text": "buke chap ar shash koshto", "found": [{"text": "buke chap", "code": "SYM_CHEST_TIGHTNESS", "score": 1.0, "variant": "buke chap"}, {"text": "shash koshto", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "shash koshto"}]}
+{"kind": "match", "text": "shashkoshto", "found": [{"text": "shashkoshto", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "shashkoshto"}]}
+{"kind": "match", "text": "শ্বাসকষ্ট", "found": [{"text": "শ্বাসকষ্ট", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "শ্বাসকষ্ট"}]}
+{"kind": "match", "text": "শ্বাস নিতে কষ্ট হচ্ছে", "found": [{"text": "শ্বাস নিতে কষ্ট", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "শ্বাস নিতে কষ্ট"}]}
+{"kind": "match", "text": "shuile shashkoshto", "found": [{"text": "shuile shashkoshto", "code": "SYM_BREATHLESS_LYING_DOWN", "score": 1.0, "variant": "shuile shashkoshto"}]}
+{"kind": "match", "text": "short of breath", "found": [{"text": "short of breath", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "short of breath"}]}
+{"kind": "match", "text": "cannot breathe", "found": [{"text": "cannot breathe", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "cannot breathe"}]}
+{"kind": "match", "text": "cannot breathe lying flat", "found": [{"text": "cannot breathe lying flat", "code": "SYM_BREATHLESS_LYING_DOWN", "score": 1.0, "variant": "cannot breathe lying flat"}]}
+{"kind": "match", "text": "wheezing", "found": [{"text": "wheezing", "code": "SYM_WHEEZING", "score": 1.0, "variant": "wheezing"}]}
+{"kind": "match", "text": "shukna kashi", "found": [{"text": "shukna kashi", "code": "SYM_DRY_COUGH", "score": 1.0, "variant": "shukna kashi"}]}
+{"kind": "match", "text": "শুকনো কাশি", "found": [{"text": "শুকনো কাশি", "code": "SYM_DRY_COUGH", "score": 1.0, "variant": "শুকনো কাশি"}]}
+{"kind": "match", "text": "dry cough", "found": [{"text": "dry cough", "code": "SYM_DRY_COUGH", "score": 1.0, "variant": "dry cough"}]}
+{"kind": "match", "text": "cough without phlegm", "found": [{"text": "cough without phlegm", "code": "SYM_DRY_COUGH", "score": 1.0, "variant": "cough without phlegm"}]}
+{"kind": "match", "text": "wet cough", "found": [{"text": "wet cough", "code": "SYM_PRODUCTIVE_COUGH", "score": 1.0, "variant": "wet cough"}]}
+{"kind": "match", "text": "kashir sathe kof", "found": [{"text": "kashir sathe kof", "code": "SYM_PRODUCTIVE_COUGH", "score": 1.0, "variant": "kashir sathe kof"}]}
+{"kind": "match", "text": "kashir sathe rokto", "found": [{"text": "kashir sathe rokto", "code": "SYM_COUGHING_BLOOD", "score": 1.0, "variant": "kashir sathe rokto"}]}
+{"kind": "match", "text": "কাশির সাথে রক্ত", "found": [{"text": "কাশির সাথে রক্ত", "code": "SYM_COUGHING_BLOOD", "score": 1.0, "variant": "কাশির সাথে রক্ত"}]}
+{"kind": "match", "text": "kashle rokto ashe", "found": [{"text": "kashle rokto ashe", "code": "SYM_COUGHING_BLOOD", "score": 1.0, "variant": "kashle rokto ashe"}]}
+{"kind": "match", "text": "blood in phlegm", "found": [{"text": "blood in phlegm", "code": "SYM_COUGHING_BLOOD", "score": 1.0, "variant": "blood in phlegm"}]}
+{"kind": "match", "text": "pet betha", "found": [{"text": "pet betha", "code": "SYM_ABDOMINAL_PAIN", "score": 1.0, "variant": "pet betha"}]}
+{"kind": "match", "text": "stomach pain", "found": [{"text": "stomach pain", "code": "SYM_ABDOMINAL_PAIN", "score": 1.0, "variant": "stomach pain"}]}
+{"kind": "match", "text": "unbearable stomach pain", "found": [{"text": "unbearable stomach pain", "code": "SYM_SEVERE_ABDOMINAL_PAIN", "score": 1.0, "variant": "unbearable stomach pain"}]}
+{"kind": "match", "text": "osojjo pet betha", "found": [{"text": "osojjo pet betha", "code": "SYM_SEVERE_ABDOMINAL_PAIN", "score": 1.0, "variant": "osojjo pet betha"}]}
+{"kind": "match", "text": "bomite rokto", "found": [{"text": "bomite rokto", "code": "SYM_BLOOD_IN_VOMIT", "score": 1.0, "variant": "bomite rokto"}]}
+{"kind": "match", "text": "রক্ত বমি", "found": [{"text": "রক্ত বমি", "code": "SYM_BLOOD_IN_VOMIT", "score": 1.0, "variant": "রক্ত বমি"}]}
+{"kind": "match", "text": "বারবার বমি", "found": [{"text": "বারবার বমি", "code": "SYM_PERSISTENT_VOMITING", "score": 1.0, "variant": "বারবার বমি"}]}
+{"kind": "match", "text": "পাতলা পায়খানা", "found": [{"text": "পাতলা পায়খানা", "code": "SYM_DIARRHOEA", "score": 1.0, "variant": "পাতলা পায়খানা"}]}
+{"kind": "match", "text": "ডায়রিয়া", "found": [{"text": "ডায়রিয়া", "code": "SYM_DIARRHOEA", "score": 1.0, "variant": "ডায়রিয়া"}]}
+{"kind": "match", "text": "rokto paykhana", "found": [{"text": "rokto paykhana", "code": "SYM_BLOOD_IN_STOOL", "score": 1.0, "variant": "rokto paykhana"}]}
+{"kind": "match", "text": "প্রস্রাবে জ্বালাপোড়া", "found": [{"text": "প্রস্রাবে জ্বালাপোড়া", "code": "SYM_PAINFUL_URINATION", "score": 1.0, "variant": "প্রস্রাবে জ্বালাপোড়া"}]}
+{"kind": "match", "text": "প্রস্রাবে রক্ত", "found": [{"text": "প্রস্রাবে রক্ত", "code": "SYM_BLOOD_IN_URINE", "score": 1.0, "variant": "প্রস্রাবে রক্ত"}]}
+{"kind": "match", "text": "lal prosab", "found": [{"text": "lal prosrab", "code": "SYM_BLOOD_IN_URINE", "score": 1.0, "variant": "lal prosrab"}]}
+{"kind": "match", "text": "beshi pipasa lage", "found": [{"text": "beshi pipasa lage", "code": "SYM_POLYDIPSIA", "score": 1.0, "variant": "beshi pipasa lage"}]}
+{"kind": "match", "text": "always thirsty", "found": [{"text": "always thirsty", "code": "SYM_POLYDIPSIA", "score": 1.0, "variant": "always thirsty"}]}
+{"kind": "match", "text": "beshi khide lage", "found": [{"text": "beshi khide lage", "code": "SYM_POLYPHAGIA", "score": 1.0, "variant": "beshi khide lage"}]}
+{"kind": "match", "text": "always hungry", "found": [{"text": "always hungry", "code": "SYM_POLYPHAGIA", "score": 1.0, "variant": "always hungry"}]}
+{"kind": "match", "text": "durbol lage", "found": [{"text": "durbol lage", "code": "SYM_WEAKNESS", "score": 1.0, "variant": "durbol lage"}]}
+{"kind": "match", "text": "দুর্বলতা", "found": [{"text": "দুর্বলতা", "code": "SYM_WEAKNESS", "score": 1.0, "variant": "দুর্বলতা"}]}
+{"kind": "match", "text": "klanto lage", "found": [{"text": "klanto lage", "code": "SYM_FATIGUE", "score": 1.0, "variant": "klanto lage"}]}
+{"kind": "match", "text": "rate gham hoy", "found": [{"text": "rate gham hoy", "code": "SYM_NIGHT_SWEATS", "score": 1.0, "variant": "rate gham hoy"}]}
+{"kind": "match", "text": "thanda gham", "found": [{"text": "thanda gham", "code": "SYM_COLD_SWEAT", "score": 1.0, "variant": "thanda gham"}]}
+{"kind": "match", "text": "ojon kome jacche", "found": [{"text": "ojon kome jacche", "code": "SYM_SUDDEN_WEIGHT_LOSS", "score": 1.0, "variant": "ojon kome jacche"}]}
+{"kind": "match", "text": "pressure beshi", "found": [{"text": "pressure beshi", "code": "SYM_HIGH_BLOOD_PRESSURE", "score": 1.0, "variant": "pressure beshi"}]}
+{"kind": "match", "text": "প্রেসার বেশি", "found": [{"text": "প্রেসার বেশি", "code": "SYM_HIGH_BLOOD_PRESSURE", "score": 1.0, "variant": "প্রেসার বেশি"}]}
+{"kind": "match", "text": "buk dhorfor kore", "found": [{"text": "buk dhorfor kore", "code": "SYM_PALPITATIONS", "score": 1.0, "variant": "buk dhorfor kore"}]}
+{"kind": "match", "text": "pa fule geche", "found": [{"text": "pa fule geche", "code": "SYM_LEG_SWELLING", "score": 1.0, "variant": "pa fule geche"}]}
+{"kind": "match", "text": "swollen feet", "found": [{"text": "swollen feet", "code": "SYM_LEG_SWELLING", "score": 1.0, "variant": "swollen feet"}]}
+{"kind": "match", "text": "lips turning blue", "found": [{"text": "lips turning blue", "code": "SYM_BLUE_LIPS", "score": 1.0, "variant": "lips turning blue"}]}
+{"kind": "match", "text": "gha shukay na", "found": [{"text": "gha shukay na", "code": "SYM_DELAYED_HEALING", "score": 1.0, "variant": "gha shukay na"}]}
+{"kind": "match", "text": "insulin nei", "found": [{"text": "insulin nei", "code": "SYM_ON_DIABETES_MEDICINE", "score": 1.0, "variant": "insulin nei"}]}
+{"kind": "match", "text": "amar জ্বর 3 din dhore", "found": [{"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}]}
+{"kind": "match", "text": "last 4 days কাশি হচ্ছে but জ্বর আসে নাই", "found": [{"text": "কাশি হচ্ছে", "code": "SYM_COUGH", "score": 1.0, "variant": "কাশি হচ্ছে"}, {"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}]}
+{"kind": "match", "text": "chest pain হচ্ছে, শ্বাসকষ্ট", "found": [{"text": "chest pain", "code": "SYM_CHEST_PAIN", "score": 1.0, "variant": "chest pain"}, {"text": "শ্বাসকষ্ট", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "শ্বাসকষ্ট"}]}
+{"kind": "match", "text": "😷 jor... kashi!!!", "found": [{"text": "jor", "code": "SYM_FEVER", "score": 1.0, "variant": "jor"}, {"text": "kashi", "code": "SYM_COUGH", "score": 1.0, "variant": "kashi"}]}
+{"kind": "match", "text": "headach", "found": [{"text": "headach", "code": "SYM_HEADACHE", "score": 0.875, "variant": "headache"}]}
+{"kind": "match", "text": "headahce", "found": [{"text": "headahce", "code": "SYM_HEADACHE", "score": 0.875, "variant": "headache"}]}
+{"kind": "match", "text": "hedache", "found": [{"text": "hedache", "code": "SYM_HEADACHE", "score": 0.875, "variant": "headache"}]}
+{"kind": "match", "text": "chset pain", "found": [{"text": "chset pain", "code": "SYM_CHEST_PAIN", "score": 0.9, "variant": "chest pain"}]}
+{"kind": "match", "text": "chest pian", "found": [{"text": "chest pian", "code": "SYM_CHEST_PAIN", "score": 0.9, "variant": "chest pain"}]}
+{"kind": "match", "text": "stomac pain", "found": [{"text": "stomac pain", "code": "SYM_ABDOMINAL_PAIN", "score": 0.9167, "variant": "stomach pain"}]}
+{"kind": "match", "text": "wheezin", "found": [{"text": "wheezin", "code": "SYM_WHEEZING", "score": 0.875, "variant": "wheezing"}]}
+{"kind": "match", "text": "always thristy", "found": [{"text": "always thristy", "code": "SYM_POLYDIPSIA", "score": 0.9286, "variant": "always thirsty"}]}
+{"kind": "match", "text": "shotr of breath", "found": [{"text": "shotr of breath", "code": "SYM_BREATHLESSNESS", "score": 0.9333, "variant": "short of breath"}]}
+{"kind": "match", "text": "swolen feet", "found": [{"text": "swolen feet", "code": "SYM_LEG_SWELLING", "score": 0.9167, "variant": "swollen feet"}]}
+{"kind": "match", "text": "runing a temprature", "found": [{"text": "runing a temprature", "code": "SYM_FEVER", "score": 0.9048, "variant": "running a temperature"}]}
+{"kind": "match", "text": "kashir satha rokto", "found": [{"text": "kashir satha rokto", "code": "SYM_COUGHING_BLOOD", "score": 0.9444, "variant": "kashir sathe rokto"}]}
+{"kind": "match", "text": "durbool lage", "found": [{"text": "durbool lage", "code": "SYM_WEAKNESS", "score": 0.9091, "variant": "durbol lage"}]}
+{"kind": "match", "text": "buke bethaa", "found": [{"text": "buke bethaa", "code": "SYM_CHEST_PAIN", "score": 0.9, "variant": "buke betha"}]}
+{"kind": "match", "text": "pressur beshi", "found": [{"text": "pressur beshi", "code": "SYM_HIGH_BLOOD_PRESSURE", "score": 0.9286, "variant": "pressure beshi"}]}
+{"kind": "match", "text": "fevr", "found": [{"text": "fevr", "code": "SYM_FEVER", "score": 0.8, "variant": "fever"}]}
+{"kind": "match", "text": "ভীষণ মাথা ব্যাথা করে", "found": [{"text": "মাথা ব্যাথা করে", "code": "SYM_HEADACHE", "score": 0.9286, "variant": "মাথা ব্যথা করে"}]}
+{"kind": "match", "text": "বূকে ব্যথা", "found": [{"text": "বূকে ব্যথা", "code": "SYM_CHEST_PAIN", "score": 0.9, "variant": "বুকে ব্যথা"}]}
+{"kind": "match", "text": "দুর্বলতো", "found": [{"text": "দুর্বলতো", "code": "SYM_WEAKNESS", "score": 0.875, "variant": "দুর্বলতা"}]}
+{"kind": "match", "text": "শুকনে কাশি", "found": [{"text": "শুকনে কাশি", "code": "SYM_DRY_COUGH", "score": 0.9, "variant": "শুকনো কাশি"}]}
+{"kind": "match", "text": "মাথা ব্যথা", "found": [{"text": "মাথা ব্যথা", "code": "SYM_HEADACHE", "score": 0.8889, "variant": "মাথাব্যথা"}]}
+{"kind": "match", "text": "আমার মাথা ব্যথা আর জ্বর", "found": [{"text": "মাথা ব্যথা", "code": "SYM_HEADACHE", "score": 0.8889, "variant": "মাথাব্যথা"}, {"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}]}
+{"kind": "match", "text": "osojo pet betha", "found": [{"text": "osojo pet betha", "code": "SYM_SEVERE_ABDOMINAL_PAIN", "score": 0.9375, "variant": "osojjo pet betha"}]}
+{"kind": "match", "text": "khub shuknaa kashi", "found": [{"text": "shuknaa kashi", "code": "SYM_DRY_COUGH", "score": 0.9167, "variant": "shukna kashi"}]}
+{"kind": "match", "text": "joro", "found": []}
+{"kind": "match", "text": "never", "found": []}
+{"kind": "match", "text": "I never smoke", "found": []}
+{"kind": "match", "text": "my mother is here", "found": []}
+{"kind": "match", "text": "dadi", "found": []}
+{"kind": "match", "text": "দাদি বাসায়", "found": []}
+{"kind": "match", "text": "আমার দাদা", "found": []}
+{"kind": "match", "text": "hello doctor", "found": []}
+{"kind": "match", "text": "cooking", "found": []}
+{"kind": "match", "text": "I like cooking", "found": []}
+{"kind": "match", "text": "kemon achen", "found": []}
+{"kind": "match", "text": "appointment chai", "found": []}
+{"kind": "match", "text": "102", "found": []}
+{"kind": "match", "text": "??", "found": []}
+{"kind": "match", "text": "", "found": []}
+{"kind": "match", "text": "matha", "found": []}
+{"kind": "match", "text": "betha", "found": []}
+{"kind": "match", "text": "buke", "found": []}
+{"kind": "match", "text": "pain", "found": []}
+{"kind": "resolve", "text": "buke betha", "code": "SYM_CHEST_PAIN"}
+{"kind": "resolve", "text": "chest  pain", "code": "SYM_CHEST_PAIN"}
+{"kind": "resolve", "text": "Chest pains", "code": "SYM_CHEST_PAIN"}
+{"kind": "resolve", "text": "severe headache", "code": "SYM_HEADACHE"}
+{"kind": "resolve", "text": "মাথা ব্যথা", "code": "SYM_HEADACHE"}
+{"kind": "resolve", "text": "matha bytha", "code": "SYM_HEADACHE"}
+{"kind": "resolve", "text": "shaskosto", "code": "SYM_BREATHLESSNESS"}
+{"kind": "resolve", "text": "amar bari", "code": null}
+{"kind": "resolve", "text": "", "code": null}
+{"kind": "resolve", "text": "hello", "code": null}
+{"kind": "resolve", "text": "doctor", "code": null}
+{"kind": "merge", "name": "nothing", "text": "amar khub matha betha ar jor", "model": [], "lexicon": [], "merged": []}
+{"kind": "merge", "name": "lexicon only, sure", "text": "amar khub matha betha ar jor", "model": [], "lexicon": [{"start": 25, "end": 28, "score": 1, "code": "SYM_FEVER", "variant": "jor"}], "merged": [{"start": 25, "end": 28, "code": "SYM_FEVER", "prob": 1, "source": "lexicon"}]}
+{"kind": "merge", "name": "lexicon only at the limit", "text": "amar khub matha betha ar jor", "model": [], "lexicon": [{"start": 25, "end": 28, "score": 0.85, "code": "SYM_FEVER", "variant": "jor"}], "merged": [{"start": 25, "end": 28, "code": "SYM_FEVER", "prob": 0.85, "source": "lexicon"}]}
+{"kind": "merge", "name": "lexicon only, unsure", "text": "amar khub matha betha ar jor", "model": [], "lexicon": [{"start": 25, "end": 28, "score": 0.84, "code": "SYM_FEVER", "variant": "jor"}], "merged": []}
+{"kind": "merge", "name": "model only, sure, with a code", "text": "amar khub matha betha ar jor", "model": [{"start": 25, "end": 28, "prob": 0.9, "code": "SYM_FEVER"}], "lexicon": [], "merged": [{"start": 25, "end": 28, "code": "SYM_FEVER", "prob": 0.9, "source": "model"}]}
+{"kind": "merge", "name": "model only at the limit", "text": "amar khub matha betha ar jor", "model": [{"start": 25, "end": 28, "prob": 0.5, "code": "SYM_FEVER"}], "lexicon": [], "merged": [{"start": 25, "end": 28, "code": "SYM_FEVER", "prob": 0.5, "source": "model"}]}
+{"kind": "merge", "name": "model only, unsure", "text": "amar khub matha betha ar jor", "model": [{"start": 25, "end": 28, "prob": 0.49, "code": "SYM_FEVER"}], "lexicon": [], "merged": []}
+{"kind": "merge", "name": "model only, code comes from its text", "text": "amar khub matha betha ar jor", "model": [{"start": 10, "end": 21, "prob": 0.9, "code": null}], "lexicon": [], "merged": [{"start": 10, "end": 21, "code": "SYM_HEADACHE", "prob": 0.9, "source": "model"}]}
+{"kind": "merge", "name": "model only, no code to find", "text": "amar kemon jani lage", "model": [{"start": 5, "end": 15, "prob": 0.9, "code": null}], "lexicon": [], "merged": [{"start": 5, "end": 15, "code": null, "prob": 0.9, "source": "model"}]}
+{"kind": "merge", "name": "overlap keeps the model's span and takes the lexicon's code", "text": "amar khub matha betha ar jor", "model": [{"start": 5, "end": 21, "prob": 0.9, "code": null}], "lexicon": [{"start": 10, "end": 21, "score": 1, "code": "SYM_HEADACHE", "variant": "matha betha"}], "merged": [{"start": 5, "end": 21, "code": "SYM_HEADACHE", "prob": 1, "source": "both"}]}
+{"kind": "merge", "name": "a sure model code stays", "text": "amar khub matha betha ar jor", "model": [{"start": 10, "end": 21, "prob": 0.9, "code": "SYM_FEVER"}], "lexicon": [{"start": 10, "end": 21, "score": 1, "code": "SYM_HEADACHE", "variant": "matha betha"}], "merged": [{"start": 10, "end": 21, "code": "SYM_FEVER", "prob": 1, "source": "both"}]}
+{"kind": "merge", "name": "an unsure model code gives way", "text": "amar khub matha betha ar jor", "model": [{"start": 10, "end": 21, "prob": 0.3, "code": "SYM_FEVER"}], "lexicon": [{"start": 10, "end": 21, "score": 1, "code": "SYM_HEADACHE", "variant": "matha betha"}], "merged": [{"start": 10, "end": 21, "code": "SYM_HEADACHE", "prob": 1, "source": "both"}]}
+{"kind": "merge", "name": "weak lexicon match confirms the model", "text": "amar khub matha betha ar jor", "model": [{"start": 25, "end": 28, "prob": 0.9, "code": null}], "lexicon": [{"start": 25, "end": 28, "score": 0.8, "code": "SYM_FEVER", "variant": "jor"}], "merged": [{"start": 25, "end": 28, "code": "SYM_FEVER", "prob": 0.9, "source": "both"}]}
+{"kind": "merge", "name": "two unsure sources are not enough", "text": "amar khub matha betha ar jor", "model": [{"start": 25, "end": 28, "prob": 0.3, "code": null}], "lexicon": [{"start": 25, "end": 28, "score": 0.8, "code": "SYM_FEVER", "variant": "jor"}], "merged": []}
+{"kind": "merge", "name": "one model span over two symptoms is split", "text": "buke betha shashkoshto hocche", "model": [{"start": 0, "end": 22, "prob": 0.9, "code": null}], "lexicon": [{"start": 0, "end": 10, "score": 1, "code": "SYM_CHEST_PAIN", "variant": "buke betha"}, {"start": 11, "end": 22, "score": 1, "code": "SYM_BREATHLESSNESS", "variant": "shashkoshto"}], "merged": [{"start": 0, "end": 10, "code": "SYM_CHEST_PAIN", "prob": 1, "source": "both"}, {"start": 11, "end": 22, "code": "SYM_BREATHLESSNESS", "prob": 1, "source": "both"}]}
+{"kind": "merge", "name": "sorted by position", "text": "amar khub matha betha ar jor", "model": [{"start": 25, "end": 28, "prob": 0.9, "code": "SYM_FEVER"}], "lexicon": [{"start": 10, "end": 21, "score": 1, "code": "SYM_HEADACHE", "variant": "matha betha"}], "merged": [{"start": 10, "end": 21, "code": "SYM_HEADACHE", "prob": 1, "source": "lexicon"}, {"start": 25, "end": 28, "code": "SYM_FEVER", "prob": 0.9, "source": "model"}]}
