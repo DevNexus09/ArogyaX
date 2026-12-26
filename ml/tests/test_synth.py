@@ -603,3 +603,36 @@ def test_weak_body_is_labelled(labeler: Labeler) -> None:
     f = frame("banglish", intent="nutrition_help")
     found = labeler.label(f, "amar shorir khub durbol ki khabo")
     assert [e.code for e in found] == ["SYM_WEAKNESS"]
+
+
+# -- emergency labels follow the red-flag rules ------------------------------------------------
+
+
+def symptoms(*codes: str, denied: tuple[str, ...] = ()) -> list[gen.Row]:
+    return [{"label": "SYMPTOM", "code": c, "negated": c in denied} for c in (*codes, *denied)]
+
+
+@pytest.mark.parametrize(
+    ("entities", "severity", "intent"),
+    [
+        (symptoms("SYM_FACE_DROOP"), None, "emergency"),
+        (symptoms("SYM_CHEST_PAIN", "SYM_COLD_SWEAT"), None, "emergency"),
+        (symptoms("SYM_CHEST_PAIN"), None, "report_symptom"),
+        (symptoms("SYM_CHEST_PAIN"), "severe", "emergency"),
+        # Which of the two is severe is not known.
+        (symptoms("SYM_CHEST_PAIN", "SYM_ITCHING"), "severe", "report_symptom"),
+        (symptoms("SYM_FEVER", denied=("SYM_FACE_DROOP",)), None, "report_symptom"),
+    ],
+)
+def test_a_red_flag_makes_a_symptom_report_an_emergency(
+    entities: list[gen.Row], severity: str | None, intent: str
+) -> None:
+    row = {"intent": "report_symptom", "entities": entities, "severity": severity}
+    assert gen.triage_intent(row) == intent
+    assert gen.triage_intent(row | {"intent": "answer_yes"}) == "answer_yes"
+    assert gen.triage_intent(row | {"intent": "emergency"}) == "emergency"
+
+
+def test_no_committed_symptom_report_is_a_red_flag() -> None:
+    rows = gen.load_rows(Path(__file__).parents[1] / "data" / "synthetic")
+    assert [r["id"] for r in rows if gen.triage_intent(r) != r["intent"]] == []

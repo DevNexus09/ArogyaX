@@ -9,6 +9,7 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
+from arogya_ml.safety.evaluator import SafetyState, evaluate
 from arogya_ml.synth.augment import add_noise
 from arogya_ml.synth.dedup import Deduper
 from arogya_ml.synth.frames import LANGS, Entity, Frame, Sampler
@@ -18,6 +19,25 @@ from arogya_ml.synth.llm import Writer
 Row = dict[str, Any]
 MAX_ATTEMPTS = 6
 FRAMES_PER_REQUEST = 20
+RULES = json.loads(
+    (Path(__file__).parents[4] / "content" / "safety" / "rules.json").read_text("utf-8")
+)["items"]
+
+
+def triage_intent(row: Row) -> str:
+    """The intent, but a symptom report that fires an emergency red-flag rule is an emergency.
+    shortcut: rows have no age in years, so the rules for babies and children do not fire;
+    add the number to the rows when the model must learn those."""
+    intent: str = row["intent"]
+    if intent != "report_symptom":
+        return intent
+    symptoms = [e for e in row["entities"] if e["label"] == "SYMPTOM"]
+    present = {e["code"] for e in symptoms if not e.get("negated")}
+    state: SafetyState = {"symptoms": {code: {"present": True} for code in present}}
+    if len(present) == 1 and row.get("severity"):  # else it is not known which one is severe
+        state["symptoms"][next(iter(present))]["severity"] = row["severity"]
+    fired = evaluate(RULES, state)
+    return "emergency" if any(t["severity"] == "emergency" for t in fired) else intent
 
 
 def load_rows(data_dir: Path) -> list[Row]:
@@ -135,6 +155,7 @@ def _row(
         "noise": noise,
     }
     row |= {k: v for k, v in optional.items() if v}
+    row["intent"] = triage_intent(row)
     return row | {"source": "synthetic", "frame_hash": frame.hash, "generator": generator}
 
 

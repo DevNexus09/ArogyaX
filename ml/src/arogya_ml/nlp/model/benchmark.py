@@ -68,13 +68,14 @@ def run_all(
 
 
 def _symptom_scores(rows: Sequence[Row], found: Sequence[Symptoms]) -> dict[str, Any]:
-    from arogya_ml.nlp.model.metrics import gold_symptoms, symptom_f1
+    from arogya_ml.nlp.model.metrics import gold_symptoms, symptom_f1, uncoded
 
     def scores(mine: Sequence[int]) -> dict[str, Any]:
         gold, given = [gold_symptoms(rows[i]) for i in mine], [found[i] for i in mine]
         return {
             "symptom_f1": symptom_f1(gold, given, negation=False),
             "symptom_negation_f1": symptom_f1(gold, given, negation=True),
+            "symptom_uncoded": uncoded(given),
         }
 
     langs = sorted({r["lang"] for r in rows})

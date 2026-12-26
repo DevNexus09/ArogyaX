@@ -46,3 +46,8 @@ differences between them are not proof of improvement. Expect about 2-5% of rows
 
 **Known limit:** the remaining mistakes are mostly missing labels on rare or misspelled wording ("weigtdropped"). In
 nutrition questions, "weight gain" as a goal can be labelled as a symptom; the four found were fixed by hand.
+
+**Emergency labels (2026-12-25):** 609 rows changed from `report_symptom` to `emergency`, because their symptoms fire an
+emergency rule of `content/safety/rules.json`. Before, "face drooping" was an emergency in one row and an ordinary report in
+the next. New rows get the same rule (`triage_intent`). Rows that ask for urgent help without firing a rule stay
+`emergency`. Not covered: rules that need an age in years. Doctor confirmation of the rule: _pending_.

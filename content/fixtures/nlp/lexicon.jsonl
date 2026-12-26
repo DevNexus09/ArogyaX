@@ -35,7 +35,7 @@
 {"kind": "match", "text": "buke chap ar shash koshto", "found": [{"text": "buke chap", "code": "SYM_CHEST_TIGHTNESS", "score": 1.0, "variant": "buke chap"}, {"text": "shash koshto", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "shash koshto"}]}
 {"kind": "match", "text": "shashkoshto", "found": [{"text": "shashkoshto", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "shashkoshto"}]}
 {"kind": "match", "text": "শ্বাসকষ্ট", "found": [{"text": "শ্বাসকষ্ট", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "শ্বাসকষ্ট"}]}
-{"kind": "match", "text": "শ্বাস নিতে কষ্ট হচ্ছে", "found": [{"text": "শ্বাস নিতে কষ্ট", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "শ্বাস নিতে কষ্ট"}]}
+{"kind": "match", "text": "শ্বাস নিতে কষ্ট হচ্ছে", "found": [{"text": "শ্বাস নিতে কষ্ট হচ্ছে", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "শ্বাস নিতে কষ্ট হচ্ছে"}]}
 {"kind": "match", "text": "shuile shashkoshto", "found": [{"text": "shuile shashkoshto", "code": "SYM_BREATHLESS_LYING_DOWN", "score": 1.0, "variant": "shuile shashkoshto"}]}
 {"kind": "match", "text": "short of breath", "found": [{"text": "short of breath", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "short of breath"}]}
 {"kind": "match", "text": "cannot breathe", "found": [{"text": "cannot breathe", "code": "SYM_BREATHLESSNESS", "score": 1.0, "variant": "cannot breathe"}]}
@@ -106,8 +106,8 @@
 {"kind": "match", "text": "বূকে ব্যথা", "found": [{"text": "বূকে ব্যথা", "code": "SYM_CHEST_PAIN", "score": 0.9, "variant": "বুকে ব্যথা"}]}
 {"kind": "match", "text": "দুর্বলতো", "found": [{"text": "দুর্বলতো", "code": "SYM_WEAKNESS", "score": 0.875, "variant": "দুর্বলতা"}]}
 {"kind": "match", "text": "শুকনে কাশি", "found": [{"text": "শুকনে কাশি", "code": "SYM_DRY_COUGH", "score": 0.9, "variant": "শুকনো কাশি"}]}
-{"kind": "match", "text": "মাথা ব্যথা", "found": [{"text": "মাথা ব্যথা", "code": "SYM_HEADACHE", "score": 0.8889, "variant": "মাথাব্যথা"}]}
-{"kind": "match", "text": "আমার মাথা ব্যথা আর জ্বর", "found": [{"text": "মাথা ব্যথা", "code": "SYM_HEADACHE", "score": 0.8889, "variant": "মাথাব্যথা"}, {"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}]}
+{"kind": "match", "text": "মাথা ব্যথা", "found": [{"text": "মাথা ব্যথা", "code": "SYM_HEADACHE", "score": 1.0, "variant": "মাথা ব্যথা"}]}
+{"kind": "match", "text": "আমার মাথা ব্যথা আর জ্বর", "found": [{"text": "মাথা ব্যথা", "code": "SYM_HEADACHE", "score": 1.0, "variant": "মাথা ব্যথা"}, {"text": "জ্বর", "code": "SYM_FEVER", "score": 1.0, "variant": "জ্বর"}]}
 {"kind": "match", "text": "osojo pet betha", "found": [{"text": "osojo pet betha", "code": "SYM_SEVERE_ABDOMINAL_PAIN", "score": 0.9375, "variant": "osojjo pet betha"}]}
 {"kind": "match", "text": "khub shuknaa kashi", "found": [{"text": "shuknaa kashi", "code": "SYM_DRY_COUGH", "score": 0.9167, "variant": "shukna kashi"}]}
 {"kind": "match", "text": "joro", "found": []}
@@ -129,6 +129,7 @@
 {"kind": "match", "text": "betha", "found": []}
 {"kind": "match", "text": "buke", "found": []}
 {"kind": "match", "text": "pain", "found": []}
+{"kind": "match", "text": "back ache", "found": [{"text": "back ache", "code": "SYM_BACK_PAIN", "score": 0.875, "variant": "backache"}]}
 {"kind": "resolve", "text": "buke betha", "code": "SYM_CHEST_PAIN"}
 {"kind": "resolve", "text": "chest  pain", "code": "SYM_CHEST_PAIN"}
 {"kind": "resolve", "text": "Chest pains", "code": "SYM_CHEST_PAIN"}

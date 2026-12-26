@@ -47,10 +47,16 @@ def gold_symptoms(row: Row) -> Symptoms:
 
 
 def symptom_f1(gold: Sequence[Symptoms], found: Sequence[Symptoms], *, negation: bool) -> float:
-    """Micro-F1 over the symptom codes of each message, with or without their negation."""
+    """Micro-F1 over the symptom codes of each message, with or without their negation.
+    A symptom without a code is not a wrong code: `uncoded` counts those."""
     right = wanted = given = 0
     for g, f in zip(gold, found, strict=True):
-        a: set[Any] = g if negation else {code for code, _ in g}
-        b: set[Any] = f if negation else {code for code, _ in f}
+        a: set[Any] = {s if negation else s[0] for s in g if s[0]}
+        b: set[Any] = {s if negation else s[0] for s in f if s[0]}
         right, wanted, given = right + len(a & b), wanted + len(a), given + len(b)
     return 2 * right / (wanted + given) if wanted + given else 0.0
+
+
+def uncoded(found: Sequence[Symptoms]) -> float:
+    """Share of the messages with a symptom that the lexicon could not name."""
+    return sum(any(code is None for code, _ in f) for f in found) / len(found) if found else 0.0

@@ -9,7 +9,12 @@
         "high temperature",
         "running a temperature",
         "body feels hot",
-        "feverish"
+        "feverish",
+        "having fever",
+        "got fever",
+        "temperature is high",
+        "burning with fever",
+        "high fever"
       ],
       "bn_variants": [
         "গা গরম",
@@ -17,7 +22,12 @@
         "জ্বর আসছে",
         "তাপমাত্রা বেশি",
         "জ্বর জ্বর লাগতেছে",
-        "গা পুইড়া যাইতেছে"
+        "গা পুইড়া যাইতেছে",
+        "জ্বর হয়েছে",
+        "জ্বর হইছে",
+        "অনেক জ্বর",
+        "গা গরম হয়ে আছে",
+        "শরীর গরম লাগে"
       ],
       "banglish_variants": [
         "jor",
@@ -29,7 +39,13 @@
         "sorir gorom",
         "gaye jor jor lagtese",
         "ga pure jaitese",
-        "jor uthse 102"
+        "jor uthse 102",
+        "jor hoise",
+        "jor hoyeche",
+        "onek jor",
+        "jor asche",
+        "gaye onek jor",
+        "jor uthse"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -76,13 +92,20 @@
       "en_variants": [
         "shivering",
         "feeling very cold",
-        "shaking with cold"
+        "shaking with cold",
+        "chills",
+        "shivering with cold",
+        "shivers",
+        "shivering a lot"
       ],
       "bn_variants": [
         "কাঁপুনি",
         "শীত শীত লাগে",
         "ঠান্ডায় কাঁপছি",
-        "কাঁইপা কাঁইপা জ্বর আসে"
+        "কাঁইপা কাঁইপা জ্বর আসে",
+        "কাঁপুনি দিয়ে জ্বর",
+        "শীত লাগছে",
+        "কাঁপুনি হচ্ছে"
       ],
       "banglish_variants": [
         "kapuni",
@@ -92,7 +115,11 @@
         "kape kape jor",
         "kapni",
         "kaipa kaipa jor ashe",
-        "shit kore khub"
+        "shit kore khub",
+        "kapuni hocche",
+        "shit lagche",
+        "shit lagtese",
+        "kapuni diye jor ashe"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -135,19 +162,28 @@
       "en_variants": [
         "cold clammy skin",
         "breaking out in a cold sweat",
-        "clammy"
+        "clammy",
+        "cold sweats",
+        "sweating and cold",
+        "sweating a lot suddenly"
       ],
       "bn_variants": [
         "শরীর ঠান্ডা হয়ে ঘাম",
         "ঘেমে ঠান্ডা হয়ে যাওয়া",
-        "হঠাৎ ঠান্ডা ঘাম"
+        "হঠাৎ ঠান্ডা ঘাম",
+        "ঠান্ডা ঘাম হচ্ছে",
+        "ঠান্ডা ঘাম দিচ্ছে",
+        "শরীর ঘেমে ঠান্ডা"
       ],
       "banglish_variants": [
         "thanda gham",
         "tanda gham",
         "gheme thanda hoye jacche",
         "sorir thanda gham",
-        "hothat thanda gham"
+        "hothat thanda gham",
+        "thanda gham hocche",
+        "thanda gham dicche",
+        "sorir gheme thanda"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -162,18 +198,29 @@
       "en_variants": [
         "shaky",
         "hands are trembling",
-        "body is trembling"
+        "body is trembling",
+        "trembling",
+        "hands are shaking",
+        "hands shake",
+        "shaking hands",
+        "my body is shaking"
       ],
       "bn_variants": [
         "হাত কাঁপে",
         "শরীর কাঁপছে",
-        "হাত পা কাঁপতেছে"
+        "হাত পা কাঁপতেছে",
+        "হাত কাঁপছে",
+        "হাত পা কাঁপে"
       ],
       "banglish_variants": [
         "hat kape",
         "shorir kapche",
         "hat pa kapteche",
-        "gaa kaptese"
+        "gaa kaptese",
+        "hat kapche",
+        "hat kaptese",
+        "sorir kape",
+        "hat pa kape"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -188,7 +235,11 @@
       "en_variants": [
         "feeling weak",
         "no strength",
-        "body feels weak"
+        "body feels weak",
+        "feel weak",
+        "feeling very weak",
+        "so weak",
+        "very weak"
       ],
       "bn_variants": [
         "দুর্বল লাগে",
@@ -196,7 +247,10 @@
         "শরীর দুর্বল",
         "বল পাই না",
         "শরীর চলে না",
-        "গায়ে জোর পাই না"
+        "গায়ে জোর পাই না",
+        "দুর্বল লাগছে",
+        "শরীর দুর্বল লাগে",
+        "খুব দুর্বল"
       ],
       "banglish_variants": [
         "durbol lage",
@@ -206,7 +260,10 @@
         "shorir e bol pai na",
         "durbal lage",
         "sorire bol pai na",
-        "shorir chole na"
+        "shorir chole na",
+        "durbol lagche",
+        "durbol lagtese",
+        "sorir durbol lage"
       ],
       "body_system": "general",
       "uci_feature": "weakness",
@@ -223,14 +280,23 @@
         "tired all the time",
         "exhausted",
         "no energy",
-        "fatigue"
+        "fatigue",
+        "tired",
+        "always tired",
+        "feel tired",
+        "feeling tired",
+        "so tired",
+        "very tired",
+        "feeling exhausted"
       ],
       "bn_variants": [
         "ক্লান্ত লাগে",
         "অল্পতেই হাঁপিয়ে যাই",
         "অবসাদ",
         "শরীর ম্যাজম্যাজ করে",
-        "কাহিল লাগে"
+        "কাহিল লাগে",
+        "ক্লান্ত লাগছে",
+        "খুব ক্লান্ত"
       ],
       "banglish_variants": [
         "klanto lage",
@@ -240,7 +306,12 @@
         "olpotei klanto",
         "obosad",
         "ekdom kahil lage",
-        "shorir chere dey"
+        "shorir chere dey",
+        "klanto lagche",
+        "klanto lagtese",
+        "khub klanto",
+        "tired lagtese",
+        "tired lagche"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -256,14 +327,24 @@
       "en_variants": [
         "aching all over",
         "whole body pain",
-        "body pain"
+        "body pain",
+        "body aches",
+        "body hurts",
+        "whole body hurts",
+        "whole body aches",
+        "my body hurts",
+        "body is aching",
+        "aches all over"
       ],
       "bn_variants": [
         "গা ব্যথা",
         "শরীর ব্যথা",
         "গা ম্যাজম্যাজ",
         "সারা গায়ে ব্যথা",
-        "গা হাত পা চাবায়"
+        "গা হাত পা চাবায়",
+        "সারা শরীর ব্যথা",
+        "শরীর ব্যথা করে",
+        "গায়ে ব্যথা"
       ],
       "banglish_variants": [
         "ga betha",
@@ -273,7 +354,12 @@
         "body pain",
         "ga batha",
         "shara gaye bish betha",
-        "ga hat pa kamray"
+        "ga hat pa kamray",
+        "ga betha kore",
+        "sorir betha kore",
+        "sara sorir betha",
+        "shara shorir betha",
+        "sorir betha kortese"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -290,14 +376,27 @@
       "en_variants": [
         "not hungry",
         "no appetite",
-        "do not feel like eating"
+        "do not feel like eating",
+        "no hunger",
+        "not eating",
+        "not eating anything",
+        "will not eat",
+        "lost my appetite",
+        "lost appetite",
+        "not eating well"
       ],
       "bn_variants": [
         "খেতে ইচ্ছা করে না",
         "অরুচি",
         "খিদে নাই",
         "ক্ষুধামন্দা",
-        "মুখে রুচি নাই"
+        "মুখে রুচি নাই",
+        "খেতে চায় না",
+        "খাইতে চায় না",
+        "কিছু খেতে ইচ্ছা করে না",
+        "রুচি নাই",
+        "ক্ষুধা লাগে না",
+        "কিছু খায় না"
       ],
       "banglish_variants": [
         "khete iccha kore na",
@@ -307,7 +406,13 @@
         "khida lage na",
         "khete mon chay na",
         "kichui khaite chay na",
-        "mukhe ruchi nai"
+        "mukhe ruchi nai",
+        "khete chay na",
+        "khaite chay na",
+        "kichu khay na",
+        "ruchi nai",
+        "khaite iccha kore na",
+        "khide lage na"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -323,13 +428,22 @@
       "en_variants": [
         "losing weight without trying",
         "getting thinner",
-        "lost weight quickly"
+        "lost weight quickly",
+        "losing weight",
+        "lost weight",
+        "weight is going down",
+        "weight is dropping",
+        "losing weight fast",
+        "getting thin"
       ],
       "bn_variants": [
         "ওজন কমে যাচ্ছে",
         "শুকিয়ে যাচ্ছি",
         "হঠাৎ শুকিয়ে গেছি",
-        "শুকাইয়া কাঠ হয়ে গেছি"
+        "শুকাইয়া কাঠ হয়ে গেছি",
+        "ওজন কমে গেছে",
+        "ওজন কমছে",
+        "শুকায়ে যাচ্ছি"
       ],
       "banglish_variants": [
         "ojon kome jacche",
@@ -339,7 +453,11 @@
         "hothat ojon kome geche",
         "weight kome jacche",
         "ojon koma jaitese",
-        "shukaiya kath hoye gesi"
+        "shukaiya kath hoye gesi",
+        "ojon kome geche",
+        "ojon komche",
+        "shukiye geche",
+        "shukay jacchi"
       ],
       "body_system": "general",
       "uci_feature": "sudden_weight_loss",
@@ -355,19 +473,26 @@
       "en_variants": [
         "putting on weight",
         "getting fat",
-        "gaining weight"
+        "gaining weight",
+        "gained weight",
+        "weight is going up",
+        "getting fatter"
       ],
       "bn_variants": [
         "ওজন বাড়ছে",
         "মোটা হয়ে যাচ্ছি",
-        "শরীর ভারী হয়ে যাচ্ছে"
+        "শরীর ভারী হয়ে যাচ্ছে",
+        "ওজন বেড়ে যাচ্ছে"
       ],
       "banglish_variants": [
         "ojon barche",
         "ojon bere jacche",
         "mota hoye jacchi",
         "weight barche",
-        "ojon bartese"
+        "ojon bartese",
+        "ojon bere geche",
+        "mota hoye geche",
+        "mota hoye jaitesi"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -384,20 +509,31 @@
         "very drowsy",
         "limp and floppy",
         "hard to wake up",
-        "lethargic"
+        "lethargic",
+        "very sleepy and hard to wake",
+        "not waking properly",
+        "drowsy",
+        "floppy"
       ],
       "bn_variants": [
         "নেতিয়ে পড়েছে",
         "নিস্তেজ",
         "ডাকলে সাড়া কম দেয়",
-        "ডেকেও ঘুম থেকে তোলা যাচ্ছে না"
+        "ডেকেও ঘুম থেকে তোলা যাচ্ছে না",
+        "নেতিয়ে গেছে",
+        "নিস্তেজ হয়ে গেছে",
+        "ঝিমাচ্ছে"
       ],
       "banglish_variants": [
         "netiye poreche",
         "nistej",
         "nistez hoye geche",
         "dakle shara kom dey",
-        "netay porse"
+        "netay porse",
+        "netiye geche",
+        "netiye porse",
+        "nistej hoye gese",
+        "jhimacche"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -414,19 +550,27 @@
         "baby refuses milk",
         "baby not breastfeeding",
         "child will not eat",
-        "poor feeding"
+        "poor feeding",
+        "baby not drinking milk",
+        "baby is not feeding",
+        "baby will not feed",
+        "not taking milk"
       ],
       "bn_variants": [
         "বাচ্চা দুধ খায় না",
         "বাচ্চা বুকের দুধ টানে না",
-        "বাচ্চা কিছু খাচ্ছে না"
+        "বাচ্চা কিছু খাচ্ছে না",
+        "বাচ্চা দুধ খাচ্ছে না",
+        "বাবু খাচ্ছে না"
       ],
       "banglish_variants": [
         "baccha dudh khay na",
         "bacca dudh khacche na",
         "baby dudh tane na",
         "baccha kichu khay na",
-        "babu khacche na"
+        "babu khacche na",
+        "baccha dudh khaitese na",
+        "babu dudh khay na"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -442,19 +586,26 @@
       "en_variants": [
         "cannot drink",
         "cannot keep water down",
-        "unable to swallow water"
+        "unable to swallow water",
+        "cannot drink anything",
+        "not able to drink",
+        "cannot drink water"
       ],
       "bn_variants": [
         "পানি খেতে পারছে না",
         "পানিও খেতে পারে না",
-        "কিছুই গিলতে পারছে না"
+        "কিছুই গিলতে পারছে না",
+        "পানিও খেতে পারছে না",
+        "কিছু খেতে পারছে না"
       ],
       "banglish_variants": [
         "pani khete pare na",
         "pani khaite pare na",
         "panio khete parche na",
         "kichu khete parche na",
-        "pani mukhe nite pare na"
+        "pani mukhe nite pare na",
+        "pani khete parche na",
+        "panio khaite partese na"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -497,19 +648,28 @@
       "en_variants": [
         "looking pale",
         "pale face",
-        "pale eyelids"
+        "pale eyelids",
+        "very pale",
+        "pale",
+        "looks pale",
+        "turned pale"
       ],
       "bn_variants": [
         "চেহারা ফ্যাকাশে",
         "চোখ মুখ সাদা হয়ে গেছে",
-        "রক্ত কম মনে হয়"
+        "রক্ত কম মনে হয়",
+        "ফ্যাকাশে",
+        "ফ্যাকাসে হয়ে গেছে",
+        "মুখ ফ্যাকাশে"
       ],
       "banglish_variants": [
         "fekashe",
         "chehara fekashe",
         "faekashe",
         "chokh mukh shada",
-        "rokto kom mone hoy"
+        "rokto kom mone hoy",
+        "fekashe hoye geche",
+        "mukh fekashe"
       ],
       "body_system": "blood",
       "uci_feature": null,
@@ -524,19 +684,24 @@
       "en_variants": [
         "cold hands",
         "cold feet",
-        "hands and feet are cold"
+        "hands and feet are cold",
+        "hands and feet cold",
+        "hands are cold",
+        "feet are cold"
       ],
       "bn_variants": [
         "হাত পা ঠান্ডা",
         "হাত ঠান্ডা",
-        "পা বরফের মতো ঠান্ডা"
+        "পা বরফের মতো ঠান্ডা",
+        "হাত পা ঠান্ডা হয়ে গেছে"
       ],
       "banglish_variants": [
         "hat pa thanda",
         "haat pa tanda",
         "hat pa thanda hoye jacche",
         "pa thanda",
-        "hat pa borof"
+        "hat pa borof",
+        "hat pa thanda hoye geche"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -551,12 +716,18 @@
       "en_variants": [
         "heat stroke",
         "sick from the sun",
-        "collapsed in the heat"
+        "collapsed in the heat",
+        "heat exhaustion",
+        "fainted in the heat",
+        "overheated"
       ],
       "bn_variants": [
         "রোদে অসুস্থ হয়ে গেছি",
         "গরমে খারাপ লাগছে",
-        "হিট স্ট্রোক"
+        "হিট স্ট্রোক",
+        "রোদে কাজ করে খারাপ লাগছে",
+        "হিট স্ট্রোক হইছে",
+        "গরমে অসুস্থ হয়ে গেছে"
       ],
       "banglish_variants": [
         "heat stroke",
@@ -564,7 +735,9 @@
         "gorome osustho",
         "rode giye kharap lagche",
         "roder jonno osustho",
-        "gorome matha ghure pore geche"
+        "gorome matha ghure pore geche",
+        "heat stroke hoise",
+        "gorome osustho hoye gese"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -580,14 +753,23 @@
         "always thirsty",
         "very thirsty",
         "drinking a lot of water",
-        "keep needing water"
+        "keep needing water",
+        "thirsty all the time",
+        "always feel thirsty",
+        "so thirsty",
+        "thirsty a lot",
+        "drinking lots of water",
+        "constantly thirsty"
       ],
       "bn_variants": [
         "বেশি পিপাসা লাগে",
         "বারবার পানি খাই",
         "গলা শুকিয়ে যায়",
         "তৃষ্ণা বেশি",
-        "খালি পানি খাইতে মন চায়"
+        "খালি পানি খাইতে মন চায়",
+        "খুব পিপাসা লাগে",
+        "পিপাসা বেশি",
+        "বারবার পিপাসা লাগে"
       ],
       "banglish_variants": [
         "beshi pipasa lage",
@@ -598,7 +780,11 @@
         "trishna beshi",
         "onek pani khete hoy",
         "khali pani khaite mon chay",
-        "gola shukay kath hoye jay"
+        "gola shukay kath hoye jay",
+        "khub pipasa lage",
+        "pipasa lage",
+        "gola shukay jay",
+        "onek pipasa"
       ],
       "body_system": "endocrine",
       "uci_feature": "polydipsia",
@@ -613,13 +799,22 @@
       "en_variants": [
         "always hungry",
         "eating a lot",
-        "hungry soon after eating"
+        "hungry soon after eating",
+        "very hungry",
+        "hungry all the time",
+        "feeling very hungry",
+        "so hungry",
+        "constantly hungry",
+        "hungry even after eating"
       ],
       "bn_variants": [
         "বেশি খিদে লাগে",
         "বারবার ক্ষুধা লাগে",
         "খাওয়ার পরও খিদে থাকে",
-        "খাওয়ার একটু পরেই আবার খিদা লাগে"
+        "খাওয়ার একটু পরেই আবার খিদা লাগে",
+        "খুব ক্ষুধা লাগে",
+        "বেশি ক্ষুধা লাগে",
+        "খাওয়ার পরও ক্ষুধা লাগে"
       ],
       "banglish_variants": [
         "beshi khide lage",
@@ -628,7 +823,10 @@
         "khaoar poreo khide",
         "onek khida",
         "khali khide pay",
-        "abar khida lage gese"
+        "abar khida lage gese",
+        "khub khida lage",
+        "beshi khida lage",
+        "khaoar poreo khida lage"
       ],
       "body_system": "endocrine",
       "uci_feature": "polyphagia",
@@ -669,13 +867,23 @@
       "en_variants": [
         "cuts do not heal",
         "slow healing",
-        "wound not healing"
+        "wound not healing",
+        "wound is not healing",
+        "wounds not healing",
+        "cut is not healing",
+        "sore is not healing",
+        "wounds heal slow",
+        "takes long to heal"
       ],
       "bn_variants": [
         "ঘা শুকায় না",
         "কাটা জায়গা শুকাতে দেরি হয়",
         "ক্ষত সারে না",
-        "ঘা শুকাইতেছে না"
+        "ঘা শুকাইতেছে না",
+        "ঘা শুকাচ্ছে না",
+        "ঘা শুকাতে দেরি হয়",
+        "কাটা শুকায় না",
+        "ক্ষত শুকাচ্ছে না"
       ],
       "banglish_variants": [
         "gha shukay na",
@@ -684,7 +892,10 @@
         "khoto shukay na",
         "gha sare na",
         "ghaa sukaite deri hoy",
-        "gha shukaitese na"
+        "gha shukaitese na",
+        "gha shukacche na",
+        "kata shukacche na",
+        "gha shukate somoy lage"
       ],
       "body_system": "endocrine",
       "uci_feature": "delayed_healing",
@@ -700,7 +911,13 @@
       "en_variants": [
         "pain in the chest",
         "chest hurts",
-        "heart pain"
+        "heart pain",
+        "chest is hurting",
+        "my chest hurts",
+        "chest aches",
+        "sharp pain in chest",
+        "pain in chest",
+        "chest paining"
       ],
       "bn_variants": [
         "বুক ব্যথা",
@@ -708,7 +925,10 @@
         "বুকের মাঝখানে ব্যথা",
         "বুকের বাম পাশে ব্যথা",
         "বুকের ভিতর চিনচিন করে",
-        "বুকে ব্যথা উঠছে"
+        "বুকে ব্যথা উঠছে",
+        "বুকে ব্যথা করছে",
+        "বুকে ব্যথা হচ্ছে",
+        "বুক ব্যথা করে"
       ],
       "banglish_variants": [
         "buke betha",
@@ -719,7 +939,11 @@
         "buker majhe betha",
         "buke bytha",
         "buker vitor chin chin kore",
-        "buke khub betha uthse"
+        "buke khub betha uthse",
+        "buke betha korche",
+        "buke betha kortese",
+        "buke betha hocche",
+        "buker majhkhane betha"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -735,13 +959,20 @@
         "pressure in the chest",
         "tight chest",
         "heavy chest",
-        "squeezing in the chest"
+        "squeezing in the chest",
+        "chest feels tight",
+        "chest tightness",
+        "chest pressure",
+        "chest feels heavy",
+        "tightness in chest"
       ],
       "bn_variants": [
         "বুক চেপে ধরে",
         "বুকে চাপ লাগে",
         "বুক ভারী লাগে",
-        "বুকের উপর পাথর চাপা দিছে"
+        "বুকের উপর পাথর চাপা দিছে",
+        "বুকে চাপ লাগছে",
+        "বুক ভার হয়ে আছে"
       ],
       "banglish_variants": [
         "buke chap",
@@ -750,7 +981,10 @@
         "buk bhari lage",
         "buk vari lage",
         "buke cap",
-        "buker upor pathor chapa dise"
+        "buker upor pathor chapa dise",
+        "buke chap lagche",
+        "buke chap lagtese",
+        "buk bhar hoye ache"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -766,19 +1000,29 @@
       "en_variants": [
         "pain going down the left arm",
         "pain moving to the jaw",
-        "chest pain spreading to the back"
+        "chest pain spreading to the back",
+        "pain in my left arm",
+        "pain spreading to my arm",
+        "pain going to my jaw",
+        "pain goes down my arm"
       ],
       "bn_variants": [
         "ব্যথা বাম হাতে ছড়ায়",
         "বুকের ব্যথা হাতে যায়",
-        "ব্যথা চোয়ালে যায়"
+        "ব্যথা চোয়ালে যায়",
+        "ব্যথা বাম হাতে যাচ্ছে",
+        "ব্যথা হাতে ছড়িয়ে যাচ্ছে",
+        "ব্যথা চোয়ালে যাচ্ছে"
       ],
       "banglish_variants": [
         "betha bam hate choray",
         "buker betha hate jay",
         "betha choale jay",
         "bam hat e betha chole jay",
-        "betha pithe choray"
+        "betha pithe choray",
+        "betha bam hate jacche",
+        "betha hate choriye jacche",
+        "betha choyale jacche"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -794,13 +1038,21 @@
         "racing heart",
         "heart beating fast",
         "heart pounding",
-        "irregular heartbeat"
+        "irregular heartbeat",
+        "heart is racing",
+        "heart is pounding",
+        "heart beats fast",
+        "heart is beating fast",
+        "heart is beating very fast",
+        "heart racing"
       ],
       "bn_variants": [
         "বুক ধড়ফড় করে",
         "হার্টবিট বেশি",
         "বুক ধুকপুক করে",
-        "কলিজা ধড়ফড় করে"
+        "কলিজা ধড়ফড় করে",
+        "বুক ধড়ফড় করছে",
+        "বুক ধড়ফড়"
       ],
       "banglish_variants": [
         "buk dhorfor kore",
@@ -810,7 +1062,10 @@
         "buk dharfar",
         "heart fast chole",
         "buk dhorfor kortese",
-        "kolija dhorfor kore"
+        "kolija dhorfor kore",
+        "buk dhorfor korche",
+        "buk dhorfor kore khub",
+        "buk dhok dhok kore"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -826,12 +1081,22 @@
       "en_variants": [
         "swollen feet",
         "swollen ankles",
-        "legs are swelling"
+        "legs are swelling",
+        "legs are swollen",
+        "feet are swollen",
+        "swelling in legs",
+        "feet swell",
+        "swollen legs",
+        "leg is swollen",
+        "ankles are swollen"
       ],
       "bn_variants": [
         "পা ফোলা",
         "পায়ে পানি আসা",
-        "গোড়ালি ফুলে গেছে"
+        "গোড়ালি ফুলে গেছে",
+        "পা ফুলে গেছে",
+        "পা ফুলে যায়",
+        "পায়ে পানি আসছে"
       ],
       "banglish_variants": [
         "pa fule geche",
@@ -839,7 +1104,9 @@
         "paye pani ashe",
         "pa fule jay",
         "gorali fula",
-        "pa fula"
+        "pa fula",
+        "pa fule ache",
+        "paye pani asche"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -854,12 +1121,19 @@
       "en_variants": [
         "high bp",
         "pressure is high",
-        "high pressure"
+        "high pressure",
+        "high blood pressure",
+        "blood pressure is high",
+        "bp is high",
+        "pressure went up"
       ],
       "bn_variants": [
         "প্রেসার হাই",
         "রক্তচাপ বেশি",
-        "প্রেশার বেড়ে গেছে"
+        "প্রেশার বেড়ে গেছে",
+        "প্রেশার বেশি",
+        "প্রেশার হাই",
+        "হাই প্রেশার"
       ],
       "banglish_variants": [
         "pressure beshi",
@@ -867,7 +1141,9 @@
         "presar beshi",
         "high pressure ache",
         "presher bere geche",
-        "bp high"
+        "bp high",
+        "pressure bere geche",
+        "bp beshi"
       ],
       "body_system": "cardiovascular",
       "uci_feature": null,
@@ -884,7 +1160,13 @@
         "short of breath",
         "cannot breathe",
         "breathing trouble",
-        "out of breath"
+        "out of breath",
+        "struggling to breathe",
+        "hard to breathe",
+        "trouble breathing",
+        "shortness of breath",
+        "breathless",
+        "gasping for air"
       ],
       "bn_variants": [
         "শ্বাস নিতে কষ্ট",
@@ -892,7 +1174,13 @@
         "নিঃশ্বাস নিতে পারছি না",
         "হাঁপ ধরে",
         "দম নিতে পারতেছি না",
-        "দম ফুরাইয়া যায়"
+        "দম ফুরাইয়া যায়",
+        "শ্বাসকষ্ট হচ্ছে",
+        "শ্বাস নিতে কষ্ট হচ্ছে",
+        "নিঃশ্বাস নিতে কষ্ট",
+        "দম বন্ধ হয়ে আসছে",
+        "দম আটকে আসে",
+        "হাঁপিয়ে যাই"
       ],
       "banglish_variants": [
         "shaskosto",
@@ -903,7 +1191,12 @@
         "shash nite parchi na",
         "hap dhore",
         "dom nite partesi na",
-        "hapaitese khub"
+        "hapaitese khub",
+        "shash koshto hocche",
+        "shash nite koshto hocche",
+        "nishash nite koshto hocche",
+        "dom bondho hoye asche",
+        "hapiye jai"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -920,19 +1213,25 @@
       "en_variants": [
         "cannot breathe lying flat",
         "need pillows to breathe",
-        "wake up breathless"
+        "wake up breathless",
+        "cannot breathe when lying down",
+        "breathless at night",
+        "hard to breathe when lying down"
       ],
       "bn_variants": [
         "শুলে দম আটকে আসে",
         "শুয়ে শ্বাস নিতে পারি না",
-        "রাতে দম আটকে ঘুম ভাঙে"
+        "রাতে দম আটকে ঘুম ভাঙে",
+        "শুলে শ্বাসকষ্ট হয়"
       ],
       "banglish_variants": [
         "shule dom atke ashe",
         "shuile shaskosto",
         "shuye thakle shash koshto",
         "rate dom atke ghum bhange",
-        "shule nishash nite pari na"
+        "shule nishash nite pari na",
+        "shule shash koshto hoy",
+        "shule shaskosto hoy"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -948,12 +1247,16 @@
       "en_variants": [
         "whistling when breathing",
         "noisy breathing",
-        "wheezy chest"
+        "wheezy chest",
+        "wheeze",
+        "whistling sound in chest"
       ],
       "bn_variants": [
         "বুকে সাঁই সাঁই শব্দ",
         "শ্বাসে শোঁ শোঁ শব্দ",
-        "বুকে ঘড়ঘড় শব্দ"
+        "বুকে ঘড়ঘড় শব্দ",
+        "বুকে সাঁই সাঁই করে",
+        "বুকে ঘড়ঘড় করে"
       ],
       "banglish_variants": [
         "buke shai shai shobdo",
@@ -961,7 +1264,9 @@
         "buke ghorghor",
         "shoshon e shobdo",
         "buke sai sai kore",
-        "nishash e shobdo hoy"
+        "nishash e shobdo hoy",
+        "buke shai shai kore",
+        "buke ghor ghor kore"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -976,12 +1281,18 @@
       "en_variants": [
         "breathing quickly",
         "rapid breathing",
-        "panting"
+        "panting",
+        "breathing fast",
+        "breathing very fast",
+        "breathing too fast"
       ],
       "bn_variants": [
         "ঘন ঘন শ্বাস",
         "শ্বাস দ্রুত চলছে",
-        "বাচ্চা জোরে জোরে শ্বাস নেয়"
+        "বাচ্চা জোরে জোরে শ্বাস নেয়",
+        "ঘন ঘন শ্বাস নিচ্ছে",
+        "দ্রুত শ্বাস নিচ্ছে",
+        "জোরে জোরে শ্বাস নিচ্ছে"
       ],
       "banglish_variants": [
         "ghono ghono shash",
@@ -989,7 +1300,10 @@
         "taratari shash ney",
         "jore jore shash",
         "ghon ghon nishash",
-        "baccha jore shash ney"
+        "baccha jore shash ney",
+        "ghono ghono shash nicche",
+        "druto shash nicche",
+        "jore jore shash nicche"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -1031,12 +1345,20 @@
       "en_variants": [
         "lips turning blue",
         "blue face",
-        "bluish fingertips"
+        "bluish fingertips",
+        "blue lips",
+        "lips are blue",
+        "lips went blue",
+        "turning blue",
+        "face is blue"
       ],
       "bn_variants": [
         "ঠোঁট নীল",
         "মুখ নীল হয়ে গেছে",
-        "নখ নীল"
+        "নখ নীল",
+        "ঠোঁট নীল হয়ে গেছে",
+        "মুখ নীল হয়ে যাচ্ছে",
+        "শরীর নীল হয়ে যাচ্ছে"
       ],
       "banglish_variants": [
         "thot nil hoye geche",
@@ -1044,7 +1366,10 @@
         "mukh nil",
         "nokh nil",
         "thot neel",
-        "thot nil hoye jacche"
+        "thot nil hoye jacche",
+        "thot nil",
+        "mukh nil hoye jacche",
+        "sorir nil hoye jacche"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -1060,13 +1385,17 @@
       "en_variants": [
         "coughing",
         "bad cough",
-        "cannot stop coughing"
+        "cannot stop coughing",
+        "coughing a lot",
+        "keep coughing",
+        "constant cough"
       ],
       "bn_variants": [
         "কাশি হচ্ছে",
         "কাশতেছি",
         "খুব কাশি",
-        "কাশতে কাশতে জান শেষ"
+        "কাশতে কাশতে জান শেষ",
+        "কাশি হইছে"
       ],
       "banglish_variants": [
         "kashi",
@@ -1076,7 +1405,11 @@
         "kashtesi",
         "kaashi",
         "kashte kashte jan shesh",
-        "kashi bhalo hoitese na"
+        "kashi bhalo hoitese na",
+        "kashi hoitese",
+        "kashi hoise",
+        "kashi ache",
+        "onek kashi"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -1092,12 +1425,14 @@
       "en_variants": [
         "cough without phlegm",
         "tickly cough",
-        "hacking cough"
+        "hacking cough",
+        "cough is dry"
       ],
       "bn_variants": [
         "শুকনা কাশি",
         "খুসখুসে কাশি",
-        "কফ ছাড়া কাশি"
+        "কফ ছাড়া কাশি",
+        "শুকনা কাশি হচ্ছে"
       ],
       "banglish_variants": [
         "shukna kashi",
@@ -1105,7 +1440,8 @@
         "khuskhuse kashi",
         "khushkhushe kasi",
         "kof chara kashi",
-        "shukno kashi"
+        "shukno kashi",
+        "shukna kashi hocche"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -1121,12 +1457,17 @@
         "coughing up mucus",
         "wet cough",
         "phlegm",
-        "chesty cough"
+        "chesty cough",
+        "coughing phlegm",
+        "coughing up phlegm",
+        "cough with mucus"
       ],
       "bn_variants": [
         "কাশির সাথে কফ",
         "বুকে কফ জমেছে",
-        "হলুদ কফ"
+        "হলুদ কফ",
+        "কফ বের হচ্ছে",
+        "কাশির সাথে কফ আসে"
       ],
       "banglish_variants": [
         "kashir sathe kof",
@@ -1134,7 +1475,10 @@
         "buke kof jomeche",
         "holud kof",
         "kof kashi",
-        "cough er sathe kof"
+        "cough er sathe kof",
+        "kashir sathe kof ashe",
+        "kof ber hoy",
+        "kof ashtese"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -1150,12 +1494,18 @@
       "en_variants": [
         "blood when coughing",
         "blood in phlegm",
-        "spitting blood"
+        "spitting blood",
+        "coughing blood",
+        "coughed up blood",
+        "blood in cough",
+        "blood comes with cough"
       ],
       "bn_variants": [
         "কফের সাথে রক্ত",
         "কাশলে রক্ত আসে",
-        "থুতুতে রক্ত"
+        "থুতুতে রক্ত",
+        "কাশির সাথে রক্ত আসে",
+        "কফে রক্ত"
       ],
       "banglish_variants": [
         "kashir sathe rokto",
@@ -1163,7 +1513,10 @@
         "kof e rokto",
         "thutute rokto",
         "kashite rokto",
-        "kofer sathe rokto jay"
+        "kofer sathe rokto jay",
+        "kashir sathe rokto ashe",
+        "kashir sathe rokto jacche",
+        "kashle rokto jay"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -1179,13 +1532,24 @@
         "belly pain",
         "tummy ache",
         "abdominal pain",
-        "stomach ache"
+        "stomach ache",
+        "stomach hurts",
+        "my stomach hurts",
+        "belly hurts",
+        "tummy hurts",
+        "stomachache",
+        "stomach cramps",
+        "pain in stomach",
+        "pain in my belly",
+        "tummy pain"
       ],
       "bn_variants": [
         "পেট ব্যথা",
         "পেট কামড়ায়",
         "পেটে মোচড় দেয়",
-        "পেট মোচড়ায়"
+        "পেট মোচড়ায়",
+        "পেট ব্যথা করছে",
+        "পেট কামড়াচ্ছে"
       ],
       "banglish_variants": [
         "pet betha",
@@ -1196,7 +1560,12 @@
         "pet e betha kore",
         "pete bytha",
         "pet mochray",
-        "pet er moddhe kamray"
+        "pet er moddhe kamray",
+        "pet betha korche",
+        "pet betha kortese",
+        "pete betha hocche",
+        "pet kamracche",
+        "pet kamraitese"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1212,19 +1581,28 @@
       "en_variants": [
         "unbearable stomach pain",
         "severe belly pain",
-        "constant stomach pain"
+        "constant stomach pain",
+        "severe stomach pain",
+        "severe abdominal pain",
+        "terrible stomach pain",
+        "very bad stomach pain",
+        "extreme belly pain"
       ],
       "bn_variants": [
         "অসহ্য পেট ব্যথা",
         "পেটে প্রচণ্ড ব্যথা",
-        "পেট ব্যথা কমছেই না"
+        "পেট ব্যথা কমছেই না",
+        "প্রচণ্ড পেট ব্যথা",
+        "পেটে অসহ্য ব্যথা"
       ],
       "banglish_variants": [
         "oshojjo pet betha",
         "prochondo pet betha",
         "pete khub beshi betha",
         "pet betha komchei na",
-        "tibro pet betha"
+        "tibro pet betha",
+        "pete oshojjo betha",
+        "pete prochondo betha"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1264,19 +1642,26 @@
       "en_variants": [
         "pain below the navel",
         "lower stomach pain",
-        "pelvic pain"
+        "pelvic pain",
+        "lower belly hurts",
+        "lower abdominal pain",
+        "pain in lower belly",
+        "pain in lower abdomen"
       ],
       "bn_variants": [
         "তলপেট ব্যথা",
         "পেটের নিচের দিকে ব্যথা",
-        "নাভির নিচে ব্যথা"
+        "নাভির নিচে ব্যথা",
+        "তলপেট ব্যথা করে"
       ],
       "banglish_variants": [
         "tolpete betha",
         "tolpet betha",
         "tol pet batha",
         "nabhir niche betha",
-        "peter nicher dike betha"
+        "peter nicher dike betha",
+        "tolpete betha kore",
+        "tolpete betha hocche"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1293,7 +1678,13 @@
         "burning in the chest after food",
         "acidity",
         "acid reflux",
-        "burning stomach"
+        "burning stomach",
+        "chest burns after eating",
+        "burning in my chest",
+        "acid coming up",
+        "stomach is burning",
+        "stomach burns",
+        "acidity problem"
       ],
       "bn_variants": [
         "বুক জ্বলে",
@@ -1301,7 +1692,10 @@
         "গ্যাস্ট্রিকের জ্বালা",
         "টক ঢেকুর",
         "বুক জ্বালা করে",
-        "গ্যাস্ট্রিকের ব্যথা উঠছে"
+        "গ্যাস্ট্রিকের ব্যথা উঠছে",
+        "বুক জ্বালা",
+        "গ্যাস্ট্রিকের ব্যথা",
+        "অম্বল"
       ],
       "banglish_variants": [
         "buk jole",
@@ -1312,7 +1706,12 @@
         "buk jalapora kore",
         "acidity hoy",
         "gastric er betha uthe",
-        "buk pet jole jay"
+        "buk pet jole jay",
+        "buk jala",
+        "buk jala kore",
+        "buk jalapora",
+        "ombol",
+        "gastric er somossa"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1328,13 +1727,20 @@
         "gassy stomach",
         "bloated",
         "full of gas",
-        "tight belly"
+        "tight belly",
+        "bloating",
+        "stomach is bloated",
+        "gas in stomach",
+        "stomach feels full",
+        "feel bloated",
+        "belly is full of gas"
       ],
       "bn_variants": [
         "পেটে গ্যাস",
         "পেট ফেঁপে আছে",
         "পেট ফুলে থাকে",
-        "পেট ঢোল হয়ে থাকে"
+        "পেট ঢোল হয়ে থাকে",
+        "পেট ফুলে আছে"
       ],
       "banglish_variants": [
         "pet fapa",
@@ -1343,7 +1749,11 @@
         "gas hoise",
         "pet fule thake",
         "gastric gas",
-        "pet dhol hoye thake"
+        "pet dhol hoye thake",
+        "pet fule ache",
+        "pete gas hoise",
+        "pet fapa lage",
+        "pet bhar lage"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1358,12 +1768,16 @@
       "en_variants": [
         "food does not digest",
         "upset stomach",
-        "heavy after eating"
+        "heavy after eating",
+        "food is not digesting",
+        "poor digestion"
       ],
       "bn_variants": [
         "হজম হয় না",
         "খাবার হজমে সমস্যা",
-        "খাওয়ার পর পেট ভার"
+        "খাওয়ার পর পেট ভার",
+        "হজম হচ্ছে না",
+        "হজমে সমস্যা"
       ],
       "banglish_variants": [
         "bodhojom",
@@ -1371,7 +1785,9 @@
         "hojome somossa",
         "khawar por pet bhar",
         "hozom hoy na",
-        "bodhozom"
+        "bodhozom",
+        "hojom hocche na",
+        "khabar hojom hoy na"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1386,13 +1802,21 @@
       "en_variants": [
         "feeling sick",
         "want to vomit",
-        "queasy"
+        "queasy",
+        "nauseous",
+        "feel like vomiting",
+        "feel nauseous",
+        "feel sick to my stomach"
       ],
       "bn_variants": [
         "বমি ভাব",
         "গা গুলায়",
         "বমি আসে আসে লাগে",
-        "গা গুলাইতেছে"
+        "গা গুলাইতেছে",
+        "বমি আসছে",
+        "বমি আসে",
+        "বমি বমি লাগছে",
+        "গা গোলাচ্ছে"
       ],
       "banglish_variants": [
         "bomi bomi lage",
@@ -1401,7 +1825,11 @@
         "ga gulay",
         "ga gulacche",
         "bomi ashe ashe",
-        "ga gulaitese"
+        "ga gulaitese",
+        "bomi asche",
+        "bomi bomi lagche",
+        "bomi bomi lagtese",
+        "ga golacche"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1417,13 +1845,18 @@
       "en_variants": [
         "throwing up",
         "vomited",
-        "being sick"
+        "being sick",
+        "keep vomiting",
+        "threw up",
+        "vomits"
       ],
       "bn_variants": [
         "বমি হচ্ছে",
         "বমি করেছি",
         "বমি করছে",
-        "বমি করতেছে"
+        "বমি করতেছে",
+        "বমি হইছে",
+        "বমি করে"
       ],
       "banglish_variants": [
         "bomi",
@@ -1433,7 +1866,10 @@
         "bomi hoise",
         "bumi",
         "bomi hoye jay",
-        "bomi kortese"
+        "bomi kortese",
+        "bomi hoitese",
+        "bomi korlam",
+        "bomi korchi"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1449,19 +1885,27 @@
       "en_variants": [
         "vomiting again and again",
         "cannot stop vomiting",
-        "vomits everything"
+        "vomits everything",
+        "vomiting nonstop",
+        "keeps vomiting",
+        "vomiting everything",
+        "vomiting all day"
       ],
       "bn_variants": [
         "বমি থামছে না",
         "যা খায় সব বমি করে",
-        "অনবরত বমি"
+        "অনবরত বমি",
+        "বারবার বমি করছে",
+        "যা খায় বমি করে দেয়"
       ],
       "banglish_variants": [
         "bar bar bomi",
         "bomi thamche na",
         "ja khay shob bomi kore",
         "onoborto bomi",
-        "bomi bondho hocche na"
+        "bomi bondho hocche na",
+        "barbar bomi korche",
+        "ja khay bomi kore dey"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1477,12 +1921,17 @@
       "en_variants": [
         "vomiting blood",
         "bloody vomit",
-        "vomit looks like coffee grounds"
+        "vomit looks like coffee grounds",
+        "vomited blood",
+        "throwing up blood",
+        "vomit has blood"
       ],
       "bn_variants": [
         "রক্ত বমি",
         "বমিতে রক্ত",
-        "কালো বমি"
+        "কালো বমি",
+        "রক্ত বমি হচ্ছে",
+        "বমির সাথে রক্ত যাচ্ছে"
       ],
       "banglish_variants": [
         "rokto bomi",
@@ -1490,7 +1939,10 @@
         "bomite rokto",
         "kalo bomi",
         "blood bomi",
-        "rokto bumi"
+        "rokto bumi",
+        "rokto bomi hocche",
+        "rokto bomi korche",
+        "bomir sathe rokto jacche"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1507,7 +1959,13 @@
         "loose motion",
         "watery stool",
         "running stomach",
-        "diarrhea"
+        "diarrhea",
+        "loose motions",
+        "loose stool",
+        "watery stools",
+        "runny stomach",
+        "upset tummy with loose motion",
+        "having diarrhoea"
       ],
       "bn_variants": [
         "ডায়রিয়া",
@@ -1515,7 +1973,11 @@
         "বারবার পায়খানা",
         "পেট ছুটেছে",
         "পেট নামছে",
-        "পাতলা পায়খানা হইতেছে"
+        "পাতলা পায়খানা হইতেছে",
+        "পাতলা পায়খানা হচ্ছে",
+        "পেট খারাপ হইছে",
+        "বারবার পায়খানা হচ্ছে",
+        "ডায়রিয়া হইছে"
       ],
       "banglish_variants": [
         "patla paykhana",
@@ -1527,7 +1989,10 @@
         "loose motion",
         "patla pikhana",
         "pet namse",
-        "patla hagu hoitese"
+        "patla hagu hoitese",
+        "patla paykhana hocche",
+        "patla paykhana hoitese",
+        "pet kharap hoise"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1598,12 +2063,19 @@
       "en_variants": [
         "bloody stool",
         "bleeding when passing stool",
-        "blood in poo"
+        "blood in poo",
+        "blood in my stool",
+        "blood in poop",
+        "bleeding while passing stool",
+        "blood when i poop",
+        "stool with blood"
       ],
       "bn_variants": [
         "পায়খানায় রক্ত",
         "রক্ত আমাশয়",
-        "মলের সাথে রক্ত"
+        "মলের সাথে রক্ত",
+        "পায়খানার সাথে রক্ত যাচ্ছে",
+        "রক্ত পায়খানা"
       ],
       "banglish_variants": [
         "paykhanar sathe rokto",
@@ -1611,7 +2083,10 @@
         "rokto paykhana",
         "rokto amasha",
         "moler sathe rokto",
-        "payakhanay rokto jay"
+        "payakhanay rokto jay",
+        "paykhanar sathe rokto jacche",
+        "paykhanar sathe rokto jay",
+        "paykhanar sathe rokto ashe"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1627,19 +2102,27 @@
       "en_variants": [
         "black stool",
         "tarry stool",
-        "dark sticky poo"
+        "dark sticky poo",
+        "stool is black",
+        "poop is black",
+        "black poop",
+        "dark black stool"
       ],
       "bn_variants": [
         "কালো পায়খানা",
         "পায়খানা কালো হয়",
-        "কালো আঠালো পায়খানা"
+        "কালো আঠালো পায়খানা",
+        "কালো পায়খানা হচ্ছে",
+        "পায়খানা কালো"
       ],
       "banglish_variants": [
         "kalo paykhana",
         "paykhana kalo",
         "alkatrar moto paykhana",
         "kalo payakhana",
-        "kala paykhana"
+        "kala paykhana",
+        "kalo paykhana hocche",
+        "paykhana kalo hoy"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1655,13 +2138,19 @@
       "en_variants": [
         "hard stool",
         "cannot pass stool",
-        "no bowel movement"
+        "no bowel movement",
+        "constipated",
+        "cannot poop",
+        "have not pooped",
+        "trouble passing stool",
+        "stool is hard"
       ],
       "bn_variants": [
         "পায়খানা কষা",
         "পায়খানা হয় না",
         "পায়খানা শক্ত",
-        "পেট পরিষ্কার হয় না"
+        "পেট পরিষ্কার হয় না",
+        "পায়খানা হচ্ছে না"
       ],
       "banglish_variants": [
         "paykhana kosha",
@@ -1670,7 +2159,10 @@
         "koshto kathinno",
         "paykhana shokto",
         "paykhana clear hoy na",
-        "bathroom clear hoy na"
+        "bathroom clear hoy na",
+        "paykhana hocche na",
+        "paykhana kosha hoise",
+        "paykhana korte koshto"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1740,13 +2232,20 @@
       "en_variants": [
         "jaundice",
         "yellow skin",
-        "eyes turned yellow"
+        "eyes turned yellow",
+        "eyes are yellow",
+        "yellow eyes",
+        "skin is yellow",
+        "eyes look yellow",
+        "skin turned yellow"
       ],
       "bn_variants": [
         "জন্ডিস",
         "চোখ হলুদ",
         "শরীর হলুদ হয়ে গেছে",
-        "চোখ মুখ হলুদ হয়ে গেছে"
+        "চোখ মুখ হলুদ হয়ে গেছে",
+        "চোখ হলুদ হয়ে গেছে",
+        "জন্ডিস হইছে"
       ],
       "banglish_variants": [
         "jondis",
@@ -1755,7 +2254,9 @@
         "sorir holud",
         "chokh holud hoye geche",
         "jondish",
-        "chokh mukh holud hoye gese"
+        "chokh mukh holud hoye gese",
+        "chokh holud lagtese",
+        "sorir holud hoye geche"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1770,19 +2271,25 @@
       "en_variants": [
         "belly getting bigger",
         "water in the belly",
-        "distended abdomen"
+        "distended abdomen",
+        "belly is swollen",
+        "stomach is swollen",
+        "swollen stomach"
       ],
       "bn_variants": [
         "পেটে পানি জমেছে",
         "পেট বড় হয়ে গেছে",
-        "পেট শক্ত হয়ে ফুলেছে"
+        "পেট শক্ত হয়ে ফুলেছে",
+        "পেট ফুলে বড় হয়ে গেছে",
+        "পেটে পানি আসছে"
       ],
       "banglish_variants": [
         "pete pani jomeche",
         "pet boro hoye geche",
         "pet shokto hoye fuleche",
         "pet fule boro",
-        "pete pani ashche"
+        "pete pani ashche",
+        "pete pani asche"
       ],
       "body_system": "gastrointestinal",
       "uci_feature": null,
@@ -1797,19 +2304,25 @@
       "en_variants": [
         "mouth feels dry",
         "parched mouth",
-        "dry tongue"
+        "dry tongue",
+        "mouth is dry",
+        "my mouth is dry",
+        "mouth is always dry"
       ],
       "bn_variants": [
         "মুখ শুকনা",
         "জিহ্বা শুকিয়ে যায়",
-        "ঠোঁট মুখ শুকিয়ে গেছে"
+        "ঠোঁট মুখ শুকিয়ে গেছে",
+        "মুখ শুকিয়ে যায়",
+        "মুখ শুকিয়ে যাচ্ছে"
       ],
       "banglish_variants": [
         "mukh shukiye jay",
         "mukh shukna",
         "jihba shukna",
         "thot mukh shukay",
-        "mukh sukay jay"
+        "mukh sukay jay",
+        "mukh shukiye jacche"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -1825,19 +2338,22 @@
       "en_variants": [
         "eyes look sunken",
         "hollow eyes",
-        "eyes gone in"
+        "eyes gone in",
+        "eyes are sunken"
       ],
       "bn_variants": [
         "চোখ বসে গেছে",
         "চোখ ভেতরে ঢুকে গেছে",
-        "চোখ কোটরে"
+        "চোখ কোটরে",
+        "চোখ গর্তে ঢুকে গেছে"
       ],
       "banglish_variants": [
         "chokh boshe geche",
         "chokh gorte dhuke geche",
         "chok bose gese",
         "chokh vitore dhuke geche",
-        "chokh kotore"
+        "chokh kotore",
+        "chokh dhuke gese"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -1934,13 +2450,21 @@
         "urinating less",
         "hardly any urine",
         "no wet nappies",
-        "no urine for hours"
+        "no urine for hours",
+        "not peeing much",
+        "no urine since morning",
+        "has not passed urine",
+        "barely peeing",
+        "peeing less"
       ],
       "bn_variants": [
         "প্রস্রাব কম হয়",
         "অনেকক্ষণ প্রস্রাব হয়নি",
         "বাচ্চা প্রস্রাব করছে না",
-        "সকাল থেকে হিসু করে নাই"
+        "সকাল থেকে হিসু করে নাই",
+        "প্রস্রাব কম হচ্ছে",
+        "প্রস্রাব কমে গেছে",
+        "অনেকক্ষণ প্রস্রাব হয় নাই"
       ],
       "banglish_variants": [
         "prosrab kom hoy",
@@ -1949,7 +2473,9 @@
         "baccha prosrab korche na",
         "peshab kom hoy",
         "proshab kom",
-        "shokal theke hisu kore nai"
+        "shokal theke hisu kore nai",
+        "prosrab kom hocche",
+        "prosrab hoy nai"
       ],
       "body_system": "urinary",
       "uci_feature": null,
@@ -1965,7 +2491,15 @@
         "peeing a lot",
         "going to the toilet often",
         "passing urine many times",
-        "waking at night to urinate"
+        "waking at night to urinate",
+        "pee a lot",
+        "peeing often",
+        "urinating often",
+        "urinate a lot",
+        "keep peeing",
+        "pee frequently",
+        "peeing many times",
+        "wake up to pee"
       ],
       "bn_variants": [
         "বারবার প্রস্রাব",
@@ -1973,7 +2507,9 @@
         "রাতে বারবার প্রস্রাব",
         "ঘন ঘন পেশাব",
         "একটু পর পর প্রস্রাব ধরে",
-        "রাতে বারবার বাথরুমে যায়"
+        "রাতে বারবার বাথরুমে যায়",
+        "বারবার প্রস্রাব হয়",
+        "ঘন ঘন প্রস্রাব হয়"
       ],
       "banglish_variants": [
         "bar bar prosrab",
@@ -1984,7 +2520,10 @@
         "bar bar peshab",
         "ghon ghon prosrab",
         "ektu por por prosrab dhore",
-        "ghonta y ghontay bathroom jai"
+        "ghonta y ghontay bathroom jai",
+        "barbar prosrab hoy",
+        "ghono ghono prosrab hoy",
+        "barbar bathroom jai"
       ],
       "body_system": "urinary",
       "uci_feature": "polyuria",
@@ -2000,13 +2539,22 @@
       "en_variants": [
         "burning urine",
         "painful urination",
-        "stinging when peeing"
+        "stinging when peeing",
+        "burning when i pee",
+        "burns when i pee",
+        "burning when peeing",
+        "burning during urination",
+        "hurts to pee",
+        "pain while peeing"
       ],
       "bn_variants": [
         "প্রস্রাব করতে জ্বালা",
         "প্রস্রাবে ব্যথা",
         "পেশাবে জ্বালা",
-        "প্রস্রাব করতে গেলে জ্বলে"
+        "প্রস্রাব করতে গেলে জ্বলে",
+        "প্রস্রাব করতে জ্বালা করে",
+        "প্রস্রাবে জ্বালা",
+        "প্রস্রাব করতে কষ্ট হয়"
       ],
       "banglish_variants": [
         "prosrab e jala",
@@ -2016,7 +2564,10 @@
         "prosrab korte betha",
         "proshabe jalapora",
         "prosrab korte gele jole",
-        "peshab korar shomoy jala kore"
+        "peshab korar shomoy jala kore",
+        "prosrabe jala",
+        "prosrab korte jala kore",
+        "prosrab korte koshto hoy"
       ],
       "body_system": "urinary",
       "uci_feature": null,
@@ -2031,19 +2582,28 @@
       "en_variants": [
         "red urine",
         "bloody urine",
-        "blood when peeing"
+        "blood when peeing",
+        "blood in my urine",
+        "blood in pee",
+        "urine has blood",
+        "pee is red",
+        "urine is red"
       ],
       "bn_variants": [
         "প্রস্রাবে রক্ত",
         "লাল প্রস্রাব",
-        "পেশাবে রক্ত যায়"
+        "পেশাবে রক্ত যায়",
+        "প্রস্রাবের সাথে রক্ত যাচ্ছে"
       ],
       "banglish_variants": [
         "prosrab e rokto",
         "prosraber sathe rokto",
         "lal prosrab",
         "peshabe rokto",
-        "proshab e rokto jay"
+        "proshab e rokto jay",
+        "prosrabe rokto",
+        "prosraber sathe rokto jacche",
+        "prosrab lal"
       ],
       "body_system": "urinary",
       "uci_feature": null,
@@ -2059,19 +2619,25 @@
       "en_variants": [
         "cannot hold urine",
         "need to rush to the toilet",
-        "urgent need to pee"
+        "urgent need to pee",
+        "cannot hold my pee",
+        "sudden urge to pee",
+        "have to run to the toilet"
       ],
       "bn_variants": [
         "প্রস্রাব চেপে রাখতে পারি না",
         "হঠাৎ প্রস্রাবের চাপ",
-        "প্রস্রাব ধরে রাখতে পারি না"
+        "প্রস্রাব ধরে রাখতে পারি না",
+        "প্রস্রাব আটকে রাখতে পারি না"
       ],
       "banglish_variants": [
         "prosrab chepe rakhte pari na",
         "hothat prosrab er chap",
         "prosab dhore rakhte pari na",
         "prosrab atkate pari na",
-        "peshab chapte pari na"
+        "peshab chapte pari na",
+        "prosrab chapte pari na",
+        "prosrab atke rakhte pari na"
       ],
       "body_system": "urinary",
       "uci_feature": null,
@@ -2087,19 +2653,26 @@
       "en_variants": [
         "urine is blocked",
         "unable to urinate",
-        "bladder full but no urine"
+        "bladder full but no urine",
+        "cannot urinate",
+        "urine not coming out",
+        "pee is not coming out"
       ],
       "bn_variants": [
         "প্রস্রাব বের হচ্ছে না",
         "প্রস্রাব বন্ধ",
-        "চাপ আছে কিন্তু প্রস্রাব হয় না"
+        "চাপ আছে কিন্তু প্রস্রাব হয় না",
+        "প্রস্রাব আটকে গেছে",
+        "প্রস্রাব বন্ধ হয়ে গেছে"
       ],
       "banglish_variants": [
         "prosrab atke geche",
         "prosrab bondho",
         "prosrab ber hocche na",
         "peshab atkay gese",
-        "chap ache prosrab hoy na"
+        "chap ache prosrab hoy na",
+        "prosrab bondho hoye geche",
+        "prosrab ber hoy na"
       ],
       "body_system": "urinary",
       "uci_feature": null,
@@ -2114,19 +2687,27 @@
       "en_variants": [
         "wet myself without knowing",
         "cannot control my stool",
-        "lost control of my bladder"
+        "lost control of my bladder",
+        "cannot control my urine",
+        "cannot control my bladder",
+        "peed myself",
+        "leaking urine"
       ],
       "bn_variants": [
         "অজান্তে প্রস্রাব হয়ে যায়",
         "কাপড়ে পায়খানা হয়ে যায়",
-        "পায়খানা ধরে রাখতে পারি না"
+        "পায়খানা ধরে রাখতে পারি না",
+        "প্রস্রাব ধরে রাখতে পারি না টের পাই না",
+        "কাপড়ে প্রস্রাব হয়ে যায়"
       ],
       "banglish_variants": [
         "ojante prosrab hoye jay",
         "kapore paykhana hoye jay",
         "paykhana dhore rakhte pari na",
         "kapore prosrab hoye jay",
-        "ter pai na prosrab hoye jay"
+        "ter pai na prosrab hoye jay",
+        "kapore prosrab hoye gese",
+        "ojante paykhana hoye jay"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2141,19 +2722,26 @@
       "en_variants": [
         "dark urine",
         "tea coloured urine",
-        "very yellow urine"
+        "very yellow urine",
+        "urine is dark",
+        "urine is yellow",
+        "yellow urine",
+        "dark pee"
       ],
       "bn_variants": [
         "প্রস্রাব হলুদ",
         "সরিষার তেলের মতো প্রস্রাব",
-        "প্রস্রাবের রং গাঢ়"
+        "প্রস্রাবের রং গাঢ়",
+        "প্রস্রাব হলুদ হচ্ছে"
       ],
       "banglish_variants": [
         "prosrab holud",
         "garo holud prosrab",
         "prosraber rong garo",
         "prosab holud hoy",
-        "shorishar teler moto prosrab"
+        "shorishar teler moto prosrab",
+        "prosrab holud hocche",
+        "holud prosrab"
       ],
       "body_system": "urinary",
       "uci_feature": null,
@@ -2197,7 +2785,13 @@
       "en_variants": [
         "head hurts",
         "pain in the head",
-        "head pain"
+        "head pain",
+        "my head hurts",
+        "head is hurting",
+        "head is pounding",
+        "bad headache",
+        "head aches",
+        "head is paining"
       ],
       "bn_variants": [
         "মাথা ব্যথা করে",
@@ -2205,7 +2799,11 @@
         "মাথা যন্ত্রণা",
         "মাথা টিপটিপ করে",
         "মাথা ব্যথায় পাগল হয়ে যাইতেছি",
-        "মাথা ফেটে যাচ্ছে"
+        "মাথা ফেটে যাচ্ছে",
+        "মাথা ব্যথা",
+        "মাথা ব্যথা করছে",
+        "মাথাব্যথা করতেছে",
+        "মাথা ধরছে"
       ],
       "banglish_variants": [
         "matha betha",
@@ -2218,7 +2816,11 @@
         "matha bethay pagol hoye jaitesi",
         "matha fete jacche",
         "matha chire jacche",
-        "oshojjo matha betha"
+        "oshojjo matha betha",
+        "matha betha korche",
+        "matha betha kortese",
+        "matha dhorse",
+        "matha dhoreche"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2235,7 +2837,10 @@
       "en_variants": [
         "worst headache of my life",
         "thunderclap headache",
-        "sudden terrible headache"
+        "sudden terrible headache",
+        "sudden severe headache",
+        "sudden worst headache",
+        "suddenly terrible headache"
       ],
       "bn_variants": [
         "হঠাৎ প্রচণ্ড মাথাব্যথা",
@@ -2247,7 +2852,9 @@
         "hothat tibro matha betha",
         "achomka khub beshi matha betha",
         "jiboneo emon matha betha hoy nai",
-        "hothat kore matha betha shuru, shojjo hocche na"
+        "hothat kore matha betha shuru, shojjo hocche na",
+        "hothat prochondo mathabetha",
+        "hothat oshojjo matha betha"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2263,12 +2870,17 @@
       "en_variants": [
         "migraine",
         "half head pain",
-        "one side of the head throbs"
+        "one side of the head throbs",
+        "one sided headache",
+        "half of my head hurts",
+        "migraine pain"
       ],
       "bn_variants": [
         "মাইগ্রেন",
         "আধকপালি ব্যথা",
-        "অর্ধেক মাথা ব্যথা"
+        "অর্ধেক মাথা ব্যথা",
+        "মাইগ্রেনের ব্যথা",
+        "আধকপালি"
       ],
       "banglish_variants": [
         "migraine",
@@ -2276,7 +2888,9 @@
         "matar ek pashe betha",
         "adh kopali betha",
         "ordhek matha betha",
-        "mathar ekpashe betha"
+        "mathar ekpashe betha",
+        "matha ek pashe betha",
+        "migraine er betha"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2291,13 +2905,21 @@
       "en_variants": [
         "light headed",
         "feeling dizzy",
-        "head is spinning"
+        "head is spinning",
+        "dizzy",
+        "feel dizzy",
+        "feel lightheaded",
+        "lightheaded"
       ],
       "bn_variants": [
         "মাথা ঘুরায়",
         "মাথা ঘুরে",
         "মাথা হালকা লাগে",
-        "মাথা চক্কর দেয়"
+        "মাথা চক্কর দেয়",
+        "মাথা ঘুরাচ্ছে",
+        "মাথা ঘুরছে",
+        "মাথা ঘুরতেছে",
+        "মাথা ঝিমঝিম করে"
       ],
       "banglish_variants": [
         "matha ghure",
@@ -2307,7 +2929,11 @@
         "matha halka lage",
         "mata ghure",
         "matha chokkor dey",
-        "matha ta ghurtase"
+        "matha ta ghurtase",
+        "matha ghurche",
+        "matha ghuracche",
+        "matha ghuraitese",
+        "matha jhim jhim kore"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2349,19 +2975,26 @@
       "en_variants": [
         "vertigo",
         "everything is spinning",
-        "room is spinning"
+        "room is spinning",
+        "room spins",
+        "everything spins",
+        "world is spinning"
       ],
       "bn_variants": [
         "ভার্টিগো",
         "ঘর ঘুরছে মনে হয়",
-        "সবকিছু ঘোরে"
+        "সবকিছু ঘোরে",
+        "চারপাশ ঘুরছে",
+        "সব ঘুরছে মনে হয়"
       ],
       "banglish_variants": [
         "vertigo",
         "charpash ghure",
         "ghor ghurche mone hoy",
         "shob kichu ghure",
-        "sob ghurtese mone hoy"
+        "sob ghurtese mone hoy",
+        "charpash ghurche",
+        "sob ghurche"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2376,19 +3009,27 @@
       "en_variants": [
         "unsteady walking",
         "cannot walk straight",
-        "falling to one side"
+        "falling to one side",
+        "losing balance",
+        "lose my balance",
+        "cannot keep balance",
+        "cannot balance"
       ],
       "bn_variants": [
         "হাঁটতে গেলে টলে যাই",
         "ব্যালেন্স রাখতে পারি না",
-        "সোজা হাঁটতে পারি না"
+        "সোজা হাঁটতে পারি না",
+        "ভারসাম্য রাখতে পারি না",
+        "হাঁটতে গেলে পড়ে যাই"
       ],
       "banglish_variants": [
         "balance rakhte pari na",
         "hatte gele tole jai",
         "bharshammo thake na",
         "shoja hatte pari na",
-        "hatte gele pore jai"
+        "hatte gele pore jai",
+        "balance thake na",
+        "balance rakhte partesi na"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2403,13 +3044,18 @@
       "en_variants": [
         "passed out",
         "blacked out",
-        "fainted"
+        "fainted",
+        "almost fainted",
+        "collapsed"
       ],
       "bn_variants": [
         "মাথা ঘুরে পড়ে গেছি",
         "চোখে অন্ধকার দেখে পড়ে যাওয়া",
         "হঠাৎ জ্ঞান হারানো",
-        "মাথা ঘুইরা পড়ে গেছি"
+        "মাথা ঘুইরা পড়ে গেছি",
+        "অজ্ঞান হয়ে পড়ে গেছে",
+        "মাথা ঘুরে পড়ে গেছে",
+        "চোখে অন্ধকার দেখি"
       ],
       "banglish_variants": [
         "matha ghure pore gechi",
@@ -2417,7 +3063,10 @@
         "hothat gyan hariye fela",
         "chokhe ondhokar dekhe pore jai",
         "behush hoye gesilam",
-        "matha ghuira pore gesi"
+        "matha ghuira pore gesi",
+        "oggan hoye pore geche",
+        "matha ghure pore gese",
+        "chokhe ondhokar dekhi"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2433,14 +3082,22 @@
       "en_variants": [
         "not waking up",
         "unresponsive",
-        "unconscious now"
+        "unconscious now",
+        "not responding",
+        "will not wake up",
+        "lost consciousness",
+        "collapsed and not responding"
       ],
       "bn_variants": [
         "জ্ঞান নাই",
         "অজ্ঞান হয়ে আছে",
         "বেহুঁশ",
         "ডাকলে সাড়া দেয় না",
-        "হুঁশ নাই"
+        "হুঁশ নাই",
+        "অজ্ঞান হয়ে গেছে",
+        "জ্ঞান ফিরছে না",
+        "ডাকলে সাড়া দিচ্ছে না",
+        "জ্ঞান হারিয়ে ফেলছে"
       ],
       "banglish_variants": [
         "gyan nai",
@@ -2451,7 +3108,11 @@
         "dakle shara dey na",
         "gyan firche na",
         "kotha bole na, chokh khule na",
-        "hush nai"
+        "hush nai",
+        "oggan hoye geche",
+        "dakle shara dicche na",
+        "hush nei",
+        "behush hoye ache"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2468,13 +3129,20 @@
         "convulsion",
         "fits",
         "body jerking",
-        "epilepsy attack"
+        "epilepsy attack",
+        "having a seizure",
+        "seizures",
+        "shaking uncontrollably",
+        "jerking all over"
       ],
       "bn_variants": [
         "মৃগী",
         "হাত পা খিঁচে যাচ্ছে",
         "শরীর ঝাঁকি দিচ্ছে",
-        "চোখ উল্টাইয়া গেছে, হাত পা কাঁপতেছে"
+        "চোখ উল্টাইয়া গেছে, হাত পা কাঁপতেছে",
+        "খিঁচুনি হচ্ছে",
+        "খিচুনি",
+        "হাত পা খিঁচতেছে"
       ],
       "banglish_variants": [
         "khichuni",
@@ -2483,7 +3151,10 @@
         "hat pa khiche jacche",
         "shorir jhaki dicche",
         "khichuni uthche",
-        "khichuni uthse"
+        "khichuni uthse",
+        "khichuni hocche",
+        "khichuni hoitese",
+        "hat pa khichtese"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2499,19 +3170,29 @@
         "confused",
         "not making sense",
         "talking nonsense",
-        "does not recognise people"
+        "does not recognise people",
+        "talking strangely",
+        "acting confused",
+        "does not recognise me",
+        "does not know where he is"
       ],
       "bn_variants": [
         "আবোল তাবোল বলছে",
         "কাউকে চিনতে পারছে না",
-        "ভুল বকছে"
+        "ভুল বকছে",
+        "উল্টাপাল্টা কথা বলছে",
+        "ভুলভাল বলছে"
       ],
       "banglish_variants": [
         "abol tabol bolche",
         "ulta palta kotha bole",
         "kauke chinte parche na",
         "bhul bokche",
-        "elomelo kotha"
+        "elomelo kotha",
+        "abol tabol boltese",
+        "ultapalta kotha bolche",
+        "kauke chinte partese na",
+        "vul bokche"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2527,19 +3208,26 @@
       "en_variants": [
         "cannot touch chin to chest",
         "neck is rigid",
-        "neck will not bend"
+        "neck will not bend",
+        "stiff neck",
+        "neck is stiff",
+        "cannot bend neck"
       ],
       "bn_variants": [
         "ঘাড় শক্ত",
         "ঘাড় বাঁকাতে পারি না",
-        "ঘাড় নাড়াতে পারে না"
+        "ঘাড় নাড়াতে পারে না",
+        "ঘাড় শক্ত হয়ে গেছে",
+        "ঘাড় নাড়াতে পারছি না",
+        "ঘাড় বাঁকাতে পারছে না"
       ],
       "banglish_variants": [
         "ghar shokto",
         "ghar shokto hoye geche",
         "ghar bakate pari na",
         "ghar norate pare na",
-        "ghad sokto"
+        "ghad sokto",
+        "ghar norate parchi na"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2554,19 +3242,27 @@
       "en_variants": [
         "one side of the face fell",
         "crooked mouth",
-        "face is uneven"
+        "face is uneven",
+        "face is drooping",
+        "face drooping",
+        "face is twisted",
+        "mouth is drooping",
+        "half of the face is not moving"
       ],
       "bn_variants": [
         "মুখ একদিকে বাঁকা",
         "মুখ বাঁকা হয়ে গেছে",
-        "হাসলে মুখ বেঁকে যায়"
+        "হাসলে মুখ বেঁকে যায়",
+        "মুখ বেঁকে গেছে",
+        "মুখের এক পাশ ঝুলে গেছে"
       ],
       "banglish_variants": [
         "mukh beke geche",
         "mukh baka hoye geche",
         "mukh ek dike baka",
         "hashle mukh beke jay",
-        "muk beka"
+        "muk beka",
+        "mukher ek pash jhule geche"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2581,19 +3277,31 @@
       "en_variants": [
         "cannot speak clearly",
         "speech is not clear",
-        "suddenly cannot talk"
+        "suddenly cannot talk",
+        "slurring words",
+        "slurred speech",
+        "speech is slurred",
+        "cannot speak properly",
+        "cannot speak",
+        "words are not clear"
       ],
       "bn_variants": [
         "কথা জড়ায়",
         "কথা বলতে পারছে না",
-        "কথা অস্পষ্ট"
+        "কথা অস্পষ্ট",
+        "কথা জড়িয়ে যাচ্ছে",
+        "কথা আটকে যাচ্ছে"
       ],
       "banglish_variants": [
         "kotha joriye jacche",
         "kotha joray",
         "kotha bolte parche na",
         "kotha osposhto",
-        "kotha atke jay"
+        "kotha atke jay",
+        "kotha joray jacche",
+        "kotha joraitese",
+        "kotha bolte partese na",
+        "kotha atke jacche"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2610,14 +3318,25 @@
         "cannot lift one arm",
         "one side paralysed",
         "one arm suddenly numb",
-        "one side suddenly numb"
+        "one side suddenly numb",
+        "one side of the body is weak",
+        "left side is weak",
+        "right side is weak",
+        "left side is numb",
+        "right side is numb",
+        "cannot move one side",
+        "cannot move one arm"
       ],
       "bn_variants": [
         "এক পাশ অবশ",
         "এক হাত তুলতে পারছে না",
         "প্যারালাইসিস",
         "এক সাইড পইড়া গেছে",
-        "এক হাত হঠাৎ অবশ"
+        "এক হাত হঠাৎ অবশ",
+        "শরীরের এক পাশ অবশ",
+        "এক পাশ নাড়াতে পারছে না",
+        "বাম পাশ অবশ",
+        "ডান পাশ অবশ"
       ],
       "banglish_variants": [
         "ek pash obosh",
@@ -2627,7 +3346,12 @@
         "shorirer ek dik obosh",
         "peralaisis",
         "ek pash porse",
-        "ek hat hothat obosh"
+        "ek hat hothat obosh",
+        "bam pash obosh",
+        "dan pash obosh",
+        "ek pash narate parche na",
+        "ek hat uthate parche na",
+        "shorirer ek pash obosh"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2669,7 +3393,12 @@
       "en_variants": [
         "both legs are weak",
         "both legs are numb",
-        "cannot move my legs"
+        "cannot move my legs",
+        "legs are not moving",
+        "cannot move both legs",
+        "both legs weak",
+        "both legs numb",
+        "no strength in both legs"
       ],
       "bn_variants": [
         "দুই পায়ে জোর পাই না",
@@ -2680,7 +3409,8 @@
         "dui paye jor pai na",
         "dui pa obosh",
         "dui pa narate pari na",
-        "duita pa e obosh hoye geche"
+        "duita pa e obosh hoye geche",
+        "dui pa obosh hoye gese"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2695,13 +3425,24 @@
       "en_variants": [
         "pins and needles",
         "tingling hands",
-        "numb feet"
+        "numb feet",
+        "numbness",
+        "tingling",
+        "hands are numb",
+        "feet are numb",
+        "numb hands",
+        "tingling in my feet",
+        "tingling in hands",
+        "hands go numb"
       ],
       "bn_variants": [
         "হাত পা ঝিনঝিন করে",
         "পা অবশ লাগে",
         "হাত পায়ে ঝিঁঝি ধরে",
-        "পা ঝিমঝিম করে"
+        "পা ঝিমঝিম করে",
+        "হাত পা অবশ লাগে",
+        "হাত অবশ হয়ে যায়",
+        "পা ঝিনঝিন করে"
       ],
       "banglish_variants": [
         "jhinjhin kore",
@@ -2710,7 +3451,11 @@
         "jhijhi dhore",
         "hat pa obosh obosh lage",
         "jinjin kore",
-        "pa jhim jhim kore"
+        "pa jhim jhim kore",
+        "hat jhinjhin kore",
+        "pa jhinjhin kore",
+        "hat obosh hoye jay",
+        "hat pa jhinjhin kore"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2752,19 +3497,24 @@
       "en_variants": [
         "cannot look at light",
         "light bothers me",
-        "sensitive to light"
+        "sensitive to light",
+        "light hurts my eyes",
+        "cannot stand light"
       ],
       "bn_variants": [
         "আলোতে তাকাতে পারি না",
         "আলো চোখে লাগে",
-        "আলোতে কষ্ট হয়"
+        "আলোতে কষ্ট হয়",
+        "আলো সহ্য হয় না"
       ],
       "banglish_variants": [
         "alo sojjo hoy na",
         "alote takate pari na",
         "alo chokhe lage",
         "alote koshto hoy",
-        "light e kosto hoy"
+        "light e kosto hoy",
+        "alo sojjo hocche na",
+        "alote takaite pari na"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2780,19 +3530,32 @@
       "en_variants": [
         "hit my head",
         "fell on the head",
-        "blow to the head"
+        "blow to the head",
+        "hit head",
+        "banged my head",
+        "hit his head",
+        "hit her head",
+        "fell and hit head"
       ],
       "bn_variants": [
         "মাথায় চোট",
         "মাথায় বাড়ি খেয়েছি",
-        "পড়ে গিয়ে মাথায় লেগেছে"
+        "পড়ে গিয়ে মাথায় লেগেছে",
+        "মাথায় আঘাত লেগেছে",
+        "মাথায় আঘাত পাইছে",
+        "মাথায় ব্যথা পাইছে",
+        "মাথা ফেটে গেছে",
+        "পড়ে গিয়ে মাথায় লাগছে"
       ],
       "banglish_variants": [
         "mathay aghat",
         "mathay bari kheyechi",
         "mathay chot",
         "pore giye mathay legeche",
-        "matha fete geche"
+        "matha fete geche",
+        "mathay aghat paise",
+        "mathay betha paise",
+        "mathay chot lagse"
       ],
       "body_system": "neurological",
       "uci_feature": null,
@@ -2807,12 +3570,19 @@
       "en_variants": [
         "easily angry",
         "short tempered",
-        "irritated all the time"
+        "irritated all the time",
+        "irritable",
+        "irritated",
+        "get angry easily",
+        "angry all the time",
+        "angry over small things"
       ],
       "bn_variants": [
         "খিটখিটে মেজাজ",
         "অল্পতেই রাগ হয়",
-        "সবকিছুতে বিরক্ত লাগে"
+        "সবকিছুতে বিরক্ত লাগে",
+        "বিরক্ত লাগে",
+        "রাগ লাগে"
       ],
       "banglish_variants": [
         "mejaj khitkhite",
@@ -2820,7 +3590,10 @@
         "olpotei rag hoy",
         "birokto lage",
         "khali rag uthe",
-        "mejaj kharap thake"
+        "mejaj kharap thake",
+        "mejaj khitkhite hoye geche",
+        "olpote rag uthe",
+        "rag lage"
       ],
       "body_system": "mental_health",
       "uci_feature": "irritability",
@@ -2836,13 +3609,20 @@
       "en_variants": [
         "worried all the time",
         "nervous",
-        "feeling tense"
+        "feeling tense",
+        "anxious",
+        "feeling anxious",
+        "worrying a lot",
+        "feel nervous"
       ],
       "bn_variants": [
         "টেনশন হয়",
         "অস্থির লাগে",
         "চিন্তা থামাতে পারি না",
-        "মাথায় খালি টেনশন ঘোরে"
+        "মাথায় খালি টেনশন ঘোরে",
+        "টেনশন হচ্ছে",
+        "দুশ্চিন্তা হয়",
+        "টেনশন লাগে"
       ],
       "banglish_variants": [
         "dushchinta",
@@ -2851,7 +3631,11 @@
         "chinta hoy khub",
         "tenson lage",
         "ostir lage",
-        "khub tension e achi"
+        "khub tension e achi",
+        "tension lage",
+        "tension hocche",
+        "osthir lagche",
+        "dushchinta hoy"
       ],
       "body_system": "mental_health",
       "uci_feature": null,
@@ -2894,14 +3678,25 @@
         "feeling sad",
         "depressed",
         "feeling down",
-        "hopeless"
+        "hopeless",
+        "sad",
+        "feel sad",
+        "very sad",
+        "feel low",
+        "feel hopeless",
+        "feeling depressed",
+        "feel empty"
       ],
       "bn_variants": [
         "মন ভালো নাই",
         "বিষণ্ণ লাগে",
         "হতাশ লাগে",
         "কান্না পায়",
-        "মনটা খুব খারাপ থাকে"
+        "মনটা খুব খারাপ থাকে",
+        "মন খারাপ",
+        "মন খারাপ থাকে",
+        "মন ভালো না",
+        "কিছু ভালো লাগে না"
       ],
       "banglish_variants": [
         "mon kharap",
@@ -2910,7 +3705,10 @@
         "hotash lage",
         "depression lage",
         "kanna pay",
-        "mon ta khub kharap thake"
+        "mon ta khub kharap thake",
+        "mon kharap thake",
+        "mon bhalo na",
+        "kichu bhalo lage na"
       ],
       "body_system": "mental_health",
       "uci_feature": null,
@@ -2925,14 +3723,27 @@
       "en_variants": [
         "cannot sleep",
         "poor sleep",
-        "waking up at night"
+        "waking up at night",
+        "not sleeping",
+        "not able to sleep",
+        "cannot fall asleep",
+        "not sleeping well",
+        "no sleep",
+        "sleeping problem",
+        "insomnia"
       ],
       "bn_variants": [
         "ঘুম হয় না",
         "ঘুম আসে না",
         "রাতে ঘুম ভেঙে যায়",
         "অনিদ্রা",
-        "সারা রাত জাইগা থাকি"
+        "সারা রাত জাইগা থাকি",
+        "ঘুমাতে পারি না",
+        "ঘুমাইতে পারি না",
+        "ঘুমাতে পারছি না",
+        "ঘুমাতে পারে না",
+        "রাতে ঘুম হয় না",
+        "ঘুমের সমস্যা"
       ],
       "banglish_variants": [
         "ghum hoy na",
@@ -2941,7 +3752,13 @@
         "rate ghum bhenge jay",
         "onidra",
         "gum hoy na",
-        "rat vor jege thaki"
+        "rat vor jege thaki",
+        "ghum hocche na",
+        "ghum hoitese na",
+        "ghumate pari na",
+        "ghumaite pari na",
+        "ghumer somossa",
+        "rate ghum hoy na"
       ],
       "body_system": "mental_health",
       "uci_feature": null,
@@ -2957,14 +3774,23 @@
         "want to die",
         "suicidal",
         "do not want to live",
-        "thinking of killing myself"
+        "thinking of killing myself",
+        "do not want to be alive",
+        "want to end my life",
+        "want to kill myself",
+        "better off dead",
+        "thinking about suicide",
+        "no reason to live"
       ],
       "bn_variants": [
         "মরে যেতে ইচ্ছা করে",
         "বাঁচতে ইচ্ছা করে না",
         "আত্মহত্যা করতে চাই",
         "জীবন রাখতে চাই না",
-        "বেঁচে থেকে আর লাভ নাই"
+        "বেঁচে থেকে আর লাভ নাই",
+        "আর বাঁচতে চাই না",
+        "আত্মহত্যা করতে ইচ্ছা করে",
+        "সব শেষ করে দিতে ইচ্ছা করে"
       ],
       "banglish_variants": [
         "more jete iccha kore",
@@ -2974,7 +3800,12 @@
         "morte chai",
         "jibon rakhte chai na",
         "ar bachte chai na",
-        "ar beche theke lav nai"
+        "ar beche theke lav nai",
+        "more jete mon chay",
+        "bachte iccha kore na ar",
+        "bachte chai na",
+        "suicide korte iccha kore",
+        "nijeke shesh kore dite iccha kore"
       ],
       "body_system": "mental_health",
       "uci_feature": null,
@@ -2989,19 +3820,26 @@
       "en_variants": [
         "cutting myself",
         "self harm",
-        "hurt myself on purpose"
+        "hurt myself on purpose",
+        "cut myself",
+        "hurting myself",
+        "harming myself"
       ],
       "bn_variants": [
         "নিজের হাত কেটেছি",
         "নিজের ক্ষতি করেছি",
-        "নিজেকে কষ্ট দিই"
+        "নিজেকে কষ্ট দিই",
+        "নিজেকে আঘাত করি",
+        "নিজের ক্ষতি করি"
       ],
       "banglish_variants": [
         "nijeke aghat kori",
         "nijer hat ketechi",
         "nijer khoti korechi",
         "hat kati",
-        "nijeke koshto dei"
+        "nijeke koshto dei",
+        "nijeke aghat korechi",
+        "nijer hat kaitta felsi"
       ],
       "body_system": "mental_health",
       "uci_feature": null,
@@ -3071,19 +3909,26 @@
       "en_variants": [
         "white discharge",
         "smelly discharge",
-        "leucorrhoea"
+        "leucorrhoea",
+        "discharge from vagina",
+        "white discharge down there"
       ],
       "bn_variants": [
         "সাদাস্রাব",
         "স্রাবে দুর্গন্ধ",
-        "সাদা ভাঙে"
+        "সাদা ভাঙে",
+        "সাদা স্রাব যাচ্ছে",
+        "সাদা স্রাব যায়"
       ],
       "banglish_variants": [
         "shada srab",
         "sada srab",
         "srab e gondho",
         "shada vange",
-        "white discharge jay"
+        "white discharge jay",
+        "shada srab jay",
+        "sada srab jacche",
+        "shada srab hocche"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3098,13 +3943,17 @@
       "en_variants": [
         "menstrual cramps",
         "painful period",
-        "cramps during period"
+        "cramps during period",
+        "period cramps",
+        "pain during period",
+        "cramps from period"
       ],
       "bn_variants": [
         "মাসিকে পেট ব্যথা",
         "পিরিয়ডের ব্যথা",
         "ঋতুস্রাবে ব্যথা",
-        "মাসিক হইলে তলপেট ছিঁড়ে যায়"
+        "মাসিক হইলে তলপেট ছিঁড়ে যায়",
+        "মাসিকের ব্যথা"
       ],
       "banglish_variants": [
         "mashik er betha",
@@ -3112,7 +3961,9 @@
         "masike pet betha",
         "period e pet betha",
         "mashiker somoy betha",
-        "mashik hoile tolpet chire jay"
+        "mashik hoile tolpet chire jay",
+        "period er somoy betha",
+        "mashiker betha"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3127,19 +3978,27 @@
       "en_variants": [
         "too much bleeding in period",
         "period will not stop",
-        "heavy menstrual bleeding"
+        "heavy menstrual bleeding",
+        "heavy bleeding during period",
+        "period is very heavy",
+        "bleeding too much in period"
       ],
       "bn_variants": [
         "মাসিকে বেশি রক্ত",
         "পিরিয়ড থামছে না",
-        "চাকা চাকা রক্ত যায়"
+        "চাকা চাকা রক্ত যায়",
+        "মাসিকে বেশি রক্ত যায়",
+        "পিরিয়ডে বেশি ব্লিডিং",
+        "মাসিক বন্ধ হচ্ছে না"
       ],
       "banglish_variants": [
         "mashike beshi rokto",
         "period e beshi bleeding",
         "period thamche na",
         "chaka chaka rokto jay",
-        "masik beshi hoy"
+        "masik beshi hoy",
+        "period e onek bleeding",
+        "mashike onek rokto jay"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3179,19 +4038,26 @@
       "en_variants": [
         "period not on time",
         "late or early period",
-        "irregular cycle"
+        "irregular cycle",
+        "irregular periods",
+        "period is irregular",
+        "periods are not regular"
       ],
       "bn_variants": [
         "মাসিক ঠিকমতো হয় না",
         "পিরিয়ড অনিয়মিত",
-        "মাসে দুইবার মাসিক"
+        "মাসে দুইবার মাসিক",
+        "মাসিক অনিয়মিত",
+        "পিরিয়ড ঠিকমতো হয় না"
       ],
       "banglish_variants": [
         "oniyomito mashik",
         "period thik moto hoy na",
         "mashik oniyomito",
         "period irregular",
-        "mashe duibar mashik"
+        "mashe duibar mashik",
+        "mashik thik moto hoy na",
+        "period thikmoto hoy na"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3206,19 +4072,27 @@
       "en_variants": [
         "period has not come",
         "no period this month",
-        "late period"
+        "late period",
+        "missed my period",
+        "period is late",
+        "did not get my period"
       ],
       "bn_variants": [
         "মাসিক হয়নি",
         "পিরিয়ড মিস",
-        "এ মাসে মাসিক হয় নাই"
+        "এ মাসে মাসিক হয় নাই",
+        "মাসিক হয় নাই",
+        "পিরিয়ড হয় নাই"
       ],
       "banglish_variants": [
         "mashik bondho",
         "period miss",
         "mashik hoy nai",
         "ei mashe period hoy nai",
-        "period bondho"
+        "period bondho",
+        "period hoy nai",
+        "mashik hocche na",
+        "period hocche na"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3233,7 +4107,9 @@
       "en_variants": [
         "expecting a baby",
         "I am pregnant",
-        "pregnancy"
+        "pregnancy",
+        "am pregnant",
+        "is pregnant"
       ],
       "bn_variants": [
         "প্রেগন্যান্ট",
@@ -3246,7 +4122,8 @@
         "gorbhoboti",
         "pete baccha",
         "garvoboti",
-        "pregnent"
+        "pregnent",
+        "gorbhobotee"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3285,19 +4162,27 @@
       "en_variants": [
         "pregnant and bleeding",
         "spotting in pregnancy",
-        "vaginal bleeding while pregnant"
+        "vaginal bleeding while pregnant",
+        "bleeding while pregnant",
+        "bleeding in pregnancy",
+        "pregnant with bleeding"
       ],
       "bn_variants": [
         "প্রেগন্যান্ট অবস্থায় রক্ত যাচ্ছে",
         "পেটে বাচ্চা রক্ত ভাঙছে",
-        "গর্ভবতী রক্ত যায়"
+        "গর্ভবতী রক্ত যায়",
+        "গর্ভাবস্থায় রক্ত যাচ্ছে",
+        "প্রেগন্যান্সিতে ব্লিডিং"
       ],
       "banglish_variants": [
         "pregnant obosthay rokto jacche",
         "gorbhobostay roktopat",
         "pete baccha rokto vangche",
         "pregnancy te bleeding",
-        "pregnant bleeding hocche"
+        "pregnant bleeding hocche",
+        "pregnant obosthay bleeding",
+        "pregnant obosthay rokto jaitese",
+        "gorbhobosthay rokto jacche"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3310,19 +4195,26 @@
       "en_variants": [
         "baby not moving in the womb",
         "fewer kicks",
-        "baby stopped kicking"
+        "baby stopped kicking",
+        "baby is not moving",
+        "baby is moving less",
+        "baby not kicking",
+        "cannot feel the baby move"
       ],
       "bn_variants": [
         "পেটের বাচ্চা নড়ছে না",
         "বাচ্চার নড়াচড়া কম",
-        "বাচ্চা নড়ে না পেটে"
+        "বাচ্চা নড়ে না পেটে",
+        "পেটের বাচ্চা নড়ে না"
       ],
       "banglish_variants": [
         "peter baccha norche na",
         "bacchar norachora kom",
         "pete baccha nore na",
         "baby kom nore",
-        "peter bacca lore na"
+        "peter bacca lore na",
+        "peter baccha nore na",
+        "peter baccha nortese na"
       ],
       "body_system": "reproductive",
       "uci_feature": null,
@@ -3360,13 +4252,21 @@
       "en_variants": [
         "itchy skin",
         "skin itches",
-        "scratching a lot"
+        "scratching a lot",
+        "itchy",
+        "itching all over",
+        "body is itching",
+        "skin is itchy"
       ],
       "bn_variants": [
         "শরীর চুলকায়",
         "গা চুলকায়",
         "সারা গায়ে চুলকানি",
-        "খালি চুলকায়"
+        "খালি চুলকায়",
+        "চুলকানি হচ্ছে",
+        "চুলকায়",
+        "সারা গা চুলকায়",
+        "চুলকাচ্ছে"
       ],
       "banglish_variants": [
         "chulkani",
@@ -3375,7 +4275,11 @@
         "sorir chulkay",
         "culkani",
         "culkay",
-        "khali chulkay"
+        "khali chulkay",
+        "chulkani hocche",
+        "chulkacche",
+        "sara ga chulkay",
+        "gaye chulkani"
       ],
       "body_system": "skin",
       "uci_feature": "itching",
@@ -3419,13 +4323,21 @@
       "en_variants": [
         "red rash",
         "spots on the skin",
-        "rash on the body"
+        "rash on the body",
+        "rashes",
+        "got a rash",
+        "red spots",
+        "red bumps on skin"
       ],
       "bn_variants": [
         "র‍্যাশ উঠেছে",
         "গায়ে লাল লাল দানা",
         "শরীরে ফুসকুড়ি",
-        "গায়ে কী যেন উঠছে"
+        "গায়ে কী যেন উঠছে",
+        "র‍্যাশ উঠছে",
+        "লাল লাল দানা",
+        "গায়ে র‍্যাশ",
+        "লাল লাল উঠছে"
       ],
       "banglish_variants": [
         "rash",
@@ -3434,7 +4346,10 @@
         "lal lal uthse",
         "fuskuri",
         "sorire rash",
-        "gaye ki jeno uthse"
+        "gaye ki jeno uthse",
+        "gaye rash",
+        "rash uthse",
+        "lal lal dana"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3450,19 +4365,26 @@
       "en_variants": [
         "tiny red dots",
         "purple spots",
-        "spots that do not fade when pressed"
+        "spots that do not fade when pressed",
+        "red spots on skin",
+        "purple spots on skin",
+        "small red spots"
       ],
       "bn_variants": [
         "চামড়ায় রক্তের ফোঁটার মতো দাগ",
         "ছোট লাল ফোঁটা",
-        "চাপ দিলে দাগ মিলায় না"
+        "চাপ দিলে দাগ মিলায় না",
+        "চামড়ার নিচে লাল দাগ",
+        "গায়ে লাল লাল দাগ"
       ],
       "banglish_variants": [
         "chamrar niche lal dag",
         "choto lal fota",
         "rokter fotar moto dag",
         "lal beguni dag",
-        "chap dile dag jay na"
+        "chap dile dag jay na",
+        "gaye lal lal dag",
+        "gaye lal fota"
       ],
       "body_system": "blood",
       "uci_feature": null,
@@ -3504,19 +4426,26 @@
       "en_variants": [
         "allergy on the skin",
         "welts",
-        "urticaria"
+        "urticaria",
+        "hives",
+        "itchy bumps all over",
+        "itchy welts"
       ],
       "bn_variants": [
         "আমবাত",
         "অ্যালার্জি উঠেছে",
-        "গা চাকা চাকা হয়ে গেছে"
+        "গা চাকা চাকা হয়ে গেছে",
+        "চাকা চাকা হয়ে গেছে",
+        "গায়ে চাকা চাকা"
       ],
       "banglish_variants": [
         "ambat",
         "allergy uthche",
         "elargi",
         "chaka chaka hoye fule geche",
-        "ga chaka chaka"
+        "ga chaka chaka",
+        "gaye chaka chaka",
+        "chaka chaka uthse"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3531,19 +4460,26 @@
       "en_variants": [
         "pus filled lump",
         "boil",
-        "abscess"
+        "abscess",
+        "boils",
+        "pimple with pus",
+        "painful lump with pus"
       ],
       "bn_variants": [
         "বিষফোঁড়া",
         "পুঁজ ভরা ফোঁড়া",
-        "ফোড়া উঠেছে"
+        "ফোড়া উঠেছে",
+        "ফোড়া",
+        "ফোড়া উঠছে"
       ],
       "banglish_variants": [
         "fora",
         "bishfora",
         "phora uthche",
         "puj vora fora",
-        "foda"
+        "foda",
+        "fora uthse",
+        "fora hoise"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3558,19 +4494,24 @@
       "en_variants": [
         "fluid filled bumps",
         "water blisters",
-        "chickenpox like blisters"
+        "chickenpox like blisters",
+        "blister",
+        "watery bumps"
       ],
       "bn_variants": [
         "পানি ভরা ফোসকা",
         "গায়ে পানির ফোঁটার মতো গোটা",
-        "জলবসন্তের মতো"
+        "জলবসন্তের মতো",
+        "ফোসকা পড়ছে"
       ],
       "banglish_variants": [
         "foska",
         "foshka",
         "pani vora gota",
         "pox er moto",
-        "foska porse"
+        "foska porse",
+        "foska porche",
+        "foska uthse"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3585,12 +4526,19 @@
       "en_variants": [
         "losing hair",
         "hair falling out",
-        "bald patches"
+        "bald patches",
+        "hair fall",
+        "hair is falling",
+        "losing my hair",
+        "hair is falling out"
       ],
       "bn_variants": [
         "চুল পড়ে যাচ্ছে",
         "চুল উঠে যায়",
-        "টাক পড়ছে"
+        "টাক পড়ছে",
+        "চুল পড়ে",
+        "চুল পড়ছে",
+        "চুল উঠে যাচ্ছে"
       ],
       "banglish_variants": [
         "chul pore",
@@ -3598,7 +4546,10 @@
         "chul pora",
         "chul uthe jay",
         "tak porche",
-        "cul pore"
+        "cul pore",
+        "chul porche",
+        "chul portese",
+        "chul uthe jacche"
       ],
       "body_system": "skin",
       "uci_feature": "alopecia",
@@ -3613,19 +4564,24 @@
       "en_variants": [
         "infected wound",
         "pus coming out",
-        "red hot skin"
+        "red hot skin",
+        "wound is infected",
+        "pus is coming",
+        "wound has pus"
       ],
       "bn_variants": [
         "ঘা পেকে গেছে",
         "পুঁজ বের হচ্ছে",
-        "জায়গাটা লাল গরম"
+        "জায়গাটা লাল গরম",
+        "ইনফেকশন হইছে"
       ],
       "banglish_variants": [
         "gha peke geche",
         "puj ber hocche",
         "puj porche",
         "jayga lal gorom",
-        "infection hoise ghay"
+        "infection hoise ghay",
+        "puj ber hoitese"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3640,19 +4596,27 @@
       "en_variants": [
         "foot ulcer",
         "wound on the sole",
-        "diabetic foot sore"
+        "diabetic foot sore",
+        "sore on foot",
+        "sore on my foot",
+        "ulcer on my foot",
+        "wound on foot",
+        "wound on my foot"
       ],
       "bn_variants": [
         "পায়ের তলায় ঘা",
         "পায়ের আঙুলে ঘা",
-        "পায়ে ক্ষত"
+        "পায়ে ক্ষত",
+        "পায়ে ঘা হইছে"
       ],
       "banglish_variants": [
         "paye gha",
         "payer tolay gha",
         "payer angule gha",
         "pa e khoto",
-        "paer gha"
+        "paer gha",
+        "paye gha hoise",
+        "paye gha hoyeche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3667,19 +4631,29 @@
       "en_variants": [
         "cut my hand",
         "injury with bleeding",
-        "small cut"
+        "small cut",
+        "got a cut",
+        "cut my finger",
+        "cut my leg",
+        "wound",
+        "open wound"
       ],
       "bn_variants": [
         "হাত কেটে গেছে",
         "কাটা ঘা",
-        "ছিলে গেছে"
+        "ছিলে গেছে",
+        "কেটে গেছে",
+        "পা কেটে গেছে",
+        "আঙুল কেটে গেছে"
       ],
       "banglish_variants": [
         "hat kete geche",
         "kete geche",
         "chile geche",
         "kaita gese",
-        "kata ghaa"
+        "kata ghaa",
+        "pa kete geche",
+        "angul kete geche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3696,13 +4670,19 @@
         "deep wound",
         "something is stuck in the wound",
         "glass stuck in my foot",
-        "stabbed with a knife"
+        "stabbed with a knife",
+        "very deep cut",
+        "cut is deep",
+        "stabbed",
+        "knife wound"
       ],
       "bn_variants": [
         "অনেক গভীর করে কেটে গেছে",
         "ক্ষতে কাচ ঢুকে আছে",
         "পায়ে পেরেক ঢুকে গেছে",
-        "ছুরি ঢুকে গেছে"
+        "ছুরি ঢুকে গেছে",
+        "অনেক গভীর করে কেটেছে",
+        "গভীর ক্ষত"
       ],
       "banglish_variants": [
         "onek gobhir kore kete geche",
@@ -3710,7 +4690,9 @@
         "kach dhuke ache",
         "paye perek dhuke gese",
         "churi dhuke geche",
-        "rod dhuke gese"
+        "rod dhuke gese",
+        "onek gobhir kata",
+        "gobhir vabe kete geche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3725,12 +4707,21 @@
       "en_variants": [
         "burned my hand",
         "hot water burn",
-        "scalded"
+        "scalded",
+        "burnt my hand",
+        "burned",
+        "got burned",
+        "burn from hot water",
+        "hot oil burn",
+        "burnt"
       ],
       "bn_variants": [
         "আগুনে পুড়েছে",
         "গরম পানিতে পুড়েছে",
-        "হাত পুড়ে গেছে"
+        "হাত পুড়ে গেছে",
+        "পুড়ে গেছে",
+        "গরম পানিতে পুড়ে গেছে",
+        "আগুনে পুড়ে গেছে"
       ],
       "banglish_variants": [
         "pure geche",
@@ -3738,7 +4729,8 @@
         "agune pora",
         "gorom pani te pure geche",
         "puira gese",
-        "gorom tel e pure geche"
+        "gorom tel e pure geche",
+        "agune pure geche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3756,13 +4748,21 @@
         "chemical burn",
         "burned my face",
         "large burn",
-        "burned all over the body"
+        "burned all over the body",
+        "badly burned",
+        "burned badly",
+        "severe burn",
+        "burnt by acid",
+        "burnt face"
       ],
       "bn_variants": [
         "কারেন্টে পুড়ে গেছে",
         "অ্যাসিডে পুড়েছে",
         "মুখ পুড়ে গেছে",
-        "শরীরের অনেকটা পুড়ে গেছে"
+        "শরীরের অনেকটা পুড়ে গেছে",
+        "অনেকখানি পুড়ে গেছে",
+        "শরীর পুড়ে গেছে",
+        "এসিডে পুড়ে গেছে"
       ],
       "banglish_variants": [
         "current e pure geche",
@@ -3770,7 +4770,9 @@
         "mukh pure geche",
         "sorir er onekta pure geche",
         "pura sorir puira gese",
-        "chemical e pure geche"
+        "chemical e pure geche",
+        "onek khani pure geche",
+        "sorir pure geche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3785,19 +4787,27 @@
       "en_variants": [
         "got an electric shock",
         "electrocuted",
-        "struck by lightning"
+        "struck by lightning",
+        "got shocked by electricity",
+        "shocked by current",
+        "current shock"
       ],
       "bn_variants": [
         "কারেন্টে শক খেয়েছে",
         "বিদ্যুৎস্পৃষ্ট হয়েছে",
-        "বজ্রপাতে আহত"
+        "বজ্রপাতে আহত",
+        "কারেন্টে শক খাইছে",
+        "কারেন্ট শক লাগছে"
       ],
       "banglish_variants": [
         "current e shock kheyechi",
         "current shock khaise",
         "karent e dhorse",
         "biddut spristo hoyeche",
-        "bojropate ahoto"
+        "bojropate ahoto",
+        "current e shock khaise",
+        "current shock lagse",
+        "current e dhorse"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -3812,19 +4822,29 @@
       "en_variants": [
         "swollen lips",
         "tongue is swelling",
-        "face swelling after food or medicine"
+        "face swelling after food or medicine",
+        "face is swelling",
+        "face is swollen",
+        "tongue is swollen",
+        "lips are swollen",
+        "swollen face",
+        "swollen tongue",
+        "eyes and lips swollen"
       ],
       "bn_variants": [
         "ঠোঁট ফুলে গেছে",
         "জিহ্বা ফুলে গেছে",
-        "ওষুধ খেয়ে মুখ ফুলে গেছে"
+        "ওষুধ খেয়ে মুখ ফুলে গেছে",
+        "মুখ ফুলে গেছে",
+        "ঠোঁট মুখ ফুলে যাচ্ছে"
       ],
       "banglish_variants": [
         "thot fule geche",
         "jihba fule geche",
         "mukh thot fula",
         "oshudh kheye mukh fule geche",
-        "thot jihba fule jacche"
+        "thot jihba fule jacche",
+        "mukh fule geche"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3839,12 +4859,18 @@
       "en_variants": [
         "bitten by a snake",
         "snake bit me",
-        "snakebite"
+        "snakebite",
+        "bit by a snake",
+        "bitten by snake",
+        "snake has bitten"
       ],
       "bn_variants": [
         "সাপে কেটেছে",
         "সাপ কামড় দিয়েছে",
-        "সাপে দংশন"
+        "সাপে দংশন",
+        "সাপে কামড় দিছে",
+        "সাপে কামড়াইছে",
+        "সাপের কামড়"
       ],
       "banglish_variants": [
         "sape kamor",
@@ -3852,7 +4878,10 @@
         "sap kamor dise",
         "shap e kata",
         "saap kamrayche",
-        "sape kamraise"
+        "sape kamraise",
+        "sape kamor dise",
+        "sape keteche",
+        "saper kamor"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3867,19 +4896,33 @@
       "en_variants": [
         "dog bite",
         "cat scratch",
-        "bitten by an animal"
+        "bitten by an animal",
+        "dog bit me",
+        "bitten by a dog",
+        "cat bite",
+        "cat scratched me",
+        "bitten by a cat",
+        "monkey bite"
       ],
       "bn_variants": [
         "কুকুরে কামড়েছে",
         "বিড়াল আঁচড় দিয়েছে",
-        "কুকুর কামড় দিছে"
+        "কুকুর কামড় দিছে",
+        "কুকুরে কামড় দিছে",
+        "কুকুরে কামড়াইছে",
+        "বিড়ালে আঁচড় দিছে",
+        "কুকুর কামড় দিয়েছে"
       ],
       "banglish_variants": [
         "kukur kamor dise",
         "kukure kamrayche",
         "biral achor diyeche",
         "biral kamor",
-        "kuttay kamraise"
+        "kuttay kamraise",
+        "kukure kamor dise",
+        "kukure kamraise",
+        "birale achor dise",
+        "birale kamor dise"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3894,19 +4937,31 @@
       "en_variants": [
         "bee sting",
         "wasp sting",
-        "insect bite"
+        "insect bite",
+        "stung by a bee",
+        "stung by a wasp",
+        "bee stung me",
+        "insect bit me",
+        "mosquito bites"
       ],
       "bn_variants": [
         "মৌমাছি হুল ফুটিয়েছে",
         "পোকা কামড় দিয়েছে",
-        "বোলতার কামড়"
+        "বোলতার কামড়",
+        "পোকা কামড় দিছে",
+        "মৌমাছি কামড় দিছে",
+        "মৌমাছি হুল ফুটাইছে",
+        "পোকায় কামড়াইছে"
       ],
       "banglish_variants": [
         "moumachi hul futaiche",
         "poka kamor dise",
         "boltar kamor",
         "pokar kamor",
-        "mowmachi kamor"
+        "mowmachi kamor",
+        "poka kamraise",
+        "moumachi kamor dise",
+        "pokay kamraise"
       ],
       "body_system": "skin",
       "uci_feature": null,
@@ -3921,13 +4976,20 @@
       "en_variants": [
         "cannot see clearly",
         "blurry eyes",
-        "vision is cloudy"
+        "vision is cloudy",
+        "blurry vision",
+        "vision is blurry",
+        "vision blurry",
+        "everything looks blurry",
+        "eyes are blurry"
       ],
       "bn_variants": [
         "ঝাপসা দেখি",
         "চোখে কম দেখি",
         "চোখে ঘোলা দেখি",
-        "ঘোলা ঘোলা দেখি"
+        "ঘোলা ঘোলা দেখি",
+        "চোখে ঝাপসা দেখি",
+        "চোখে ঝাপসা দেখছি"
       ],
       "banglish_variants": [
         "chokhe jhapsa dekhi",
@@ -3936,7 +4998,10 @@
         "chokhe kom dekhi",
         "chokhe ghola dekhi",
         "cokhe japsa",
-        "ghola ghola dekhi"
+        "ghola ghola dekhi",
+        "chokhe jhapsa dekhchi",
+        "chokhe jhapsa lage",
+        "jhapsa dekhtesi"
       ],
       "body_system": "eye",
       "uci_feature": "visual_blurring",
@@ -3952,19 +5017,27 @@
       "en_variants": [
         "suddenly cannot see",
         "went blind suddenly",
-        "lost sight in one eye"
+        "lost sight in one eye",
+        "suddenly went blind",
+        "sudden vision loss",
+        "suddenly lost vision"
       ],
       "bn_variants": [
         "হঠাৎ দেখতে পাচ্ছি না",
         "এক চোখে দেখি না হঠাৎ",
-        "চোখ অন্ধকার হয়ে গেছে"
+        "চোখ অন্ধকার হয়ে গেছে",
+        "হঠাৎ চোখে দেখছি না",
+        "হঠাৎ কিছু দেখতে পাচ্ছি না",
+        "এক চোখে দেখি না"
       ],
       "banglish_variants": [
         "hothat chokhe dekhi na",
         "hothat dekhte pacchi na",
         "ek chokhe dekhina",
         "chokh ondhokar hoye geche",
-        "hotath ondho hoye geche"
+        "hotath ondho hoye geche",
+        "hothat chokhe dekhchi na",
+        "hothat kichu dekhte pacchi na"
       ],
       "body_system": "eye",
       "uci_feature": null,
@@ -3980,19 +5053,25 @@
       "en_variants": [
         "pink eye",
         "eyes are red",
-        "conjunctivitis"
+        "conjunctivitis",
+        "red eyes",
+        "eye is red",
+        "my eyes are red"
       ],
       "bn_variants": [
         "চোখ লাল",
         "চোখ উঠেছে",
-        "চোখ লাল হয়ে আছে"
+        "চোখ লাল হয়ে আছে",
+        "চোখ লাল হয়ে গেছে",
+        "চোখ উঠছে"
       ],
       "banglish_variants": [
         "chokh lal",
         "chokh utheche",
         "chokh uthse",
         "cokh lal",
-        "chokh lal hoye ache"
+        "chokh lal hoye ache",
+        "chokh lal hoye geche"
       ],
       "body_system": "eye",
       "uci_feature": null,
@@ -4007,19 +5086,25 @@
       "en_variants": [
         "sore eye",
         "eye hurts",
-        "pain in the eye"
+        "pain in the eye",
+        "eyes hurt",
+        "my eyes hurt",
+        "pain in my eye"
       ],
       "bn_variants": [
         "চোখ ব্যথা করে",
         "চোখে যন্ত্রণা",
-        "চোখ টনটন করে"
+        "চোখ টনটন করে",
+        "চোখ ব্যথা"
       ],
       "banglish_variants": [
         "chokhe betha",
         "chokh betha",
         "chokhe batha",
         "chokh ton ton kore",
-        "chokhe jontrona"
+        "chokhe jontrona",
+        "chokh betha kore",
+        "chokhe betha kore"
       ],
       "body_system": "eye",
       "uci_feature": null,
@@ -4061,19 +5146,24 @@
       "en_variants": [
         "tears running",
         "eyes watering",
-        "teary eyes"
+        "teary eyes",
+        "eyes are watering"
       ],
       "bn_variants": [
         "চোখে পানি পড়ে",
         "চোখ দিয়ে পানি ঝরে",
-        "চোখ ছলছল করে"
+        "চোখ ছলছল করে",
+        "চোখ দিয়ে পানি পড়ে",
+        "চোখ দিয়ে পানি পড়ছে"
       ],
       "banglish_variants": [
         "chokh diye pani pore",
         "chokhe pani pore",
         "cokh diye pani",
         "chokh theke pani jhore",
-        "chokh cholchol kore"
+        "chokh cholchol kore",
+        "chokh diye pani porche",
+        "chokh diye pani portese"
       ],
       "body_system": "eye",
       "uci_feature": null,
@@ -4143,13 +5233,20 @@
       "en_variants": [
         "throat hurts",
         "throat pain",
-        "scratchy throat"
+        "scratchy throat",
+        "my throat hurts",
+        "throat is sore",
+        "throat is paining"
       ],
       "bn_variants": [
         "গলা ব্যথা করে",
         "গলায় খুসখুস করে",
         "ঢোক গিলতে গলায় লাগে",
-        "ঢোক গিলতে ব্যথা লাগে"
+        "ঢোক গিলতে ব্যথা লাগে",
+        "গলা ব্যথা",
+        "গলা ব্যথা করছে",
+        "গলায় ব্যথা",
+        "গলা খুসখুস করে"
       ],
       "banglish_variants": [
         "gola betha",
@@ -4158,7 +5255,10 @@
         "gola khuskhus kore",
         "dhok gilte golay lage",
         "tonsil er betha",
-        "dhok gilte betha lage"
+        "dhok gilte betha lage",
+        "gola betha kortese",
+        "gola betha korche",
+        "golay betha kortese"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4174,19 +5274,26 @@
       "en_variants": [
         "pain when swallowing",
         "food gets stuck",
-        "hard to swallow"
+        "hard to swallow",
+        "hurts to swallow",
+        "painful to swallow",
+        "trouble swallowing"
       ],
       "bn_variants": [
         "খাবার গিলতে কষ্ট হয়",
         "খাবার গলায় আটকায়",
-        "ঢোক গিলতে কষ্ট"
+        "ঢোক গিলতে কষ্ট",
+        "গিলতে কষ্ট হয়",
+        "গিলতে কষ্ট হচ্ছে",
+        "খাবার গিলতে কষ্ট"
       ],
       "banglish_variants": [
         "gilte kosto",
         "gilte betha lage",
         "khabar golay atkay",
         "dhok gilte kosto",
-        "khabar gilte koshto hoy"
+        "khabar gilte koshto hoy",
+        "gilte koshto hocche"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4201,19 +5308,25 @@
       "en_variants": [
         "cannot swallow",
         "cannot swallow my saliva",
-        "drooling and cannot swallow"
+        "drooling and cannot swallow",
+        "cannot swallow anything",
+        "not able to swallow"
       ],
       "bn_variants": [
         "গিলতে পারি না",
         "থুতুও গিলতে পারছি না",
-        "লালা পড়ছে, গিলতে পারছে না"
+        "লালা পড়ছে, গিলতে পারছে না",
+        "কিছু গিলতে পারছি না",
+        "ঢোক গিলতে পারছি না"
       ],
       "banglish_variants": [
         "gilte pari na",
         "gilte parchi na",
         "thutu o gilte pari na",
         "lala portese gilte pare na",
-        "dhok gilte partesi na"
+        "dhok gilte partesi na",
+        "kichu gilte pari na",
+        "kichui gilte parchi na"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4255,13 +5368,18 @@
       "en_variants": [
         "nose is running",
         "catarrh",
-        "have a cold"
+        "have a cold",
+        "nose running",
+        "caught a cold"
       ],
       "bn_variants": [
         "সর্দি",
         "নাক দিয়ে সর্দি ঝরে",
         "ঠান্ডা লেগেছে",
-        "সর্দি লাগছে"
+        "সর্দি লাগছে",
+        "নাক দিয়ে পানি পড়ছে",
+        "ঠান্ডা লাগছে",
+        "নাক দিয়ে পানি পড়ে"
       ],
       "banglish_variants": [
         "sordi",
@@ -4270,7 +5388,10 @@
         "thanda legeche",
         "tanda lagse",
         "nak diye sordi",
-        "sordi lagse"
+        "sordi lagse",
+        "sordi hoise",
+        "nak diye pani porche",
+        "sordi hocche"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4285,19 +5406,24 @@
       "en_variants": [
         "stuffy nose",
         "nose is blocked",
-        "cannot breathe through the nose"
+        "cannot breathe through the nose",
+        "nose is stuffy",
+        "nose is stuffed"
       ],
       "bn_variants": [
         "নাক বন্ধ হয়ে আছে",
         "নাক জ্যাম",
-        "নাক দিয়ে শ্বাস নিতে পারি না"
+        "নাক দিয়ে শ্বাস নিতে পারি না",
+        "নাক বন্ধ হয়ে গেছে"
       ],
       "banglish_variants": [
         "nak bondho",
         "nak jam",
         "nak bondho hoye ache",
         "nak bondo",
-        "nak diye shash nite pari na"
+        "nak diye shash nite pari na",
+        "nak bondho hoye geche",
+        "nak bondho lage"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4340,12 +5466,16 @@
       "en_variants": [
         "sinus pain",
         "pressure in the face",
-        "forehead pain"
+        "forehead pain",
+        "forehead hurts",
+        "face hurts"
       ],
       "bn_variants": [
         "সাইনাসের সমস্যা",
         "কপালে ব্যথা",
-        "নাকের পাশে ব্যথা"
+        "নাকের পাশে ব্যথা",
+        "সাইনাসের ব্যথা",
+        "কপাল ব্যথা করে"
       ],
       "banglish_variants": [
         "sinus er betha",
@@ -4353,7 +5483,9 @@
         "kopale betha",
         "sainas",
         "naker pashe betha",
-        "sinus somossa"
+        "sinus somossa",
+        "kopal betha kore",
+        "sinus er somossa"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4369,19 +5501,28 @@
       "en_variants": [
         "cannot smell",
         "cannot taste",
-        "food has no taste"
+        "food has no taste",
+        "no taste",
+        "no smell",
+        "lost my smell",
+        "lost taste",
+        "lost sense of smell",
+        "lost sense of taste"
       ],
       "bn_variants": [
         "গন্ধ পাই না",
         "স্বাদ পাই না",
-        "মুখে স্বাদ নাই"
+        "মুখে স্বাদ নাই",
+        "গন্ধ পাচ্ছি না"
       ],
       "banglish_variants": [
         "gondho pai na",
         "shad pai na",
         "mukhe shad nai",
         "nake gondho pai na",
-        "khabarer shad pai na"
+        "khabarer shad pai na",
+        "gondho pacchi na",
+        "shad pacchi na"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4396,19 +5537,28 @@
       "en_variants": [
         "nose is bleeding",
         "blood from the nose",
-        "bleeding nose"
+        "bleeding nose",
+        "nose bleed",
+        "nose bleeding",
+        "bleeding from nose",
+        "nose bleeds"
       ],
       "bn_variants": [
         "নাক থেকে রক্ত",
         "নাক দিয়ে রক্ত আসে",
-        "নাকে রক্ত"
+        "নাকে রক্ত",
+        "নাক দিয়ে রক্ত পড়ছে",
+        "নাক দিয়ে রক্ত",
+        "নাক দিয়ে রক্ত পড়তেছে"
       ],
       "banglish_variants": [
         "nak diye rokto pore",
         "nak theke rokto",
         "nake rokto",
         "nak diye rokto ashe",
-        "nak dia rokto"
+        "nak dia rokto",
+        "nak diye rokto porche",
+        "nak diye rokto portese"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4424,19 +5574,26 @@
       "en_variants": [
         "earache",
         "ear hurts",
-        "pain in the ear"
+        "pain in the ear",
+        "ear is hurting",
+        "my ear hurts",
+        "ear ache"
       ],
       "bn_variants": [
         "কান ব্যথা করে",
         "কান টনটন করে",
-        "কানের ভেতরে ব্যথা"
+        "কানের ভেতরে ব্যথা",
+        "কান ব্যথা"
       ],
       "banglish_variants": [
         "kane betha",
         "kan betha",
         "kane batha",
         "kan ton ton kore",
-        "kaner vitor betha"
+        "kaner vitor betha",
+        "kan betha kore",
+        "kane betha kore",
+        "kan betha kortese"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4502,19 +5659,23 @@
       "en_variants": [
         "cannot hear well",
         "going deaf",
-        "ear feels blocked"
+        "ear feels blocked",
+        "hard of hearing",
+        "hearing less"
       ],
       "bn_variants": [
         "কানে কম শুনি",
         "কানে শুনি না",
-        "কান বন্ধ লাগে"
+        "কান বন্ধ লাগে",
+        "কানে শুনতে পাই না"
       ],
       "banglish_variants": [
         "kane kom shuni",
         "kane shuni na",
         "kan bondho lage",
         "kane kom suni",
-        "kane tala legeche"
+        "kane tala legeche",
+        "kane shunte pai na"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4554,19 +5715,25 @@
       "en_variants": [
         "sore in the mouth",
         "ulcer on the tongue",
-        "mouth sores"
+        "mouth sores",
+        "mouth ulcers",
+        "sore in my mouth",
+        "sores in mouth"
       ],
       "bn_variants": [
         "জিহ্বায় ঘা",
         "মুখের ভেতরে ঘা",
-        "ঠোঁটের ভেতরে ঘা"
+        "ঠোঁটের ভেতরে ঘা",
+        "মুখে ঘা হইছে"
       ],
       "banglish_variants": [
         "mukhe gha",
         "jihbay gha",
         "mukher vitor gha",
         "muke ghaa",
-        "thoter vitore gha"
+        "thoter vitore gha",
+        "mukhe gha hoise",
+        "mukhe gha hoyeche"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4581,13 +5748,18 @@
       "en_variants": [
         "tooth pain",
         "teeth hurt",
-        "aching tooth"
+        "aching tooth",
+        "tooth hurts",
+        "my tooth hurts",
+        "teeth pain",
+        "tooth is aching"
       ],
       "bn_variants": [
         "দাঁত ব্যথা",
         "দাঁত শিরশির করে",
         "দাঁতে পোকা",
-        "দাঁতের যন্ত্রণায় ঘুমাইতে পারি না"
+        "দাঁতের যন্ত্রণায় ঘুমাইতে পারি না",
+        "দাঁত ব্যথা করে"
       ],
       "banglish_variants": [
         "dat betha",
@@ -4595,7 +5767,10 @@
         "daat betha",
         "dat shirshir kore",
         "date poka",
-        "dater jontronay ghumaite pari na"
+        "dater jontronay ghumaite pari na",
+        "dat betha kore",
+        "date betha kore",
+        "dat betha kortese"
       ],
       "body_system": "ent",
       "uci_feature": null,
@@ -4610,19 +5785,25 @@
       "en_variants": [
         "gums bleed",
         "blood when brushing",
-        "blood from the gums"
+        "blood from the gums",
+        "gums are bleeding",
+        "bleeding from gums"
       ],
       "bn_variants": [
         "দাঁতের গোড়া দিয়ে রক্ত",
         "ব্রাশ করলে রক্ত পড়ে",
-        "মাড়ি থেকে রক্ত"
+        "মাড়ি থেকে রক্ত",
+        "মাড়ি দিয়ে রক্ত পড়ে",
+        "দাঁতের গোড়া দিয়ে রক্ত পড়ে"
       ],
       "banglish_variants": [
         "mari diye rokto",
         "dater gora diye rokto",
         "brush korle rokto pore",
         "mari theke rokto",
-        "dat diye rokto pore"
+        "dat diye rokto pore",
+        "mari diye rokto pore",
+        "mari diye rokto porche"
       ],
       "body_system": "blood",
       "uci_feature": null,
@@ -4638,14 +5819,19 @@
       "en_variants": [
         "joints hurt",
         "arthritis pain",
-        "pain in the joints"
+        "pain in the joints",
+        "joints are hurting",
+        "my joints hurt",
+        "joints ache",
+        "joint aches"
       ],
       "bn_variants": [
         "গিরায় ব্যথা",
         "গাঁটে ব্যথা",
         "বাতের ব্যথা",
         "জয়েন্টে ব্যথা",
-        "গিরায় গিরায় ব্যথা"
+        "গিরায় গিরায় ব্যথা",
+        "জোড়ায় ব্যথা"
       ],
       "banglish_variants": [
         "joray betha",
@@ -4655,7 +5841,10 @@
         "bater betha",
         "joint pain",
         "gira betha",
-        "giray giray betha"
+        "giray giray betha",
+        "joint e betha",
+        "giray betha kore",
+        "joint betha"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4698,19 +5887,26 @@
       "en_variants": [
         "knee hurts",
         "sore knee",
-        "pain when climbing stairs"
+        "pain when climbing stairs",
+        "knees hurt",
+        "my knee hurts",
+        "pain in my knee",
+        "knee is hurting"
       ],
       "bn_variants": [
         "হাঁটু ব্যথা",
         "সিঁড়ি উঠতে হাঁটুতে লাগে",
-        "হাঁটু ভাঁজ করতে পারি না"
+        "হাঁটু ভাঁজ করতে পারি না",
+        "হাঁটু ব্যথা করে"
       ],
       "banglish_variants": [
         "hatu betha",
         "hatute betha",
         "hatu batha",
         "siri uthte hatute lage",
-        "hatu vaj korte pari na"
+        "hatu vaj korte pari na",
+        "hatu betha kore",
+        "hatute betha kore"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4725,13 +5921,21 @@
       "en_variants": [
         "lower back pain",
         "backache",
-        "back hurts"
+        "back hurts",
+        "my back hurts",
+        "back is hurting",
+        "pain in my back",
+        "waist pain",
+        "lower back hurts"
       ],
       "bn_variants": [
         "কোমরে ব্যথা",
         "পিঠ ব্যথা",
         "মাজায় ব্যথা",
-        "কোমর ধরে গেছে"
+        "কোমর ধরে গেছে",
+        "পিঠে ব্যথা",
+        "পিঠ ব্যথা করে",
+        "মাজা ব্যথা"
       ],
       "banglish_variants": [
         "komor betha",
@@ -4740,7 +5944,11 @@
         "pithe betha",
         "majay betha",
         "komor batha",
-        "komor dhore gese"
+        "komor dhore gese",
+        "komor betha kore",
+        "komor betha kortese",
+        "pithe betha kore",
+        "maja betha"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4755,19 +5963,25 @@
       "en_variants": [
         "neck hurts",
         "sore neck",
-        "stiff sore neck after sleep"
+        "stiff sore neck after sleep",
+        "my neck hurts",
+        "pain in my neck",
+        "neck is hurting"
       ],
       "bn_variants": [
         "ঘাড়ে ব্যথা",
         "ঘাড় ব্যথা করে",
-        "ঘাড়ের রগে টান"
+        "ঘাড়ের রগে টান",
+        "ঘাড় ব্যথা"
       ],
       "banglish_variants": [
         "ghar betha",
         "ghare betha",
         "ghar batha",
         "gharer roge tan",
-        "ghad betha"
+        "ghad betha",
+        "ghar betha kore",
+        "ghare betha kore"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4782,19 +5996,27 @@
       "en_variants": [
         "legs ache",
         "leg hurts",
-        "pain in the calf"
+        "pain in the calf",
+        "legs hurt",
+        "my legs hurt",
+        "pain in my leg",
+        "pain in legs"
       ],
       "bn_variants": [
         "পা ব্যথা",
         "পা কামড়ায়",
-        "পায়ের গোছায় ব্যথা"
+        "পায়ের গোছায় ব্যথা",
+        "পা ব্যথা করে"
       ],
       "banglish_variants": [
         "pa betha",
         "paye betha",
         "pa kamray",
         "payer gochay betha",
-        "pa batha"
+        "pa batha",
+        "pa betha kore",
+        "paye betha kore",
+        "paye betha kortese"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4837,19 +6059,25 @@
       "en_variants": [
         "jaw is stiff",
         "cannot open my mouth",
-        "lockjaw"
+        "lockjaw",
+        "jaw is locked",
+        "cannot open mouth",
+        "jaw will not open"
       ],
       "bn_variants": [
         "চোয়াল শক্ত হয়ে গেছে",
         "মুখ খুলতে পারছি না",
-        "চোয়াল আটকে গেছে"
+        "চোয়াল আটকে গেছে",
+        "মুখ খুলতে পারছে না"
       ],
       "banglish_variants": [
         "choyal shokto hoye geche",
         "mukh khulte parchi na",
         "choyal atke geche",
         "mukh khulte partesi na",
-        "chowal lege gese"
+        "chowal lege gese",
+        "mukh khulte parche na",
+        "choyal shokto"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4864,19 +6092,26 @@
       "en_variants": [
         "leg cramps",
         "muscle spasm",
-        "cramp at night"
+        "cramp at night",
+        "muscle cramps",
+        "cramps in my legs",
+        "cramp in leg",
+        "leg cramp"
       ],
       "bn_variants": [
         "রগে টান লাগে",
         "পায়ে খিল ধরে",
-        "রাতে পায়ের রগ টানে"
+        "রাতে পায়ের রগ টানে",
+        "পায়ের রগে টান"
       ],
       "banglish_variants": [
         "roge tan lage",
         "paye khil dhore",
         "rog tane",
         "rate payer rog tane",
-        "mangshe tan"
+        "mangshe tan",
+        "paye khil dhorse",
+        "payer roge tan"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4893,19 +6128,33 @@
         "broken bone",
         "fracture",
         "twisted ankle",
-        "sprain"
+        "sprain",
+        "broke my arm",
+        "broke my leg",
+        "broken leg",
+        "broken arm",
+        "ankle is twisted",
+        "twisted my ankle",
+        "sprained ankle",
+        "bone is broken"
       ],
       "bn_variants": [
         "হাড় ভেঙে গেছে",
         "পা মচকে গেছে",
-        "হাত ভেঙেছে"
+        "হাত ভেঙেছে",
+        "হাত ভেঙে গেছে",
+        "পা ভেঙে গেছে"
       ],
       "banglish_variants": [
         "har venge geche",
         "har bhanga",
         "pa mochke geche",
         "hat venge geche",
-        "pa moschkaise"
+        "pa moschkaise",
+        "har bhenge geche",
+        "hat bhenge gese",
+        "pa bhenge geche",
+        "pa venge gese"
       ],
       "body_system": "musculoskeletal",
       "uci_feature": null,
@@ -4920,19 +6169,25 @@
       "en_variants": [
         "bruising",
         "black and blue marks",
-        "bruises without injury"
+        "bruises without injury",
+        "bruise easily",
+        "bruises on my body",
+        "bruises for no reason"
       ],
       "bn_variants": [
         "শরীরে কালশিটে",
         "এমনি এমনি কালো দাগ",
-        "আঘাত ছাড়াই রক্ত জমে"
+        "আঘাত ছাড়াই রক্ত জমে",
+        "কালশিটে পড়ে",
+        "এমনিতেই কালশিটে পড়ে"
       ],
       "banglish_variants": [
         "kalshite pore",
         "kalshite",
         "emni emni kalo dag",
         "aghat charai rokto jome",
-        "kalosite dag"
+        "kalosite dag",
+        "kalshite pore jay"
       ],
       "body_system": "blood",
       "uci_feature": null,
@@ -4947,19 +6202,30 @@
       "en_variants": [
         "heavy bleeding",
         "losing a lot of blood",
-        "blood will not stop"
+        "blood will not stop",
+        "bleeding a lot",
+        "bleeding heavily",
+        "bleeding is not stopping",
+        "bleeding does not stop",
+        "cannot stop the bleeding",
+        "too much blood"
       ],
       "bn_variants": [
         "রক্ত বন্ধ হচ্ছে না",
         "অনেক রক্ত যাচ্ছে",
-        "রক্ত থামছে না"
+        "রক্ত থামছে না",
+        "প্রচুর রক্ত পড়ছে",
+        "অনেক রক্ত পড়ছে"
       ],
       "banglish_variants": [
         "rokto bondho hocche na",
         "onek rokto jacche",
         "rokto thamche na",
         "bleeding bondho hocche na",
-        "prochur rokto jacche"
+        "prochur rokto jacche",
+        "onek rokto porche",
+        "onek rokto portese",
+        "prochur rokto porche"
       ],
       "body_system": "blood",
       "uci_feature": null,
@@ -4975,13 +6241,23 @@
         "drank poison",
         "ate pesticide",
         "took too many pills",
-        "child drank kerosene"
+        "child drank kerosene",
+        "swallowed poison",
+        "took poison",
+        "drank pesticide",
+        "drank bleach",
+        "overdose",
+        "took a lot of pills",
+        "swallowed too many tablets",
+        "drank kerosene"
       ],
       "bn_variants": [
         "বিষ খেয়েছে",
         "কীটনাশক খেয়েছে",
         "অনেকগুলো ওষুধ খেয়ে ফেলেছে",
-        "হারপিক খেয়েছে"
+        "হারপিক খেয়েছে",
+        "বিষ খাইছে",
+        "কেরোসিন খেয়েছে"
       ],
       "banglish_variants": [
         "bish kheyeche",
@@ -4989,7 +6265,12 @@
         "kitnashok kheyeche",
         "onek oshudh kheye feleche",
         "harpic kheyeche",
-        "kerosin kheyeche"
+        "kerosin kheyeche",
+        "bish khaise",
+        "bish kheye feleche",
+        "kitnashok khaise",
+        "onek gula oshudh khaise",
+        "kerosin khaise"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -5002,7 +6283,11 @@
       "en_variants": [
         "pesticide on my skin",
         "breathed in pesticide",
-        "sick after spraying pesticide"
+        "sick after spraying pesticide",
+        "pesticide got on my body",
+        "inhaled pesticide",
+        "pesticide on skin",
+        "sprayed pesticide and feel sick"
       ],
       "bn_variants": [
         "গায়ে কীটনাশক লেগেছে",
@@ -5013,7 +6298,9 @@
         "gaye kitnashok legeche",
         "kitnashok spray korar por kharap lagche",
         "khete bish deyar por oshustho",
-        "gaye bish porse"
+        "gaye bish porse",
+        "gaye kitnashok lagse",
+        "kitnashok spray kore kharap lagtese"
       ],
       "body_system": "general",
       "uci_feature": null,
@@ -5026,19 +6313,29 @@
       "en_variants": [
         "choking",
         "food stuck and cannot breathe",
-        "child swallowed a coin"
+        "child swallowed a coin",
+        "choked on food",
+        "something stuck in throat",
+        "something is stuck in his throat",
+        "food stuck in throat"
       ],
       "bn_variants": [
         "গলায় খাবার আটকে গেছে দম নিতে পারছে না",
         "বাচ্চার গলায় কিছু আটকেছে",
-        "গলায় আটকে শ্বাস নিতে পারছে না"
+        "গলায় আটকে শ্বাস নিতে পারছে না",
+        "গলায় খাবার আটকে গেছে",
+        "গলায় আটকে গেছে",
+        "গলায় কিছু আটকাইছে"
       ],
       "banglish_variants": [
         "golay kichu atke geche",
         "bacchar golay atkeche",
         "golay atke dom bondho",
         "golay khabar atke shash nite parche na",
-        "khabar golay atke shash bondho"
+        "khabar golay atke shash bondho",
+        "golay atke geche",
+        "golay atkaise",
+        "golay khabar atkaise"
       ],
       "body_system": "respiratory",
       "uci_feature": null,
@@ -5051,18 +6348,27 @@
       "en_variants": [
         "nearly drowned",
         "fell in the pond and went under",
-        "drowning"
+        "drowning",
+        "almost drowned",
+        "fell in water and drowned",
+        "pulled out of the pond",
+        "pulled from the water",
+        "drowned"
       ],
       "bn_variants": [
         "পানিতে ডুবে গেছে",
         "পুকুরে ডুবে গিয়েছিল",
-        "পানিতে পড়ে ডুবেছে"
+        "পানিতে পড়ে ডুবেছে",
+        "পানিতে ডুবে গেছিল",
+        "পুকুরে ডুবে গেছে"
       ],
       "banglish_variants": [
         "panite dube geche",
         "pukure dube gechilo",
         "baccha panite pore dube gese",
-        "pani theke tule ana hoyeche"
+        "pani theke tule ana hoyeche",
+        "panite dube gesilo",
+        "pukure dube gese"
       ],
       "body_system": "respiratory",
       "uci_feature": null,

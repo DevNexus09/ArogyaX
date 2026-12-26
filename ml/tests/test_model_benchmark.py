@@ -16,7 +16,7 @@ A, B = (
 
 def result(name: str, seed: int, f1: float = 0.8, int8: float = 100.0) -> dict[str, Any]:
     scores = {"intent_acc": f1, "intent_macro_f1": f1, "entity_f1": f1,
-              "symptom_f1": f1, "symptom_negation_f1": f1}  # fmt: skip
+              "symptom_f1": f1, "symptom_negation_f1": f1, "symptom_uncoded": 0.1}  # fmt: skip
     return {
         "name": name, "seed": seed, "val": scores,
         "test": {**scores, "by_lang": {"bn": scores}, "confusion": [[1, 0], [1, 2]],
@@ -67,7 +67,12 @@ def test_recommends_the_best_model_that_fits_the_size_limit() -> None:
 
 def test_report_warns_about_a_stand_in_test_set() -> None:
     runs = [result("a", 0, 0.7), result("a", 1, 0.9)]
-    baseline = {"symptom_f1": 0.5, "symptom_negation_f1": 0.4, "by_lang": {"bn": {}}}
+    baseline = {
+        "symptom_f1": 0.5,
+        "symptom_negation_f1": 0.4,
+        "symptom_uncoded": 0.0,
+        "by_lang": {"bn": {}},
+    }
     text = render(runs, baseline, {"date": "2026-12-25", "test": "t.jsonl", "sources": ["llm"]})
     assert "not hand-written" in text
     assert "0.800 ± 0.100" in text
@@ -77,7 +82,12 @@ def test_report_warns_about_a_stand_in_test_set() -> None:
 
 
 def test_report_names_a_better_model_that_is_too_large() -> None:
-    baseline = {"symptom_f1": 0.5, "symptom_negation_f1": 0.4, "by_lang": {}}
+    baseline = {
+        "symptom_f1": 0.5,
+        "symptom_negation_f1": 0.4,
+        "symptom_uncoded": 0.0,
+        "by_lang": {},
+    }
     info = {"date": "x", "test": "t", "sources": ["llm"]}
     small, big = result("small", 0, 0.8), result("big", 0, 0.9, int8=135)
     assert "big scores higher (0.900 ± 0.000) but is 135 MB" in render([small, big], baseline, info)

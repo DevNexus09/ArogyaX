@@ -3,7 +3,7 @@ import pytest
 pytest.importorskip("seqeval", reason="needs: uv sync --group train")
 
 from arogya_ml.nlp.lexicon import ModelSpan, load_lexicon
-from arogya_ml.nlp.model.metrics import Prediction, evaluate, gold_symptoms, symptom_f1
+from arogya_ml.nlp.model.metrics import Prediction, evaluate, gold_symptoms, symptom_f1, uncoded
 from arogya_ml.nlp.model.pipeline import find_symptoms
 
 LEXICON = load_lexicon()
@@ -37,6 +37,16 @@ def test_symptom_f1_can_count_the_negation() -> None:
     assert symptom_f1(gold, found, negation=False) == 1
     assert symptom_f1(gold, found, negation=True) == 0.5
     assert symptom_f1([set()], [set()], negation=True) == 0
+
+
+def test_a_symptom_without_a_code_is_counted_apart_from_wrong_ones() -> None:
+    gold = [{("SYM_FEVER", False)}, {("SYM_COUGH", False)}]
+    found = [{("SYM_FEVER", False), (None, False)}, {(None, False), (None, True)}]
+    for negation in (False, True):
+        assert symptom_f1(gold, found, negation=negation) == pytest.approx(2 / 3)
+    assert uncoded(found) == 1
+    assert uncoded([{("SYM_FEVER", False)}]) == 0
+    assert uncoded([]) == 0
 
 
 def test_gold_symptoms() -> None:

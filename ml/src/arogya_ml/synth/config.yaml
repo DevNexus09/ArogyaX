@@ -59,7 +59,8 @@ emergency_only:
   - SYM_SELF_HARM
   - SYM_SUICIDAL_THOUGHTS
   - SYM_POISON_SWALLOWED
-# Can be either: a calm report, or a cry for help.
+# A cry for help with one of these is an emergency. In a calm report, the red-flag rules decide
+# (triage_intent in generate.py).
 emergency_too:
   - SYM_CHEST_PAIN
   - SYM_BREATHLESSNESS

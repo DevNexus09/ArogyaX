@@ -8,6 +8,7 @@ MAX_INT8_MB = 130  # design §6.4
 SCORES = {
     "intent_acc": "Intent acc", "intent_macro_f1": "Intent macro-F1", "entity_f1": "Entity F1",
     "symptom_f1": "Pipeline symptom F1", "symptom_negation_f1": "… with negation",
+    "symptom_uncoded": "Messages with an unnamed symptom",
 }  # fmt: skip
 
 Run = dict[str, Any]
