@@ -34,13 +34,15 @@ def word_tags(text: str, spans: Sequence[LabelSpan]) -> list[str]:
     return tags
 
 
+def moved(entity: Row, offsets: Sequence[int]) -> tuple[int, int] | None:
+    """The entity's place in the normalized text. None if nothing of it is left."""
+    inside = [i for i, at in enumerate(offsets) if entity["start"] <= at < entity["end"]]
+    return (inside[0], inside[-1] + 1) if inside else None
+
+
 def to_example(row: Row) -> Example:
     text, offsets = normalize(row["text"])
-    spans = []
-    for e in row["entities"]:
-        inside = [i for i, at in enumerate(offsets) if e["start"] <= at < e["end"]]
-        if inside:
-            spans.append((inside[0], inside[-1] + 1, e["label"]))
+    spans = [(*at, e["label"]) for e in row["entities"] if (at := moved(e, offsets))]
     return Example(text, row["intent"], row["lang"], spans, word_tags(text, spans))
 
 

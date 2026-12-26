@@ -12,8 +12,8 @@ import typer
 import yaml
 
 from arogya_ml.labeling.rows import Row
-from arogya_ml.nlp.lexicon import ModelSpan, load_lexicon
-from arogya_ml.nlp.model.data import decode_spans, split_rows, to_example
+from arogya_ml.nlp.lexicon import load_lexicon
+from arogya_ml.nlp.model.data import split_rows, to_example
 from arogya_ml.nlp.model.pipeline import Symptoms, find_symptoms
 from arogya_ml.nlp.model.report import Run, recommend, render
 from arogya_ml.synth.generate import load_rows, read_batch
@@ -103,7 +103,14 @@ def benchmark(
         import torch
 
         from arogya_ml.nlp.model.export import export_int8, latency_ms
-        from arogya_ml.nlp.model.train import Output, device, predict, score, train
+        from arogya_ml.nlp.model.train import (
+            device,
+            predict,
+            score,
+            symptom_spans,
+            top_errors,
+            train,
+        )
     except ImportError as exc:
         typer.echo(f"error: {exc}. Install the training group: uv sync --group train")
         raise typer.Exit(2) from exc
@@ -123,25 +130,6 @@ def benchmark(
     ).hexdigest()
     typer.echo(f"device: {device()}, {len(rows)} training rows, {len(test_rows)} test rows")
 
-    def errors(outputs: Sequence[Output]) -> list[dict[str, str]]:
-        """Wrong intents first, the most certain ones on top; then wrong tags."""
-        wrong = [
-            (o.prediction.intent == e.intent, -o.intent_prob, e, o)
-            for o, e in zip(outputs, tested, strict=True)
-            if (o.prediction.intent, o.prediction.tags) != (e.intent, e.tags)
-        ]
-        wrong.sort(key=lambda w: w[:2])
-
-        def show(text: str, intent: str, tags: list[str]) -> str:
-            spans = decode_spans(text, tags, [1.0] * len(tags))
-            return "; ".join([intent, *(f"{x[2]}={text[x[0] : x[1]]}" for x in spans)])
-
-        return [
-            {"text": e.text, "expected": show(e.text, e.intent, e.tags),
-             "found": show(e.text, o.prediction.intent, o.prediction.tags)}
-            for _, _, e, o in wrong[:20]
-        ]  # fmt: skip
-
     def run_one(c: Candidate, seed: int) -> Run:
         training, val = split_rows(rows, seed)
         model, tokenizer, val_scores = train(
@@ -150,19 +138,15 @@ def benchmark(
         )  # fmt: skip
         outputs = predict(model, tokenizer, tested, settings["max_len"])
         scores = score(outputs, tested)
-        found = []
-        for row, e, o in zip(test_rows, tested, outputs, strict=True):
-            spans = [
-                ModelSpan(start, end, prob, None)
-                for start, end, label, prob in decode_spans(e.text, o.prediction.tags, o.tag_probs)
-                if label == "SYMPTOM"
-            ]
-            found.append(find_symptoms(row["text"], lexicon, spans))
+        found = [
+            find_symptoms(row["text"], lexicon, symptom_spans(o, e))
+            for row, e, o in zip(test_rows, tested, outputs, strict=True)
+        ]
         symptoms = _symptom_scores(test_rows, found)
         for lang, more in symptoms.pop("by_lang").items():
             scores["by_lang"][lang] |= more
         run: Run = {"name": c.name, "seed": seed, "val": val_scores, "test": scores | symptoms,
-                    "errors": errors(outputs)}  # fmt: skip
+                    "errors": top_errors(outputs, tested)}  # fmt: skip
         if seed == 0:  # size and speed do not depend on the seed
             params = sum(p.numel() for p in model.parameters())
             with tempfile.TemporaryDirectory() as folder:

@@ -5,10 +5,12 @@ from collections.abc import Sequence
 from typing import Any, NamedTuple
 
 import torch
+from torch import nn
 from transformers import AutoModel, AutoTokenizer, get_linear_schedule_with_warmup, set_seed
 
 from arogya_ml.labeling.rows import INTENTS
-from arogya_ml.nlp.model.data import TAGS, Example, align_labels, first_tokens
+from arogya_ml.nlp.lexicon import ModelSpan
+from arogya_ml.nlp.model.data import TAGS, Example, align_labels, decode_spans, first_tokens
 from arogya_ml.nlp.model.joint import JointModel, joint_loss
 from arogya_ml.nlp.model.metrics import Prediction, evaluate
 
@@ -40,13 +42,14 @@ def _encode(tokenizer: Any, examples: Sequence[Example], max_len: int) -> Any:
 
 @torch.no_grad()
 def predict(
-    model: JointModel, tokenizer: Any, examples: Sequence[Example], max_len: int
-) -> list[Output]:
+    model: nn.Module, tokenizer: Any, examples: Sequence[Example], max_len: int,
+    batch_size: int = 64,
+) -> list[Output]:  # fmt: skip
     model.eval()
-    where = next(model.parameters()).device
+    where = next(model.parameters(), torch.empty(0)).device  # an OnnxModel has no parameters
     outputs = []
-    for at in range(0, len(examples), 64):
-        batch = examples[at : at + 64]
+    for at in range(0, len(examples), batch_size):
+        batch = examples[at : at + batch_size]
         encoded = _encode(tokenizer, batch, max_len)
         intents, tags = model(encoded["input_ids"].to(where), encoded["attention_mask"].to(where))
         intent_probs, intent_ids = intents.float().softmax(-1).cpu().max(-1)
@@ -64,6 +67,36 @@ def predict(
 def score(outputs: Sequence[Output], examples: Sequence[Example]) -> dict[str, Any]:
     gold = [Prediction(e.intent, e.tags) for e in examples]
     return evaluate(gold, [o.prediction for o in outputs], [e.lang for e in examples])
+
+
+def symptom_spans(output: Output, example: Example) -> list[ModelSpan]:
+    return [
+        ModelSpan(start, end, prob, None)
+        for start, end, label, prob in decode_spans(
+            example.text, output.prediction.tags, output.tag_probs
+        )
+        if label == "SYMPTOM"
+    ]
+
+
+def top_errors(outputs: Sequence[Output], examples: Sequence[Example]) -> list[dict[str, str]]:
+    """20 mistakes: wrong intents first, the most certain ones on top; then wrong tags."""
+    wrong = [
+        (o.prediction.intent == e.intent, -o.intent_prob, e, o)
+        for o, e in zip(outputs, examples, strict=True)
+        if (o.prediction.intent, o.prediction.tags) != (e.intent, e.tags)
+    ]
+    wrong.sort(key=lambda w: w[:2])
+
+    def show(text: str, intent: str, tags: list[str]) -> str:
+        spans = decode_spans(text, tags, [1.0] * len(tags))
+        return "; ".join([intent, *(f"{x[2]}={text[x[0] : x[1]]}" for x in spans)])
+
+    return [
+        {"text": e.text, "expected": show(e.text, e.intent, e.tags),
+         "found": show(e.text, o.prediction.intent, o.prediction.tags)}
+        for _, _, e, o in wrong[:20]
+    ]  # fmt: skip
 
 
 def train(
